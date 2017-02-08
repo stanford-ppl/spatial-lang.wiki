@@ -13,8 +13,19 @@
 1
 1 
 Unit:
-Z Latest Update: 2017-02-08_14-15-53
+Unit|FifoLoad                                     ,,▆
+Unit|FifoLoadStore                                ,,▆
+Unit|InOutArg                                     ,,▆
+Unit|MemTest1D                                    ,,▆
+Unit|MemTest2D                                    ,,▆
+Unit|Niter                                        ,,▆
+Unit|ParFifoLoad                                  ,,▆
+Unit|SimpleReduce                                 ,,▆
+Unit|SimpleSequential                             ,,▆
+Unit|SimpleTileLoadStore                          ,,▆
+Z Latest Update: 2017-02-08_15-10-18
 ZZ 2017-02-08_02-24-57 - Spatial e13d6 | Argon 96906 | Virtualized cecdb
 ZZ 2017-02-08_03-04-16 - Spatial d2080 | Argon df360 | Virtualized cecdb
 ZZ 2017-02-08_13-19-59 - Spatial 351a0 | Argon d345e | Virtualized d9263
 ZZ 2017-02-08_14-56-52 - Spatial 52b6d | Argon d345e | Virtualized d9263
+ZZ 2017-02-08_15-50-54 - Spatial 81c6a | Argon d345e | Virtualized d9263
