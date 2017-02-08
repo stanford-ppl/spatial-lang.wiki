@@ -1,5 +1,5 @@
 
-Edited at Wed Feb  8 13:19:59 PST 2017
+Edited at Wed Feb  8 14:56:52 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -31,18 +31,13 @@ Edited at Wed Feb  8 13:19:59 PST 2017
 
 Spatial commit: 
 ```
-commit 351a04fe4e6dabf10d376974aeea1d355e24c147
+commit 52b6dfffc60061dbf2b8da5be1a73138699ffc23
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 8 12:39:05 2017 -0800
+Date:   Wed Feb 8 14:15:51 2017 -0800
 
-    add GenRange codegen and fix fifo load
+    fix reg test agaian
 
-M	apps/src/UnitTests.scala
-M	src/spatial/Spatial.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
-M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
-A	src/spatial/codegen/cppgen/CppGenRange.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit: 
@@ -71,4 +66,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-08_12-39-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- 351a0 | Argon- d345e | Virtualized- d9263
+Creation Time- 2017-02-08_14-15-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- 52b6d | Argon- d345e | Virtualized- d9263
