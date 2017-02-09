@@ -1,6 +1,12 @@
 
-Edited at Wed Feb  8 21:11:40 PST 2017
+Edited at Wed Feb  8 21:51:48 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
+
+
+# 1920:
+
+
+
 
 
 # UNIT:
@@ -52,14 +58,13 @@ Edited at Wed Feb  8 21:11:40 PST 2017
 
 Spatial commit: 
 ```
-commit e556c32a94e78e14723aba1bcd0141c3223446f7
+commit 0f6c8634e9fd28aed7dc8d94f180c6b0cc525545
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 8 20:26:32 2017 -0800
+Date:   Wed Feb 8 20:51:10 2017 -0800
 
-    fix multifile flags and add regression annotations to apps
+    add dotprod to regression
 
-M	apps/src/UnitTests.scala
-M	bin/spatial
+M	apps/src/DotProduct.scala
 ```
 
 Argon commit: 
@@ -89,4 +94,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-08_20-27-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- e556c | Argon- 78304 | Virtualized- d9263
+Creation Time- 2017-02-08_20-51-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 0f6c8 | Argon- 78304 | Virtualized- d9263
