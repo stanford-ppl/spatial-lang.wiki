@@ -1,12 +1,14 @@
 
-Edited at Wed Feb  8 21:51:48 PST 2017
+Edited at Thu Feb  9 11:27:52 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
-# 1920:
+# DENSE:
 
 
 
+<--------failed_execution_nonexistent_validation.0_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
+<--------------------failed_app_spatial_compile.1_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 
 
 # UNIT:
@@ -58,13 +60,16 @@ Edited at Wed Feb  8 21:51:48 PST 2017
 
 Spatial commit: 
 ```
-commit 0f6c8634e9fd28aed7dc8d94f180c6b0cc525545
+commit b4c5b7a367d038029801231ba64450fcc6b78291
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 8 20:51:10 2017 -0800
+Date:   Thu Feb 9 10:46:52 2017 -0800
 
-    add dotprod to regression
+    fix reg testing tags and clean up failure reporting a little. Fix bin/spatial multifile flag
 
 M	apps/src/DotProduct.scala
+M	apps/src/OuterProduct.scala
+M	bin/regression_functions.sh
+M	bin/spatial
 ```
 
 Argon commit: 
@@ -94,4 +99,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-08_20-51-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 0f6c8 | Argon- 78304 | Virtualized- d9263
+Creation Time- 2017-02-09_10-46-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- b4c5b | Argon- 78304 | Virtualized- d9263
