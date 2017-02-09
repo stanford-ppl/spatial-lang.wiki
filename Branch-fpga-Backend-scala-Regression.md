@@ -1,5 +1,5 @@
 
-Edited at Thu Feb  9 11:27:52 PST 2017
+Edited at Thu Feb  9 14:03:15 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,8 +7,8 @@ Edited at Thu Feb  9 11:27:52 PST 2017
 
 
 
+<--------failed_execution_nonexistent_validation.1_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 <--------failed_execution_nonexistent_validation.0_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
-<--------------------failed_app_spatial_compile.1_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 
 
 # UNIT:
@@ -60,28 +60,107 @@ Edited at Thu Feb  9 11:27:52 PST 2017
 
 Spatial commit: 
 ```
-commit b4c5b7a367d038029801231ba64450fcc6b78291
+commit 5e100fae60e78bf43825d8cd24e31e1870733d45
+Merge: 958e603 b03ee6c
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 9 10:46:52 2017 -0800
+Date:   Thu Feb 9 13:21:43 2017 -0800
 
-    fix reg testing tags and clean up failure reporting a little. Fix bin/spatial multifile flag
+    some flatmap work and a merge
+
+commit b03ee6cd31bd88b657d12dedf87c4fa55dc4a2a7
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Thu Feb 9 02:51:21 2017 -0800
+
+    fix conflicts
+
+M	apps/src/Kmeans.scala
+M	apps/src/UnitTests.scala
+
+commit 07ab1ddcc476cf6d7994930c31fca803b3720f22
+Merge: d9fe205 134538e
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Thu Feb 9 02:38:33 2017 -0800
+
+    Merge branch 'master' of github.com:stanford-ppl/spatial-lang
+
+commit d9fe2051b8e661c03e6157ffa2c0e8d341a339e4
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Thu Feb 9 02:37:39 2017 -0800
+
+    Removed Ops, split up type classes
 
 M	apps/src/DotProduct.scala
+M	apps/src/GDA.scala
+M	apps/src/Kmeans.scala
+M	apps/src/LogReg.scala
+M	apps/src/MatMult_inner.scala
+M	apps/src/MatMult_outer.scala
 M	apps/src/OuterProduct.scala
-M	bin/regression_functions.sh
-M	bin/spatial
+M	apps/src/PageRank.scala
+M	apps/src/TPCHQ6.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/Spatial.scala
+M	src/spatial/analysis/BankingMetadata.scala
+M	src/spatial/analysis/SpatialMetadata.scala
+M	src/spatial/analysis/TreeGenSpatial.scala
+M	src/spatial/api/BurstTransfers.scala
+M	src/spatial/api/Controllers.scala
+M	src/spatial/api/Counters.scala
+M	src/spatial/api/DRAMs.scala
+M	src/spatial/api/FIFOs.scala
+M	src/spatial/api/HostTransfer.scala
+M	src/spatial/api/Math.scala
+M	src/spatial/api/Memories.scala
+M	src/spatial/api/Parameters.scala
+M	src/spatial/api/Ranges.scala
+M	src/spatial/api/Registers.scala
+M	src/spatial/api/SRAMs.scala
+M	src/spatial/api/StagedUtils.scala
+M	src/spatial/api/UnrolledOps.scala
+M	src/spatial/api/Vectors.scala
+M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenVector.scala
+M	src/spatial/codegen/cppgen/CppGenFIFO.scala
+M	src/spatial/codegen/cppgen/CppGenSRAM.scala
+M	src/spatial/codegen/cppgen/CppGenVector.scala
+M	src/spatial/codegen/scalagen/ScalaGenFIFO.scala
+M	src/spatial/codegen/scalagen/ScalaGenReg.scala
+M	src/spatial/codegen/scalagen/ScalaGenSRAM.scala
+M	src/spatial/codegen/scalagen/ScalaGenVector.scala
+M	src/spatial/transform/RewriteTransformer.scala
+M	src/spatial/transform/UnitPipeTransformer.scala
+M	src/spatial/transform/UnrollingTransformer.scala
+M	test/spatial/tests/UnitTests.scala
+
+commit 134538ecb2e916f9eba471e77d95643c6e879cad
+Merge: 752f0c3 fe1ac3b
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Wed Feb 8 17:56:23 2017 -0800
+
+    Merge branch 'master' of https://github.com/stanford-ppl/spatial-lang
+
+commit 752f0c333644d7abaa799b317ecaaadde04ba487
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Wed Feb 8 17:56:16 2017 -0800
+
+    add scaladoc option in build.scala to generate dot diagram for inheritance hierarchy
+
+M	.gitignore
+M	project/Build.scala
 ```
 
 Argon commit: 
 ```
-commit 78304d86ddaa4b2fd1fb7761dc10b246b111ddda
+commit fdad2a249e3ed16bae7872400b007d1628e2e36d
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 8 20:26:10 2017 -0800
+Date:   Thu Feb 9 13:21:58 2017 -0800
 
-    fix map generation in cpp
+    some flatmap work
 
-M	src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	src/argon/codegen/cppgen/CppGenArray.scala
 M	src/argon/codegen/cppgen/CppGenArrayExt.scala
+M	src/argon/codegen/cppgen/CppGenMixedNumeric.scala
 ```
 
 Virtualized commit: 
@@ -99,4 +178,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-09_10-46-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- b4c5b | Argon- 78304 | Virtualized- d9263
+Creation Time- 2017-02-09_13-22-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 5e100 | Argon- fdad2 | Virtualized- d9263
