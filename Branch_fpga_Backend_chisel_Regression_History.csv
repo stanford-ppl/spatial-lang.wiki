@@ -1,0 +1,28 @@
+00  KEY:
+000 ▁ = failed_app_not_written 
+000 ▂ = failed_app_spatial_compile 
+000 ▃ = failed_compile_backend_crash or failed_execution_backend_crash 
+000 ▄ = failed_compile_backend_hanging 
+000 ▅ = failed_execution_hanging  
+000 ▆ = failed_execution_nonexistent_validation  
+000 ▇ = failed_execution_validation  
+000 █ = Success
+000 □ = unknown
+1
+1
+1
+1 
+Unit:
+Unit|FifoLoad                                     ,,█
+Unit|FifoLoadStore                                ,,█
+Unit|InOutArg                                     ,,█
+Unit|MemTest1D                                    ,,█
+Unit|MemTest2D                                    ,,█
+Unit|Niter                                        ,,█
+Unit|ParFifoLoad                                  ,,█
+Unit|SimpleFold                                   ,,█
+Unit|SimpleReduce                                 ,,█
+Unit|SimpleSequential                             ,,█
+Unit|SimpleTileLoadStore                          ,,▃
+Z Latest Update: 2017-02-08_19-46-05
+ZZ 2017-02-08_20-21-18 - Spatial 018a8 | Argon bfeff | Virtualized d9263
