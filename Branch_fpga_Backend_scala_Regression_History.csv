@@ -12,17 +12,29 @@
 1
 1
 1 
+Sparse:
+Sparse|ScatterGather                              ,,▆
 Unit:
-Unit|FifoLoad                                     ,,▆
-Unit|FifoLoadStore                                ,,▆
-Unit|InOutArg                                     ,,▆
-Unit|MemTest1D                                    ,,▆
-Unit|MemTest2D                                    ,,▆
-Unit|Niter                                        ,,▆
-Unit|ParFifoLoad                                  ,,▆
-Unit|SimpleFold                                   ,,▆
-Unit|SimpleReduce                                 ,,▆
-Unit|SimpleSequential                             ,,▆
-Unit|SimpleTileLoadStore                          ,,▆
-Z Latest Update: 2017-02-08_19-46-05
+Unit|BlockReduce1D                                ,,▆
+Unit|BlockReduce2D                                ,,▆
+Unit|BubbledWriteTest                             ,,▆
+Unit|ChangingCtrMax                               ,,▆
+Unit|FifoLoad                                     ,,▆▆
+Unit|FifoLoadStore                                ,,▆▆
+Unit|FifoPushPop                                  ,,▆
+Unit|InOutArg                                     ,,▆▆
+Unit|MemTest1D                                    ,,▆▆
+Unit|MemTest2D                                    ,,▆▆
+Unit|Memcpy2D                                     ,,▆
+Unit|MultiplexedWriteTest                         ,,▆
+Unit|Niter                                        ,,▆▆
+Unit|ParFifoLoad                                  ,,▆▆
+Unit|SequentialWrites                             ,,▆
+Unit|SimpleFold                                   ,,▆▆
+Unit|SimpleReduce                                 ,,▆▆
+Unit|SimpleSequential                             ,,▆▆
+Unit|SimpleTileLoadStore                          ,,▆▆
+Unit|UnalignedLd                                  ,,▆
+Z Latest Update: 2017-02-08_20-27-48
 ZZ 2017-02-08_20-27-49 - Spatial 018a8 | Argon bfeff | Virtualized d9263
+ZZ 2017-02-08_21-11-41 - Spatial e556c | Argon 78304 | Virtualized d9263
