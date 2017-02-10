@@ -1,5 +1,5 @@
 
-Edited at Thu Feb  9 16:44:56 PST 2017
+Edited at Thu Feb  9 19:20:57 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,7 +7,7 @@ Edited at Thu Feb  9 16:44:56 PST 2017
 
 
 
-**pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
+<----failed_execution_validation.1_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
 <--------failed_execution_nonexistent_validation.0_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 
 
@@ -17,17 +17,17 @@ Edited at Thu Feb  9 16:44:56 PST 2017
 
 **pass.9_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleReduce.png)  
 **pass.8_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_FifoLoadStore.png)  
-**pass.7_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_ParFifoLoad.png)  
 **pass.6_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleTileLoadStore.png)  
 **pass.5_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleSequential.png)  
 **pass.4_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_FifoLoad.png)  
 **pass.3_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MemTest2D.png)  
 **pass.2_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MemTest1D.png)  
 **pass.1_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_Niter.png)  
-**pass.19_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_FifoPushPop.png)  
 **pass.18_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_ChangingCtrMax.png)  
-**pass.10_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleFold.png)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_InOutArg.png)  
+<----failed_execution_validation.7_ParFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_ParFifoLoad.png)  
+<----failed_execution_validation.19_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_FifoPushPop.png)  
+<----failed_execution_validation.10_SimpleFold[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleFold.png)  
 <--------failed_execution_nonexistent_validation.11_Memcpy2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_Memcpy2D.png)  
 <------------failed_execution_backend_crash.13_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_UnalignedLd.png)  
 <--------------------failed_app_spatial_compile.17_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SequentialWrites.png)  
@@ -60,15 +60,14 @@ Edited at Thu Feb  9 16:44:56 PST 2017
 
 Spatial commit: 
 ```
-commit 15fb944ce70b61c66e39724a83ad9fd99fa0cd2d
+commit ce225e784852c94cc99ed89da984eabac4ed2313
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 9 16:09:43 2017 -0800
+Date:   Thu Feb 9 18:45:50 2017 -0800
 
-    make clean script remove app cache too.  regression catches cpp and chisel compile errors separately
+    fix reg chain passing
 
-M	bin/clean-dsl.sh
-M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit: 
@@ -97,4 +96,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-09_16-09-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 15fb9 | Argon- ddfdf | Virtualized- d9263
+Creation Time- 2017-02-09_18-45-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- ce225 | Argon- ddfdf | Virtualized- d9263
