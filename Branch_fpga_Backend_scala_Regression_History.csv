@@ -14,35 +14,36 @@
 1 
 1920:
 Dense:
-Dense|DotProduct                                  ,,▆▆▆
-Dense|OuterProduct                                ,,▃▆▆
+Dense|DotProduct                                  ,,▆▆▆▆
+Dense|OuterProduct                                ,,▃▆▆▆
 Sparse:
-Sparse|ScatterGather                              ,,▆▆▆▆▆
+Sparse|ScatterGather                              ,,▆▆▆▆▆▆
 Unit:
-Unit|BlockReduce1D                                ,,▆▆▆▆▆
-Unit|BlockReduce2D                                ,,▆▆▆▆▆
-Unit|BubbledWriteTest                             ,,▆▆▆▆▆
-Unit|ChangingCtrMax                               ,,▆▆▆▆▆
-Unit|FifoLoad                                     ,,▆▆▆▆▆▆
-Unit|FifoLoadStore                                ,,▆▆▆▆▆▆
-Unit|FifoPushPop                                  ,,▆▆▆▆▆
-Unit|InOutArg                                     ,,▆▆▆▆▆▆
-Unit|MemTest1D                                    ,,▆▆▆▆▆▆
-Unit|MemTest2D                                    ,,▆▆▆▆▆▆
-Unit|Memcpy2D                                     ,,▆▆▆▆▆
-Unit|MultiplexedWriteTest                         ,,▆▆▆▆▆
-Unit|Niter                                        ,,▆▆▆▆▆▆
-Unit|ParFifoLoad                                  ,,▆▆▆▆▆▆
-Unit|SequentialWrites                             ,,▆▆▆▆▆
-Unit|SimpleFold                                   ,,▆▆▆▆▆▆
-Unit|SimpleReduce                                 ,,▆▆▆▆▆▆
-Unit|SimpleSequential                             ,,▆▆▆▆▆▆
-Unit|SimpleTileLoadStore                          ,,▆▆▆▆▆▆
-Unit|UnalignedLd                                  ,,▆▆▆▆▆
-Z Latest Update: 2017-02-09_16-09-46
+Unit|BlockReduce1D                                ,,▆▆▆▆▆▆
+Unit|BlockReduce2D                                ,,▆▆▆▆▆▆
+Unit|BubbledWriteTest                             ,,▆▆▆▆▆▆
+Unit|ChangingCtrMax                               ,,▆▆▆▆▆▆
+Unit|FifoLoad                                     ,,▆▆▆▆▆▆▆
+Unit|FifoLoadStore                                ,,▆▆▆▆▆▆▆
+Unit|FifoPushPop                                  ,,▆▆▆▆▆▆
+Unit|InOutArg                                     ,,▆▆▆▆▆▆▆
+Unit|MemTest1D                                    ,,▆▆▆▆▆▆▆
+Unit|MemTest2D                                    ,,▆▆▆▆▆▆▆
+Unit|Memcpy2D                                     ,,▆▆▆▆▆▆
+Unit|MultiplexedWriteTest                         ,,▆▆▆▆▆▆
+Unit|Niter                                        ,,▆▆▆▆▆▆▆
+Unit|ParFifoLoad                                  ,,▆▆▆▆▆▆▆
+Unit|SequentialWrites                             ,,▆▆▆▆▆▆
+Unit|SimpleFold                                   ,,▆▆▆▆▆▆▆
+Unit|SimpleReduce                                 ,,▆▆▆▆▆▆▆
+Unit|SimpleSequential                             ,,▆▆▆▆▆▆▆
+Unit|SimpleTileLoadStore                          ,,▆▆▆▆▆▆▆
+Unit|UnalignedLd                                  ,,▆▆▆▆▆▆
+Z Latest Update: 2017-02-09_18-45-53
 ZZ 2017-02-08_20-27-49 - Spatial 018a8 | Argon bfeff | Virtualized d9263
 ZZ 2017-02-08_21-11-41 - Spatial e556c | Argon 78304 | Virtualized d9263
 ZZ 2017-02-08_21-51-49 - Spatial 0f6c8 | Argon 78304 | Virtualized d9263
 ZZ 2017-02-09_11-27-53 - Spatial b4c5b | Argon 78304 | Virtualized d9263
 ZZ 2017-02-09_14-03-18 - Spatial 5e100 | Argon fdad2 | Virtualized d9263
 ZZ 2017-02-09_16-51-05 - Spatial 15fb9 | Argon ddfdf | Virtualized d9263
+ZZ 2017-02-09_19-26-45 - Spatial ce225 | Argon ddfdf | Virtualized d9263

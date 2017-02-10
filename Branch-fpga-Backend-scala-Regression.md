@@ -1,5 +1,5 @@
 
-Edited at Thu Feb  9 16:51:04 PST 2017
+Edited at Thu Feb  9 19:26:44 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -60,15 +60,14 @@ Edited at Thu Feb  9 16:51:04 PST 2017
 
 Spatial commit: 
 ```
-commit 15fb944ce70b61c66e39724a83ad9fd99fa0cd2d
+commit ce225e784852c94cc99ed89da984eabac4ed2313
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 9 16:09:43 2017 -0800
+Date:   Thu Feb 9 18:45:50 2017 -0800
 
-    make clean script remove app cache too.  regression catches cpp and chisel compile errors separately
+    fix reg chain passing
 
-M	bin/clean-dsl.sh
-M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit: 
@@ -97,4 +96,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-09_16-09-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 15fb9 | Argon- ddfdf | Virtualized- d9263
+Creation Time- 2017-02-09_18-45-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- ce225 | Argon- ddfdf | Virtualized- d9263
