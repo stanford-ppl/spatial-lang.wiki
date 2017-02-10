@@ -1,5 +1,5 @@
 
-Edited at Thu Feb  9 14:03:15 PST 2017
+Edited at Thu Feb  9 16:51:04 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -60,107 +60,26 @@ Edited at Thu Feb  9 14:03:15 PST 2017
 
 Spatial commit: 
 ```
-commit 5e100fae60e78bf43825d8cd24e31e1870733d45
-Merge: 958e603 b03ee6c
+commit 15fb944ce70b61c66e39724a83ad9fd99fa0cd2d
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 9 13:21:43 2017 -0800
+Date:   Thu Feb 9 16:09:43 2017 -0800
 
-    some flatmap work and a merge
+    make clean script remove app cache too.  regression catches cpp and chisel compile errors separately
 
-commit b03ee6cd31bd88b657d12dedf87c4fa55dc4a2a7
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Feb 9 02:51:21 2017 -0800
-
-    fix conflicts
-
-M	apps/src/Kmeans.scala
-M	apps/src/UnitTests.scala
-
-commit 07ab1ddcc476cf6d7994930c31fca803b3720f22
-Merge: d9fe205 134538e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Feb 9 02:38:33 2017 -0800
-
-    Merge branch 'master' of github.com:stanford-ppl/spatial-lang
-
-commit d9fe2051b8e661c03e6157ffa2c0e8d341a339e4
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Feb 9 02:37:39 2017 -0800
-
-    Removed Ops, split up type classes
-
-M	apps/src/DotProduct.scala
-M	apps/src/GDA.scala
-M	apps/src/Kmeans.scala
-M	apps/src/LogReg.scala
-M	apps/src/MatMult_inner.scala
-M	apps/src/MatMult_outer.scala
-M	apps/src/OuterProduct.scala
-M	apps/src/PageRank.scala
-M	apps/src/TPCHQ6.scala
-M	apps/src/UnitTests.scala
-M	src/spatial/Spatial.scala
-M	src/spatial/analysis/BankingMetadata.scala
-M	src/spatial/analysis/SpatialMetadata.scala
-M	src/spatial/analysis/TreeGenSpatial.scala
-M	src/spatial/api/BurstTransfers.scala
-M	src/spatial/api/Controllers.scala
-M	src/spatial/api/Counters.scala
-M	src/spatial/api/DRAMs.scala
-M	src/spatial/api/FIFOs.scala
-M	src/spatial/api/HostTransfer.scala
-M	src/spatial/api/Math.scala
-M	src/spatial/api/Memories.scala
-M	src/spatial/api/Parameters.scala
-M	src/spatial/api/Ranges.scala
-M	src/spatial/api/Registers.scala
-M	src/spatial/api/SRAMs.scala
-M	src/spatial/api/StagedUtils.scala
-M	src/spatial/api/UnrolledOps.scala
-M	src/spatial/api/Vectors.scala
-M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	bin/clean-dsl.sh
+M	bin/regression_functions.sh
 M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenVector.scala
-M	src/spatial/codegen/cppgen/CppGenFIFO.scala
-M	src/spatial/codegen/cppgen/CppGenSRAM.scala
-M	src/spatial/codegen/cppgen/CppGenVector.scala
-M	src/spatial/codegen/scalagen/ScalaGenFIFO.scala
-M	src/spatial/codegen/scalagen/ScalaGenReg.scala
-M	src/spatial/codegen/scalagen/ScalaGenSRAM.scala
-M	src/spatial/codegen/scalagen/ScalaGenVector.scala
-M	src/spatial/transform/RewriteTransformer.scala
-M	src/spatial/transform/UnitPipeTransformer.scala
-M	src/spatial/transform/UnrollingTransformer.scala
-M	test/spatial/tests/UnitTests.scala
-
-commit 134538ecb2e916f9eba471e77d95643c6e879cad
-Merge: 752f0c3 fe1ac3b
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Feb 8 17:56:23 2017 -0800
-
-    Merge branch 'master' of https://github.com/stanford-ppl/spatial-lang
-
-commit 752f0c333644d7abaa799b317ecaaadde04ba487
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Feb 8 17:56:16 2017 -0800
-
-    add scaladoc option in build.scala to generate dot diagram for inheritance hierarchy
-
-M	.gitignore
-M	project/Build.scala
 ```
 
 Argon commit: 
 ```
-commit fdad2a249e3ed16bae7872400b007d1628e2e36d
+commit ddfdf946fabb657852a4cccfeea94bb5630ee159
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 9 13:21:58 2017 -0800
+Date:   Thu Feb 9 16:08:49 2017 -0800
 
-    some flatmap work
+    implement if then else in cpp
 
-M	src/argon/codegen/cppgen/CppGenArray.scala
-M	src/argon/codegen/cppgen/CppGenArrayExt.scala
-M	src/argon/codegen/cppgen/CppGenMixedNumeric.scala
+M	src/argon/codegen/cppgen/CppGenIfThenElse.scala
 ```
 
 Virtualized commit: 
@@ -178,4 +97,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-09_13-22-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 5e100 | Argon- fdad2 | Virtualized- d9263
+Creation Time- 2017-02-09_16-09-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 15fb9 | Argon- ddfdf | Virtualized- d9263
