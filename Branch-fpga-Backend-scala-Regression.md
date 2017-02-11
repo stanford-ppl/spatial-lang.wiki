@@ -1,5 +1,5 @@
 
-Edited at Sat Feb 11 13:01:48 PST 2017
+Edited at Sat Feb 11 13:42:14 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,6 +7,7 @@ Edited at Sat Feb 11 13:01:48 PST 2017
 
 
 
+<--------failed_execution_nonexistent_validation.2_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_TPCHQ6.png)  
 <--------failed_execution_nonexistent_validation.1_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 <--------failed_execution_nonexistent_validation.0_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
 
@@ -60,14 +61,13 @@ Edited at Sat Feb 11 13:01:48 PST 2017
 
 Spatial commit: 
 ```
-commit d461dce586d71563c06a576d7b6a2eb199d1549d
+commit 2347afa2701b9ab93e2268c34b7d8f47842e77af
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sat Feb 11 11:50:00 2017 -0800
+Date:   Sat Feb 11 12:28:42 2017 -0800
 
-    change emission flag for reg test
+    add tpchq6 to tests
 
-M	bin/regression_functions.sh
-M	bin/run_backlog.sh
+M	apps/src/TPCHQ6.scala
 ```
 
 Argon commit: 
@@ -97,4 +97,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-11_11-50-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- d461d | Argon- 5a929 | Virtualized- d9263
+Creation Time- 2017-02-11_12-28-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 2347a | Argon- 5a929 | Virtualized- d9263
