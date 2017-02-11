@@ -1,17 +1,3 @@
-00  KEY:
-000 ▁ =  
-000 ▂ =  
-000 ▃ =  or  
-000 ▄ =  
-000 ▅ =   
-000 ▆ =   
-000 ▇ =   
-000 █ = Success
-000 □ = unknown
-1
-1
-1
-1 
 Unit:
 Unit|FifoLoad                                     ,,▆▆
 Unit|FifoLoadStore                                ,,▆▆
