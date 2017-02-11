@@ -1,5 +1,5 @@
 
-Edited at Sat Feb 11 12:15:16 PST 2017
+Edited at Sat Feb 11 12:53:42 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,7 +7,7 @@ Edited at Sat Feb 11 12:15:16 PST 2017
 
 
 
-<----failed_execution_validation.1_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
+**pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
 <--------failed_execution_nonexistent_validation.0_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 
 
@@ -60,16 +60,14 @@ Edited at Sat Feb 11 12:15:16 PST 2017
 
 Spatial commit: 
 ```
-commit 63498b31fcd5558f827f84908a96f4d26158d9c9
+commit d461dce586d71563c06a576d7b6a2eb199d1549d
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sat Feb 11 11:25:32 2017 -0800
+Date:   Sat Feb 11 11:50:00 2017 -0800
 
-    fix reg chain passing and outer product
+    change emission flag for reg test
 
-M	apps/src/OuterProduct.scala
-M	src/spatial/analysis/TreeGenSpatial.scala
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/FF.scala
+M	bin/regression_functions.sh
+M	bin/run_backlog.sh
 ```
 
 Argon commit: 
@@ -99,4 +97,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-11_11-40-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 63498 | Argon- 5a929 | Virtualized- d9263
+Creation Time- 2017-02-11_11-50-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- d461d | Argon- 5a929 | Virtualized- d9263
