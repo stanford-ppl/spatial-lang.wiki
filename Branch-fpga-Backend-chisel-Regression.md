@@ -1,5 +1,5 @@
 
-Edited at Sat Feb 11 13:32:07 PST 2017
+Edited at Sat Feb 11 14:10:43 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -27,9 +27,9 @@ Edited at Sat Feb 11 13:32:07 PST 2017
 **pass.1_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_Niter.png)  
 **pass.19_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_FifoPushPop.png)  
 **pass.18_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_ChangingCtrMax.png)  
+**pass.13_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_UnalignedLd.png)  
 **pass.10_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleFold.png)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_InOutArg.png)  
-<----failed_execution_validation.13_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_UnalignedLd.png)  
 <--------failed_execution_nonexistent_validation.11_Memcpy2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_Memcpy2D.png)  
 <--------------------failed_app_spatial_compile.17_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SequentialWrites.png)  
 <--------------------failed_app_spatial_compile.16_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_BubbledWriteTest.png)  
@@ -54,20 +54,20 @@ Edited at Sat Feb 11 13:32:07 PST 2017
 
 # COMMENTS:
 
-
+ (SimpleFold)  Here is an example for how to leave regression comments
 
 # Commits
 
 
 Spatial commit: 
 ```
-commit 2347afa2701b9ab93e2268c34b7d8f47842e77af
+commit 19fd5b2037417fc3b82ac1269b6c2d0cab3fc984
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sat Feb 11 12:28:42 2017 -0800
+Date:   Sat Feb 11 12:35:15 2017 -0800
 
-    add tpchq6 to tests
+    fix unaligned ld test
 
-M	apps/src/TPCHQ6.scala
+M	apps/src/UnitTests.scala
 ```
 
 Argon commit: 
@@ -97,4 +97,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-11_12-28-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 2347a | Argon- 5a929 | Virtualized- d9263
+Creation Time- 2017-02-11_12-35-18 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 19fd5 | Argon- 5a929 | Virtualized- d9263
