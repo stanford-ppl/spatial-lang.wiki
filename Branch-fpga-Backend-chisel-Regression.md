@@ -1,5 +1,5 @@
 
-Edited at Sat Feb 11 14:10:43 PST 2017
+Edited at Sat Feb 11 15:03:07 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -9,7 +9,7 @@ Edited at Sat Feb 11 14:10:43 PST 2017
 
 **pass.2_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_TPCHQ6.png)  
 **pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
-<--------failed_execution_nonexistent_validation.0_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
+**pass.0_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 
 
 # UNIT:
@@ -28,9 +28,9 @@ Edited at Sat Feb 11 14:10:43 PST 2017
 **pass.19_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_FifoPushPop.png)  
 **pass.18_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_ChangingCtrMax.png)  
 **pass.13_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_UnalignedLd.png)  
+**pass.11_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_Memcpy2D.png)  
 **pass.10_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleFold.png)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_InOutArg.png)  
-<--------failed_execution_nonexistent_validation.11_Memcpy2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_Memcpy2D.png)  
 <--------------------failed_app_spatial_compile.17_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SequentialWrites.png)  
 <--------------------failed_app_spatial_compile.16_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_BubbledWriteTest.png)  
 <--------------------failed_app_spatial_compile.15_MultiplexedWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MultiplexedWriteTest.png)  
@@ -61,13 +61,13 @@ Edited at Sat Feb 11 14:10:43 PST 2017
 
 Spatial commit: 
 ```
-commit 19fd5b2037417fc3b82ac1269b6c2d0cab3fc984
+commit 3b7e41e749c686ce6c3db32a7baf8ba3b9d64fd6
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sat Feb 11 12:35:15 2017 -0800
+Date:   Sat Feb 11 14:28:04 2017 -0800
 
-    fix unaligned ld test
+    oops this time I fixed multifile for tests
 
-M	apps/src/UnitTests.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit: 
@@ -97,4 +97,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-11_12-35-18 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 19fd5 | Argon- 5a929 | Virtualized- d9263
+Creation Time- 2017-02-11_14-28-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 3b7e4 | Argon- 5a929 | Virtualized- d9263
