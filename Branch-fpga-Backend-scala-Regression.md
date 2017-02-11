@@ -1,5 +1,5 @@
 
-Edited at Thu Feb  9 19:26:44 PST 2017
+Edited at Fri Feb 10 19:40:09 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,7 +7,6 @@ Edited at Thu Feb  9 19:26:44 PST 2017
 
 
 
-<--------failed_execution_nonexistent_validation.1_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 <--------failed_execution_nonexistent_validation.0_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
 
 
@@ -60,25 +59,26 @@ Edited at Thu Feb  9 19:26:44 PST 2017
 
 Spatial commit: 
 ```
-commit ce225e784852c94cc99ed89da984eabac4ed2313
+commit 9c0f1cd4226c4af8f6b1ea486e6943ec795f33c5
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 9 18:45:50 2017 -0800
+Date:   Fri Feb 10 18:58:52 2017 -0800
 
-    fix reg chain passing
+    fix register accumulation to look for actual inner accumulator
 
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	apps/src/OuterProduct.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
 ```
 
 Argon commit: 
 ```
-commit ddfdf946fabb657852a4cccfeea94bb5630ee159
+commit e903955f18a99e186c404e5a2573ae99fa67ad39
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 9 16:08:49 2017 -0800
+Date:   Fri Feb 10 18:58:16 2017 -0800
 
-    implement if then else in cpp
+    fix flatmap hopefully
 
-M	src/argon/codegen/cppgen/CppGenIfThenElse.scala
+M	src/argon/codegen/cppgen/CppGenArrayExt.scala
 ```
 
 Virtualized commit: 
@@ -96,4 +96,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-09_18-45-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- ce225 | Argon- ddfdf | Virtualized- d9263
+Creation Time- 2017-02-10_18-58-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 9c0f1 | Argon- e9039 | Virtualized- d9263
