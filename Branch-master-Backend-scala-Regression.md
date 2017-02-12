@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 13:48:23 PST 2017
+Edited at Sun Feb 12 14:28:46 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -63,18 +63,13 @@ Edited at Sun Feb 12 13:48:23 PST 2017
 
 Spatial commit: 
 ```
-commit 652745f918701673a73e02212e6387c3d5124658
+commit c7d1c95cb8b5df5f1099d864c2bfe9adf0c054b5
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 11:51:22 2017 -0800
+Date:   Sun Feb 12 11:56:53 2017 -0800
 
-    change default burst size and fix some appsssss
+    fix readme links
 
-M	apps/src/DotProduct.scala
-M	apps/src/MatMult_inner.scala
-M	apps/src/MatMult_outer.scala
-M	apps/src/OuterProduct.scala
-M	apps/src/UnitTests.scala
-M	src/spatial/codegen/targets/DefaultTarget.scala
+M	README.md
 ```
 
 Argon commit: 
@@ -103,4 +98,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_11-54-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- 65274 | Argon- 567b7 | Virtualized- d9263
+Creation Time- 2017-02-12_11-56-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- c7d1c | Argon- 567b7 | Virtualized- d9263
