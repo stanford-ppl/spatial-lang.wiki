@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 01:42:15 PST 2017
+Edited at Sun Feb 12 11:41:04 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -8,10 +8,10 @@ Edited at Sun Feb 12 01:42:15 PST 2017
 
 
 **pass.4_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_TPCHQ6.png)  
+**pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_inner.png)  
 **pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
 **pass.1_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
-<--------failed_execution_nonexistent_validation.3_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_inner.png)  
-<--------failed_execution_nonexistent_validation.0_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_outer.png)  
+<----failed_execution_validation.0_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_outer.png)  
 
 
 # UNIT:
@@ -29,15 +29,15 @@ Edited at Sun Feb 12 01:42:15 PST 2017
 **pass.1_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_Niter.png)  
 **pass.19_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_FifoPushPop.png)  
 **pass.18_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_ChangingCtrMax.png)  
+**pass.17_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SequentialWrites.png)  
 **pass.16_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_BubbledWriteTest.png)  
 **pass.15_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MultiplexedWriteTest.png)  
 **pass.14_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_BlockReduce2D.png)  
 **pass.13_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_UnalignedLd.png)  
+**pass.12_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_BlockReduce1D.png)  
 **pass.11_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_Memcpy2D.png)  
 **pass.10_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleFold.png)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_InOutArg.png)  
-<----failed_execution_validation.12_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_BlockReduce1D.png)  
-<------------failed_execution_backend_crash.17_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SequentialWrites.png)  
 
 
 # SPARSE:
@@ -63,25 +63,24 @@ Edited at Sun Feb 12 01:42:15 PST 2017
 
 Spatial commit: 
 ```
-commit b9065a828c894f0440e65e3ec3c61ac0abaee486
+commit 195fe8fd3ac6eb4379663c315d96887ec6023b4c
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 01:02:42 2017 -0800
+Date:   Sun Feb 12 01:16:52 2017 -0800
 
-    update readme
+    fix 2 regression tests
 
-M	README.md
+M	apps/src/UnitTests.scala
 ```
 
 Argon commit: 
 ```
-commit 5a929fae50e422c22b910fc8e14331560950daed
+commit 567b7ffc0fe2f10f4c11875ea49b02ff9d1c9713
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sat Feb 11 11:25:20 2017 -0800
+Date:   Sun Feb 12 11:05:50 2017 -0800
 
-    fix flatmap bups and casting bugs
+    fix bug in array apply
 
-M	src/argon/codegen/cppgen/CppGenArrayExt.scala
-M	src/argon/codegen/cppgen/CppGenFixPt.scala
+M	src/argon/codegen/cppgen/CppGenArray.scala
 ```
 
 Virtualized commit: 
@@ -99,4 +98,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_01-02-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- b9065 | Argon- 5a929 | Virtualized- d9263
+Creation Time- 2017-02-12_11-06-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 195fe | Argon- 567b7 | Virtualized- d9263
