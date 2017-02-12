@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 12:19:32 PST 2017
+Edited at Sun Feb 12 12:58:02 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -8,9 +8,9 @@ Edited at Sun Feb 12 12:19:32 PST 2017
 
 
 **pass.4_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_TPCHQ6.png)  
-**pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_inner.png)  
 **pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
-<----failed_execution_validation.1_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
+**pass.1_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
+<----failed_execution_validation.3_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_inner.png)  
 <----failed_execution_validation.0_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_outer.png)  
 
 
@@ -63,13 +63,18 @@ Edited at Sun Feb 12 12:19:32 PST 2017
 
 Spatial commit: 
 ```
-commit cde2eccdb5bf9d378656cd1fd4a94269fe284160
+commit 652745f918701673a73e02212e6387c3d5124658
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 11:08:22 2017 -0800
+Date:   Sun Feb 12 11:51:22 2017 -0800
 
-    add a grep
+    change default burst size and fix some appsssss
 
-M	bin/regression_functions.sh
+M	apps/src/DotProduct.scala
+M	apps/src/MatMult_inner.scala
+M	apps/src/MatMult_outer.scala
+M	apps/src/OuterProduct.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/codegen/targets/DefaultTarget.scala
 ```
 
 Argon commit: 
@@ -98,4 +103,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_11-08-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- cde2e | Argon- 567b7 | Virtualized- d9263
+Creation Time- 2017-02-12_11-51-27 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 65274 | Argon- 567b7 | Virtualized- d9263
