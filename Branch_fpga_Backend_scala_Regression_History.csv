@@ -13,35 +13,35 @@
 1
 1 
 Dense:
-Dense|DotProduct                                  ,,▆▆▆▆▆▆▆▆▆▆▆
-Dense|MatMult_inner                               ,,▆
-Dense|MatMult_outer                               ,,▆
-Dense|OuterProduct                                ,,▃▆▆▆▆▆▆▆▆▆
-Dense|TPCHQ6                                      ,,▆▆▆▆
+Dense|DotProduct                                  ,,▆▆▆▆▆▆▆▆▆▆▆▆
+Dense|MatMult_inner                               ,,▆▆
+Dense|MatMult_outer                               ,,▆▆
+Dense|OuterProduct                                ,,▃▆▆▆▆▆▆▆▆▆▆
+Dense|TPCHQ6                                      ,,▆▆▆▆▆
 Sparse:
-Sparse|ScatterGather                              ,,▆▆▆▆▆▆▆▆▆▆▆▆▆
+Sparse|ScatterGather                              ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
 Unit:
-Unit|BlockReduce1D                                ,,▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|BlockReduce2D                                ,,▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|BubbledWriteTest                             ,,▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|ChangingCtrMax                               ,,▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|FifoLoad                                     ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|FifoLoadStore                                ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|FifoPushPop                                  ,,▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|InOutArg                                     ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|MemTest1D                                    ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|MemTest2D                                    ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|Memcpy2D                                     ,,▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|MultiplexedWriteTest                         ,,▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|Niter                                        ,,▆▆▆▆▆▆▆▆▁▆▆▆▆▆
-Unit|ParFifoLoad                                  ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|SequentialWrites                             ,,▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|SimpleFold                                   ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|SimpleReduce                                 ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|SimpleSequential                             ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|SimpleTileLoadStore                          ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
-Unit|UnalignedLd                                  ,,▆▆▆▆▆▆▆▆▆▆▆▆▆
-Z Latest Update: 2017-02-12_00-27-19
+Unit|BlockReduce1D                                ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|BlockReduce2D                                ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|BubbledWriteTest                             ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|ChangingCtrMax                               ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|FifoLoad                                     ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|FifoLoadStore                                ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|FifoPushPop                                  ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|InOutArg                                     ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|MemTest1D                                    ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|MemTest2D                                    ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|Memcpy2D                                     ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|MultiplexedWriteTest                         ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|Niter                                        ,,▆▆▆▆▆▆▆▆▁▆▆▆▆▆▆
+Unit|ParFifoLoad                                  ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|SequentialWrites                             ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|SimpleFold                                   ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|SimpleReduce                                 ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|SimpleSequential                             ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|SimpleTileLoadStore                          ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Unit|UnalignedLd                                  ,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆
+Z Latest Update: 2017-02-12_01-02-44
 ZZ 2017-02-08_20-27-49 - Spatial 018a8 | Argon bfeff | Virtualized d9263
 ZZ 2017-02-08_21-11-41 - Spatial e556c | Argon 78304 | Virtualized d9263
 ZZ 2017-02-08_21-51-49 - Spatial 0f6c8 | Argon 78304 | Virtualized d9263
@@ -56,3 +56,4 @@ ZZ 2017-02-11_13-42-17 - Spatial 2347a | Argon 5a929 | Virtualized d9263
 ZZ 2017-02-11_14-22-42 - Spatial 19fd5 | Argon 5a929 | Virtualized d9263
 ZZ 2017-02-11_15-09-01 - Spatial 3b7e4 | Argon 5a929 | Virtualized d9263
 ZZ 2017-02-12_01-10-11 - Spatial 49310 | Argon 5a929 | Virtualized d9263
+ZZ 2017-02-12_01-51-06 - Spatial b9065 | Argon 5a929 | Virtualized d9263
