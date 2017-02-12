@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 11:41:04 PST 2017
+Edited at Sun Feb 12 12:19:32 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -10,7 +10,7 @@ Edited at Sun Feb 12 11:41:04 PST 2017
 **pass.4_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_TPCHQ6.png)  
 **pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_inner.png)  
 **pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
-**pass.1_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
+<----failed_execution_validation.1_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 <----failed_execution_validation.0_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_outer.png)  
 
 
@@ -63,13 +63,13 @@ Edited at Sun Feb 12 11:41:04 PST 2017
 
 Spatial commit: 
 ```
-commit 195fe8fd3ac6eb4379663c315d96887ec6023b4c
+commit cde2eccdb5bf9d378656cd1fd4a94269fe284160
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 01:16:52 2017 -0800
+Date:   Sun Feb 12 11:08:22 2017 -0800
 
-    fix 2 regression tests
+    add a grep
 
-M	apps/src/UnitTests.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit: 
@@ -98,4 +98,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_11-06-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 195fe | Argon- 567b7 | Virtualized- d9263
+Creation Time- 2017-02-12_11-08-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- cde2e | Argon- 567b7 | Virtualized- d9263
