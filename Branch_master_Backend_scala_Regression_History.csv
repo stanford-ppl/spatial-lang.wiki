@@ -1,19 +1,51 @@
+00  KEY:
+000 ▁ = failed_app_initialized
+000 ▂ = failed_app_not_written 
+000 ▃ = failed_app_spatial_compile 
+000 ▄ = failed_compile_backend_crash or failed_compile_cpp_crash  
+000 ▅ = failed_execution_backend_crash  
+000 ▆ = failed_execution_nonexistent_validation  
+000 ▇ = failed_execution_validation  
+000 █ = Success
+000 □ = unknown
+1
+1
+1
+1 
+Dense:
+Dense|DotProduct                                  ,,▆
+Dense|MatMult_inner                               ,,▆
+Dense|MatMult_outer                               ,,▆
+Dense|OuterProduct                                ,,▆
+Dense|TPCHQ6                                      ,,▆
+Sparse:
+Sparse|ScatterGather                              ,,▆
 Unit:
-Unit|FifoLoad                                     ,,▆▆
-Unit|FifoLoadStore                                ,,▆▆
-Unit|InOutArg                                     ,,▆▆
-Unit|MemTest1D                                    ,,▆▆
-Unit|MemTest2D                                    ,,▆▆
-Unit|Niter                                        ,,▆▆
-Unit|ParFifoLoad                                  ,,▆▆
-Unit|SimpleFold                                   ,,▆
-Unit|SimpleReduce                                 ,,▆▆
-Unit|SimpleSequential                             ,,▆▆
-Unit|SimpleTileLoadStore                          ,,▆▆
-Z Latest Update: 2017-02-08_17-54-42
+Unit|BlockReduce1D                                ,,▆
+Unit|BlockReduce2D                                ,,▆
+Unit|BubbledWriteTest                             ,,▆
+Unit|ChangingCtrMax                               ,,▆
+Unit|FifoLoad                                     ,,▆▆▆
+Unit|FifoLoadStore                                ,,▆▆▆
+Unit|FifoPushPop                                  ,,▆
+Unit|InOutArg                                     ,,▆▆▆
+Unit|MemTest1D                                    ,,▆▆▆
+Unit|MemTest2D                                    ,,▆▆▆
+Unit|Memcpy2D                                     ,,▆
+Unit|MultiplexedWriteTest                         ,,▆
+Unit|Niter                                        ,,▆▆▆
+Unit|ParFifoLoad                                  ,,▆▆▆
+Unit|SequentialWrites                             ,,▆
+Unit|SimpleFold                                   ,,▆▆
+Unit|SimpleReduce                                 ,,▆▆▆
+Unit|SimpleSequential                             ,,▆▆▆
+Unit|SimpleTileLoadStore                          ,,▆▆▆
+Unit|UnalignedLd                                  ,,▆
+Z Latest Update: 2017-02-12_11-54-13
 ZZ 2017-02-08_02-24-57 - Spatial e13d6 | Argon 96906 | Virtualized cecdb
 ZZ 2017-02-08_03-04-16 - Spatial d2080 | Argon df360 | Virtualized cecdb
 ZZ 2017-02-08_13-19-59 - Spatial 351a0 | Argon d345e | Virtualized d9263
 ZZ 2017-02-08_14-56-52 - Spatial 52b6d | Argon d345e | Virtualized d9263
 ZZ 2017-02-08_15-50-54 - Spatial 81c6a | Argon d345e | Virtualized d9263
 ZZ 2017-02-08_18-35-25 - Spatial fe1ac | Argon 90266 | Virtualized d9263
+ZZ 2017-02-12_13-48-25 - Spatial 65274 | Argon 567b7 | Virtualized d9263
