@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 01:51:02 PST 2017
+Edited at Sun Feb 12 11:47:06 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -63,25 +63,24 @@ Edited at Sun Feb 12 01:51:02 PST 2017
 
 Spatial commit: 
 ```
-commit b9065a828c894f0440e65e3ec3c61ac0abaee486
+commit 195fe8fd3ac6eb4379663c315d96887ec6023b4c
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 01:02:42 2017 -0800
+Date:   Sun Feb 12 01:16:52 2017 -0800
 
-    update readme
+    fix 2 regression tests
 
-M	README.md
+M	apps/src/UnitTests.scala
 ```
 
 Argon commit: 
 ```
-commit 5a929fae50e422c22b910fc8e14331560950daed
+commit 567b7ffc0fe2f10f4c11875ea49b02ff9d1c9713
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sat Feb 11 11:25:20 2017 -0800
+Date:   Sun Feb 12 11:05:50 2017 -0800
 
-    fix flatmap bups and casting bugs
+    fix bug in array apply
 
-M	src/argon/codegen/cppgen/CppGenArrayExt.scala
-M	src/argon/codegen/cppgen/CppGenFixPt.scala
+M	src/argon/codegen/cppgen/CppGenArray.scala
 ```
 
 Virtualized commit: 
@@ -99,4 +98,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_01-02-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- b9065 | Argon- 5a929 | Virtualized- d9263
+Creation Time- 2017-02-12_11-06-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 195fe | Argon- 567b7 | Virtualized- d9263
