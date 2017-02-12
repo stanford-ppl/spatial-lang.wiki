@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 01:03:38 PST 2017
+Edited at Sun Feb 12 01:42:15 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -63,16 +63,13 @@ Edited at Sun Feb 12 01:03:38 PST 2017
 
 Spatial commit: 
 ```
-commit 493102de7e6774e60e5beeb1ba4802fe7b20427b
+commit b9065a828c894f0440e65e3ec3c61ac0abaee486
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 00:27:15 2017 -0800
+Date:   Sun Feb 12 01:02:42 2017 -0800
 
-    fix block reduce apps
+    update readme
 
-M	apps/src/MatMult_inner.scala
-M	apps/src/MatMult_outer.scala
-M	apps/src/UnitTests.scala
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	README.md
 ```
 
 Argon commit: 
@@ -102,4 +99,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_00-27-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 49310 | Argon- 5a929 | Virtualized- d9263
+Creation Time- 2017-02-12_01-02-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- b9065 | Argon- 5a929 | Virtualized- d9263
