@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 13 02:51:44 PST 2017
+Edited at Mon Feb 13 11:44:08 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -62,54 +62,41 @@ Edited at Mon Feb 13 02:51:44 PST 2017
 # Commits
 
 
-Spatial commit (branch ): 
+Spatial commit
 ```
-commit c60e995999f6c9cac24c125f5e8dfbd4db2144da
-Merge: dfabda5 de70c8c
+commit 655ac9f05f2077297904035c441758510200e7b7
+Merge: c60e995 293c7a1
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 01:23:34 2017 -0800
+Date:   Mon Feb 13 10:25:43 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga'
+    fix readme
 
-commit de70c8c6fcddb025c12025bd8dc1100f726dcd24
+commit 293c7a11d0551672b359549eb63e0a432ae89670
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 00:00:15 2017 -0800
+Date:   Mon Feb 13 10:21:40 2017 -0800
 
-    fix reg tracker again
+    b
 
-M	apps/src/GDA.scala
+M	README.md
+
+commit 424ab48b0965b04fd5094bdbf5b4d4b5a4da79d8
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Mon Feb 13 01:26:52 2017 -0800
+
+    a
+
 M	bin/regression_functions.sh
 
-commit acb8287227d17b6d33f5c0ac251376f9984b3e7c
+commit 61d9f42f3dacfe5d8b396e58576b5efea57d2c96
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 21:50:58 2017 -0800
+Date:   Mon Feb 13 01:23:14 2017 -0800
 
-    change multifile to 3
+    fix reg finally
 
-M	bin/regression_functions.sh
-
-commit 7989e59266872c4eb2e62ac952b144fd8e2dcc13
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 20:16:29 2017 -0800
-
-    fix matmult
-
-M	apps/src/MatMult_outer.scala
-M	bin/regression_functions.sh
-M	bin/spatial
-
-commit 56127b1897f55ea0cb8185a22b0ee6aeaff6390d
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 19:22:16 2017 -0800
-
-    fix regression travis trackers thing and fix matmult
-
-M	apps/src/MatMult_inner.scala
-M	apps/src/MatMult_outer.scala
 M	bin/regression_functions.sh
 ```
 
-Argon commit (branch ): 
+Argon commit
 ```
 commit 5349684b5ec961f496ef3dc37023c7f443d64cca
 Author: mattfel1 <mattfel@stanford.edu>
@@ -122,7 +109,7 @@ M	src/argon/codegen/cppgen/CppGenArrayExt.scala
 M	src/argon/codegen/cppgen/CppGenIfThenElse.scala
 ```
 
-Virtualized commit (branch ): 
+Virtualized commit
 ```
 commit d92637b16d3889be76a5358c091846493c6ef82d
 Author: dkoeplin <dkoeplinger@gmail.com>
@@ -137,4 +124,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-13_01-27-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- c60e9 | Argon- 53496 | Virtualized- d9263
+Creation Time- 2017-02-13_10-25-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- 655ac | Argon- 53496 | Virtualized- d9263
