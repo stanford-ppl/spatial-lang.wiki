@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 22:25:55 PST 2017
+Edited at Mon Feb 13 00:35:35 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,7 +12,7 @@ Edited at Sun Feb 12 22:25:55 PST 2017
 **pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
 **pass.1_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 **pass.0_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_outer.png)  
-<--------failed_execution_nonexistent_validation.5_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_GDA.png)  
+<----failed_execution_validation.5_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_GDA.png)  
 
 
 # UNIT:
@@ -64,24 +64,27 @@ Edited at Sun Feb 12 22:25:55 PST 2017
 
 Spatial commit (branch ): 
 ```
-commit acb8287227d17b6d33f5c0ac251376f9984b3e7c
+commit de70c8c6fcddb025c12025bd8dc1100f726dcd24
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 21:50:58 2017 -0800
+Date:   Mon Feb 13 00:00:15 2017 -0800
 
-    change multifile to 3
+    fix reg tracker again
 
+M	apps/src/GDA.scala
 M	bin/regression_functions.sh
 ```
 
 Argon commit (branch ): 
 ```
-commit cb847f372680f6b69614ad85fb36d4e6166acba1
+commit 5349684b5ec961f496ef3dc37023c7f443d64cca
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 17:35:39 2017 -0800
+Date:   Mon Feb 13 00:00:31 2017 -0800
 
-    add sbt
+    fix block reduce in cpp
 
-M	src/argon/codegen/scalagen/ScalaCodegen.scala
+M	src/argon/codegen/cppgen/CppGenArray.scala
+M	src/argon/codegen/cppgen/CppGenArrayExt.scala
+M	src/argon/codegen/cppgen/CppGenIfThenElse.scala
 ```
 
 Virtualized commit (branch ): 
@@ -99,4 +102,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_21-51-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- acb82 | Argon- cb847 | Virtualized- d9263
+Creation Time- 2017-02-13_00-00-37 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- de70c | Argon- 53496 | Virtualized- d9263
