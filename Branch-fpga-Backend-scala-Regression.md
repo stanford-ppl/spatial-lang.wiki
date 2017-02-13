@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 13 02:09:23 PST 2017
+Edited at Mon Feb 13 11:03:07 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -10,9 +10,9 @@ Edited at Mon Feb 13 02:09:23 PST 2017
 **pass.5_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_TPCHQ6.png)  
 **pass.4_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 **pass.3_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_outer.png)  
+**pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_inner.png)  
 **pass.0_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
 <--------failed_execution_nonexistent_validation.1_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_GDA.png)  
-<----------------------------failed_app_initialized.2_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_inner.png)  
 
 
 # UNIT:
@@ -64,13 +64,13 @@ Edited at Mon Feb 13 02:09:23 PST 2017
 
 Spatial commit
 ```
-commit 424ab48b0965b04fd5094bdbf5b4d4b5a4da79d8
+commit 293c7a11d0551672b359549eb63e0a432ae89670
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 01:26:52 2017 -0800
+Date:   Mon Feb 13 10:21:40 2017 -0800
 
-    a
+    b
 
-M	bin/regression_functions.sh
+M	README.md
 ```
 
 Argon commit
@@ -101,4 +101,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-13_01-27-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 424ab | Argon- 53496 | Virtualized- d9263
+Creation Time- 2017-02-13_10-21-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 293c7 | Argon- 53496 | Virtualized- d9263
