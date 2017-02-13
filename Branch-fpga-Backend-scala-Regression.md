@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 21:03:00 PST 2017
+Edited at Sun Feb 12 22:31:56 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -64,15 +64,13 @@ Edited at Sun Feb 12 21:03:00 PST 2017
 
 Spatial commit (branch ): 
 ```
-commit 7989e59266872c4eb2e62ac952b144fd8e2dcc13
+commit acb8287227d17b6d33f5c0ac251376f9984b3e7c
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 20:16:29 2017 -0800
+Date:   Sun Feb 12 21:50:58 2017 -0800
 
-    fix matmult
+    change multifile to 3
 
-M	apps/src/MatMult_outer.scala
 M	bin/regression_functions.sh
-M	bin/spatial
 ```
 
 Argon commit (branch ): 
@@ -101,4 +99,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_20-16-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 7989e | Argon- cb847 | Virtualized- d9263
+Creation Time- 2017-02-12_21-51-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- acb82 | Argon- cb847 | Virtualized- d9263
