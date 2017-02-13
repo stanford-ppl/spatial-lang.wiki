@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 19:08:15 PST 2017
+Edited at Mon Feb 13 02:51:44 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -57,46 +57,69 @@ Edited at Sun Feb 12 19:08:15 PST 2017
 
 # COMMENTS:
 
- (SimpleFold)  Here is an example for how to leave regression comments
+ (MatMult_outer)  Set the first bound to something greater than 4 once accumulator reset-ification exists in IR
 
 # Commits
 
 
 Spatial commit (branch ): 
 ```
-commit dfabda5ad00805ca2e2fdbdba43b6ace1a174673
-Merge: 889b014 4d6bfa1
+commit c60e995999f6c9cac24c125f5e8dfbd4db2144da
+Merge: dfabda5 de70c8c
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 17:48:49 2017 -0800
+Date:   Mon Feb 13 01:23:34 2017 -0800
 
-    fix the reg source bug
+    Merge remote-tracking branch 'origin/fpga'
 
-commit 4d6bfa1f1b8a8a02ba67dc351ba76303c82aeadd
+commit de70c8c6fcddb025c12025bd8dc1100f726dcd24
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 17:47:14 2017 -0800
+Date:   Mon Feb 13 00:00:15 2017 -0800
 
-    fix reg bug
+    fix reg tracker again
+
+M	apps/src/GDA.scala
+M	bin/regression_functions.sh
+
+commit acb8287227d17b6d33f5c0ac251376f9984b3e7c
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Sun Feb 12 21:50:58 2017 -0800
+
+    change multifile to 3
 
 M	bin/regression_functions.sh
 
-commit 8c989f8b92bcff7b2c8c54e7542b0f883ab46a72
+commit 7989e59266872c4eb2e62ac952b144fd8e2dcc13
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 17:46:09 2017 -0800
+Date:   Sun Feb 12 20:16:29 2017 -0800
 
-    fix readem buttons
+    fix matmult
 
-M	README.md
+M	apps/src/MatMult_outer.scala
+M	bin/regression_functions.sh
+M	bin/spatial
+
+commit 56127b1897f55ea0cb8185a22b0ee6aeaff6390d
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Sun Feb 12 19:22:16 2017 -0800
+
+    fix regression travis trackers thing and fix matmult
+
+M	apps/src/MatMult_inner.scala
+M	apps/src/MatMult_outer.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit (branch ): 
 ```
-commit cb847f372680f6b69614ad85fb36d4e6166acba1
+commit 5349684b5ec961f496ef3dc37023c7f443d64cca
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 17:35:39 2017 -0800
+Date:   Mon Feb 13 00:00:31 2017 -0800
 
-    add sbt
+    fix block reduce in cpp
 
-M	src/argon/codegen/scalagen/ScalaCodegen.scala
+M	src/argon/codegen/cppgen/CppGenArray.scala
+M	src/argon/codegen/cppgen/CppGenArrayExt.scala
+M	src/argon/codegen/cppgen/CppGenIfThenElse.scala
 ```
 
 Virtualized commit (branch ): 
@@ -114,4 +137,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_17-49-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- dfabd | Argon- cb847 | Virtualized- d9263
+Creation Time- 2017-02-13_01-27-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- c60e9 | Argon- 53496 | Virtualized- d9263
