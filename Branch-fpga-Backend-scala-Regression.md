@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 18:28:02 PST 2017
+Edited at Sun Feb 12 21:03:00 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -57,20 +57,22 @@ Edited at Sun Feb 12 18:28:02 PST 2017
 
 # COMMENTS:
 
- (SimpleFold)  Here is an example for how to leave regression comments
+ (MatMult_outer)  Set the first bound to something greater than 4 once accumulator reset-ification exists in IR
 
 # Commits
 
 
 Spatial commit (branch ): 
 ```
-commit 4d6bfa1f1b8a8a02ba67dc351ba76303c82aeadd
+commit 7989e59266872c4eb2e62ac952b144fd8e2dcc13
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 17:47:14 2017 -0800
+Date:   Sun Feb 12 20:16:29 2017 -0800
 
-    fix reg bug
+    fix matmult
 
+M	apps/src/MatMult_outer.scala
 M	bin/regression_functions.sh
+M	bin/spatial
 ```
 
 Argon commit (branch ): 
@@ -99,4 +101,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_17-47-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 4d6bf | Argon- cb847 | Virtualized- d9263
+Creation Time- 2017-02-12_20-16-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 7989e | Argon- cb847 | Virtualized- d9263
