@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 14:28:46 PST 2017
+Edited at Sun Feb 12 17:16:56 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -21,7 +21,6 @@ Edited at Sun Feb 12 14:28:46 PST 2017
 <--------failed_execution_nonexistent_validation.9_SimpleReduce[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/master_SimpleReduce.png)  
 <--------failed_execution_nonexistent_validation.8_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/master_FifoLoadStore.png)  
 <--------failed_execution_nonexistent_validation.7_ParFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/master_ParFifoLoad.png)  
-<--------failed_execution_nonexistent_validation.6_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/master_SimpleTileLoadStore.png)  
 <--------failed_execution_nonexistent_validation.5_SimpleSequential[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/master_SimpleSequential.png)  
 <--------failed_execution_nonexistent_validation.4_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/master_FifoLoad.png)  
 <--------failed_execution_nonexistent_validation.3_MemTest2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/master_MemTest2D.png)  
@@ -38,6 +37,7 @@ Edited at Sun Feb 12 14:28:46 PST 2017
 <--------failed_execution_nonexistent_validation.11_Memcpy2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/master_Memcpy2D.png)  
 <--------failed_execution_nonexistent_validation.10_SimpleFold[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/master_SimpleFold.png)  
 <--------failed_execution_nonexistent_validation.0_InOutArg[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/master_InOutArg.png)  
+<----------------------------failed_app_initialized.6_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/master_SimpleTileLoadStore.png)  
 
 
 # SPARSE:
@@ -63,12 +63,13 @@ Edited at Sun Feb 12 14:28:46 PST 2017
 
 Spatial commit: 
 ```
-commit c7d1c95cb8b5df5f1099d864c2bfe9adf0c054b5
+commit e162de666527eeeeaa764ad3b4ad2bec190924aa
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 11:56:53 2017 -0800
+Date:   Sun Feb 12 16:35:37 2017 -0800
 
-    fix readme links
+    clean readme and fix travis
 
+M	.travis.yml
 M	README.md
 ```
 
@@ -98,4 +99,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_11-56-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- c7d1c | Argon- 567b7 | Virtualized- d9263
+Creation Time- 2017-02-12_16-35-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- e162d | Argon- 567b7 | Virtualized- d9263
