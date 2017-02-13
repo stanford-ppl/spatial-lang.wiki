@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 13 00:43:40 PST 2017
+Edited at Mon Feb 13 02:09:23 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -10,9 +10,9 @@ Edited at Mon Feb 13 00:43:40 PST 2017
 **pass.5_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_TPCHQ6.png)  
 **pass.4_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 **pass.3_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_outer.png)  
-**pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_inner.png)  
 **pass.0_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
 <--------failed_execution_nonexistent_validation.1_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_GDA.png)  
+<----------------------------failed_app_initialized.2_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_inner.png)  
 
 
 # UNIT:
@@ -62,19 +62,18 @@ Edited at Mon Feb 13 00:43:40 PST 2017
 # Commits
 
 
-Spatial commit (branch ): 
+Spatial commit
 ```
-commit de70c8c6fcddb025c12025bd8dc1100f726dcd24
+commit 424ab48b0965b04fd5094bdbf5b4d4b5a4da79d8
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 00:00:15 2017 -0800
+Date:   Mon Feb 13 01:26:52 2017 -0800
 
-    fix reg tracker again
+    a
 
-M	apps/src/GDA.scala
 M	bin/regression_functions.sh
 ```
 
-Argon commit (branch ): 
+Argon commit
 ```
 commit 5349684b5ec961f496ef3dc37023c7f443d64cca
 Author: mattfel1 <mattfel@stanford.edu>
@@ -87,7 +86,7 @@ M	src/argon/codegen/cppgen/CppGenArrayExt.scala
 M	src/argon/codegen/cppgen/CppGenIfThenElse.scala
 ```
 
-Virtualized commit (branch ): 
+Virtualized commit
 ```
 commit d92637b16d3889be76a5358c091846493c6ef82d
 Author: dkoeplin <dkoeplinger@gmail.com>
@@ -102,4 +101,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-13_00-00-37 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- de70c | Argon- 53496 | Virtualized- d9263
+Creation Time- 2017-02-13_01-27-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 424ab | Argon- 53496 | Virtualized- d9263
