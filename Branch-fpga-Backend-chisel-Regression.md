@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 12 12:58:02 PST 2017
+Edited at Sun Feb 12 18:22:33 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,6 +12,7 @@ Edited at Sun Feb 12 12:58:02 PST 2017
 **pass.1_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
 <----failed_execution_validation.3_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_inner.png)  
 <----failed_execution_validation.0_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_outer.png)  
+<--------failed_execution_nonexistent_validation.5_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_GDA.png)  
 
 
 # UNIT:
@@ -61,34 +62,29 @@ Edited at Sun Feb 12 12:58:02 PST 2017
 # Commits
 
 
-Spatial commit: 
+Spatial commit (branch ): 
 ```
-commit 652745f918701673a73e02212e6387c3d5124658
+commit 4d6bfa1f1b8a8a02ba67dc351ba76303c82aeadd
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 11:51:22 2017 -0800
+Date:   Sun Feb 12 17:47:14 2017 -0800
 
-    change default burst size and fix some appsssss
+    fix reg bug
 
-M	apps/src/DotProduct.scala
-M	apps/src/MatMult_inner.scala
-M	apps/src/MatMult_outer.scala
-M	apps/src/OuterProduct.scala
-M	apps/src/UnitTests.scala
-M	src/spatial/codegen/targets/DefaultTarget.scala
+M	bin/regression_functions.sh
 ```
 
-Argon commit: 
+Argon commit (branch ): 
 ```
-commit 567b7ffc0fe2f10f4c11875ea49b02ff9d1c9713
+commit cb847f372680f6b69614ad85fb36d4e6166acba1
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 12 11:05:50 2017 -0800
+Date:   Sun Feb 12 17:35:39 2017 -0800
 
-    fix bug in array apply
+    add sbt
 
-M	src/argon/codegen/cppgen/CppGenArray.scala
+M	src/argon/codegen/scalagen/ScalaCodegen.scala
 ```
 
-Virtualized commit: 
+Virtualized commit (branch ): 
 ```
 commit d92637b16d3889be76a5358c091846493c6ef82d
 Author: dkoeplin <dkoeplinger@gmail.com>
@@ -103,4 +99,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-12_11-51-27 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 65274 | Argon- 567b7 | Virtualized- d9263
+Creation Time- 2017-02-12_17-47-18 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 4d6bf | Argon- cb847 | Virtualized- d9263
