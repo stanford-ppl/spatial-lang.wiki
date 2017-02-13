@@ -13,35 +13,36 @@
 1
 1 
 Dense:
-Dense|DotProduct                                  ,,███
-Dense|MatMult_inner                               ,,▇▇▇
-Dense|MatMult_outer                               ,,▇▇▇
-Dense|OuterProduct                                ,,███
-Dense|TPCHQ6                                      ,,███
+Dense|DotProduct                                  ,,████
+Dense|GDA                                         ,,▆
+Dense|MatMult_inner                               ,,▇▇▇▇
+Dense|MatMult_outer                               ,,▇▇▇▇
+Dense|OuterProduct                                ,,████
+Dense|TPCHQ6                                      ,,████
 Sparse:
-Sparse|ScatterGather                              ,,▆▆▆
+Sparse|ScatterGather                              ,,▆▆▆▆
 Unit:
-Unit|BlockReduce1D                                ,,███
-Unit|BlockReduce2D                                ,,███
-Unit|BubbledWriteTest                             ,,███
-Unit|ChangingCtrMax                               ,,███
-Unit|FifoLoad                                     ,,█▇██▇█
-Unit|FifoLoadStore                                ,,▇████
-Unit|FifoPushPop                                  ,,███
-Unit|InOutArg                                     ,,█▇████
-Unit|MemTest1D                                    ,,█▇████
-Unit|MemTest2D                                    ,,█▇████
-Unit|Memcpy2D                                     ,,███
-Unit|MultiplexedWriteTest                         ,,███
-Unit|Niter                                        ,,█▇████
-Unit|ParFifoLoad                                  ,,▆████
-Unit|SequentialWrites                             ,,███
-Unit|SimpleFold                                   ,,▇███
-Unit|SimpleReduce                                 ,,▆████
-Unit|SimpleSequential                             ,,▆████
-Unit|SimpleTileLoadStore                          ,,▇▃███
-Unit|UnalignedLd                                  ,,███
-Z Latest Update: 2017-02-12_16-35-41
+Unit|BlockReduce1D                                ,,████
+Unit|BlockReduce2D                                ,,████
+Unit|BubbledWriteTest                             ,,████
+Unit|ChangingCtrMax                               ,,████
+Unit|FifoLoad                                     ,,█▇██▇█▇
+Unit|FifoLoadStore                                ,,▇█████
+Unit|FifoPushPop                                  ,,████
+Unit|InOutArg                                     ,,█▇█████
+Unit|MemTest1D                                    ,,█▇█████
+Unit|MemTest2D                                    ,,█▇█████
+Unit|Memcpy2D                                     ,,████
+Unit|MultiplexedWriteTest                         ,,████
+Unit|Niter                                        ,,█▇████▇
+Unit|ParFifoLoad                                  ,,▆█████
+Unit|SequentialWrites                             ,,████
+Unit|SimpleFold                                   ,,▇████
+Unit|SimpleReduce                                 ,,▆█████
+Unit|SimpleSequential                             ,,▆█████
+Unit|SimpleTileLoadStore                          ,,▇▃████
+Unit|UnalignedLd                                  ,,████
+Z Latest Update: 2017-02-12_17-49-07
 ZZ 2017-02-08_02-19-02 - Spatial e13d6 | Argon 96906 | Virtualized cecdb
 ZZ 2017-02-08_02-56-42 - Spatial d2080 | Argon df360 | Virtualized cecdb
 ZZ 2017-02-08_14-51-07 - Spatial 52b6d | Argon d345e | Virtualized d9263
@@ -50,3 +51,4 @@ ZZ 2017-02-08_18-29-54 - Spatial fe1ac | Argon 90266 | Virtualized d9263
 ZZ 2017-02-12_13-36-44 - Spatial 65274 | Argon 567b7 | Virtualized d9263
 ZZ 2017-02-12_14-15-13 - Spatial c7d1c | Argon 567b7 | Virtualized d9263
 ZZ 2017-02-12_17-10-57 - Spatial e162d | Argon 567b7 | Virtualized d9263
+ZZ 2017-02-12_19-00-51 - Spatial dfabd | Argon cb847 | Virtualized d9263
