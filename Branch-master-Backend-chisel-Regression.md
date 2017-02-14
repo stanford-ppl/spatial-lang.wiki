@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 13 11:35:13 PST 2017
+Edited at Mon Feb 13 18:39:27 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -64,49 +64,31 @@ Edited at Mon Feb 13 11:35:13 PST 2017
 
 Spatial commit
 ```
-commit 655ac9f05f2077297904035c441758510200e7b7
-Merge: c60e995 293c7a1
+commit e89c04dfeb9af835d2a89e8621e467d30ebaa5fe
+Merge: 655ac9f 0ce4900
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 10:25:43 2017 -0800
+Date:   Mon Feb 13 17:26:58 2017 -0800
 
-    fix readme
+    Merge remote-tracking branch 'origin/fpga'
 
-commit 293c7a11d0551672b359549eb63e0a432ae89670
+commit 0ce490061c5ca33d3867e9adead6246a86413425
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 10:21:40 2017 -0800
+Date:   Mon Feb 13 17:19:25 2017 -0800
 
-    b
+    add SYRK
 
-M	README.md
-
-commit 424ab48b0965b04fd5094bdbf5b4d4b5a4da79d8
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 01:26:52 2017 -0800
-
-    a
-
-M	bin/regression_functions.sh
-
-commit 61d9f42f3dacfe5d8b396e58576b5efea57d2c96
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 01:23:14 2017 -0800
-
-    fix reg finally
-
-M	bin/regression_functions.sh
+A	apps/src/SYRK.scala
 ```
 
 Argon commit
 ```
-commit 5349684b5ec961f496ef3dc37023c7f443d64cca
+commit 31760d9eb9ee37625f729e50a92868d489f9ddf4
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 00:00:31 2017 -0800
+Date:   Mon Feb 13 17:26:29 2017 -0800
 
-    fix block reduce in cpp
+    fix sharing mutable objects error
 
-M	src/argon/codegen/cppgen/CppGenArray.scala
-M	src/argon/codegen/cppgen/CppGenArrayExt.scala
-M	src/argon/codegen/cppgen/CppGenIfThenElse.scala
+M	src/argon/ops/ArraysExt.scala
 ```
 
 Virtualized commit
@@ -124,4 +106,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-13_10-25-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- master | Spatial- 655ac | Argon- 53496 | Virtualized- d9263
+Creation Time- 2017-02-13_17-27-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- master | Spatial- e89c0 | Argon- 31760 | Virtualized- d9263
