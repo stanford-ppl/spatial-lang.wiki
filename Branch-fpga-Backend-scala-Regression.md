@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 13 18:07:05 PST 2017
+Edited at Tue Feb 14 14:41:49 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,52 +7,52 @@ Edited at Mon Feb 13 18:07:05 PST 2017
 
 
 
-**pass.5_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_TPCHQ6.png)  
-**pass.4_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_OuterProduct.png)  
-**pass.3_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_outer.png)  
-**pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MatMult_inner.png)  
-**pass.0_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_DotProduct.png)  
-<--------failed_execution_nonexistent_validation.1_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_GDA.png)  
+**pass.5_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
+**pass.4_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
+**pass.3_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
+**pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
+**pass.0_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
+<--------failed_execution_nonexistent_validation.1_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 
 
 # UNIT:
 
 
 
-**pass.9_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleReduce.png)  
-**pass.8_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_FifoLoadStore.png)  
-**pass.7_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_ParFifoLoad.png)  
-**pass.6_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleTileLoadStore.png)  
-**pass.5_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleSequential.png)  
-**pass.4_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_FifoLoad.png)  
-**pass.3_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MemTest2D.png)  
-**pass.2_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MemTest1D.png)  
-**pass.1_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_Niter.png)  
-**pass.19_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_FifoPushPop.png)  
-**pass.18_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_ChangingCtrMax.png)  
-**pass.17_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SequentialWrites.png)  
-**pass.16_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_BubbledWriteTest.png)  
-**pass.15_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_MultiplexedWriteTest.png)  
-**pass.14_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_BlockReduce2D.png)  
-**pass.13_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_UnalignedLd.png)  
-**pass.12_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_BlockReduce1D.png)  
-**pass.11_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_Memcpy2D.png)  
-**pass.10_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_SimpleFold.png)  
-**pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_InOutArg.png)  
+**pass.9_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleReduce.csv)  
+**pass.8_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoadStore.csv)  
+**pass.7_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ParFifoLoad.csv)  
+**pass.6_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleTileLoadStore.csv)  
+**pass.5_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleSequential.csv)  
+**pass.4_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoad.csv)  
+**pass.3_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest2D.csv)  
+**pass.2_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest1D.csv)  
+**pass.1_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Niter.csv)  
+**pass.19_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
+**pass.18_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ChangingCtrMax.csv)  
+**pass.14_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlockReduce2D.csv)  
+**pass.13_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_UnalignedLd.csv)  
+**pass.12_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlockReduce1D.csv)  
+**pass.11_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Memcpy2D.csv)  
+**pass.10_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleFold.csv)  
+**pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
+<----failed_execution_validation.17_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SequentialWrites.csv)  
+<----failed_execution_validation.16_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BubbledWriteTest.csv)  
+<----failed_execution_validation.15_MultiplexedWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiplexedWriteTest.csv)  
 
 
 # SPARSE:
 
 
 
-**pass.0_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/fpga_ScatterGather.png)  
+**pass.0_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ScatterGather.csv)  
 
 
 ***
 
 
 
-## [Pretty History Log](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/Branch_fpga_Backend_scala_Regression_History.csv) 
+## [Pretty History Log](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/Pretty_Hist_Branch_fpga_Backend_scala.csv) 
 
 
 # COMMENTS:
@@ -64,41 +64,74 @@ Edited at Mon Feb 13 18:07:05 PST 2017
 
 Spatial commit
 ```
-commit 0ce490061c5ca33d3867e9adead6246a86413425
+commit bc51802f31826783121829087a56e2cd5907a00d
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 17:19:25 2017 -0800
+Date:   Tue Feb 14 12:13:55 2017 -0800
 
-    add SYRK
+    fix regression stale packket bug and update readme
 
-A	apps/src/SYRK.scala
+M	README.md
+M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit 5349684b5ec961f496ef3dc37023c7f443d64cca
+commit a07f05623029d9577db67d410955ddbfdc3cb8ad
+Merge: 6ac0eea f9221ca
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 00:00:31 2017 -0800
+Date:   Tue Feb 14 09:32:01 2017 -0800
 
-    fix block reduce in cpp
+    Merge remote-tracking branch 'origin/compile' into fpga
 
-M	src/argon/codegen/cppgen/CppGenArray.scala
-M	src/argon/codegen/cppgen/CppGenArrayExt.scala
-M	src/argon/codegen/cppgen/CppGenIfThenElse.scala
+commit f9221ca4e2c0e2f2d4a4dc781cbcbf5b9d25bd15
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Feb 14 03:03:32 2017 -0800
+
+    Update to 2.12.1
+
+M	build.sbt
+M	src/argon/codegen/scalagen/ScalaGenStructs.scala
+M	test/argon/test/LambdaTest.scala
+
+commit 5b3aae212f88e0f30e230c3bc3440cee05839656
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Mon Feb 13 23:56:03 2017 -0800
+
+    No staged evidence needed in Transformer apply
+
+M	src/argon/transform/Transformer.scala
+
+commit de1c2c917619e2fac92cdaabb3a48c24ded9be3e
+Merge: 1e6ce94 a168066
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Mon Feb 13 18:26:09 2017 -0800
+
+    non-conflict conflict fix
+
+commit 1e6ce9412effb7cc006e9d9412c726f6f07b7a7d
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Mon Feb 13 18:24:59 2017 -0800
+
+    No aliasing for MapIndices
+
+M	src/argon/ops/ArraysExt.scala
 ```
 
 Virtualized commit
 ```
-commit d92637b16d3889be76a5358c091846493c6ef82d
+commit bdbad40497eeba309964562216fb2028a8c266b5
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Feb 1 23:18:58 2017 -0800
+Date:   Tue Feb 14 03:04:15 2017 -0800
 
-    Old versions of sbt don't like lack of linebreaks between lines in build.sbt
+    Update to 2.12.1
 
 M	build.sbt
+M	test/org/virtualized/test/RecordsTest.scala
+M	test/org/virtualized/test/VirtualizeTest.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-02-13_17-26-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 0ce49 | Argon- 53496 | Virtualized- d9263
+Creation Time- 2017-02-14_14-02-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- bc518 | Argon- a07f0 | Virtualized- bdbad
