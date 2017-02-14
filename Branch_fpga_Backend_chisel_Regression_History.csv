@@ -13,36 +13,36 @@
 1
 1 
 Dense:
-Dense|DotProduct                                  ,,███▇▇▇███████████████
-Dense|GDA                                         ,,▆▄▆▇▇▇
-Dense|MatMult_inner                               ,,▆▆██▇▇█████
-Dense|MatMult_outer                               ,,▆▆▇▇▇▇█████
-Dense|OuterProduct                                ,,▃▄▆▆▆▆▆▆████▇███████
-Dense|TPCHQ6                                      ,,██████████████
+Dense|DotProduct                                  ,,███▇▇▇████████████████
+Dense|GDA                                         ,,▆▄▆▇▇▇▇
+Dense|MatMult_inner                               ,,▆▆██▇▇██████
+Dense|MatMult_outer                               ,,▆▆▇▇▇▇██████
+Dense|OuterProduct                                ,,▃▄▆▆▆▆▆▆████▇████████
+Dense|TPCHQ6                                      ,,███████████████
 Sparse:
-Sparse|ScatterGather                              ,,▆▆▃▃▃▃▃▃▃▃▃▃▆▆▆▆▆▆▄▄▄▄▄
+Sparse|ScatterGather                              ,,▆▆▃▃▃▃▃▃▃▃▃▃▆▆▆▆▆▆▄▄▄▄▄▄
 Unit:
-Unit|BlockReduce1D                                ,,▆▆▃▃▃▃▃▃▃▃▃▃▇▇█████████
-Unit|BlockReduce2D                                ,,▆▆▃▃▃▃▃▃▃▃▃▃███████████
-Unit|BubbledWriteTest                             ,,▆▆▃▃▃▃▃▃▃▃▃▃███████████
-Unit|ChangingCtrMax                               ,,▆▆▄▄███████████████████
-Unit|FifoLoad                                     ,,█▆▆█████████████████████
-Unit|FifoLoadStore                                ,,█▆▆█████████████████████
-Unit|FifoPushPop                                  ,,▆▆███▇▇████████████████
-Unit|InOutArg                                     ,,█▆▆█████████████████████
-Unit|MemTest1D                                    ,,█▆▆█████████████████████
-Unit|MemTest2D                                    ,,█▆▆█████████████████████
-Unit|Memcpy2D                                     ,,▆▆▄▄▆▆▆▆▆▆▆████████████
-Unit|MultiplexedWriteTest                         ,,▆▆▃▃▃▃▃▃▃▃▃▃███████████
-Unit|Niter                                        ,,█▆▆█████████████████████
-Unit|ParFifoLoad                                  ,,█▆▆███▇▇████████████████
-Unit|SequentialWrites                             ,,▆▆▃▃▃▃▃▃▃▃▃▃▅▅█████████
-Unit|SimpleFold                                   ,,█▆▆███▇▇████████████████
-Unit|SimpleReduce                                 ,,█▆▆█████████████████████
-Unit|SimpleSequential                             ,,█▆▆█████████████████████
-Unit|SimpleTileLoadStore                          ,,▃▆▆█████████████████████
-Unit|UnalignedLd                                  ,,▆▆▅▅▅▅▇▇▇▇█████████████
-Z Latest Update: 2017-02-13_10-21-50
+Unit|BlockReduce1D                                ,,▆▆▃▃▃▃▃▃▃▃▃▃▇▇██████████
+Unit|BlockReduce2D                                ,,▆▆▃▃▃▃▃▃▃▃▃▃████████████
+Unit|BubbledWriteTest                             ,,▆▆▃▃▃▃▃▃▃▃▃▃████████████
+Unit|ChangingCtrMax                               ,,▆▆▄▄████████████████████
+Unit|FifoLoad                                     ,,█▆▆██████████████████████
+Unit|FifoLoadStore                                ,,█▆▆██████████████████████
+Unit|FifoPushPop                                  ,,▆▆███▇▇█████████████████
+Unit|InOutArg                                     ,,█▆▆██████████████████████
+Unit|MemTest1D                                    ,,█▆▆██████████████████████
+Unit|MemTest2D                                    ,,█▆▆██████████████████████
+Unit|Memcpy2D                                     ,,▆▆▄▄▆▆▆▆▆▆▆█████████████
+Unit|MultiplexedWriteTest                         ,,▆▆▃▃▃▃▃▃▃▃▃▃████████████
+Unit|Niter                                        ,,█▆▆██████████████████████
+Unit|ParFifoLoad                                  ,,█▆▆███▇▇█████████████████
+Unit|SequentialWrites                             ,,▆▆▃▃▃▃▃▃▃▃▃▃▅▅██████████
+Unit|SimpleFold                                   ,,█▆▆███▇▇█████████████████
+Unit|SimpleReduce                                 ,,█▆▆██████████████████████
+Unit|SimpleSequential                             ,,█▆▆██████████████████████
+Unit|SimpleTileLoadStore                          ,,▃▆▆██████████████████████
+Unit|UnalignedLd                                  ,,▆▆▅▅▅▅▇▇▇▇██████████████
+Z Latest Update: 2017-02-13_17-26-07
 ZZ 2017-02-08_20-21-18 - Spatial 018a8 | Argon bfeff | Virtualized d9263
 ZZ 2017-02-08_21-05-14 - Spatial e556c | Argon 78304 | Virtualized d9263
 ZZ 2017-02-08_21-43-45 - Spatial 0f6c8 | Argon 78304 | Virtualized d9263
@@ -67,3 +67,4 @@ ZZ 2017-02-12_22-26-17 - Spatial acb82 | Argon cb847 | Virtualized d9263
 ZZ 2017-02-13_00-35-58 - Spatial de70c | Argon 53496 | Virtualized d9263
 ZZ 2017-02-13_02-02-17 - Spatial 424ab | Argon 53496 | Virtualized d9263
 ZZ 2017-02-13_10-56-56 - Spatial 293c7 | Argon 53496 | Virtualized d9263
+ZZ 2017-02-13_18-01-14 - Spatial 0ce49 | Argon 53496 | Virtualized d9263
