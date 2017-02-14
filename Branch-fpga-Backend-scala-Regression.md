@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 13 11:03:07 PST 2017
+Edited at Mon Feb 13 18:07:05 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -64,13 +64,13 @@ Edited at Mon Feb 13 11:03:07 PST 2017
 
 Spatial commit
 ```
-commit 293c7a11d0551672b359549eb63e0a432ae89670
+commit 0ce490061c5ca33d3867e9adead6246a86413425
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 10:21:40 2017 -0800
+Date:   Mon Feb 13 17:19:25 2017 -0800
 
-    b
+    add SYRK
 
-M	README.md
+A	apps/src/SYRK.scala
 ```
 
 Argon commit
@@ -101,4 +101,4 @@ M	build.sbt
 
 
 
-Creation Time- 2017-02-13_10-21-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 293c7 | Argon- 53496 | Virtualized- d9263
+Creation Time- 2017-02-13_17-26-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 0ce49 | Argon- 53496 | Virtualized- d9263
