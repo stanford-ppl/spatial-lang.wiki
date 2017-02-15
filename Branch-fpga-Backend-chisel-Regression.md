@@ -1,5 +1,5 @@
 
-Edited at Wed Feb 15 11:19:42 PST 2017
+Edited at Wed Feb 15 13:00:54 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -11,8 +11,8 @@ Edited at Wed Feb 15 11:19:42 PST 2017
 **pass.4_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 **pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
+**pass.1_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 **pass.0_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
-<----failed_execution_validation.1_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 
 
 # UNIT:
@@ -64,16 +64,13 @@ Edited at Wed Feb 15 11:19:42 PST 2017
 
 Spatial commit
 ```
-commit 791029c11a8c84a161370916afe1c236f84db8a1
+commit 8672aced2373b7322073dbded561a01ae6431217
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 15 11:10:02 2017 -0800
+Date:   Wed Feb 15 12:51:21 2017 -0800
 
-    trying to use chisel fixedpoint but it sucks a lot
+    regression making me mad
 
 M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Types.scala
 ```
 
 Argon commit
@@ -136,4 +133,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-15_11-10-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 79102 | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-15_12-51-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 8672a | Argon- a07f0 | Virtualized- bdbad
