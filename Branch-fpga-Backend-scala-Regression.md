@@ -1,5 +1,5 @@
 
-Edited at Wed Feb 15 14:55:19 PST 2017
+Edited at Wed Feb 15 15:00:35 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -19,6 +19,7 @@ Edited at Wed Feb 15 14:55:19 PST 2017
 
 
 
+**pass.1_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
 <----------------------------failed_app_initialized.9_SimpleReduce[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleReduce.csv)  
 <----------------------------failed_app_initialized.8_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoadStore.csv)  
@@ -28,7 +29,6 @@ Edited at Wed Feb 15 14:55:19 PST 2017
 <----------------------------failed_app_initialized.4_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoad.csv)  
 <----------------------------failed_app_initialized.3_MemTest2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest2D.csv)  
 <----------------------------failed_app_initialized.2_MemTest1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest1D.csv)  
-<----------------------------failed_app_initialized.1_Niter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Niter.csv)  
 <----------------------------failed_app_initialized.19_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
 <----------------------------failed_app_initialized.18_ChangingCtrMax[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ChangingCtrMax.csv)  
 <----------------------------failed_app_initialized.17_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SequentialWrites.csv)  
@@ -64,11 +64,11 @@ Edited at Wed Feb 15 14:55:19 PST 2017
 
 Spatial commit
 ```
-commit f3bfb15cf4053fdcd74b48134dd383521333f87d
+commit 2c006b97d67c46ed485435fd9b621c8cb916fa27
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 15 14:17:17 2017 -0800
+Date:   Wed Feb 15 14:18:23 2017 -0800
 
-    this makes no sense
+    ....
 
 M	bin/regression_functions.sh
 ```
@@ -133,4 +133,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-15_14-17-19 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- f3bfb | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-15_14-18-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 2c006 | Argon- a07f0 | Virtualized- bdbad
