@@ -1,0 +1,46 @@
+00  KEY:
+000 ▁ = failed_app_initialized
+000 ▂ = failed_app_not_written 
+000 ▃ = failed_app_spatial_compile 
+000 ▄ = failed_compile_backend_crash or failed_compile_cpp_crash  
+000 ▅ = failed_execution_backend_crash  
+000 ▆ = failed_execution_nonexistent_validation  
+000 ▇ = failed_execution_validation  
+000 █ = Success
+000 □ = unknown
+1
+1
+1
+1 
+Dense:
+Dense|DotProduct                                  ,,█
+Dense|GDA                                         ,,▆
+Dense|MatMult_inner                               ,,█
+Dense|MatMult_outer                               ,,█
+Dense|OuterProduct                                ,,█
+Dense|TPCHQ6                                      ,,█
+Sparse:
+Sparse|ScatterGather                              ,,█
+Unit:
+Unit|BlockReduce1D                                ,,█
+Unit|BlockReduce2D                                ,,█
+Unit|BubbledWriteTest                             ,,█
+Unit|ChangingCtrMax                               ,,█
+Unit|FifoLoad                                     ,,█
+Unit|FifoLoadStore                                ,,█
+Unit|FifoPushPop                                  ,,█
+Unit|InOutArg                                     ,,█
+Unit|MemTest1D                                    ,,█
+Unit|MemTest2D                                    ,,█
+Unit|Memcpy2D                                     ,,█
+Unit|MultiplexedWriteTest                         ,,█
+Unit|Niter                                        ,,█
+Unit|ParFifoLoad                                  ,,█
+Unit|SequentialWrites                             ,,█
+Unit|SimpleFold                                   ,,█
+Unit|SimpleReduce                                 ,,█
+Unit|SimpleSequential                             ,,█
+Unit|SimpleTileLoadStore                          ,,█
+Unit|UnalignedLd                                  ,,█
+Z Latest Update: 2017-02-14_20-17-04
+ZZ 2017-02-14_20-48-53 - Spatial edaa5 | Argon a07f0 | Virtualized bdbad
