@@ -1,5 +1,5 @@
 
-Edited at Wed Feb 15 01:25:24 PST 2017
+Edited at Wed Feb 15 11:19:42 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -20,7 +20,6 @@ Edited at Wed Feb 15 01:25:24 PST 2017
 
 
 **pass.9_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleReduce.csv)  
-**pass.8_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
 **pass.7_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ParFifoLoad.csv)  
 **pass.6_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.5_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleSequential.csv)  
@@ -39,6 +38,7 @@ Edited at Wed Feb 15 01:25:24 PST 2017
 **pass.11_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Memcpy2D.csv)  
 **pass.10_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleFold.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
+<----failed_execution_validation.8_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
 
 
 # SPARSE:
@@ -64,13 +64,16 @@ Edited at Wed Feb 15 01:25:24 PST 2017
 
 Spatial commit
 ```
-commit 1ba8e838f970d07eb9e52db33519a71129a0302e
+commit 791029c11a8c84a161370916afe1c236f84db8a1
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 15 01:15:45 2017 -0800
+Date:   Wed Feb 15 11:10:02 2017 -0800
 
-    again, fixed
+    trying to use chisel fixedpoint but it sucks a lot
 
 M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Types.scala
 ```
 
 Argon commit
@@ -133,4 +136,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-15_01-15-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 1ba8e | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-15_11-10-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 79102 | Argon- a07f0 | Virtualized- bdbad
