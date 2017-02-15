@@ -1,5 +1,5 @@
 
-Edited at Wed Feb 15 13:00:54 PST 2017
+Edited at Wed Feb 15 14:04:42 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -20,10 +20,10 @@ Edited at Wed Feb 15 13:00:54 PST 2017
 
 
 **pass.9_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleReduce.csv)  
+**pass.8_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
 **pass.7_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ParFifoLoad.csv)  
 **pass.6_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.5_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleSequential.csv)  
-**pass.4_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 **pass.3_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest2D.csv)  
 **pass.2_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
 **pass.1_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Niter.csv)  
@@ -38,7 +38,7 @@ Edited at Wed Feb 15 13:00:54 PST 2017
 **pass.11_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Memcpy2D.csv)  
 **pass.10_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleFold.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
-<----failed_execution_validation.8_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
+<----failed_execution_validation.4_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 
 
 # SPARSE:
@@ -64,11 +64,11 @@ Edited at Wed Feb 15 13:00:54 PST 2017
 
 Spatial commit
 ```
-commit 8672aced2373b7322073dbded561a01ae6431217
+commit d2179418311369b3737eb57b2bfd224b0efc94a1
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 15 12:51:21 2017 -0800
+Date:   Wed Feb 15 13:52:01 2017 -0800
 
-    regression making me mad
+    uncommented something that I should not have
 
 M	bin/regression_functions.sh
 ```
@@ -133,4 +133,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-15_12-51-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 8672a | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-15_13-55-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- d2179 | Argon- a07f0 | Virtualized- bdbad
