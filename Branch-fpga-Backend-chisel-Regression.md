@@ -1,5 +1,5 @@
 
-Edited at Wed Feb 15 14:17:21 PST 2017
+Edited at Wed Feb 15 14:21:10 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,6 +7,7 @@ Edited at Wed Feb 15 14:17:21 PST 2017
 
 
 
+Unknown result: failed_execution_hanging.0_MatMult_outer  
 <----------------------------failed_app_initialized.5_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 <----------------------------failed_app_initialized.4_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 <----------------------------failed_app_initialized.3_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
@@ -64,11 +65,11 @@ Edited at Wed Feb 15 14:17:21 PST 2017
 
 Spatial commit
 ```
-commit f3bfb15cf4053fdcd74b48134dd383521333f87d
+commit 2c006b97d67c46ed485435fd9b621c8cb916fa27
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 15 14:17:17 2017 -0800
+Date:   Wed Feb 15 14:18:23 2017 -0800
 
-    this makes no sense
+    ....
 
 M	bin/regression_functions.sh
 ```
@@ -133,4 +134,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-15_14-17-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- f3bfb | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-15_14-18-25 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 2c006 | Argon- a07f0 | Virtualized- bdbad
