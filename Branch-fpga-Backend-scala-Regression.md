@@ -1,5 +1,5 @@
 
-Edited at Wed Feb 15 14:06:50 PST 2017
+Edited at Wed Feb 15 14:21:41 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -64,11 +64,11 @@ Edited at Wed Feb 15 14:06:50 PST 2017
 
 Spatial commit
 ```
-commit aeee38b238cd52670c35ee675446ac6e906079bb
+commit d2179418311369b3737eb57b2bfd224b0efc94a1
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 15 13:51:06 2017 -0800
+Date:   Wed Feb 15 13:52:01 2017 -0800
 
-    again
+    uncommented something that I should not have
 
 M	bin/regression_functions.sh
 ```
@@ -133,4 +133,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-15_13-51-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- aeee3 | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-15_13-52-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- d2179 | Argon- a07f0 | Virtualized- bdbad
