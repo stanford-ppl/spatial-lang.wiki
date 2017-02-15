@@ -42,7 +42,7 @@ Unit|SimpleReduce                                ✓,,██
 Unit|SimpleSequential                            ✓,,██
 Unit|SimpleTileLoadStore                         ✓,,██
 Unit|UnalignedLd                                 ✓,,██
-Z Latest Update: 2017-02-15_13-55-06
+Z Latest Update: 2017-02-15_14-17-19
 ZZ 2017-02-14_14-42-10 - Spatial bc518 | Argon a07f0 | Virtualized bdbad
 ZZ 2017-02-14_20-33-19 - Spatial 00142 | Argon a07f0 | Virtualized bdbad
 ZZ 2017-02-15_00-55-12 - Spatial 8f08f | Argon a07f0 | Virtualized bdbad
@@ -53,3 +53,4 @@ ZZ 2017-02-15_14-07-11 - Spatial aeee3 | Argon a07f0 | Virtualized bdbad
 ZZ 2017-02-15_14-21-59 - Spatial d2179 | Argon a07f0 | Virtualized bdbad
 ZZ 2017-02-15_14-36-26 - Spatial d2179 | Argon a07f0 | Virtualized bdbad
 ZZ 2017-02-15_14-50-48 - Spatial d2179 | Argon a07f0 | Virtualized bdbad
+ZZ 2017-02-15_14-55-38 - Spatial f3bfb | Argon a07f0 | Virtualized bdbad
