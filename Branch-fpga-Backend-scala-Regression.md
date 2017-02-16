@@ -1,5 +1,5 @@
 
-Edited at Wed Feb 15 16:20:27 PST 2017
+Edited at Wed Feb 15 16:30:44 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,11 +65,11 @@ Unknown result: failed_execution_hanging.2_MemTest1D
 
 Spatial commit
 ```
-commit 7ee1f881eeb92a6531944d3262727ffa70eb7894
+commit 307539a992b3a32f19e4b8ce2b2b96cc6c3fdc6e
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 15 15:16:21 2017 -0800
+Date:   Wed Feb 15 16:11:44 2017 -0800
 
-    .....
+    change to bash
 
 M	bin/regression_functions.sh
 ```
@@ -134,4 +134,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-15_16-08-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 7ee1f | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-15_16-12-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 30753 | Argon- a07f0 | Virtualized- bdbad
