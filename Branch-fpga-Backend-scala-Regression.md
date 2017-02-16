@@ -1,5 +1,5 @@
 
-Edited at Wed Feb 15 20:19:31 PST 2017
+Edited at Wed Feb 15 22:49:04 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -64,15 +64,13 @@ Edited at Wed Feb 15 20:19:31 PST 2017
 
 Spatial commit
 ```
-commit 05a0cfd4922e6ca8a0571110dfab4ebae229d54a
+commit 100a1ba51929e57902d423c55c44db7e0af5452d
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 15 20:04:16 2017 -0800
+Date:   Wed Feb 15 22:34:37 2017 -0800
 
-    type system
+    make doc better
 
-M	apps/src/BlackScholes.scala
-M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/FF.scala
+M	README.md
 ```
 
 Argon commit
@@ -135,4 +133,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-15_20-04-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 05a0c | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-15_22-34-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 100a1 | Argon- a07f0 | Virtualized- bdbad
