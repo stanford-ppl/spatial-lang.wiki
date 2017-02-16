@@ -1,5 +1,5 @@
 
-Edited at Wed Feb 15 17:54:25 PST 2017
+Edited at Wed Feb 15 19:01:44 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -64,13 +64,15 @@ Edited at Wed Feb 15 17:54:25 PST 2017
 
 Spatial commit
 ```
-commit 9c9507da48747d2c4e186bfe8ff6b42d7883d128
+commit 733371da1f1aa106a828715ee89205018e3976b0
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 15 17:39:35 2017 -0800
+Date:   Wed Feb 15 18:47:09 2017 -0800
 
-    finally fixed
+    fixed points seem to work now
 
 M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Types.scala
 ```
 
 Argon commit
@@ -133,4 +135,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-15_17-39-38 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 9c950 | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-15_18-47-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 73337 | Argon- a07f0 | Virtualized- bdbad
