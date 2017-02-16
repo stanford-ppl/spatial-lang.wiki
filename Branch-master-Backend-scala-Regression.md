@@ -1,5 +1,5 @@
 
-Edited at Tue Feb 14 20:48:36 PST 2017
+Edited at Wed Feb 15 23:03:11 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -64,153 +64,164 @@ Edited at Tue Feb 14 20:48:36 PST 2017
 
 Spatial commit
 ```
-commit edaa59af4c132940e43399380be505162f094332
-Merge: e89c04d 0014222
+commit 6f0770dc1f2301233f113abd673a499ddb73ae43
+Merge: edaa59a 100a1ba
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Feb 14 20:16:59 2017 -0800
+Date:   Wed Feb 15 22:34:52 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga'
 
-commit 001422268d674f6d8110b742d27e144fa2e497bd
+commit 100a1ba51929e57902d423c55c44db7e0af5452d
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Feb 14 20:16:40 2017 -0800
+Date:   Wed Feb 15 22:34:37 2017 -0800
 
-    readme change
+    make doc better
 
 M	README.md
 
-commit 09949f8ce74f838abf00759fca16ced4fd3815e3
+commit 05a0cfd4922e6ca8a0571110dfab4ebae229d54a
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Feb 14 19:43:13 2017 -0800
+Date:   Wed Feb 15 20:04:16 2017 -0800
 
-    fix unit tests
+    type system
 
-M	README.md
-M	apps/src/UnitTests.scala
+M	apps/src/BlackScholes.scala
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/FF.scala
 
-commit d643e3f687a36c3fbf488785e7daf98567303361
+commit 733371da1f1aa106a828715ee89205018e3976b0
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Feb 14 16:29:16 2017 -0800
+Date:   Wed Feb 15 18:47:09 2017 -0800
 
-    fix reg test tracking stuff.  Work on fixedpoint stuff
+    fixed points seem to work now
+
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Types.scala
+
+commit 9c9507da48747d2c4e186bfe8ff6b42d7883d128
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 17:39:35 2017 -0800
+
+    finally fixed
+
+M	bin/regression_functions.sh
+
+commit d1914f38ad9d08a4a8db6abbbe216990fbd335c7
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 17:30:01 2017 -0800
+
+    ...
+
+M	bin/receive.sh
+M	bin/regression_functions.sh
+
+commit b2e4ff26a74317f491c2f71bc4fe9db89a7f5292
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 16:21:57 2017 -0800
+
+    ........
+
+M	bin/regression_functions.sh
+
+commit 307539a992b3a32f19e4b8ce2b2b96cc6c3fdc6e
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 16:11:44 2017 -0800
+
+    change to bash
+
+M	bin/regression_functions.sh
+
+commit 7ee1f881eeb92a6531944d3262727ffa70eb7894
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 15:16:21 2017 -0800
+
+    .....
+
+M	bin/regression_functions.sh
+
+commit a7c2be4faa54d229077060f230c04aee31ffd826
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 14:48:55 2017 -0800
+
+    ...
+
+M	bin/regression_functions.sh
+
+commit ab7ea719815bb8ba0e636b027d52d64459abc8c9
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 14:26:18 2017 -0800
+
+    bs
+
+M	bin/regression_functions.sh
+
+commit 2c006b97d67c46ed485435fd9b621c8cb916fa27
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 14:18:23 2017 -0800
+
+    ....
+
+M	bin/regression_functions.sh
+
+commit f3bfb15cf4053fdcd74b48134dd383521333f87d
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 14:17:17 2017 -0800
+
+    this makes no sense
+
+M	bin/regression_functions.sh
+
+commit d2179418311369b3737eb57b2bfd224b0efc94a1
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 13:52:01 2017 -0800
+
+    uncommented something that I should not have
+
+M	bin/regression_functions.sh
+
+commit aeee38b238cd52670c35ee675446ac6e906079bb
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 13:51:06 2017 -0800
+
+    again
+
+M	bin/regression_functions.sh
+
+commit 8672aced2373b7322073dbded561a01ae6431217
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 12:51:21 2017 -0800
+
+    regression making me mad
+
+M	bin/regression_functions.sh
+
+commit 791029c11a8c84a161370916afe1c236f84db8a1
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Wed Feb 15 11:10:02 2017 -0800
+
+    trying to use chisel fixedpoint but it sucks a lot
 
 M	bin/regression_functions.sh
 M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Types.scala
 
-commit bc51802f31826783121829087a56e2cd5907a00d
+commit 1ba8e838f970d07eb9e52db33519a71129a0302e
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Feb 14 12:13:55 2017 -0800
+Date:   Wed Feb 15 01:15:45 2017 -0800
 
-    fix regression stale packket bug and update readme
+    again, fixed
 
-M	README.md
 M	bin/regression_functions.sh
 
-commit 3679a9d3d8f4b551890d89f4b5d2d4e47200e627
+commit 8f08f7283526bcb24d4487187b36e10d793de0e3
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Feb 14 11:58:38 2017 -0800
+Date:   Wed Feb 15 00:39:50 2017 -0800
 
-    add documentation in readme. Add regression delta arrow in pretty history. add compile time tracking for each app. Merge in david things
+    try to fix a reg thing
 
-M	README.md
-M	bin/receive.sh
 M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
-M	src/spatial/codegen/scalagen/ScalaGenSRAM.scala
-
-commit 4e69ab08904f9dbb5d434b7d6e837cb1bccccce4
-Merge: 9a32a22 6b3e78f
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Feb 14 09:31:49 2017 -0800
-
-    Merge remote-tracking branch 'origin/compile' into fpga
-    
-    e is necessary,
-
-commit 6b3e78f3da64292500b3671e531ac3ebb48aeef4
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Feb 14 03:03:57 2017 -0800
-
-    Update to 2.12.1
-
-M	bin/spatial
-M	project/Build.scala
-
-commit c4781e71c840b4257d5cbce6e6070c0662d9c182
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Feb 13 23:55:24 2017 -0800
-
-    Added enable signals to unrolled loops and UnitPipe, ParallelPipe. Debugged issues with fold/reduce isFirst signal, added Fold and MemFold API.
-
-M	src/spatial/analysis/ControlSignalAnalyzer.scala
-M	src/spatial/analysis/PipeLevelAnalyzer.scala
-M	src/spatial/analysis/TreeGenSpatial.scala
-M	src/spatial/api/Controllers.scala
-M	src/spatial/api/Registers.scala
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/scalagen/ScalaGenController.scala
-M	src/spatial/codegen/scalagen/ScalaGenDRAM.scala
-M	src/spatial/transform/UnrollingTransformer.scala
-M	test/spatial/tests/UnitTests.scala
-A	test/spatial/tests/UnitTests2.scala
-
-commit 9a32a22c5ce4a7c4553b98475fc9b75bf49231b3
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 23:24:16 2017 -0800
-
-    type work
-
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Types.scala
-
-commit 0448289e7d87edc58fc6fd58470d15397957babe
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Feb 13 20:27:54 2017 -0800
-
-    Working on fixing failing scalagen unit tests (Not sure if they've always been failing or something new is causing them to fail now that chksum is actually being checked)
-
-M	apps/src/UnitTests.scala
-M	src/spatial/analysis/TreeGenSpatial.scala
-M	src/spatial/api/UnrolledOps.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/cppgen/CppGenUnrolled.scala
-M	src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
-M	src/spatial/transform/UnrollingTransformer.scala
-M	test/spatial/tests/UnitTests.scala
-
-commit 81f280ec7a5bff205e928b7181d17a8440fd2261
-Merge: 95139e4 0c8660f
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Feb 13 18:27:54 2017 -0800
-
-    Resolve 'conflict' with chisel gen controller
-
-commit 95139e4938434efe5d1a43afb7bb82ecf670b21d
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Feb 13 18:24:39 2017 -0800
-
-    Added more correct optional fold and identity values for MemReduce and Reduce in addition to expanded unrolling rules
-
-M	src/spatial/analysis/ControlSignalAnalyzer.scala
-M	src/spatial/analysis/TreeGenSpatial.scala
-M	src/spatial/api/Controllers.scala
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/scalagen/ScalaGenController.scala
-M	src/spatial/transform/UnrollingTransformer.scala
-
-commit 0c8660f966a5092ee831e6fc8ea1bfbdc8434f9b
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 13 17:47:47 2017 -0800
-
-    working on multiple file gen
-
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Types.scala
 ```
 
 Argon commit
@@ -273,4 +284,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-14_20-17-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- edaa5 | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-15_22-35-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- 6f077 | Argon- a07f0 | Virtualized- bdbad
