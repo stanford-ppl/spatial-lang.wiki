@@ -1,5 +1,5 @@
 
-Edited at Wed Feb 15 16:12:27 PST 2017
+Edited at Wed Feb 15 16:22:00 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -19,7 +19,7 @@ Edited at Wed Feb 15 16:12:27 PST 2017
 
 
 
-**pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
+Unknown result: failed_execution_hanging.0_InOutArg  
 <----------------------------failed_app_initialized.9_SimpleReduce[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleReduce.csv)  
 <----------------------------failed_app_initialized.8_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
 <----------------------------failed_app_initialized.7_ParFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ParFifoLoad.csv)  
@@ -39,6 +39,7 @@ Edited at Wed Feb 15 16:12:27 PST 2017
 <----------------------------failed_app_initialized.12_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce1D.csv)  
 <----------------------------failed_app_initialized.11_Memcpy2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Memcpy2D.csv)  
 <----------------------------failed_app_initialized.10_SimpleFold[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleFold.csv)  
+<----------------------------failed_app_initialized.0_InOutArg[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
 
 
 # SPARSE:
@@ -64,11 +65,11 @@ Edited at Wed Feb 15 16:12:27 PST 2017
 
 Spatial commit
 ```
-commit 307539a992b3a32f19e4b8ce2b2b96cc6c3fdc6e
+commit b2e4ff26a74317f491c2f71bc4fe9db89a7f5292
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 15 16:11:44 2017 -0800
+Date:   Wed Feb 15 16:21:57 2017 -0800
 
-    change to bash
+    ........
 
 M	bin/regression_functions.sh
 ```
@@ -133,4 +134,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-15_16-12-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 30753 | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-15_16-21-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- b2e4f | Argon- a07f0 | Virtualized- bdbad
