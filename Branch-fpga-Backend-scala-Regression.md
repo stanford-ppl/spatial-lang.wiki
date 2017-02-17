@@ -1,5 +1,5 @@
 
-Edited at Wed Feb 15 22:49:04 PST 2017
+Edited at Thu Feb 16 16:06:33 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,12 +7,13 @@ Edited at Wed Feb 15 22:49:04 PST 2017
 
 
 
-**pass.5_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
-**pass.4_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
-**pass.3_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
-**pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
-**pass.0_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
-<--------failed_execution_nonexistent_validation.1_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
+**pass.6_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
+**pass.5_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
+**pass.4_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
+**pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
+**pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
+<--------failed_execution_nonexistent_validation.2_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
+<--------------------failed_app_spatial_compile.0_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlackScholes.csv)  
 
 
 # UNIT:
@@ -64,13 +65,14 @@ Edited at Wed Feb 15 22:49:04 PST 2017
 
 Spatial commit
 ```
-commit 100a1ba51929e57902d423c55c44db7e0af5452d
+commit f02e71fa3ffbb07472f2671ef728ee2d8b5b5b88
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 15 22:34:37 2017 -0800
+Date:   Thu Feb 16 15:33:26 2017 -0800
 
-    make doc better
+    add blackscholes
 
-M	README.md
+M	apps/src/BlackScholes.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -133,4 +135,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-15_22-34-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 100a1 | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-16_15-52-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- f02e7 | Argon- a07f0 | Virtualized- bdbad
