@@ -1,5 +1,5 @@
 
-Edited at Thu Feb 16 15:48:10 PST 2017
+Edited at Fri Feb 17 16:03:39 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,57 +65,24 @@ Edited at Thu Feb 16 15:48:10 PST 2017
 
 Spatial commit
 ```
-commit f02e71fa3ffbb07472f2671ef728ee2d8b5b5b88
+commit 772d9dbd08615b0e9b3aeb127004e96c30c52a81
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 16 15:33:26 2017 -0800
+Date:   Fri Feb 17 15:33:54 2017 -0800
 
-    add blackscholes
+    clean readme
 
-M	apps/src/BlackScholes.scala
-M	bin/regression_functions.sh
+M	README.md
 ```
 
 Argon commit
 ```
-commit a07f05623029d9577db67d410955ddbfdc3cb8ad
-Merge: 6ac0eea f9221ca
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Feb 14 09:32:01 2017 -0800
-
-    Merge remote-tracking branch 'origin/compile' into fpga
-
-commit f9221ca4e2c0e2f2d4a4dc781cbcbf5b9d25bd15
+commit 2f505a604095e2496f26346b01fc3224e2a93281
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Feb 14 03:03:32 2017 -0800
+Date:   Thu Feb 16 18:33:40 2017 -0800
 
-    Update to 2.12.1
+    Fix fixpt const typo
 
-M	build.sbt
-M	src/argon/codegen/scalagen/ScalaGenStructs.scala
-M	test/argon/test/LambdaTest.scala
-
-commit 5b3aae212f88e0f30e230c3bc3440cee05839656
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Feb 13 23:56:03 2017 -0800
-
-    No staged evidence needed in Transformer apply
-
-M	src/argon/transform/Transformer.scala
-
-commit de1c2c917619e2fac92cdaabb3a48c24ded9be3e
-Merge: 1e6ce94 a168066
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Feb 13 18:26:09 2017 -0800
-
-    non-conflict conflict fix
-
-commit 1e6ce9412effb7cc006e9d9412c726f6f07b7a7d
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Feb 13 18:24:59 2017 -0800
-
-    No aliasing for MapIndices
-
-M	src/argon/ops/ArraysExt.scala
+M	src/argon/ops/FixPt.scala
 ```
 
 Virtualized commit
@@ -135,4 +102,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-16_15-33-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- f02e7 | Argon- a07f0 | Virtualized- bdbad
+Creation Time- 2017-02-17_15-40-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- 772d9 | Argon- 2f505 | Virtualized- bdbad
