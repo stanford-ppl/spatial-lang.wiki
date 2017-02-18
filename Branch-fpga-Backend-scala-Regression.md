@@ -1,5 +1,5 @@
 
-Edited at Fri Feb 17 17:58:00 PST 2017
+Edited at Fri Feb 17 18:12:05 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -102,4 +102,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-17_17-29-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 772d9 | Argon- 2f505 | Virtualized- bdbad
+Creation Time- 2017-02-17_17-32-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 772d9 | Argon- 2f505 | Virtualized- bdbad
