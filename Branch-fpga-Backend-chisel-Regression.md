@@ -1,5 +1,5 @@
 
-Edited at Fri Feb 17 18:17:00 PST 2017
+Edited at Fri Feb 17 19:17:07 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,7 +65,19 @@ Edited at Fri Feb 17 18:17:00 PST 2017
 
 Spatial commit
 ```
+commit 3240c923152f086e4e0bb9feb682028a1572b53b
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Fri Feb 17 19:08:05 2017 -0800
 
+    add video stuff
+
+M	apps/src/Video.scala
+M	src/spatial/Spatial.scala
+M	src/spatial/api/AlteraVideo.scala
+A	src/spatial/codegen/chiselgen/ChiselGenAlteraVideo.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
 ```
 
 Argon commit
@@ -96,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-17_17-32-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 11af4 | Argon- 2f505 | Virtualized- bdbad
+Creation Time- 2017-02-17_19-08-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 3240c | Argon- 2f505 | Virtualized- bdbad
