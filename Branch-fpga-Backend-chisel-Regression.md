@@ -1,5 +1,5 @@
 
-Edited at Fri Feb 17 18:04:05 PST 2017
+Edited at Fri Feb 17 18:17:00 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,13 +65,7 @@ Edited at Fri Feb 17 18:04:05 PST 2017
 
 Spatial commit
 ```
-commit 772d9dbd08615b0e9b3aeb127004e96c30c52a81
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Fri Feb 17 15:33:54 2017 -0800
 
-    clean readme
-
-M	README.md
 ```
 
 Argon commit
@@ -102,4 +96,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-17_17-32-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 772d9 | Argon- 2f505 | Virtualized- bdbad
+Creation Time- 2017-02-17_17-32-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 11af4 | Argon- 2f505 | Virtualized- bdbad
