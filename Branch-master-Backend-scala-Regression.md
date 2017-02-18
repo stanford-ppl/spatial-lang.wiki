@@ -1,5 +1,5 @@
 
-Edited at Fri Feb 17 16:03:39 PST 2017
+Edited at Fri Feb 17 16:18:36 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,11 +65,34 @@ Edited at Fri Feb 17 16:03:39 PST 2017
 
 Spatial commit
 ```
-commit 772d9dbd08615b0e9b3aeb127004e96c30c52a81
+commit 1439884984ce79b5bf4b43549d038b2f3d5c67b8
+Merge: 772d9db 6d5a70b
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Fri Feb 17 15:33:54 2017 -0800
+Date:   Fri Feb 17 15:40:49 2017 -0800
 
-    clean readme
+    read
+
+commit 6d5a70bba1b2366c10a50888a94fbfd05ee95ab0
+Author: mattfel1 <feldman.matthew1@gmail.com>
+Date:   Fri Feb 17 15:34:47 2017 -0800
+
+    Update README.md
+
+M	README.md
+
+commit da638f0c5543cd43128676de735bcb86ca2430fa
+Author: mattfel1 <feldman.matthew1@gmail.com>
+Date:   Fri Feb 17 15:19:51 2017 -0800
+
+    Update README.md
+
+M	README.md
+
+commit 7098d6ad59c355b95a6be40b6039818b5b40c2e9
+Author: mattfel1 <feldman.matthew1@gmail.com>
+Date:   Fri Feb 17 15:17:55 2017 -0800
+
+    Update README.md
 
 M	README.md
 ```
@@ -102,4 +125,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-17_15-40-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- 772d9 | Argon- 2f505 | Virtualized- bdbad
+Creation Time- 2017-02-17_15-40-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- 14398 | Argon- 2f505 | Virtualized- bdbad
