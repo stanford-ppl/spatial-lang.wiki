@@ -1,5 +1,5 @@
 
-Edited at Fri Feb 17 19:22:41 PST 2017
+Edited at Sun Feb 19 15:12:01 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,30 +65,48 @@ Edited at Fri Feb 17 19:22:41 PST 2017
 
 Spatial commit
 ```
-commit 3240c923152f086e4e0bb9feb682028a1572b53b
+commit 8c4cda377d84857d20890b68a2b0118270f610bd
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Fri Feb 17 19:08:05 2017 -0800
+Date:   Sun Feb 19 14:56:22 2017 -0800
 
-    add video stuff
+    lots of type system work.  Add a test for stream pipes. Add some altera video stuff.  Blackscholes progress
 
+M	apps/src/BlackScholes.scala
+M	apps/src/UnitTests.scala
 M	apps/src/Video.scala
 M	src/spatial/Spatial.scala
+M	src/spatial/analysis/BufferAnalyzer.scala
+M	src/spatial/analysis/ControlSignalAnalyzer.scala
+A	src/spatial/analysis/StreamAnalyzer.scala
 M	src/spatial/api/AlteraVideo.scala
-A	src/spatial/codegen/chiselgen/ChiselGenAlteraVideo.scala
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
+M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+A	src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Types.scala
+A	src/spatial/codegen/cppgen/CppGenAlteraVideo.scala
+A	src/spatial/codegen/cppgen/CppGenStream.scala
 ```
 
 Argon commit
 ```
-commit 2f505a604095e2496f26346b01fc3224e2a93281
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Feb 16 18:33:40 2017 -0800
+commit 70b3f9457163b76afd63e27cc56053399becfa9d
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Sun Feb 19 14:55:33 2017 -0800
 
-    Fix fixpt const typo
+    add some exceptions and type system work
 
-M	src/argon/ops/FixPt.scala
+M	src/argon/codegen/Codegen.scala
+M	src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	src/argon/codegen/cppgen/CppGenFixPt.scala
+M	src/argon/core/Exceptions.scala
 ```
 
 Virtualized commit
@@ -108,4 +126,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-17_19-08-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 3240c | Argon- 2f505 | Virtualized- bdbad
+Creation Time- 2017-02-19_14-56-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 8c4cd | Argon- 70b3f | Virtualized- bdbad
