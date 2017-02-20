@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 20 14:46:19 PST 2017
+Edited at Mon Feb 20 14:59:09 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -25,6 +25,7 @@ Edited at Mon Feb 20 14:46:19 PST 2017
 **pass.7_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_ParFifoLoad.csv)  
 **pass.6_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleTileLoadStore.csv)  
 **pass.5_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleSequential.csv)  
+**pass.4_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_FifoLoad.csv)  
 **pass.3_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MemTest2D.csv)  
 **pass.2_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MemTest1D.csv)  
 **pass.1_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_Niter.csv)  
@@ -39,7 +40,6 @@ Edited at Mon Feb 20 14:46:19 PST 2017
 **pass.11_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_Memcpy2D.csv)  
 **pass.10_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleFold.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_InOutArg.csv)  
-<----failed_execution_validation.4_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_FifoLoad.csv)  
 
 
 # SPARSE:
@@ -102,4 +102,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-20_14-18-35 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- e9d8b | Argon- 2f505 | Virtualized- bdbad
+Creation Time- 2017-02-20_14-19-39 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- e9d8b | Argon- 2f505 | Virtualized- bdbad
