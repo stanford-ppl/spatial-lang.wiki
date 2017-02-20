@@ -1,5 +1,5 @@
 
-Edited at Sun Feb 19 22:27:37 PST 2017
+Edited at Mon Feb 20 00:27:27 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,30 +65,27 @@ Edited at Sun Feb 19 22:27:37 PST 2017
 
 Spatial commit
 ```
-commit b066b56150db3d25b8ed5929c68801d36532e930
+commit 6c36f82cf632f28b9c13ac87cb5ba2849a58488a
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 19 22:12:38 2017 -0800
+Date:   Mon Feb 20 00:11:31 2017 -0800
 
-    fix unecessary casts to fixed point
+    fixed some cpp gen
 
-M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	apps/src/BlackScholes.scala
 M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
+M	src/spatial/codegen/cppgen/CppGenMath.scala
 ```
 
 Argon commit
 ```
-commit 9fbd76a400dfe5602bcb99324318c33b6a49de7f
+commit af8004ad41cc8c37cdcdc71b689de5b1ec45f429
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 19 22:12:15 2017 -0800
+Date:   Mon Feb 20 00:11:14 2017 -0800
 
-    remove unnecesarry fixpt casts
+    fix fixpt bug
 
-M	src/argon/codegen/Codegen.scala
-M	src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	src/argon/codegen/chiselgen/ChiselGenFltPt.scala
 M	src/argon/codegen/cppgen/CppGenFixPt.scala
 ```
 
@@ -109,4 +106,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-19_22-12-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- b066b | Argon- 9fbd7 | Virtualized- bdbad
+Creation Time- 2017-02-20_00-11-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 6c36f | Argon- af800 | Virtualized- bdbad
