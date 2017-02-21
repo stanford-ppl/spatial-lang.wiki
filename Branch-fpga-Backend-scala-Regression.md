@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 20 17:22:44 PST 2017
+Edited at Mon Feb 20 20:05:52 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,27 +65,14 @@ Edited at Mon Feb 20 17:22:44 PST 2017
 
 Spatial commit
 ```
-commit a5c6fb187ac3cf35116dc7b0f47ae4758e9449c1
+commit faea8e17dc14fd336d2e1fedd7c5d75a7ddcfff2
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 20 17:03:55 2017 -0800
+Date:   Mon Feb 20 19:42:21 2017 -0800
 
-    streampipe compiles now
+    add decode api
 
-M	.travis.yml
-M	bin/receive.sh
-M	src/spatial/Spatial.scala
-M	src/spatial/analysis/ControlSignalAnalyzer.scala
-M	src/spatial/analysis/NodeClasses.scala
-M	src/spatial/analysis/SpatialMetadata.scala
-M	src/spatial/analysis/StreamAnalyzer.scala
-M	src/spatial/api/BurstTransfers.scala
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Parallel.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Sequential.scala
+M	apps/src/Video.scala
+M	src/spatial/api/AlteraVideo.scala
 ```
 
 Argon commit
@@ -116,4 +103,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-20_17-03-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- a5c6f | Argon- af800 | Virtualized- bdbad
+Creation Time- 2017-02-20_19-42-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- faea8 | Argon- af800 | Virtualized- bdbad
