@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 20 14:30:19 PST 2017
+Edited at Mon Feb 20 17:22:44 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,17 +65,27 @@ Edited at Mon Feb 20 14:30:19 PST 2017
 
 Spatial commit
 ```
-commit 6c36f82cf632f28b9c13ac87cb5ba2849a58488a
+commit a5c6fb187ac3cf35116dc7b0f47ae4758e9449c1
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 20 00:11:31 2017 -0800
+Date:   Mon Feb 20 17:03:55 2017 -0800
 
-    fixed some cpp gen
+    streampipe compiles now
 
-M	apps/src/BlackScholes.scala
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
-M	src/spatial/codegen/cppgen/CppGenMath.scala
+M	.travis.yml
+M	bin/receive.sh
+M	src/spatial/Spatial.scala
+M	src/spatial/analysis/ControlSignalAnalyzer.scala
+M	src/spatial/analysis/NodeClasses.scala
+M	src/spatial/analysis/SpatialMetadata.scala
+M	src/spatial/analysis/StreamAnalyzer.scala
+M	src/spatial/api/BurstTransfers.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Parallel.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Sequential.scala
 ```
 
 Argon commit
@@ -106,4 +116,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-20_14-11-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 6c36f | Argon- af800 | Virtualized- bdbad
+Creation Time- 2017-02-20_17-03-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- a5c6f | Argon- af800 | Virtualized- bdbad
