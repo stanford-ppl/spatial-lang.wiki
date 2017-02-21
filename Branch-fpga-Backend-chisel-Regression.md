@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 20 19:51:09 PST 2017
+Edited at Tue Feb 21 13:53:00 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,13 +65,12 @@ Edited at Mon Feb 20 19:51:09 PST 2017
 
 Spatial commit
 ```
-commit faea8e17dc14fd336d2e1fedd7c5d75a7ddcfff2
+commit 919b2b0930fa5e2cf8daec5829c5237a691ae67b
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 20 19:42:21 2017 -0800
+Date:   Tue Feb 21 13:44:11 2017 -0800
 
-    add decode api
+    add floating decoder node
 
-M	apps/src/Video.scala
 M	src/spatial/api/AlteraVideo.scala
 ```
 
@@ -103,4 +102,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-20_19-42-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- faea8 | Argon- af800 | Virtualized- bdbad
+Creation Time- 2017-02-21_13-44-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 919b2 | Argon- af800 | Virtualized- bdbad
