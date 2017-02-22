@@ -1,5 +1,5 @@
 
-Edited at Tue Feb 21 14:09:20 PST 2017
+Edited at Tue Feb 21 18:27:25 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -44,9 +44,9 @@ Edited at Tue Feb 21 14:09:20 PST 2017
 **pass.4_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
 **pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 **pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
+**pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 <--------failed_execution_nonexistent_validation.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 <--------------------failed_app_spatial_compile.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlackScholes.csv)  
-<----------------------------failed_app_initialized.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 
 
 ***
@@ -65,24 +65,27 @@ Edited at Tue Feb 21 14:09:20 PST 2017
 
 Spatial commit
 ```
-commit 919b2b0930fa5e2cf8daec5829c5237a691ae67b
+commit e9e233f37f7a2d14ba5f512b6a0fa88509434ed8
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Feb 21 13:44:11 2017 -0800
+Date:   Tue Feb 21 18:02:28 2017 -0800
 
-    add floating decoder node
+    fix build exclude, make video api work
 
+M	apps/src/Video.scala
 M	src/spatial/api/AlteraVideo.scala
+M	src/spatial/codegen/chiselgen/ChiselGenAlteraVideo.scala
+M	src/spatial/codegen/chiselgen/resources/app-level/build.sbt
 ```
 
 Argon commit
 ```
-commit af8004ad41cc8c37cdcdc71b689de5b1ec45f429
+commit eceeb168e36732c5e2b08271b24bbcdfa4580667
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 20 00:11:14 2017 -0800
+Date:   Tue Feb 21 18:01:48 2017 -0800
 
-    fix fixpt bug
+    add mkdirs for dependencies that need new directories
 
-M	src/argon/codegen/cppgen/CppGenFixPt.scala
+M	src/argon/codegen/FileDependencies.scala
 ```
 
 Virtualized commit
@@ -102,4 +105,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-21_13-44-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 919b2 | Argon- af800 | Virtualized- bdbad
+Creation Time- 2017-02-21_18-03-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- e9e23 | Argon- eceeb | Virtualized- bdbad
