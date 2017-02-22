@@ -1,5 +1,5 @@
 
-Edited at Tue Feb 21 18:57:09 PST 2017
+Edited at Tue Feb 21 19:20:19 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,15 +65,12 @@ Edited at Tue Feb 21 18:57:09 PST 2017
 
 Spatial commit
 ```
-commit e9e233f37f7a2d14ba5f512b6a0fa88509434ed8
+commit e25428c227362370f3b59b338f69f82fb83b80cc
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Feb 21 18:02:28 2017 -0800
+Date:   Tue Feb 21 18:14:02 2017 -0800
 
-    fix build exclude, make video api work
+    fix fix bug
 
-M	apps/src/Video.scala
-M	src/spatial/api/AlteraVideo.scala
-M	src/spatial/codegen/chiselgen/ChiselGenAlteraVideo.scala
 M	src/spatial/codegen/chiselgen/resources/app-level/build.sbt
 ```
 
@@ -105,4 +102,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-21_18-03-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- e9e23 | Argon- eceeb | Virtualized- bdbad
+Creation Time- 2017-02-21_18-14-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- e2542 | Argon- eceeb | Virtualized- bdbad
