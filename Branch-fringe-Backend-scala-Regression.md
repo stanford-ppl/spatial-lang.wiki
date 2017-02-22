@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 20 14:52:47 PST 2017
+Edited at Tue Feb 21 21:02:07 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,24 +65,19 @@ Edited at Mon Feb 20 14:52:47 PST 2017
 
 Spatial commit
 ```
-commit e9d8b8a8f348516b5d6d34be3cbc4e575bf2709e
+commit 141cd37704ebc53642c25d3b368a1c8484d44c54
 Author: raghu <raghup17@gmail.com>
-Date:   Mon Feb 20 13:14:14 2017 -0800
+Date:   Tue Feb 21 20:43:46 2017 -0800
 
-    Checking in codegen notes
+    Cleaner Makefiles and build process
 
-A	codegen-notes.txt
+M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
+A	src/spatial/codegen/chiselgen/resources/app-level/verilator.mk
 ```
 
 Argon commit
 ```
-commit 2f505a604095e2496f26346b01fc3224e2a93281
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Feb 16 18:33:40 2017 -0800
 
-    Fix fixpt const typo
-
-M	src/argon/ops/FixPt.scala
 ```
 
 Virtualized commit
@@ -102,4 +97,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-20_14-23-10 | Status- debug | Type- scala | tests- all | User- raghu | Origin- holodeck | Destination- max-2 | Branch- fringe | Spatial- e9d8b | Argon- 2f505 | Virtualized- bdbad
+Creation Time- 2017-02-21_20-44-18 | Status- debug | Type- scala | tests- all | User- raghu | Origin- holodeck | Destination- max-2 | Branch- fringe | Spatial- 141cd | Argon- 8a4ba | Virtualized- bdbad
