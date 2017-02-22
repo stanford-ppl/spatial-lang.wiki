@@ -1,19 +1,6 @@
 
-Edited at Fri Feb 17 16:18:36 PST 2017
+Edited at Tue Feb 21 18:57:09 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
-
-
-# DENSE:
-
-
-
-**pass.6_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TPCHQ6.csv)  
-**pass.5_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_OuterProduct.csv)  
-**pass.4_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MatMult_outer.csv)  
-**pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MatMult_inner.csv)  
-**pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DotProduct.csv)  
-<--------failed_execution_nonexistent_validation.2_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_GDA.csv)  
-<--------------------failed_app_spatial_compile.0_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BlackScholes.csv)  
 
 
 # UNIT:
@@ -49,6 +36,19 @@ Edited at Fri Feb 17 16:18:36 PST 2017
 **pass.0_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_ScatterGather.csv)  
 
 
+# DENSE:
+
+
+
+**pass.6_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_OuterProduct.csv)  
+**pass.4_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MatMult_outer.csv)  
+**pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MatMult_inner.csv)  
+**pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DotProduct.csv)  
+**pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TPCHQ6.csv)  
+<--------failed_execution_nonexistent_validation.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_GDA.csv)  
+<--------------------failed_app_spatial_compile.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BlackScholes.csv)  
+
+
 ***
 
 
@@ -65,47 +65,27 @@ Edited at Fri Feb 17 16:18:36 PST 2017
 
 Spatial commit
 ```
-commit 1439884984ce79b5bf4b43549d038b2f3d5c67b8
-Merge: 772d9db 6d5a70b
+commit e9e233f37f7a2d14ba5f512b6a0fa88509434ed8
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Fri Feb 17 15:40:49 2017 -0800
+Date:   Tue Feb 21 18:02:28 2017 -0800
 
-    read
+    fix build exclude, make video api work
 
-commit 6d5a70bba1b2366c10a50888a94fbfd05ee95ab0
-Author: mattfel1 <feldman.matthew1@gmail.com>
-Date:   Fri Feb 17 15:34:47 2017 -0800
-
-    Update README.md
-
-M	README.md
-
-commit da638f0c5543cd43128676de735bcb86ca2430fa
-Author: mattfel1 <feldman.matthew1@gmail.com>
-Date:   Fri Feb 17 15:19:51 2017 -0800
-
-    Update README.md
-
-M	README.md
-
-commit 7098d6ad59c355b95a6be40b6039818b5b40c2e9
-Author: mattfel1 <feldman.matthew1@gmail.com>
-Date:   Fri Feb 17 15:17:55 2017 -0800
-
-    Update README.md
-
-M	README.md
+M	apps/src/Video.scala
+M	src/spatial/api/AlteraVideo.scala
+M	src/spatial/codegen/chiselgen/ChiselGenAlteraVideo.scala
+M	src/spatial/codegen/chiselgen/resources/app-level/build.sbt
 ```
 
 Argon commit
 ```
-commit 2f505a604095e2496f26346b01fc3224e2a93281
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Feb 16 18:33:40 2017 -0800
+commit eceeb168e36732c5e2b08271b24bbcdfa4580667
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Tue Feb 21 18:01:48 2017 -0800
 
-    Fix fixpt const typo
+    add mkdirs for dependencies that need new directories
 
-M	src/argon/ops/FixPt.scala
+M	src/argon/codegen/FileDependencies.scala
 ```
 
 Virtualized commit
@@ -125,4 +105,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-17_15-40-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- 14398 | Argon- 2f505 | Virtualized- bdbad
+Creation Time- 2017-02-21_18-03-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- master | Spatial- e9e23 | Argon- eceeb | Virtualized- bdbad
