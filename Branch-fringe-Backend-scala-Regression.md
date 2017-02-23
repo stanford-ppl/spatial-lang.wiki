@@ -1,5 +1,5 @@
 
-Edited at Tue Feb 21 21:47:27 PST 2017
+Edited at Wed Feb 22 17:21:56 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,25 +65,24 @@ Edited at Tue Feb 21 21:47:27 PST 2017
 
 Spatial commit
 ```
-commit a1921c1c2c00be26d2eea8cb06a985a352f14368
+commit 201bdc74bb48a2194a4e1484bff2237fe691f857
 Author: raghu <raghup17@gmail.com>
-Date:   Tue Feb 21 21:16:56 2017 -0800
+Date:   Wed Feb 22 16:52:01 2017 -0800
 
-    Ignore *.o, *.d (cpp compilation artifacts) from version control
+    Re-add run.sh
 
-M	.gitignore
+A	src/spatial/codegen/chiselgen/resources/app-level/run.sh
 ```
 
 Argon commit
 ```
-commit 8409483c7b6bad25246d003dc602f25c5162e46f
+commit b3943414c008f6045fb1cde7feb01ab40a07719c
 Author: raghu <raghup17@gmail.com>
-Date:   Tue Feb 21 20:45:45 2017 -0800
+Date:   Wed Feb 22 16:52:30 2017 -0800
 
-    Remove GeneratedPoker, clean up and  update files statically copied over
+    Re-add run.sh as regression tests
 
 M	src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -103,4 +102,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-21_21-17-24 | Status- debug | Type- scala | tests- all | User- raghu | Origin- holodeck | Destination- max-2 | Branch- fringe | Spatial- a1921 | Argon- 84094 | Virtualized- bdbad
+Creation Time- 2017-02-22_16-54-05 | Status- debug | Type- scala | tests- all | User- raghu | Origin- holodeck | Destination- max-2 | Branch- fringe | Spatial- 201bd | Argon- b3943 | Virtualized- bdbad
