@@ -1,5 +1,5 @@
 
-Edited at Thu Feb 23 02:34:28 PST 2017
+Edited at Thu Feb 23 17:49:57 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -66,24 +66,24 @@ Edited at Thu Feb 23 02:34:28 PST 2017
 
 Spatial commit
 ```
-commit dcdbf56f7829826e13f4d901220ca8305e3e7845
+commit 39c283999200ad59ca089b60bd2294f54130e9de
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 23 01:35:55 2017 -0800
+Date:   Thu Feb 23 17:30:52 2017 -0800
 
-    and with aggressive file splitting
+    reg changes on the machines. portland back up and running
 
+M	bin/receive.sh
 M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit d562a5b0e8d47e63e20c124e123236736ea89571
+commit 4db029b8900db04a07a838f69d806e9eb20f95d5
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Feb 22 20:41:01 2017 -0800
+Date:   Thu Feb 23 10:26:48 2017 -0800
 
-    multifile gen
+    fix little bug
 
-M	src/argon/codegen/chiselgen/ChiselCodegen.scala
 M	src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
@@ -104,4 +104,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-23_02-00-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- dcdbf | Argon- d562a | Virtualized- bdbad
+Creation Time- 2017-02-23_17-30-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 39c28 | Argon- 4db02 | Virtualized- bdbad
