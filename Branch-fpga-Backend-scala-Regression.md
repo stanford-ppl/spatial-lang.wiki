@@ -1,5 +1,5 @@
 
-Edited at Thu Feb 23 19:36:14 PST 2017
+Edited at Fri Feb 24 10:59:02 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -66,24 +66,39 @@ Edited at Thu Feb 23 19:36:14 PST 2017
 
 Spatial commit
 ```
-commit 7b7ea559921694eaf309fa2fcc5c1a11e9aec305
+commit e4139b5db821883365f3be72b19099b541673659
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 23 19:13:42 2017 -0800
+Date:   Fri Feb 24 10:30:34 2017 -0800
 
-    had to move treegen back because directory isn't created yet
+    add more types of accumulators
 
-M	src/spatial/Spatial.scala
+M	bin/regression_functions.sh
+M	src/spatial/analysis/TreeGenSpatial.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Accum.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Accum.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
 ```
 
 Argon commit
 ```
-commit 4db029b8900db04a07a838f69d806e9eb20f95d5
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 23 10:26:48 2017 -0800
+commit c0924baac4f3464528c94f51dca63ae50ac3c10e
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Fri Feb 24 04:14:04 2017 -0800
 
-    fix little bug
+    Fix Spatial issue #6. Tunnel symbols were causing all dependents of the tunnel that were also used in the binding def to appear to be in inner scope. Changed tunnels to instead take begin and end nodes, which describe bound paths rather than just the bound symbol. Added verbose timing logging to compiler passes
 
-M	src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	src/argon/Core.scala
+M	src/argon/core/Definitions.scala
+M	src/argon/core/Reporting.scala
+A	src/argon/core/Scheduling.scala
+M	src/argon/core/Staging.scala
+M	src/argon/graphs/AbstractHDAG.scala
+M	src/argon/ops/ArraysExt.scala
+M	src/argon/ops/HashMap.scala
+M	src/argon/traversal/BlockTraversal.scala
+M	src/argon/traversal/CompilerPass.scala
 ```
 
 Virtualized commit
@@ -103,4 +118,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-23_19-13-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 7b7ea | Argon- 4db02 | Virtualized- bdbad
+Creation Time- 2017-02-24_10-30-37 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- e4139 | Argon- c0924 | Virtualized- bdbad
