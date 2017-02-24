@@ -1,5 +1,5 @@
 
-Edited at Fri Feb 24 10:59:02 PST 2017
+Edited at Fri Feb 24 11:28:30 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -66,19 +66,13 @@ Edited at Fri Feb 24 10:59:02 PST 2017
 
 Spatial commit
 ```
-commit e4139b5db821883365f3be72b19099b541673659
+commit 5fec2cd57bc5c992b2d06428ae74905553b22707
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Fri Feb 24 10:30:34 2017 -0800
+Date:   Fri Feb 24 10:52:40 2017 -0800
 
-    add more types of accumulators
+    remove faulty println
 
-M	bin/regression_functions.sh
-M	src/spatial/analysis/TreeGenSpatial.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Accum.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Accum.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
 ```
 
 Argon commit
@@ -118,4 +112,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-24_10-30-37 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- e4139 | Argon- c0924 | Virtualized- bdbad
+Creation Time- 2017-02-24_10-52-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 5fec2 | Argon- c0924 | Virtualized- bdbad
