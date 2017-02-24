@@ -1,5 +1,5 @@
 
-Edited at Thu Feb 23 11:38:11 PST 2017
+Edited at Thu Feb 23 17:56:32 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -66,13 +66,14 @@ Edited at Thu Feb 23 11:38:11 PST 2017
 
 Spatial commit
 ```
-commit 651df5e834e1af7e22be2f60700070961d1797ed
+commit 39c283999200ad59ca089b60bd2294f54130e9de
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Feb 23 10:47:04 2017 -0800
+Date:   Thu Feb 23 17:30:52 2017 -0800
 
-    fix new outer accum bug
+    reg changes on the machines. portland back up and running
 
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	bin/receive.sh
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -103,4 +104,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-23_10-47-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- tucson | Branch- fpga | Spatial- 651df | Argon- 4db02 | Virtualized- bdbad
+Creation Time- 2017-02-23_17-30-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 39c28 | Argon- 4db02 | Virtualized- bdbad
