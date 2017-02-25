@@ -1,5 +1,5 @@
 
-Edited at Fri Feb 24 18:06:40 PST 2017
+Edited at Fri Feb 24 18:40:38 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -66,31 +66,28 @@ Edited at Fri Feb 24 18:06:40 PST 2017
 
 Spatial commit
 ```
-commit 615de157db022cb65331720b7f1415946fd2d17a
+commit dda6766da3693bcafa1394a2ee07a5dacc2c6d8d
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Fri Feb 24 17:42:42 2017 -0800
+Date:   Fri Feb 24 18:12:46 2017 -0800
 
-    fix silly bugsZ
+    video api updates
 
-M	src/spatial/analysis/NodeClasses.scala
-M	src/spatial/analysis/StreamAnalyzer.scala
 M	src/spatial/api/AlteraVideo.scala
 M	src/spatial/codegen/chiselgen/ChiselGenAlteraVideo.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	src/spatial/codegen/cppgen/CppGenStream.scala
 ```
 
 Argon commit
 ```
-commit 470d70362651c4c6a9bf94ebc50d0c435aa06211
+commit b2d22d25f01813089b9664feab785150cb177b45
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Fri Feb 24 17:30:07 2017 -0800
+Date:   Fri Feb 24 18:12:32 2017 -0800
 
-    add hashmap shell. Add alphaconversion mapping
+    fix codegen
 
 M	src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	src/argon/codegen/chiselgen/ChiselGenBool.scala
-A	src/argon/codegen/chiselgen/ChiselGenHashMap.scala
-A	src/argon/codegen/cppgen/CppGenHashMap.scala
-M	src/argon/core/Exceptions.scala
 ```
 
 Virtualized commit
@@ -110,4 +107,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-24_17-42-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 615de | Argon- 470d7 | Virtualized- bdbad
+Creation Time- 2017-02-24_18-12-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- dda67 | Argon- b2d22 | Virtualized- bdbad
