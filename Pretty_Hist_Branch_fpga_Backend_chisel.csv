@@ -13,38 +13,38 @@
 1
 1 
 Dense:
-Dense|BlackScholes                               →,,▃▃▃▃▃▃▃▃▃▄▄▅▅▅▅▅▅▅▅▄▄▄▄▃▄▅▅▅
-Dense|DotProduct                                 ↘,,█▇▁▇█████████████▄███▅▅▅▅█▇▄▇██▃███▅
-Dense|GDA                                         ,,██▁██████████████▅███▅▅▅▅█▅▄▄▄▄▃▄███
-Dense|MatMult_inner                              ↗,,██▁▇███▇█████████▄███▅▅▅▅█▄▄▄▄▄▃▄▄▄▅
-Dense|MatMult_outer                              ↗,,██▁██████████████▅███▅▅▅▅█▄▄▄▄▄▃▄▄▄█
-Dense|OuterProduct                               ↗,,██▁████▇█████▇███▅███▅▅▅▅█▄▄▄▄▄▃▄▄▄█
-Dense|TPCHQ6                                     ↘,,██▁██████████████▄███▅▅▅▅█▇▄▄▄▄▃▄██▅
+Dense|BlackScholes                               →,,▃▃▃▃▃▃▃▃▃▄▄▅▅▅▅▅▅▅▅▄▄▄▄▃▄▅▅▅▅
+Dense|DotProduct                                 →,,█▇▁▇█████████████▄███▅▅▅▅█▇▄▇██▃███▅▅
+Dense|GDA                                         ,,██▁██████████████▅███▅▅▅▅█▅▄▄▄▄▃▄████
+Dense|MatMult_inner                              →,,██▁▇███▇█████████▄███▅▅▅▅█▄▄▄▄▄▃▄▄▄▅▅
+Dense|MatMult_outer                               ,,██▁██████████████▅███▅▅▅▅█▄▄▄▄▄▃▄▄▄██
+Dense|OuterProduct                                ,,██▁████▇█████▇███▅███▅▅▅▅█▄▄▄▄▄▃▄▄▄██
+Dense|TPCHQ6                                     →,,██▁██████████████▄███▅▅▅▅█▇▄▄▄▄▃▄██▅▅
 Sparse:
-Sparse|ScatterGather                             →,,▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▄▄▄▄
+Sparse|ScatterGather                             →,,▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃▄▄▄▄▄
 Unit:
-Unit|BlockReduce1D                                ,,██▁██████████████▅███▅▅▅▅█▇▄███▃▁███
-Unit|BlockReduce2D                                ,,██▁██████████████▅███▅▅▅▅█▁▄▄▄▄▃▄▁██
-Unit|BubbledWriteTest                            ↗,,▇█▁██████████████▅███▅▅▅▅█▁▄▄▃▃▃▄▁▁□
-Unit|ChangingCtrMax                              ↗,,██▁██████████████████▅▅▅▅█▁▄███▃▁▁▁▅
-Unit|FifoLoad                                    ↘,,██▁██████████████▅███▅▅▅▅█▇▄▄▄▄▃▄██▇
-Unit|FifoLoadStore                                ,,██▁██▇███████████████▅▅▅▅██▄▄▄▄▃▄███
-Unit|FifoPushPop                                 ↗,,██▁██████████████▄███▅▅▅▅█▁▄▄▄▄▃▄▁▁□
-Unit|FileSplitter                                 ,,█▄███▃████
-Unit|InOutArg                                     ,,██▁██████████████████▅▅▅▅██▄███▃████
-Unit|Memcpy2D                                    ↗,,██▁██████████████▅███▅▅▅▅█▄▄▄▄▄▃▄▄▄█
-Unit|MemTest1D                                    ,,██▁▇█████████████▅███▅▅▅▅██▄███▃████
-Unit|MemTest2D                                    ,,██▁██████████████▅███▅▅▅▅██▄███▃████
-Unit|MultiplexedWriteTest                        ↗,,▇█▁██████████████▅███▅▅▅▅█▁▄█▃▃▃▁▁▁█
-Unit|Niter                                       ↘,,██▁██████████████████▅▅▅▅██▄▄▄▄▃▄██▅
-Unit|ParFifoLoad                                 ↘,,██▁██████████████▄███▅▅▅▅█▇▄▄▄▄▃▄██▅
-Unit|SequentialWrites                            ↗,,▇█▁██████████████▅███▅▅▅▅█▁▄▄▄▄▃▄▁▁█
-Unit|SimpleFold                                  ↘,,██▁██████████████▄███▅▅▅▅█▇▄▄▄▄▃▄██▅
-Unit|SimpleReduce                                ↘,,█▇▁▇█████████████████▅▅▅▅█▇▄███▃▁██▅
-Unit|SimpleSequential                             ,,██▁██████████████▅███▅▅▅▅██▄███▃████
-Unit|SimpleTileLoadStore                          ,,██▁█████████▇████▄▇▇█▅▅▅▅█▇▄▄▄▄▃▄███
-Unit|UnalignedLd                                 ↘,,██▁██████████████▄███▅▅▅▅█▁▄▇██▃▁▁█▅
-Z Latest Update: 2017-02-24_17-42-45
+Unit|BlockReduce1D                                ,,██▁██████████████▅███▅▅▅▅█▇▄███▃▁████
+Unit|BlockReduce2D                                ,,██▁██████████████▅███▅▅▅▅█▁▄▄▄▄▃▄▁███
+Unit|BubbledWriteTest                            ↘,,▇█▁██████████████▅███▅▅▅▅█▁▄▄▃▃▃▄▁▁□□
+Unit|ChangingCtrMax                              →,,██▁██████████████████▅▅▅▅█▁▄███▃▁▁▁▅▅
+Unit|FifoLoad                                    ↗,,██▁██████████████▅███▅▅▅▅█▇▄▄▄▄▃▄██▇█
+Unit|FifoLoadStore                                ,,██▁██▇███████████████▅▅▅▅██▄▄▄▄▃▄████
+Unit|FifoPushPop                                 ↘,,██▁██████████████▄███▅▅▅▅█▁▄▄▄▄▃▄▁▁□▅
+Unit|FileSplitter                                 ,,█▄███▃█████
+Unit|InOutArg                                     ,,██▁██████████████████▅▅▅▅██▄███▃█████
+Unit|Memcpy2D                                     ,,██▁██████████████▅███▅▅▅▅█▄▄▄▄▄▃▄▄▄██
+Unit|MemTest1D                                    ,,██▁▇█████████████▅███▅▅▅▅██▄███▃█████
+Unit|MemTest2D                                    ,,██▁██████████████▅███▅▅▅▅██▄███▃█████
+Unit|MultiplexedWriteTest                         ,,▇█▁██████████████▅███▅▅▅▅█▁▄█▃▃▃▁▁▁██
+Unit|Niter                                       →,,██▁██████████████████▅▅▅▅██▄▄▄▄▃▄██▅▅
+Unit|ParFifoLoad                                 →,,██▁██████████████▄███▅▅▅▅█▇▄▄▄▄▃▄██▅▅
+Unit|SequentialWrites                            ↘,,▇█▁██████████████▅███▅▅▅▅█▁▄▄▄▄▃▄▁▁█□
+Unit|SimpleFold                                  →,,██▁██████████████▄███▅▅▅▅█▇▄▄▄▄▃▄██▅▅
+Unit|SimpleReduce                                →,,█▇▁▇█████████████████▅▅▅▅█▇▄███▃▁██▅▅
+Unit|SimpleSequential                             ,,██▁██████████████▅███▅▅▅▅██▄███▃█████
+Unit|SimpleTileLoadStore                          ,,██▁█████████▇████▄▇▇█▅▅▅▅█▇▄▄▄▄▃▄████
+Unit|UnalignedLd                                 →,,██▁██████████████▄███▅▅▅▅█▁▄▇██▃▁▁█▅▅
+Z Latest Update: 2017-02-24_18-12-48
 ZZ 2017-02-15_17-30-27 - Spatial d1914 | Argon a07f0 | Virtualized bdbad
 ZZ 2017-02-15_17-48-50 - Spatial 9c950 | Argon a07f0 | Virtualized bdbad
 ZZ 2017-02-15_18-56-32 - Spatial 73337 | Argon a07f0 | Virtualized bdbad
@@ -79,3 +79,4 @@ ZZ 2017-02-23_19-33-53 - Spatial 7b7ea | Argon 4db02 | Virtualized bdbad
 ZZ 2017-02-24_11-04-06 - Spatial e4139 | Argon c0924 | Virtualized bdbad
 ZZ 2017-02-24_11-40-42 - Spatial 5fec2 | Argon c0924 | Virtualized bdbad
 ZZ 2017-02-24_18-12-52 - Spatial 615de | Argon 470d7 | Virtualized bdbad
+ZZ 2017-02-24_18-53-04 - Spatial dda67 | Argon b2d22 | Virtualized bdbad
