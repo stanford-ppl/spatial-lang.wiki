@@ -1,5 +1,5 @@
 
-Edited at Fri Feb 24 11:28:30 PST 2017
+Edited at Fri Feb 24 18:06:40 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -66,33 +66,31 @@ Edited at Fri Feb 24 11:28:30 PST 2017
 
 Spatial commit
 ```
-commit 5fec2cd57bc5c992b2d06428ae74905553b22707
+commit 615de157db022cb65331720b7f1415946fd2d17a
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Fri Feb 24 10:52:40 2017 -0800
+Date:   Fri Feb 24 17:42:42 2017 -0800
 
-    remove faulty println
+    fix silly bugsZ
 
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Accum.scala
+M	src/spatial/analysis/NodeClasses.scala
+M	src/spatial/analysis/StreamAnalyzer.scala
+M	src/spatial/api/AlteraVideo.scala
+M	src/spatial/codegen/chiselgen/ChiselGenAlteraVideo.scala
 ```
 
 Argon commit
 ```
-commit c0924baac4f3464528c94f51dca63ae50ac3c10e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Feb 24 04:14:04 2017 -0800
+commit 470d70362651c4c6a9bf94ebc50d0c435aa06211
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Fri Feb 24 17:30:07 2017 -0800
 
-    Fix Spatial issue #6. Tunnel symbols were causing all dependents of the tunnel that were also used in the binding def to appear to be in inner scope. Changed tunnels to instead take begin and end nodes, which describe bound paths rather than just the bound symbol. Added verbose timing logging to compiler passes
+    add hashmap shell. Add alphaconversion mapping
 
-M	src/argon/Core.scala
-M	src/argon/core/Definitions.scala
-M	src/argon/core/Reporting.scala
-A	src/argon/core/Scheduling.scala
-M	src/argon/core/Staging.scala
-M	src/argon/graphs/AbstractHDAG.scala
-M	src/argon/ops/ArraysExt.scala
-M	src/argon/ops/HashMap.scala
-M	src/argon/traversal/BlockTraversal.scala
-M	src/argon/traversal/CompilerPass.scala
+M	src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	src/argon/codegen/chiselgen/ChiselGenBool.scala
+A	src/argon/codegen/chiselgen/ChiselGenHashMap.scala
+A	src/argon/codegen/cppgen/CppGenHashMap.scala
+M	src/argon/core/Exceptions.scala
 ```
 
 Virtualized commit
@@ -112,4 +110,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-24_10-52-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 5fec2 | Argon- c0924 | Virtualized- bdbad
+Creation Time- 2017-02-24_17-42-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 615de | Argon- 470d7 | Virtualized- bdbad
