@@ -1,5 +1,5 @@
 
-Edited at Fri Feb 24 18:40:38 PST 2017
+Edited at Mon Feb 27 00:04:53 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -46,6 +46,7 @@ Edited at Fri Feb 24 18:40:38 PST 2017
 **pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 **pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
+<----failed_execution_validation.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 <--------failed_execution_nonexistent_validation.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 <--------------------failed_app_spatial_compile.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlackScholes.csv)  
 
@@ -66,28 +67,35 @@ Edited at Fri Feb 24 18:40:38 PST 2017
 
 Spatial commit
 ```
-commit dda6766da3693bcafa1394a2ee07a5dacc2c6d8d
+commit 3b70b34e6bc8dd5dcb659ae01f455ab069d9c48b
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Fri Feb 24 18:12:46 2017 -0800
+Date:   Sun Feb 26 23:33:26 2017 -0800
 
-    video api updates
+    fixed hashmap and struct on chisel and cpp side
 
-M	src/spatial/api/AlteraVideo.scala
-M	src/spatial/codegen/chiselgen/ChiselGenAlteraVideo.scala
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	src/spatial/codegen/cppgen/CppGenStream.scala
+M	apps/src/Kmeans.scala
+M	src/spatial/Spatial.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	src/spatial/codegen/cppgen/CppGenVector.scala
+A	src/spatial/codegen/cppgen/resources/cppDeliteArrayTupint32_tint32_t.h
+M	src/spatial/codegen/cppgen/resources/cppDeliteArrayint32_t.h
 ```
 
 Argon commit
 ```
-commit b2d22d25f01813089b9664feab785150cb177b45
+commit 9b8475d73c21a1cd84f737e127d88fc354c562a7
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Fri Feb 24 18:12:32 2017 -0800
+Date:   Sun Feb 26 23:32:28 2017 -0800
 
-    fix codegen
+    lots of work on hashmaps and structs
 
-M	src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	src/argon/codegen/cppgen/CppCodegen.scala
+M	src/argon/codegen/cppgen/CppGenArray.scala
+M	src/argon/codegen/cppgen/CppGenArrayExt.scala
+M	src/argon/codegen/cppgen/CppGenHashMap.scala
+M	src/argon/codegen/cppgen/CppGenIfThenElse.scala
+A	src/argon/codegen/cppgen/CppGenStruct.scala
 ```
 
 Virtualized commit
@@ -107,4 +115,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-24_18-12-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- dda67 | Argon- b2d22 | Virtualized- bdbad
+Creation Time- 2017-02-26_23-33-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 3b70b | Argon- 9b847 | Virtualized- bdbad
