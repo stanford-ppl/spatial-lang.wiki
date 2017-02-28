@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 27 20:36:44 PST 2017
+Edited at Mon Feb 27 21:12:13 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -67,33 +67,31 @@ Edited at Mon Feb 27 20:36:44 PST 2017
 
 Spatial commit
 ```
-commit be1b26a371ecb1e4090ee48be022988406b5f0ce
+commit 802e435257ce4bd71b91f53080386dcb0f646ce3
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 27 20:06:56 2017 -0800
+Date:   Mon Feb 27 20:28:03 2017 -0800
 
-    fix hashmap segfaults
+    fix quoting bug in kmeans
 
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Accum.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Delay.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/FF.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/FIFO.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/MemController.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Parallel.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Sequential.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	src/spatial/codegen/cppgen/CppGenCounter.scala
+M	src/spatial/codegen/cppgen/CppGenDRAM.scala
+M	src/spatial/codegen/cppgen/CppGenFIFO.scala
+M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	src/spatial/codegen/cppgen/CppGenMath.scala
+M	src/spatial/codegen/cppgen/CppGenReg.scala
+M	src/spatial/codegen/cppgen/CppGenSRAM.scala
+M	src/spatial/codegen/cppgen/CppGenUnrolled.scala
+M	src/spatial/codegen/cppgen/CppGenVector.scala
 ```
 
 Argon commit
 ```
-commit 30b992a6f7ead53f1f5ae1093eeef7bc39ba00d9
+commit bc8a207793b6e241d5c2559de4aebe2be1d89d5a
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 27 20:07:07 2017 -0800
+Date:   Mon Feb 27 20:27:50 2017 -0800
 
-    fix hashmap segfaults
+    quote bug
 
 M	src/argon/codegen/cppgen/CppGenHashMap.scala
 ```
@@ -115,4 +113,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-27_20-07-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- be1b2 | Argon- 30b99 | Virtualized- bdbad
+Creation Time- 2017-02-27_20-28-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 802e4 | Argon- bc8a2 | Virtualized- bdbad
