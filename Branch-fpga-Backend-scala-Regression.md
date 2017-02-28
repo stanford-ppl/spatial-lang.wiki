@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 27 00:04:53 PST 2017
+Edited at Mon Feb 27 20:36:44 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -67,35 +67,35 @@ Edited at Mon Feb 27 00:04:53 PST 2017
 
 Spatial commit
 ```
-commit 3b70b34e6bc8dd5dcb659ae01f455ab069d9c48b
+commit be1b26a371ecb1e4090ee48be022988406b5f0ce
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 26 23:33:26 2017 -0800
+Date:   Mon Feb 27 20:06:56 2017 -0800
 
-    fixed hashmap and struct on chisel and cpp side
+    fix hashmap segfaults
 
-M	apps/src/Kmeans.scala
-M	src/spatial/Spatial.scala
 M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	src/spatial/codegen/cppgen/CppGenVector.scala
-A	src/spatial/codegen/cppgen/resources/cppDeliteArrayTupint32_tint32_t.h
-M	src/spatial/codegen/cppgen/resources/cppDeliteArrayint32_t.h
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Accum.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Delay.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/FF.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/FIFO.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/MemController.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Parallel.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Sequential.scala
 ```
 
 Argon commit
 ```
-commit 9b8475d73c21a1cd84f737e127d88fc354c562a7
+commit 30b992a6f7ead53f1f5ae1093eeef7bc39ba00d9
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sun Feb 26 23:32:28 2017 -0800
+Date:   Mon Feb 27 20:07:07 2017 -0800
 
-    lots of work on hashmaps and structs
+    fix hashmap segfaults
 
-M	src/argon/codegen/cppgen/CppCodegen.scala
-M	src/argon/codegen/cppgen/CppGenArray.scala
-M	src/argon/codegen/cppgen/CppGenArrayExt.scala
 M	src/argon/codegen/cppgen/CppGenHashMap.scala
-M	src/argon/codegen/cppgen/CppGenIfThenElse.scala
-A	src/argon/codegen/cppgen/CppGenStruct.scala
 ```
 
 Virtualized commit
@@ -115,4 +115,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-26_23-33-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 3b70b | Argon- 9b847 | Virtualized- bdbad
+Creation Time- 2017-02-27_20-07-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- be1b2 | Argon- 30b99 | Virtualized- bdbad
