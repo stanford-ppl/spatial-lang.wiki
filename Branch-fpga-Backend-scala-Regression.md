@@ -1,5 +1,5 @@
 
-Edited at Mon Feb 27 21:12:13 PST 2017
+Edited at Tue Feb 28 10:37:59 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -46,7 +46,7 @@ Edited at Mon Feb 27 21:12:13 PST 2017
 **pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 **pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
-<----failed_execution_validation.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
+<--------failed_execution_nonexistent_validation.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 <--------failed_execution_nonexistent_validation.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 <--------------------failed_app_spatial_compile.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlackScholes.csv)  
 
@@ -67,22 +67,14 @@ Edited at Mon Feb 27 21:12:13 PST 2017
 
 Spatial commit
 ```
-commit 802e435257ce4bd71b91f53080386dcb0f646ce3
+commit 90779169c13ed2feab03b24fa04f073181c095a9
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 27 20:28:03 2017 -0800
+Date:   Tue Feb 28 10:10:55 2017 -0800
 
-    fix quoting bug in kmeans
+    fix kmeans hanging
 
-M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	src/spatial/codegen/cppgen/CppGenCounter.scala
-M	src/spatial/codegen/cppgen/CppGenDRAM.scala
-M	src/spatial/codegen/cppgen/CppGenFIFO.scala
+M	apps/src/Kmeans.scala
 M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
-M	src/spatial/codegen/cppgen/CppGenMath.scala
-M	src/spatial/codegen/cppgen/CppGenReg.scala
-M	src/spatial/codegen/cppgen/CppGenSRAM.scala
-M	src/spatial/codegen/cppgen/CppGenUnrolled.scala
-M	src/spatial/codegen/cppgen/CppGenVector.scala
 ```
 
 Argon commit
@@ -113,4 +105,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-27_20-28-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 802e4 | Argon- bc8a2 | Virtualized- bdbad
+Creation Time- 2017-02-28_10-11-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 90779 | Argon- bc8a2 | Virtualized- bdbad
