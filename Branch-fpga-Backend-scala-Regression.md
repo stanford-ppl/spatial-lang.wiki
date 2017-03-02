@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  2 11:28:26 PST 2017
+Edited at Thu Mar  2 11:55:42 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,18 +68,18 @@ Edited at Thu Mar  2 11:28:26 PST 2017
 
 Spatial commit
 ```
-commit 4fe19707974ea79ffd12d172e039d3a26b3bd597
+commit 1646673ff63ee6da536a6257063242111d2fcd4d
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Mar 2 10:58:08 2017 -0800
+Date:   Thu Mar 2 11:07:30 2017 -0800
 
-    got inoutarg working end to end
+    remove some warns
 
-M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
-M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiter.scala
-D	src/spatial/codegen/cppgen/resources/cppDeliteArrayTupint32_tint32_t.h
+M	src/spatial/codegen/chiselgen/resources/app-level/run.sh
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/IdealMemory.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MemoryStreamer.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Pulser.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/SRAM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/UpDownCtr.scala
 ```
 
 Argon commit
@@ -144,4 +144,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-02_10-58-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 4fe19 | Argon- 1355d | Virtualized- bdbad
+Creation Time- 2017-03-02_11-07-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 16466 | Argon- 1355d | Virtualized- bdbad
