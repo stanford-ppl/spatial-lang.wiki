@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  2 12:32:33 PST 2017
+Edited at Thu Mar  2 13:54:25 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,29 +68,26 @@ Edited at Thu Mar  2 12:32:33 PST 2017
 
 Spatial commit
 ```
-commit 1646673ff63ee6da536a6257063242111d2fcd4d
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Mar 2 11:07:30 2017 -0800
+commit c3e762a2e949532e9d4f4e769d93c42827409a73
+Author: raghu <raghup17@gmail.com>
+Date:   Thu Mar 2 13:33:26 2017 -0800
 
-    remove some warns
+    Instantiate target-specific versions of Top
+    Remove TopTest.scala
 
-M	src/spatial/codegen/chiselgen/resources/app-level/run.sh
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/IdealMemory.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MemoryStreamer.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Pulser.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/SRAM.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/UpDownCtr.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
+D	src/spatial/codegen/chiselgen/resources/template-level/TopTest.scala
 ```
 
 Argon commit
 ```
-commit 1959a82e8d5d943a5cb2e664df7a4ff6fcb65442
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Mar 2 11:07:44 2017 -0800
+commit 3226634d778451dd297d4dfe650cb5a1199d8b6c
+Author: raghu <raghup17@gmail.com>
+Date:   Thu Mar 2 13:32:35 2017 -0800
 
-    fix naming
+    Remove peekpoketester unit test code
 
-M	src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -110,4 +107,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-02_11-44-03 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- 16466 | Argon- 1959a | Virtualized- bdbad
+Creation Time- 2017-03-02_13-34-10 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- c3e76 | Argon- 32266 | Virtualized- bdbad
