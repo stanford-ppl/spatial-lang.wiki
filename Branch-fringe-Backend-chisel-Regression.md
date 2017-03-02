@@ -1,45 +1,33 @@
 
-Edited at Tue Feb 21 21:25:27 PST 2017
+Edited at Thu Mar  2 12:07:29 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
-
-
-# DENSE:
-
-
-
-<--------failed_execution_nonexistent_validation.6_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_GDA.csv)  
-<--------failed_execution_nonexistent_validation.5_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_TPCHQ6.csv)  
-<--------failed_execution_nonexistent_validation.4_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MatMult_inner.csv)  
-<--------failed_execution_nonexistent_validation.3_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_DotProduct.csv)  
-<--------failed_execution_nonexistent_validation.2_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_OuterProduct.csv)  
-<--------failed_execution_nonexistent_validation.1_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MatMult_outer.csv)  
-<--------failed_execution_nonexistent_validation.0_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BlackScholes.csv)  
 
 
 # UNIT:
 
 
 
-<--------failed_execution_nonexistent_validation.9_SimpleReduce[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleReduce.csv)  
-<--------failed_execution_nonexistent_validation.8_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_FifoLoadStore.csv)  
-<--------failed_execution_nonexistent_validation.7_ParFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_ParFifoLoad.csv)  
-<--------failed_execution_nonexistent_validation.6_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleTileLoadStore.csv)  
-<--------failed_execution_nonexistent_validation.5_SimpleSequential[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleSequential.csv)  
-<--------failed_execution_nonexistent_validation.4_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_FifoLoad.csv)  
-<--------failed_execution_nonexistent_validation.3_MemTest2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MemTest2D.csv)  
-<--------failed_execution_nonexistent_validation.2_MemTest1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MemTest1D.csv)  
-<--------failed_execution_nonexistent_validation.1_Niter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_Niter.csv)  
-<--------failed_execution_nonexistent_validation.19_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_FifoPushPop.csv)  
-<--------failed_execution_nonexistent_validation.18_ChangingCtrMax[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_ChangingCtrMax.csv)  
-<--------failed_execution_nonexistent_validation.17_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SequentialWrites.csv)  
-<--------failed_execution_nonexistent_validation.16_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BubbledWriteTest.csv)  
-<--------failed_execution_nonexistent_validation.15_MultiplexedWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MultiplexedWriteTest.csv)  
-<--------failed_execution_nonexistent_validation.14_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BlockReduce2D.csv)  
-<--------failed_execution_nonexistent_validation.13_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_UnalignedLd.csv)  
-<--------failed_execution_nonexistent_validation.12_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BlockReduce1D.csv)  
-<--------failed_execution_nonexistent_validation.11_Memcpy2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_Memcpy2D.csv)  
-<--------failed_execution_nonexistent_validation.10_SimpleFold[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleFold.csv)  
+<--------failed_execution_nonexistent_validation.9_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_FifoLoadStore.csv)  
+<--------failed_execution_nonexistent_validation.8_ParFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_ParFifoLoad.csv)  
+<--------failed_execution_nonexistent_validation.7_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleTileLoadStore.csv)  
+<--------failed_execution_nonexistent_validation.6_SimpleSequential[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleSequential.csv)  
+<--------failed_execution_nonexistent_validation.5_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_FifoLoad.csv)  
+<--------failed_execution_nonexistent_validation.4_MemTest2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MemTest2D.csv)  
+<--------failed_execution_nonexistent_validation.3_MemTest1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MemTest1D.csv)  
+<--------failed_execution_nonexistent_validation.2_Niter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_Niter.csv)  
+<--------failed_execution_nonexistent_validation.20_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_FifoPushPop.csv)  
+<--------failed_execution_nonexistent_validation.1_FileSplitter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_FileSplitter.csv)  
+<--------failed_execution_nonexistent_validation.19_ChangingCtrMax[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_ChangingCtrMax.csv)  
+<--------failed_execution_nonexistent_validation.18_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SequentialWrites.csv)  
+<--------failed_execution_nonexistent_validation.17_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BubbledWriteTest.csv)  
+<--------failed_execution_nonexistent_validation.16_MultiplexedWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MultiplexedWriteTest.csv)  
+<--------failed_execution_nonexistent_validation.15_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BlockReduce2D.csv)  
+<--------failed_execution_nonexistent_validation.13_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BlockReduce1D.csv)  
+<--------failed_execution_nonexistent_validation.12_Memcpy2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_Memcpy2D.csv)  
+<--------failed_execution_nonexistent_validation.11_SimpleFold[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleFold.csv)  
+<--------failed_execution_nonexistent_validation.10_SimpleReduce[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleReduce.csv)  
 <--------failed_execution_nonexistent_validation.0_InOutArg[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_InOutArg.csv)  
+<--------------------failed_app_spatial_compile.14_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_UnalignedLd.csv)  
 
 
 # SPARSE:
@@ -47,6 +35,21 @@ Edited at Tue Feb 21 21:25:27 PST 2017
 
 
 <--------failed_execution_nonexistent_validation.0_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_ScatterGather.csv)  
+<------------------------failed_app_not_written.1_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SMV.csv)  
+
+
+# DENSE:
+
+
+
+<--------failed_execution_nonexistent_validation.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_Kmeans.csv)  
+<--------failed_execution_nonexistent_validation.6_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_OuterProduct.csv)  
+<--------failed_execution_nonexistent_validation.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BlackScholes.csv)  
+<--------failed_execution_nonexistent_validation.4_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MatMult_outer.csv)  
+<--------failed_execution_nonexistent_validation.2_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MatMult_inner.csv)  
+<--------failed_execution_nonexistent_validation.1_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_DotProduct.csv)  
+<--------failed_execution_nonexistent_validation.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_TPCHQ6.csv)  
+<--------------------failed_app_spatial_compile.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_GDA.csv)  
 
 
 ***
@@ -65,25 +68,29 @@ Edited at Tue Feb 21 21:25:27 PST 2017
 
 Spatial commit
 ```
-commit a1921c1c2c00be26d2eea8cb06a985a352f14368
-Author: raghu <raghup17@gmail.com>
-Date:   Tue Feb 21 21:16:56 2017 -0800
+commit 1646673ff63ee6da536a6257063242111d2fcd4d
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Thu Mar 2 11:07:30 2017 -0800
 
-    Ignore *.o, *.d (cpp compilation artifacts) from version control
+    remove some warns
 
-M	.gitignore
+M	src/spatial/codegen/chiselgen/resources/app-level/run.sh
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/IdealMemory.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MemoryStreamer.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Pulser.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/SRAM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/UpDownCtr.scala
 ```
 
 Argon commit
 ```
-commit 8409483c7b6bad25246d003dc602f25c5162e46f
-Author: raghu <raghup17@gmail.com>
-Date:   Tue Feb 21 20:45:45 2017 -0800
+commit 1959a82e8d5d943a5cb2e664df7a4ff6fcb65442
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Thu Mar 2 11:07:44 2017 -0800
 
-    Remove GeneratedPoker, clean up and  update files statically copied over
+    fix naming
 
 M	src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -103,4 +110,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-21_21-17-24 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- a1921 | Argon- 84094 | Virtualized- bdbad
+Creation Time- 2017-03-02_11-43-38 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- 16466 | Argon- 1959a | Virtualized- bdbad
