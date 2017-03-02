@@ -1,5 +1,5 @@
 
-Edited at Tue Feb 28 10:37:59 PST 2017
+Edited at Wed Mar  1 16:08:09 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -35,6 +35,7 @@ Edited at Tue Feb 28 10:37:59 PST 2017
 
 
 **pass.0_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ScatterGather.csv)  
+<------------------------failed_app_not_written.1_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SMV.csv)  
 
 
 # DENSE:
@@ -67,14 +68,47 @@ Edited at Tue Feb 28 10:37:59 PST 2017
 
 Spatial commit
 ```
-commit 90779169c13ed2feab03b24fa04f073181c095a9
+commit 45bf8257239e489eee297cd535524c178f91a881
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Feb 28 10:10:55 2017 -0800
+Date:   Wed Mar 1 15:40:21 2017 -0800
 
-    fix kmeans hanging
+    working on fringe changes
 
-M	apps/src/Kmeans.scala
-M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+A	bin/clean_backlog.sh
+M	bin/run_backlog.sh
+M	src/spatial/Spatial.scala
+M	src/spatial/analysis/ControlSignalAnalyzer.scala
+M	src/spatial/analysis/NodeClasses.scala
+M	src/spatial/analysis/SpatialMetadata.scala
+M	src/spatial/analysis/StreamAnalyzer.scala
+M	src/spatial/codegen/chiselgen/ChiselGenAlteraVideo.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
+A	src/spatial/codegen/chiselgen/resources/app-level/verilator.mk
+A	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/TopTest.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Accel.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/CommonMain.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Counter.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/CounterChainCore.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/CounterCore.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Depulser.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FF.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiter.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOCore.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Fringe.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/GCD.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/IdealMemory.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MemoryStreamer.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MuxN.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Pulser.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/RegFile.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/SRAM.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/UpDownCtr.scala
+M	src/spatial/codegen/cppgen/CppGenDRAM.scala
 ```
 
 Argon commit
@@ -105,4 +139,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-02-28_10-11-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 90779 | Argon- bc8a2 | Virtualized- bdbad
+Creation Time- 2017-03-01_15-40-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 45bf8 | Argon- bc8a2 | Virtualized- bdbad
