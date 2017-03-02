@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  2 14:25:18 PST 2017
+Edited at Thu Mar  2 15:40:50 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,32 +68,22 @@ Edited at Thu Mar  2 14:25:18 PST 2017
 
 Spatial commit
 ```
-commit d21eba4b6e800cef1a240a81069e6d2d36f783a1
+commit c21aabdd79d6d3f6e724b01c912e0e331aafcb62
 Author: raghu <raghup17@gmail.com>
-Date:   Thu Mar 2 14:04:20 2017 -0800
+Date:   Thu Mar 2 15:18:55 2017 -0800
 
-    Add static files required to handle AXI, modify Top as needed.
+    Add static files required for Zynq shell
+    Update makefile and CommonMain to generate verilog and build with vivado
 
-M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/AXI4LiteToRFBridge.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FringeZynq.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Buffer.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Bundles.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Fragmenter.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Nodes.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Parameters.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Protocol.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/RegisterRouter.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/SRAM.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Test.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/ToTL.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/package.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/AddressDecoder.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/LazyModule.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/Nodes.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/Parameters.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/package.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/util/GenericParameterizedBundle.scala
+M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/CommonMain.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/AXI4LiteToRFBridgeVerilog.v
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/Makefile
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/convert_bitstream
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/devicetree.dtb
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/fsbl.elf._
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/u-boot.elf._
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/vivado.tcl
 ```
 
 Argon commit
@@ -124,4 +114,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-02_14-04-54 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- d21eb | Argon- 32266 | Virtualized- bdbad
+Creation Time- 2017-03-02_15-19-28 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- c21aa | Argon- 32266 | Virtualized- bdbad
