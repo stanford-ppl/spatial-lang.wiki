@@ -13,40 +13,40 @@
 1
 1 
 Dense:
-Dense|BlackScholes                               →,,▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃
-Dense|DotProduct                                  ,,███████████████████████████▃██████████
-Dense|GDA                                        →,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▃▆▆▆▆▆▆▆▆▆▆
-Dense|Kmeans                                     →,,▇▇▇▆▆
-Dense|MatMult_inner                               ,,██▁████████████████████████▃██████████
-Dense|MatMult_outer                               ,,██▁████████████████████████▃██████████
-Dense|OuterProduct                                ,,██▁████████████████████████▃██████████
-Dense|TPCHQ6                                      ,,██▁███████████████████▁████▃██████████
+Dense|BlackScholes                               →,,▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃
+Dense|DotProduct                                  ,,███████████████████████████▃███████████
+Dense|GDA                                        →,,▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▃▆▆▆▆▆▆▆▆▆▆▆
+Dense|Kmeans                                     →,,▇▇▇▆▆▆
+Dense|MatMult_inner                               ,,██▁████████████████████████▃███████████
+Dense|MatMult_outer                               ,,██▁████████████████████████▃███████████
+Dense|OuterProduct                                ,,██▁████████████████████████▃███████████
+Dense|TPCHQ6                                      ,,██▁███████████████████▁████▃███████████
 Sparse:
-Sparse|ScatterGather                              ,,███████████████████████████▃██████████
-Sparse|SMV                                        ,,▂
+Sparse|ScatterGather                              ,,███████████████████████████▃███████████
+Sparse|SMV                                       →,,▂▂
 Unit:
-Unit|BlockReduce1D                                ,,██▁████████████████████████▃██████████
-Unit|BlockReduce2D                                ,,██▁████████████████████████▃██████████
-Unit|BubbledWriteTest                             ,,▇█▁████████████████████████▃██████████
-Unit|ChangingCtrMax                               ,,██▁████████████████████████▃██████████
-Unit|FifoLoad                                     ,,██▁████████████████████████▃██████████
-Unit|FifoLoadStore                                ,,██▁████████████████████████▃██████████
-Unit|FifoPushPop                                  ,,██▁████████████████████████▃██████████
-Unit|FileSplitter                                 ,,██▃██████████
-Unit|InOutArg                                     ,,███████████████████████████▃██████████
-Unit|Memcpy2D                                     ,,██▁████████████████████████▃██████████
-Unit|MemTest1D                                    ,,██▁████████████████████████▃██████████
-Unit|MemTest2D                                    ,,██▁████████████████████████▃██████████
-Unit|MultiplexedWriteTest                         ,,▇█▁████████████████████████▃██████████
-Unit|Niter                                        ,,███████████████████████████▃██████████
-Unit|ParFifoLoad                                  ,,██▁████████████████████████▃██████████
-Unit|SequentialWrites                             ,,▇█▁████████████████████████▃██████████
-Unit|SimpleFold                                   ,,██▁████████████████████████▃██████████
-Unit|SimpleReduce                                 ,,██▁████████████████████████▃██████████
-Unit|SimpleSequential                             ,,██▁████████████████████████▃██████████
-Unit|SimpleTileLoadStore                          ,,██▁████████████████████████▃██████████
-Unit|UnalignedLd                                  ,,██▁████████████████████████▃██████████
-Z Latest Update: 2017-03-01_15-40-23
+Unit|BlockReduce1D                                ,,██▁████████████████████████▃███████████
+Unit|BlockReduce2D                                ,,██▁████████████████████████▃███████████
+Unit|BubbledWriteTest                             ,,▇█▁████████████████████████▃███████████
+Unit|ChangingCtrMax                               ,,██▁████████████████████████▃███████████
+Unit|FifoLoad                                     ,,██▁████████████████████████▃███████████
+Unit|FifoLoadStore                                ,,██▁████████████████████████▃███████████
+Unit|FifoPushPop                                  ,,██▁████████████████████████▃███████████
+Unit|FileSplitter                                 ,,██▃███████████
+Unit|InOutArg                                     ,,███████████████████████████▃███████████
+Unit|Memcpy2D                                     ,,██▁████████████████████████▃███████████
+Unit|MemTest1D                                    ,,██▁████████████████████████▃███████████
+Unit|MemTest2D                                    ,,██▁████████████████████████▃███████████
+Unit|MultiplexedWriteTest                         ,,▇█▁████████████████████████▃███████████
+Unit|Niter                                        ,,███████████████████████████▃███████████
+Unit|ParFifoLoad                                  ,,██▁████████████████████████▃███████████
+Unit|SequentialWrites                             ,,▇█▁████████████████████████▃███████████
+Unit|SimpleFold                                   ,,██▁████████████████████████▃███████████
+Unit|SimpleReduce                                 ,,██▁████████████████████████▃███████████
+Unit|SimpleSequential                             ,,██▁████████████████████████▃███████████
+Unit|SimpleTileLoadStore                          ,,██▁████████████████████████▃███████████
+Unit|UnalignedLd                                  ,,██▁████████████████████████▃███████████
+Z Latest Update: 2017-03-01_15-45-03
 ZZ 2017-02-15_17-36-18 - Spatial d1914 | Argon a07f0 | Virtualized bdbad
 ZZ 2017-02-15_17-54-42 - Spatial 9c950 | Argon a07f0 | Virtualized bdbad
 ZZ 2017-02-15_19-02-02 - Spatial 73337 | Argon a07f0 | Virtualized bdbad
@@ -83,3 +83,4 @@ ZZ 2017-02-27_20-37-24 - Spatial be1b2 | Argon 30b99 | Virtualized bdbad
 ZZ 2017-02-27_21-12-57 - Spatial 802e4 | Argon bc8a2 | Virtualized bdbad
 ZZ 2017-02-28_10-38-35 - Spatial 90779 | Argon bc8a2 | Virtualized bdbad
 ZZ 2017-03-01_16-08-44 - Spatial 45bf8 | Argon bc8a2 | Virtualized bdbad
+ZZ 2017-03-01_16-37-51 - Spatial 7e5fc | Argon bc8a2 | Virtualized bdbad
