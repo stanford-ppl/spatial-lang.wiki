@@ -1,5 +1,5 @@
 
-Edited at Wed Mar  1 18:05:48 PST 2017
+Edited at Thu Mar  2 11:28:26 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,30 +68,63 @@ Edited at Wed Mar  1 18:05:48 PST 2017
 
 Spatial commit
 ```
-commit ba2cef0004513d316074f0a72ddfe65bd55bc80c
+commit 4fe19707974ea79ffd12d172e039d3a26b3bd597
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Mar 1 17:36:54 2017 -0800
+Date:   Thu Mar 2 10:58:08 2017 -0800
 
-    laptop keeps dying even with charger plugged in.  Working on fringe
+    got inoutarg working end to end
 
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
 M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
 M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/TopTest.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Accum.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiter.scala
+D	src/spatial/codegen/cppgen/resources/cppDeliteArrayTupint32_tint32_t.h
 ```
 
 Argon commit
 ```
-commit bc8a207793b6e241d5c2559de4aebe2be1d89d5a
+commit 1355db45752dcbedafb18a0b51711fdb380d316b
+Merge: 6b44a45 b394341
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Mon Feb 27 20:27:50 2017 -0800
+Date:   Thu Mar 2 10:57:53 2017 -0800
 
-    quote bug
+    arginout working
 
-M	src/argon/codegen/cppgen/CppGenHashMap.scala
+commit b3943414c008f6045fb1cde7feb01ab40a07719c
+Author: raghu <raghup17@gmail.com>
+Date:   Wed Feb 22 16:52:30 2017 -0800
+
+    Re-add run.sh as regression tests
+
+M	src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit 837a772f6fbb7646de3cad1df1ef6cf3591d3542
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Feb 21 21:20:45 2017 -0800
+
+    Update Top_run, try to still keep it static. Update statically copied
+    files.
+
+M	src/argon/codegen/cppgen/CppCodegen.scala
+M	src/argon/codegen/cppgen/CppFileGen.scala
+
+commit 8409483c7b6bad25246d003dc602f25c5162e46f
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Feb 21 20:45:45 2017 -0800
+
+    Remove GeneratedPoker, clean up and  update files statically copied over
+
+M	src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	src/argon/codegen/chiselgen/ChiselFileGen.scala
+
+commit 8a4baba31ca9ffed1ad503bb3727698fb9dfb65d
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Feb 21 19:35:52 2017 -0800
+
+    Ignore tags from version control
+
+M	.gitignore
 ```
 
 Virtualized commit
@@ -111,4 +144,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-01_17-36-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- ba2ce | Argon- bc8a2 | Virtualized- bdbad
+Creation Time- 2017-03-02_10-58-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 4fe19 | Argon- 1355d | Virtualized- bdbad
