@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  2 13:54:25 PST 2017
+Edited at Thu Mar  2 14:25:18 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,15 +68,32 @@ Edited at Thu Mar  2 13:54:25 PST 2017
 
 Spatial commit
 ```
-commit c3e762a2e949532e9d4f4e769d93c42827409a73
+commit d21eba4b6e800cef1a240a81069e6d2d36f783a1
 Author: raghu <raghup17@gmail.com>
-Date:   Thu Mar 2 13:33:26 2017 -0800
+Date:   Thu Mar 2 14:04:20 2017 -0800
 
-    Instantiate target-specific versions of Top
-    Remove TopTest.scala
+    Add static files required to handle AXI, modify Top as needed.
 
 M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
-D	src/spatial/codegen/chiselgen/resources/template-level/TopTest.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/AXI4LiteToRFBridge.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FringeZynq.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Buffer.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Bundles.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Fragmenter.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Nodes.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Parameters.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Protocol.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/RegisterRouter.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/SRAM.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Test.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/ToTL.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/package.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/AddressDecoder.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/LazyModule.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/Nodes.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/Parameters.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/package.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/util/GenericParameterizedBundle.scala
 ```
 
 Argon commit
@@ -107,4 +124,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-02_13-34-10 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- c3e76 | Argon- 32266 | Virtualized- bdbad
+Creation Time- 2017-03-02_14-04-54 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- d21eb | Argon- 32266 | Virtualized- bdbad
