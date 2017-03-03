@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  2 15:40:50 PST 2017
+Edited at Fri Mar  3 01:31:53 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,32 +68,38 @@ Edited at Thu Mar  2 15:40:50 PST 2017
 
 Spatial commit
 ```
-commit c21aabdd79d6d3f6e724b01c912e0e331aafcb62
+commit e0bcd197495ad539b62abab11638a3aed9a75e7a
 Author: raghu <raghup17@gmail.com>
-Date:   Thu Mar 2 15:18:55 2017 -0800
+Date:   Fri Mar 3 01:01:30 2017 -0800
 
-    Add static files required for Zynq shell
-    Update makefile and CommonMain to generate verilog and build with vivado
+    - Integrate Fringe software API for Zynq
+    - Ensure that the 'reset' signal passed to AccelTop is negated at the
+    TopModule, as AXI comes with an active low reset but the design assumes
+    an active high reset.
 
 M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/CommonMain.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/AXI4LiteToRFBridgeVerilog.v
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/Makefile
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/convert_bitstream
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/devicetree.dtb
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/fsbl.elf._
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/u-boot.elf._
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/vivado.tcl
+A	src/spatial/codegen/chiselgen/resources/app-level/zynq.mk
+M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
+A	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContext.h
+A	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContextBase.h
+A	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContextZynq.h
+A	src/spatial/codegen/cppgen/resources/fringeZynq/Makefile
+A	src/spatial/codegen/cppgen/resources/fringeZynq/ZynqAddressMap.h
+A	src/spatial/codegen/cppgen/resources/fringeZynq/ZynqUtils.cpp
+A	src/spatial/codegen/cppgen/resources/fringeZynq/ZynqUtils.h
+A	src/spatial/codegen/cppgen/resources/fringeZynq/utils/run.sh
+A	src/spatial/codegen/cppgen/resources/fringeZynq/utils/set_perms
 ```
 
 Argon commit
 ```
-commit 3226634d778451dd297d4dfe650cb5a1199d8b6c
+commit ff09e7350b04027e2158e974479e78079e5b982d
 Author: raghu <raghup17@gmail.com>
-Date:   Thu Mar 2 13:32:35 2017 -0800
+Date:   Thu Mar 2 15:19:48 2017 -0800
 
-    Remove peekpoketester unit test code
+    Support zynq as a valid target
 
+M	src/argon/codegen/chiselgen/ChiselCodegen.scala
 M	src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
@@ -114,4 +120,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-02_15-19-28 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- c21aa | Argon- 32266 | Virtualized- bdbad
+Creation Time- 2017-03-03_01-10-39 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- e0bcd | Argon- ff09e | Virtualized- bdbad
