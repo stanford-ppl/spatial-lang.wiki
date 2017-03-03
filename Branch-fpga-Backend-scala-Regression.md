@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  2 11:55:42 PST 2017
+Edited at Thu Mar  2 18:56:11 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,63 +68,41 @@ Edited at Thu Mar  2 11:55:42 PST 2017
 
 Spatial commit
 ```
-commit 1646673ff63ee6da536a6257063242111d2fcd4d
+commit 7b6c80dfb63961b409261f5b98ccb00e11b7c4e1
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Mar 2 11:07:30 2017 -0800
+Date:   Thu Mar 2 18:27:34 2017 -0800
 
-    remove some warns
+    work on cpp side of codegen
 
-M	src/spatial/codegen/chiselgen/resources/app-level/run.sh
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/IdealMemory.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MemoryStreamer.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Pulser.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/SRAM.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/UpDownCtr.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/analysis/TreeGenSpatial.scala
+M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+A	src/spatial/codegen/chiselgen/resources/app-level/Top.scala
+D	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/TopTest.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Accel.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Counter.scala
+M	src/spatial/codegen/cppgen/CppGenController.scala
+M	src/spatial/codegen/cppgen/CppGenDRAM.scala
+M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
 ```
-commit 1355db45752dcbedafb18a0b51711fdb380d316b
-Merge: 6b44a45 b394341
+commit df3859eefef4bae51703c8fcb3238dddeb988415
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Mar 2 10:57:53 2017 -0800
+Date:   Thu Mar 2 18:27:10 2017 -0800
 
-    arginout working
-
-commit b3943414c008f6045fb1cde7feb01ab40a07719c
-Author: raghu <raghup17@gmail.com>
-Date:   Wed Feb 22 16:52:30 2017 -0800
-
-    Re-add run.sh as regression tests
-
-M	src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit 837a772f6fbb7646de3cad1df1ef6cf3591d3542
-Author: raghu <raghup17@gmail.com>
-Date:   Tue Feb 21 21:20:45 2017 -0800
-
-    Update Top_run, try to still keep it static. Update statically copied
-    files.
-
-M	src/argon/codegen/cppgen/CppCodegen.scala
-M	src/argon/codegen/cppgen/CppFileGen.scala
-
-commit 8409483c7b6bad25246d003dc602f25c5162e46f
-Author: raghu <raghup17@gmail.com>
-Date:   Tue Feb 21 20:45:45 2017 -0800
-
-    Remove GeneratedPoker, clean up and  update files statically copied over
+    work on tile load on cpp side
 
 M	src/argon/codegen/chiselgen/ChiselCodegen.scala
 M	src/argon/codegen/chiselgen/ChiselFileGen.scala
-
-commit 8a4baba31ca9ffed1ad503bb3727698fb9dfb65d
-Author: raghu <raghup17@gmail.com>
-Date:   Tue Feb 21 19:35:52 2017 -0800
-
-    Ignore tags from version control
-
-M	.gitignore
+M	src/argon/codegen/cppgen/CppCodegen.scala
+M	src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -144,4 +122,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-02_11-07-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 16466 | Argon- 1355d | Virtualized- bdbad
+Creation Time- 2017-03-02_18-27-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 7b6c8 | Argon- df385 | Virtualized- bdbad
