@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  2 16:16:44 PST 2017
+Edited at Thu Mar  2 18:49:49 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,39 +68,41 @@ Edited at Thu Mar  2 16:16:44 PST 2017
 
 Spatial commit
 ```
-commit ec65bb9c56bef6000349e132e933846708c2d0ca
+commit 7b6c80dfb63961b409261f5b98ccb00e11b7c4e1
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Mar 2 15:53:37 2017 -0800
+Date:   Thu Mar 2 18:27:34 2017 -0800
 
-    add tile load support
+    work on cpp side of codegen
 
+M	apps/src/UnitTests.scala
 M	src/spatial/analysis/TreeGenSpatial.scala
-M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
 M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
 M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
 M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/CounterChainCore.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/CounterCore.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOCore.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MuxN.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/RegFile.scala
+A	src/spatial/codegen/chiselgen/resources/app-level/Top.scala
+D	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/TopTest.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Accel.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Counter.scala
+M	src/spatial/codegen/cppgen/CppGenController.scala
+M	src/spatial/codegen/cppgen/CppGenDRAM.scala
+M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
 ```
-commit 030c16e5158b7d8168ebd21567b91a837f02680b
+commit df3859eefef4bae51703c8fcb3238dddeb988415
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Mar 2 15:52:59 2017 -0800
+Date:   Thu Mar 2 18:27:10 2017 -0800
 
-    hook up tile load
+    work on tile load on cpp side
 
-M	src/argon/codegen/FileDependencies.scala
+M	src/argon/codegen/chiselgen/ChiselCodegen.scala
 M	src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	src/argon/codegen/cppgen/CppCodegen.scala
+M	src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -120,4 +122,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-02_15-53-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- ec65b | Argon- 030c1 | Virtualized- bdbad
+Creation Time- 2017-03-02_18-27-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 7b6c8 | Argon- df385 | Virtualized- bdbad
