@@ -1,5 +1,5 @@
 
-Edited at Mon Mar  6 13:14:33 PST 2017
+Edited at Mon Mar  6 14:16:20 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -79,14 +79,14 @@ M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
 
 Argon commit
 ```
-commit 172189f0509c5f2f2ef568582dd8010bdaa3a508
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Sat Mar 4 10:12:06 2017 -0800
+commit c21f04cc5ec640bc52128299b0a6cd841d7d97ff
+Author: raghu <raghup17@gmail.com>
+Date:   Fri Mar 3 01:10:59 2017 -0800
 
-    fix tile loader kind of
+    Copy over fringe software implementation for Zynq and build makefiles
 
 M	src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	src/argon/codegen/cppgen/CppCodegen.scala
 M	src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
@@ -107,4 +107,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-06_12-53-23 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- d0f8b | Argon- 17218 | Virtualized- bdbad
+Creation Time- 2017-03-06_13-49-40 | Status- debug | Type- chisel | tests- all | User- shadjis | Origin- portland | Destination- portland | Branch- fringe | Spatial- d0f8b | Argon- c21f0 | Virtualized- bdbad
