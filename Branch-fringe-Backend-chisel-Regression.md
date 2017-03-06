@@ -1,5 +1,5 @@
 
-Edited at Fri Mar  3 01:31:53 PST 2017
+Edited at Mon Mar  6 11:38:25 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,39 +68,39 @@ Edited at Fri Mar  3 01:31:53 PST 2017
 
 Spatial commit
 ```
-commit e0bcd197495ad539b62abab11638a3aed9a75e7a
+commit a25a3d83683518cb45437272f8fa98854e13a835
+Merge: e0bcd19 98b802b
 Author: raghu <raghup17@gmail.com>
-Date:   Fri Mar 3 01:01:30 2017 -0800
+Date:   Mon Mar 6 11:18:56 2017 -0800
 
-    - Integrate Fringe software API for Zynq
-    - Ensure that the 'reset' signal passed to AccelTop is negated at the
-    TopModule, as AXI comes with an active low reset but the design assumes
-    an active high reset.
+    Merge branch 'tmp_raghu' into fringe
+    
+    Conflicts:
+    	src/spatial/codegen/chiselgen/resources/app-level/Makefile
 
+commit 98b802b3d9ca77016feb5107801cf95c65694351
+Author: Stefan Hadjis <shadjis@stanford.edu>
+Date:   Fri Mar 3 22:37:32 2017 -0800
+
+    checkin for Raghu
+
+M	src/spatial/Spatial.scala
 M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
-A	src/spatial/codegen/chiselgen/resources/app-level/zynq.mk
-M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
-A	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContext.h
-A	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContextBase.h
-A	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContextZynq.h
-A	src/spatial/codegen/cppgen/resources/fringeZynq/Makefile
-A	src/spatial/codegen/cppgen/resources/fringeZynq/ZynqAddressMap.h
-A	src/spatial/codegen/cppgen/resources/fringeZynq/ZynqUtils.cpp
-A	src/spatial/codegen/cppgen/resources/fringeZynq/ZynqUtils.h
-A	src/spatial/codegen/cppgen/resources/fringeZynq/utils/run.sh
-A	src/spatial/codegen/cppgen/resources/fringeZynq/utils/set_perms
+A	src/spatial/codegen/cppgen/CppGenFringeCopy.scala
+A	src/spatial/targets/AWS_F1.scala
 ```
 
 Argon commit
 ```
-commit ff09e7350b04027e2158e974479e78079e5b982d
+commit c21f04cc5ec640bc52128299b0a6cd841d7d97ff
 Author: raghu <raghup17@gmail.com>
-Date:   Thu Mar 2 15:19:48 2017 -0800
+Date:   Fri Mar 3 01:10:59 2017 -0800
 
-    Support zynq as a valid target
+    Copy over fringe software implementation for Zynq and build makefiles
 
 M	src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	src/argon/codegen/cppgen/CppCodegen.scala
+M	src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -120,4 +120,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-03_01-10-39 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- e0bcd | Argon- ff09e | Virtualized- bdbad
+Creation Time- 2017-03-06_11-21-09 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- a25a3 | Argon- c21f0 | Virtualized- bdbad
