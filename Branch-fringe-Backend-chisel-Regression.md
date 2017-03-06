@@ -1,5 +1,5 @@
 
-Edited at Mon Mar  6 11:38:25 PST 2017
+Edited at Mon Mar  6 13:14:33 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,38 +68,25 @@ Edited at Mon Mar  6 11:38:25 PST 2017
 
 Spatial commit
 ```
-commit a25a3d83683518cb45437272f8fa98854e13a835
-Merge: e0bcd19 98b802b
+commit d0f8b400639a6d8d0e88f21f092236528327243b
 Author: raghu <raghup17@gmail.com>
-Date:   Mon Mar 6 11:18:56 2017 -0800
+Date:   Mon Mar 6 12:52:59 2017 -0800
 
-    Merge branch 'tmp_raghu' into fringe
-    
-    Conflicts:
-    	src/spatial/codegen/chiselgen/resources/app-level/Makefile
+    Recognize 'aws' as a valid target
 
-commit 98b802b3d9ca77016feb5107801cf95c65694351
-Author: Stefan Hadjis <shadjis@stanford.edu>
-Date:   Fri Mar 3 22:37:32 2017 -0800
-
-    checkin for Raghu
-
-M	src/spatial/Spatial.scala
-M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
-A	src/spatial/codegen/cppgen/CppGenFringeCopy.scala
-A	src/spatial/targets/AWS_F1.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
 ```
 
 Argon commit
 ```
-commit c21f04cc5ec640bc52128299b0a6cd841d7d97ff
-Author: raghu <raghup17@gmail.com>
-Date:   Fri Mar 3 01:10:59 2017 -0800
+commit 172189f0509c5f2f2ef568582dd8010bdaa3a508
+Author: mattfel1 <mattfel@stanford.edu>
+Date:   Sat Mar 4 10:12:06 2017 -0800
 
-    Copy over fringe software implementation for Zynq and build makefiles
+    fix tile loader kind of
 
 M	src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	src/argon/codegen/cppgen/CppCodegen.scala
+M	src/argon/codegen/chiselgen/ChiselFileGen.scala
 M	src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
@@ -120,4 +107,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-06_11-21-09 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- a25a3 | Argon- c21f0 | Virtualized- bdbad
+Creation Time- 2017-03-06_12-53-23 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- d0f8b | Argon- 17218 | Virtualized- bdbad
