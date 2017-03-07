@@ -1,5 +1,5 @@
 
-Edited at Tue Mar  7 12:56:43 PST 2017
+Edited at Tue Mar  7 13:21:33 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,14 +70,14 @@ Edited at Tue Mar  7 12:56:43 PST 2017
 
 Spatial commit
 ```
-commit 6478c992837b1390829b24b5f9d5e8e6cb84db98
+commit b4e492a2a4948a235893c4eec9addb5d5cd8b281
 Author: raghu <raghup17@gmail.com>
-Date:   Tue Mar 7 12:35:58 2017 -0800
+Date:   Tue Mar 7 12:52:33 2017 -0800
 
-    Add AXI4 bundle, MAG to AXI4M bridge
+    Add AXI4 bridge to FringeZynq, AXI interface to Top's ZynqInterface
 
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGToAXI4Bridge.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Bundles.scala
+M	src/spatial/codegen/chiselgen/resources/app-level/Top.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FringeZynq.scala
 ```
 
 Argon commit
@@ -160,4 +160,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-07_12-36-33 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- 6478c | Argon- 67f54 | Virtualized- bdbad
+Creation Time- 2017-03-07_12-53-09 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- b4e49 | Argon- 67f54 | Virtualized- bdbad
