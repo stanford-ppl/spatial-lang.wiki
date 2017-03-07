@@ -1,5 +1,5 @@
 
-Edited at Tue Mar  7 02:26:57 PST 2017
+Edited at Tue Mar  7 11:12:32 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,14 +7,13 @@ Edited at Tue Mar  7 02:26:57 PST 2017
 
 
 
+**pass.4_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest2D.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
-<------------failed_execution_hanging.2_Niter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Niter.csv)  
 <----------------------------failed_app_initialized.9_SingleFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SingleFifoLoad.csv)  
 <----------------------------failed_app_initialized.8_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleTileLoadStore.csv)  
 <----------------------------failed_app_initialized.7_DeviceMemcpy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DeviceMemcpy.csv)  
 <----------------------------failed_app_initialized.6_SimpleSequential[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleSequential.csv)  
 <----------------------------failed_app_initialized.5_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoad.csv)  
-<----------------------------failed_app_initialized.4_MemTest2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest2D.csv)  
 <----------------------------failed_app_initialized.3_MemTest1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest1D.csv)  
 <----------------------------failed_app_initialized.2_Niter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Niter.csv)  
 <----------------------------failed_app_initialized.22_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
@@ -37,9 +36,8 @@ Edited at Tue Mar  7 02:26:57 PST 2017
 
 
 
-<------------failed_execution_hanging.0_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ScatterGather.csv)  
+<--------failed_execution_nonexistent_validation.0_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ScatterGather.csv)  
 <------------------------failed_app_not_written.1_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SMV.csv)  
-<----------------------------failed_app_initialized.0_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ScatterGather.csv)  
 
 
 # DENSE:
@@ -47,7 +45,6 @@ Edited at Tue Mar  7 02:26:57 PST 2017
 
 
 <--------failed_execution_nonexistent_validation.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
-<------------failed_execution_hanging.2_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 <--------------------failed_app_spatial_compile.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlackScholes.csv)  
 <----------------------------failed_app_initialized.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 <----------------------------failed_app_initialized.6_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
@@ -73,45 +70,32 @@ Edited at Tue Mar  7 02:26:57 PST 2017
 
 Spatial commit
 ```
-commit 3c61aabb75e8c568b061228fac787b5a60f759af
+commit f671b60d17242e16869f7243439cd80795892eda
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Mar 7 01:55:14 2017 -0800
+Date:   Tue Mar 7 10:38:26 2017 -0800
 
-    fix tile load
+    cpp changes to properly do host transfers
 
-M	apps/src/DotProduct.scala
-M	apps/src/MatMult_inner.scala
-M	apps/src/MatMult_outer.scala
-M	apps/src/TPCHQ6.scala
-M	apps/src/UnitTests.scala
-M	bin/regression_functions.sh
 M	src/spatial/Spatial.scala
-M	src/spatial/analysis/ControlSignalAnalyzer.scala
-M	src/spatial/analysis/NodeClasses.scala
+M	src/spatial/analysis/DRAMAddrAnalyzer.scala
 M	src/spatial/analysis/SpatialMetadata.scala
-M	src/spatial/analysis/StreamAnalyzer.scala
-M	src/spatial/api/DRAMTransfers.scala
+M	src/spatial/analysis/UnrolledControlAnalyzer.scala
 M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/cppgen/CppGenController.scala
 M	src/spatial/codegen/cppgen/CppGenDRAM.scala
 M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 M	src/spatial/codegen/cppgen/CppGenReg.scala
-M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
 ```
 
 Argon commit
 ```
-commit 313dcb5425314417174cb7ee3a47d27784f4c89c
+commit 3d5d43b18989201afe6a669567a4085141ef2820
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Mar 7 01:04:02 2017 -0800
+Date:   Tue Mar 7 10:37:35 2017 -0800
 
-    tile load works?!
+    cpp changes
 
-M	src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	src/argon/codegen/cppgen/CppCodegen.scala
 M	src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
@@ -132,4 +116,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-07_01-55-16 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 3c61a | Argon- 313dc | Virtualized- bdbad
+Creation Time- 2017-03-07_10-38-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- f671b | Argon- 3d5d4 | Virtualized- bdbad
