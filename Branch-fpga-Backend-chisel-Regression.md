@@ -1,5 +1,5 @@
 
-Edited at Tue Mar  7 11:28:10 PST 2017
+Edited at Tue Mar  7 11:54:45 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,17 +70,13 @@ Edited at Tue Mar  7 11:28:10 PST 2017
 
 Spatial commit
 ```
-commit 2d63dd722d8c15d1f63892c392a58075bb304a02
+commit 61828775d70ef4df2c2df1f958aa69b32b4ebdaa
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Mar 7 10:49:40 2017 -0800
+Date:   Tue Mar 7 10:53:25 2017 -0800
 
-    fix many arg thing
+    arg fix
 
-M	src/spatial/analysis/DRAMAddrAnalyzer.scala
-M	src/spatial/analysis/UnrolledControlAnalyzer.scala
 M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
@@ -111,4 +107,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-07_10-49-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 2d63d | Argon- 3d5d4 | Virtualized- bdbad
+Creation Time- 2017-03-07_10-53-28 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 61828 | Argon- 3d5d4 | Virtualized- bdbad
