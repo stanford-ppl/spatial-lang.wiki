@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  2 18:56:11 PST 2017
+Edited at Tue Mar  7 01:22:53 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,26 +7,27 @@ Edited at Thu Mar  2 18:56:11 PST 2017
 
 
 
-**pass.9_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoadStore.csv)  
-**pass.8_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ParFifoLoad.csv)  
+**pass.9_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ParFifoLoad.csv)  
+**pass.8_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SingleFifoLoad.csv)  
 **pass.7_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleTileLoadStore.csv)  
 **pass.6_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleSequential.csv)  
 **pass.5_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoad.csv)  
 **pass.4_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest2D.csv)  
 **pass.3_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest1D.csv)  
 **pass.2_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Niter.csv)  
-**pass.20_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
+**pass.21_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
+**pass.20_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ChangingCtrMax.csv)  
 **pass.1_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FileSplitter.csv)  
-**pass.19_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ChangingCtrMax.csv)  
-**pass.18_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SequentialWrites.csv)  
-**pass.17_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BubbledWriteTest.csv)  
-**pass.16_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiplexedWriteTest.csv)  
-**pass.15_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlockReduce2D.csv)  
-**pass.14_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_UnalignedLd.csv)  
-**pass.13_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlockReduce1D.csv)  
-**pass.12_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Memcpy2D.csv)  
-**pass.11_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleFold.csv)  
-**pass.10_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleReduce.csv)  
+**pass.19_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SequentialWrites.csv)  
+**pass.18_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BubbledWriteTest.csv)  
+**pass.17_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiplexedWriteTest.csv)  
+**pass.16_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlockReduce2D.csv)  
+**pass.15_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_UnalignedLd.csv)  
+**pass.14_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlockReduce1D.csv)  
+**pass.13_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Memcpy2D.csv)  
+**pass.12_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleFold.csv)  
+**pass.11_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleReduce.csv)  
+**pass.10_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
 
 
@@ -68,40 +69,129 @@ Edited at Thu Mar  2 18:56:11 PST 2017
 
 Spatial commit
 ```
-commit 7b6c80dfb63961b409261f5b98ccb00e11b7c4e1
+commit 3f08c2a40b2a3515293c219bffa730b538031a81
+Merge: b6123e3 d0f8b40
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Mar 2 18:27:34 2017 -0800
+Date:   Mon Mar 6 17:59:40 2017 -0800
 
-    work on cpp side of codegen
+    burst addr calculations getting downcasted, but hw seems to be doing the correct thing at least
 
-M	apps/src/UnitTests.scala
-M	src/spatial/analysis/TreeGenSpatial.scala
-M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-A	src/spatial/codegen/chiselgen/resources/app-level/Top.scala
-D	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/TopTest.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Accel.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Counter.scala
-M	src/spatial/codegen/cppgen/CppGenController.scala
-M	src/spatial/codegen/cppgen/CppGenDRAM.scala
-M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+commit d0f8b400639a6d8d0e88f21f092236528327243b
+Author: raghu <raghup17@gmail.com>
+Date:   Mon Mar 6 12:52:59 2017 -0800
+
+    Recognize 'aws' as a valid target
+
+M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
+
+commit a25a3d83683518cb45437272f8fa98854e13a835
+Merge: e0bcd19 98b802b
+Author: raghu <raghup17@gmail.com>
+Date:   Mon Mar 6 11:18:56 2017 -0800
+
+    Merge branch 'tmp_raghu' into fringe
+    
+    Conflicts:
+    	src/spatial/codegen/chiselgen/resources/app-level/Makefile
+
+commit 98b802b3d9ca77016feb5107801cf95c65694351
+Author: Stefan Hadjis <shadjis@stanford.edu>
+Date:   Fri Mar 3 22:37:32 2017 -0800
+
+    checkin for Raghu
+
+M	src/spatial/Spatial.scala
+M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
+A	src/spatial/codegen/cppgen/CppGenFringeCopy.scala
+A	src/spatial/targets/AWS_F1.scala
+
+commit e0bcd197495ad539b62abab11638a3aed9a75e7a
+Author: raghu <raghup17@gmail.com>
+Date:   Fri Mar 3 01:01:30 2017 -0800
+
+    - Integrate Fringe software API for Zynq
+    - Ensure that the 'reset' signal passed to AccelTop is negated at the
+    TopModule, as AXI comes with an active low reset but the design assumes
+    an active high reset.
+
+M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
+A	src/spatial/codegen/chiselgen/resources/app-level/zynq.mk
+M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
+A	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContext.h
+A	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContextBase.h
+A	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContextZynq.h
+A	src/spatial/codegen/cppgen/resources/fringeZynq/Makefile
+A	src/spatial/codegen/cppgen/resources/fringeZynq/ZynqAddressMap.h
+A	src/spatial/codegen/cppgen/resources/fringeZynq/ZynqUtils.cpp
+A	src/spatial/codegen/cppgen/resources/fringeZynq/ZynqUtils.h
+A	src/spatial/codegen/cppgen/resources/fringeZynq/utils/run.sh
+A	src/spatial/codegen/cppgen/resources/fringeZynq/utils/set_perms
+
+commit c21aabdd79d6d3f6e724b01c912e0e331aafcb62
+Author: raghu <raghup17@gmail.com>
+Date:   Thu Mar 2 15:18:55 2017 -0800
+
+    Add static files required for Zynq shell
+    Update makefile and CommonMain to generate verilog and build with vivado
+
+M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/CommonMain.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/AXI4LiteToRFBridgeVerilog.v
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/Makefile
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/convert_bitstream
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/devicetree.dtb
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/fsbl.elf._
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/u-boot.elf._
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/vivado.tcl
+
+commit d21eba4b6e800cef1a240a81069e6d2d36f783a1
+Author: raghu <raghup17@gmail.com>
+Date:   Thu Mar 2 14:04:20 2017 -0800
+
+    Add static files required to handle AXI, modify Top as needed.
+
+M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/AXI4LiteToRFBridge.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FringeZynq.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Buffer.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Bundles.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Fragmenter.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Nodes.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Parameters.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Protocol.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/RegisterRouter.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/SRAM.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Test.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/ToTL.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/package.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/AddressDecoder.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/LazyModule.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/Nodes.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/Parameters.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/diplomacy/package.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/util/GenericParameterizedBundle.scala
+
+commit c3e762a2e949532e9d4f4e769d93c42827409a73
+Author: raghu <raghup17@gmail.com>
+Date:   Thu Mar 2 13:33:26 2017 -0800
+
+    Instantiate target-specific versions of Top
+    Remove TopTest.scala
+
+M	src/spatial/codegen/chiselgen/resources/template-level/Top.scala
+D	src/spatial/codegen/chiselgen/resources/template-level/TopTest.scala
 ```
 
 Argon commit
 ```
-commit df3859eefef4bae51703c8fcb3238dddeb988415
+commit 172189f0509c5f2f2ef568582dd8010bdaa3a508
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Thu Mar 2 18:27:10 2017 -0800
+Date:   Sat Mar 4 10:12:06 2017 -0800
 
-    work on tile load on cpp side
+    fix tile loader kind of
 
 M	src/argon/codegen/chiselgen/ChiselCodegen.scala
 M	src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	src/argon/codegen/cppgen/CppCodegen.scala
 M	src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
@@ -122,4 +212,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-02_18-27-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 7b6c8 | Argon- df385 | Virtualized- bdbad
+Creation Time- 2017-03-06_17-59-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 3f08c | Argon- 17218 | Virtualized- bdbad
