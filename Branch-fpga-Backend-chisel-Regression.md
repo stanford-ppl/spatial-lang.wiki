@@ -1,5 +1,5 @@
 
-Edited at Tue Mar  7 02:18:32 PST 2017
+Edited at Tue Mar  7 11:01:05 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,45 +70,32 @@ Edited at Tue Mar  7 02:18:32 PST 2017
 
 Spatial commit
 ```
-commit 3c61aabb75e8c568b061228fac787b5a60f759af
+commit f671b60d17242e16869f7243439cd80795892eda
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Mar 7 01:55:14 2017 -0800
+Date:   Tue Mar 7 10:38:26 2017 -0800
 
-    fix tile load
+    cpp changes to properly do host transfers
 
-M	apps/src/DotProduct.scala
-M	apps/src/MatMult_inner.scala
-M	apps/src/MatMult_outer.scala
-M	apps/src/TPCHQ6.scala
-M	apps/src/UnitTests.scala
-M	bin/regression_functions.sh
 M	src/spatial/Spatial.scala
-M	src/spatial/analysis/ControlSignalAnalyzer.scala
-M	src/spatial/analysis/NodeClasses.scala
+M	src/spatial/analysis/DRAMAddrAnalyzer.scala
 M	src/spatial/analysis/SpatialMetadata.scala
-M	src/spatial/analysis/StreamAnalyzer.scala
-M	src/spatial/api/DRAMTransfers.scala
+M	src/spatial/analysis/UnrolledControlAnalyzer.scala
 M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/cppgen/CppGenController.scala
 M	src/spatial/codegen/cppgen/CppGenDRAM.scala
 M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 M	src/spatial/codegen/cppgen/CppGenReg.scala
-M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
 ```
 
 Argon commit
 ```
-commit 313dcb5425314417174cb7ee3a47d27784f4c89c
+commit 3d5d43b18989201afe6a669567a4085141ef2820
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Mar 7 01:04:02 2017 -0800
+Date:   Tue Mar 7 10:37:35 2017 -0800
 
-    tile load works?!
+    cpp changes
 
-M	src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	src/argon/codegen/cppgen/CppCodegen.scala
 M	src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
@@ -129,4 +116,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-07_01-55-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 3c61a | Argon- 313dc | Virtualized- bdbad
+Creation Time- 2017-03-07_10-38-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- f671b | Argon- 3d5d4 | Virtualized- bdbad
