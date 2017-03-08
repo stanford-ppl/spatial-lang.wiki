@@ -1,5 +1,5 @@
 
-Edited at Wed Mar  8 11:49:43 PST 2017
+Edited at Wed Mar  8 12:14:21 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,13 +70,13 @@ Edited at Wed Mar  8 11:49:43 PST 2017
 
 Spatial commit
 ```
-commit 4d5ddfba896fd3f5177fa7e554919ad3ff11263d
+commit 46643007e390e5ca36249b254763744ffe6cde12
 Author: raghu <raghup17@gmail.com>
-Date:   Wed Mar 8 11:27:08 2017 -0800
+Date:   Wed Mar 8 11:30:23 2017 -0800
 
-    Fix arbitration logic at empty (initial) stage in FIFOArbiter
+    Temporarily load/store just one burst
 
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiter.scala
+M	apps/src/UnitTests.scala
 ```
 
 Argon commit
@@ -143,4 +143,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-08_11-27-48 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fpga | Spatial- 4d5dd | Argon- c51a3 | Virtualized- bdbad
+Creation Time- 2017-03-08_11-30-53 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fpga | Spatial- 46643 | Argon- c51a3 | Virtualized- bdbad
