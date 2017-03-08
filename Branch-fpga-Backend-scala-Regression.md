@@ -1,5 +1,5 @@
 
-Edited at Tue Mar  7 16:34:41 PST 2017
+Edited at Tue Mar  7 17:28:29 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,16 +70,16 @@ Edited at Tue Mar  7 16:34:41 PST 2017
 
 Spatial commit
 ```
-commit ab072288de2eeb43982f572040ff201b1f9b27ad
+commit 140589b167100e9d7a53c5aefa5d21a6b4cf7a19
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Mar 7 16:06:09 2017 -0800
+Date:   Tue Mar 7 16:58:31 2017 -0800
 
-    fix nbuf ctr
+    weirdness with cpp arrays
 
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
+M	src/spatial/analysis/DRAMAddrAnalyzer.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
 M	src/spatial/codegen/cppgen/CppGenDRAM.scala
 M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
-M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
 ```
 
 Argon commit
@@ -110,4 +110,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-07_16-06-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- ab072 | Argon- 3d5d4 | Virtualized- bdbad
+Creation Time- 2017-03-07_16-58-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 14058 | Argon- 3d5d4 | Virtualized- bdbad
