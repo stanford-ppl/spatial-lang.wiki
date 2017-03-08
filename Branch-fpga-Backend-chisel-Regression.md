@@ -1,5 +1,5 @@
 
-Edited at Tue Mar  7 17:18:16 PST 2017
+Edited at Tue Mar  7 22:49:41 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,27 +70,65 @@ Edited at Tue Mar  7 17:18:16 PST 2017
 
 Spatial commit
 ```
-commit 140589b167100e9d7a53c5aefa5d21a6b4cf7a19
+commit 9cde87debdd4d5e4aad65d39bb81c11b964161c2
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Mar 7 16:58:31 2017 -0800
+Date:   Tue Mar 7 22:26:46 2017 -0800
 
-    weirdness with cpp arrays
+    tile load done right
 
-M	src/spatial/analysis/DRAMAddrAnalyzer.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Bundles.scala
 M	src/spatial/codegen/cppgen/CppGenDRAM.scala
 M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
+M	src/spatial/codegen/cppgen/resources/fringeSW/DUTTester.h
 ```
 
 Argon commit
 ```
-commit 3d5d43b18989201afe6a669567a4085141ef2820
+commit c51a377c109b8d64b69c179b1d509aa99d2580b2
+Merge: 91439ad 67f5496
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Mar 7 10:37:35 2017 -0800
+Date:   Tue Mar 7 22:26:34 2017 -0800
 
-    cpp changes
+    tileload done right
 
+commit 67f54962ab44b77e70d2a67bd1f322ced14a38ac
+Merge: c21f04c 313dcb5
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Mar 7 09:37:32 2017 -0800
+
+    Merge branch 'fpga' into fringe
+    
+    Conflicts:
+    	src/argon/codegen/chiselgen/ChiselFileGen.scala
+
+commit c21f04cc5ec640bc52128299b0a6cd841d7d97ff
+Author: raghu <raghup17@gmail.com>
+Date:   Fri Mar 3 01:10:59 2017 -0800
+
+    Copy over fringe software implementation for Zynq and build makefiles
+
+M	src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	src/argon/codegen/cppgen/CppCodegen.scala
 M	src/argon/codegen/cppgen/CppFileGen.scala
+
+commit ff09e7350b04027e2158e974479e78079e5b982d
+Author: raghu <raghup17@gmail.com>
+Date:   Thu Mar 2 15:19:48 2017 -0800
+
+    Support zynq as a valid target
+
+M	src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	src/argon/codegen/chiselgen/ChiselFileGen.scala
+
+commit 3226634d778451dd297d4dfe650cb5a1199d8b6c
+Author: raghu <raghup17@gmail.com>
+Date:   Thu Mar 2 13:32:35 2017 -0800
+
+    Remove peekpoketester unit test code
+
+M	src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -110,4 +148,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-07_16-58-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 14058 | Argon- 3d5d4 | Virtualized- bdbad
+Creation Time- 2017-03-07_22-26-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 9cde8 | Argon- c51a3 | Virtualized- bdbad
