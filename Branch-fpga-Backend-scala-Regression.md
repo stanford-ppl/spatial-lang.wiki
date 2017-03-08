@@ -1,5 +1,5 @@
 
-Edited at Tue Mar  7 12:12:27 PST 2017
+Edited at Tue Mar  7 16:34:41 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,13 +70,16 @@ Edited at Tue Mar  7 12:12:27 PST 2017
 
 Spatial commit
 ```
-commit 61828775d70ef4df2c2df1f958aa69b32b4ebdaa
+commit ab072288de2eeb43982f572040ff201b1f9b27ad
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Mar 7 10:53:25 2017 -0800
+Date:   Tue Mar 7 16:06:09 2017 -0800
 
-    arg fix
+    fix nbuf ctr
 
-M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
+M	src/spatial/codegen/cppgen/CppGenDRAM.scala
+M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
 ```
 
 Argon commit
@@ -107,4 +110,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-07_10-53-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 61828 | Argon- 3d5d4 | Virtualized- bdbad
+Creation Time- 2017-03-07_16-06-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- ab072 | Argon- 3d5d4 | Virtualized- bdbad
