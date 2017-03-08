@@ -1,5 +1,5 @@
 
-Edited at Tue Mar  7 23:17:15 PST 2017
+Edited at Wed Mar  8 01:34:48 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,18 +70,16 @@ Edited at Tue Mar  7 23:17:15 PST 2017
 
 Spatial commit
 ```
-commit 9cde87debdd4d5e4aad65d39bb81c11b964161c2
+commit 1c065a27806e9f192129ca9f79814b9b13a11533
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Tue Mar 7 22:26:46 2017 -0800
+Date:   Wed Mar 8 01:11:36 2017 -0800
 
-    tile load done right
+    fixed tile store maybegit add src/spatial/codegen/*
 
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Bundles.scala
-M	src/spatial/codegen/cppgen/CppGenDRAM.scala
-M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
-M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
-M	src/spatial/codegen/cppgen/resources/fringeSW/DUTTester.h
+M	apps/src/UnitTests.scala
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -148,4 +146,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-07_22-33-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 9cde8 | Argon- c51a3 | Virtualized- bdbad
+Creation Time- 2017-03-08_01-11-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 1c065 | Argon- c51a3 | Virtualized- bdbad
