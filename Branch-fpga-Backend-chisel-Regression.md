@@ -1,5 +1,5 @@
 
-Edited at Wed Mar  8 01:34:48 PST 2017
+Edited at Wed Mar  8 02:04:26 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,16 +70,13 @@ Edited at Wed Mar  8 01:34:48 PST 2017
 
 Spatial commit
 ```
-commit 1c065a27806e9f192129ca9f79814b9b13a11533
+commit 387407d0e0f9df3be2a5859057e493b2b6903c5a
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Mar 8 01:11:36 2017 -0800
+Date:   Wed Mar 8 01:21:43 2017 -0800
 
-    fixed tile store maybegit add src/spatial/codegen/*
+    re-added _ready signal that was erroneously removed
 
-M	apps/src/UnitTests.scala
-M	bin/regression_functions.sh
 M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -146,4 +143,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-08_01-11-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 1c065 | Argon- c51a3 | Virtualized- bdbad
+Creation Time- 2017-03-08_01-21-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- portland | Branch- fpga | Spatial- 38740 | Argon- c51a3 | Virtualized- bdbad
