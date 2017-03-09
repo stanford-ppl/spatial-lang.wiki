@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  9 00:28:15 PST 2017
+Edited at Thu Mar  9 00:58:28 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,14 +70,13 @@ Edited at Thu Mar  9 00:28:15 PST 2017
 
 Spatial commit
 ```
-commit fe46215c0e5cf6f3d9a8232aa88fa919082dd36d
+commit c1d21fe9801cc97a35babce83fbde8266b013838
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Mar 8 23:27:21 2017 -0800
+Date:   Wed Mar 8 23:30:43 2017 -0800
 
-    change counter generation for stream childs. may be busted
+    fix unr counter usage
 
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -108,4 +107,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-08_23-27-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- fe462 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-08_23-30-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- c1d21 | Argon- e9e2a | Virtualized- bdbad
