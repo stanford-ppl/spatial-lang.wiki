@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  9 00:58:28 PST 2017
+Edited at Thu Mar  9 12:00:36 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,13 +70,15 @@ Edited at Thu Mar  9 00:58:28 PST 2017
 
 Spatial commit
 ```
-commit c1d21fe9801cc97a35babce83fbde8266b013838
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Mar 8 23:30:43 2017 -0800
+commit 0e9cb4b8795d9aa8889b31ef4761c3e19f4a228a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Mar 9 10:58:48 2017 -0800
 
-    fix unr counter usage
+    fix ctr_en miswiring
 
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	bin/receive.sh
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 ```
 
 Argon commit
@@ -107,4 +109,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-08_23-30-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- c1d21 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-09_11-28-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 0e9cb | Argon- e9e2a | Virtualized- bdbad
