@@ -1,5 +1,5 @@
 Compile times (in seconds) by commit (0 = failure)
-times, 0, , , , , 6.3760, 6.1230, 5.2630, 5.5350, 0, 5.0840, 5.7390, 6.1420, 5.4780, 0, 0, 0, 6.1530, 0, 0, 0, 0, 5.9780, 0, 0, 0, 0, 0, 0, 0, 27.2730, 22.0650, 26.7190, 21.1770, 28.1990, 35.5080, 28.9120, 25.8800, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+times, 0, , , , , 6.3760, 6.1230, 5.2630, 5.5350, 0, 5.0840, 5.7390, 6.1420, 5.4780, 0, 0, 0, 6.1530, 0, 0, 0, 0, 5.9780, 0, 0, 0, 0, 0, 0, 0, 27.2730, 22.0650, 26.7190, 21.1770, 28.1990, 35.5080, 28.9120, 25.8800, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 49.1680
 Spatial 73337 | Argon a07f0 | Virtualized bdbad
 Spatial 73337 | Argon a07f0 | Virtualized bdbad
 Spatial 05a0c | Argon a07f0 | Virtualized bdbad
@@ -59,3 +59,4 @@ Spatial 4d5dd | Argon c51a3 | Virtualized bdbad
 Spatial 46643 | Argon c51a3 | Virtualized bdbad
 Spatial f128a | Argon c51a3 | Virtualized bdbad
 Spatial 2d95d | Argon ccfb7 | Virtualized bdbad
+Spatial 6f175 | Argon e9e2a | Virtualized bdbad
