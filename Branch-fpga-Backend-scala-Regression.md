@@ -1,5 +1,5 @@
 
-Edited at Wed Mar  8 23:54:49 PST 2017
+Edited at Thu Mar  9 00:28:15 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,14 +70,12 @@ Edited at Wed Mar  8 23:54:49 PST 2017
 
 Spatial commit
 ```
-commit 6f1750407d0ccf44b14b1bdfcb0bf56981a3a778
+commit fe46215c0e5cf6f3d9a8232aa88fa919082dd36d
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Mar 8 23:16:35 2017 -0800
+Date:   Wed Mar 8 23:27:21 2017 -0800
 
-    working on 2d loads, stream controller counter copies
+    change counter generation for stream childs. may be busted
 
-M	apps/src/UnitTests.scala
-M	bin/regression_functions.sh
 M	src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 ```
@@ -110,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-08_23-16-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 6f175 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-08_23-27-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- fe462 | Argon- e9e2a | Virtualized- bdbad
