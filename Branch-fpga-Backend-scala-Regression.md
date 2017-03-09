@@ -1,5 +1,5 @@
 
-Edited at Wed Mar  8 20:54:10 PST 2017
+Edited at Wed Mar  8 23:54:49 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -61,7 +61,7 @@ Edited at Wed Mar  8 20:54:10 PST 2017
 ## [Pretty History Log](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/Pretty_Hist_Branch_fpga_Backend_scala.csv) 
 
 
-# COMMENTS:
+# Pass Comments:
 
  (MatMult_outer)  Set the first bound to something greater than 4 once accumulator reset-ification exists in IR
 
@@ -70,27 +70,27 @@ Edited at Wed Mar  8 20:54:10 PST 2017
 
 Spatial commit
 ```
-commit 2dc122c0049e2040fc944b75234344ce82355dfa
+commit 6f1750407d0ccf44b14b1bdfcb0bf56981a3a778
 Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Mar 8 20:15:25 2017 -0800
+Date:   Wed Mar 8 23:16:35 2017 -0800
 
-    fix dram trasnfer math
+    working on 2d loads, stream controller counter copies
 
 M	apps/src/UnitTests.scala
-M	src/spatial/api/DRAMTransfers.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Parallel.scala
-M	src/spatial/codegen/cppgen/CppGenDRAM.scala
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 ```
 
 Argon commit
 ```
-commit ccfb7a98ad221fa4de720e7233ac481a491551db
-Author: mattfel1 <mattfel@stanford.edu>
-Date:   Wed Mar 8 19:35:35 2017 -0800
+commit e9e2a5a2a9fd6e0e626855985e9b9289d989e043
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Mar 8 20:31:31 2017 -0800
 
-    update chisel codegen slightly
+    Added reverse lookup from loop index to loop
 
-M	src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	src/argon/analysis/AccessPatternAnalyzer.scala
 ```
 
 Virtualized commit
@@ -110,4 +110,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-08_20-15-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 2dc12 | Argon- ccfb7 | Virtualized- bdbad
+Creation Time- 2017-03-08_23-16-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-Inspiron-13-7359 | Destination- max-2 | Branch- fpga | Spatial- 6f175 | Argon- e9e2a | Virtualized- bdbad
