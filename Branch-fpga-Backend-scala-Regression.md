@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  9 15:10:37 PST 2017
+Edited at Thu Mar  9 19:18:05 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,15 +70,14 @@ Edited at Thu Mar  9 15:10:37 PST 2017
 
 Spatial commit
 ```
-commit e3fa07fdb97c14ca64710e500b2bbd2f64fc24bb
+commit 48098274749f56fdd0ec96e27d03e28106f9ab08
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 9 14:41:36 2017 -0800
+Date:   Thu Mar 9 18:48:31 2017 -0800
 
-    2d mem things compile but are still broken.  ParFifoLoad also hanging. Something with tag/addr slicing is messed up
+    parfifoload strangeness
 
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/cppgen/CppGenDRAM.scala
+M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
 ```
 
 Argon commit
@@ -109,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-09_14-41-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- e3fa0 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-09_18-48-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 48098 | Argon- e9e2a | Virtualized- bdbad
