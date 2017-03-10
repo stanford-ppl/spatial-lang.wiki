@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  9 15:23:38 PST 2017
+Edited at Thu Mar  9 19:33:32 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -45,13 +45,13 @@ Edited at Thu Mar  9 15:23:38 PST 2017
 
 
 <----failed_execution_validation.1_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
+<----failed_execution_validation.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 <--------failed_execution_nonexistent_validation.6_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 <--------failed_execution_nonexistent_validation.4_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 <--------failed_execution_nonexistent_validation.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 <--------failed_execution_nonexistent_validation.2_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 <----------------failed_compile_backend_crash.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 <----------------failed_compile_backend_crash.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlackScholes.csv)  
-<----------------------------failed_app_initialized.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 
 
 ***
@@ -70,15 +70,14 @@ Edited at Thu Mar  9 15:23:38 PST 2017
 
 Spatial commit
 ```
-commit e3fa07fdb97c14ca64710e500b2bbd2f64fc24bb
+commit 48098274749f56fdd0ec96e27d03e28106f9ab08
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 9 14:41:36 2017 -0800
+Date:   Thu Mar 9 18:48:31 2017 -0800
 
-    2d mem things compile but are still broken.  ParFifoLoad also hanging. Something with tag/addr slicing is messed up
+    parfifoload strangeness
 
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/cppgen/CppGenDRAM.scala
+M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
 ```
 
 Argon commit
@@ -109,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-09_14-41-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- e3fa0 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-09_18-48-32 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 48098 | Argon- e9e2a | Virtualized- bdbad

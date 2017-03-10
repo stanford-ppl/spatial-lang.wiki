@@ -1,5 +1,5 @@
 Compile times (in seconds) by commit (0 = failure)
-times, 0, , , , , 4.2250, 4.0350, 4.7530, 4.4280, 3.9370, 5.1320, 4.8790, 5.1910, 3.7720, 1.4490, 4.1700, 4.7440, 6.1230, 0, 0, 0, 0, 6.1550, 0, 0, 12.9970, 6.8580, 13.5720, 0, 0, 0, 29.7230, 19.4690, 0, 0, 0, 37.6720, 30.3270, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 55.4500, 0, 42.8010, 35.4470, 47.3670
+times, 0, , , , , 4.2250, 4.0350, 4.7530, 4.4280, 3.9370, 5.1320, 4.8790, 5.1910, 3.7720, 1.4490, 4.1700, 4.7440, 6.1230, 0, 0, 0, 0, 6.1550, 0, 0, 12.9970, 6.8580, 13.5720, 0, 0, 0, 29.7230, 19.4690, 0, 0, 0, 37.6720, 30.3270, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 55.4500, 0, 42.8010, 35.4470, 47.3670, 45.7670
 Spatial 73337 | Argon a07f0 | Virtualized bdbad
 Spatial 73337 | Argon a07f0 | Virtualized bdbad
 Spatial 05a0c | Argon a07f0 | Virtualized bdbad
@@ -65,3 +65,4 @@ Spatial fe462 | Argon e9e2a | Virtualized bdbad
 Spatial c1d21 | Argon e9e2a | Virtualized bdbad
 Spatial 0e9cb | Argon e9e2a | Virtualized bdbad
 Spatial e3fa0 | Argon e9e2a | Virtualized bdbad
+Spatial 48098 | Argon e9e2a | Virtualized bdbad
