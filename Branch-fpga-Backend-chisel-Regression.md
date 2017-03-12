@@ -1,5 +1,5 @@
 
-Edited at Sat Mar 11 22:28:46 PST 2017
+Edited at Sun Mar 12 00:57:57 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -45,13 +45,13 @@ Edited at Sat Mar 11 22:28:46 PST 2017
 
 
 <----failed_execution_validation.1_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
-<----failed_execution_validation.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 <--------failed_execution_nonexistent_validation.6_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 <--------failed_execution_nonexistent_validation.4_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 <--------failed_execution_nonexistent_validation.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 <--------failed_execution_nonexistent_validation.2_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 <----------------failed_compile_backend_crash.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 <----------------failed_compile_backend_crash.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlackScholes.csv)  
+<----------------------------failed_app_initialized.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 
 
 ***
@@ -70,14 +70,20 @@ Edited at Sat Mar 11 22:28:46 PST 2017
 
 Spatial commit
 ```
-commit d53c44d7ff028eb0b53fadefb11db0c062afca95
+commit 5c668f35941668f001fa84a7f84838be9c1b3156
 Author: raghu <raghup17@gmail.com>
-Date:   Sat Mar 11 21:29:14 2017 -0800
+Date:   Sun Mar 12 00:15:46 2017 -0800
 
-    Force-flush VCD output every 10 cycles
+    - Fix tag logic in FifoArbiter to respond in one cycle after enq or deq.
+    - Use addrFifo's tag to drive dataFifo arbitration, as the same FIFO needs
+    to be selected for arbitration in both places
+    - Expose an 'almostEmpty' signal from FIFOCore to indicate that the next
+    deq will empty the FIFO
 
-M	src/spatial/codegen/cppgen/resources/fringeSW/DUTTester.h
-M	src/spatial/codegen/cppgen/resources/fringeSW/PeekPokeTester.h
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiter.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/UpDownCtr.scala
 ```
 
 Argon commit
@@ -108,4 +114,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-11_21-29-41 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fpga | Spatial- d53c4 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-12_00-17-42 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fpga | Spatial- 5c668 | Argon- e9e2a | Virtualized- bdbad
