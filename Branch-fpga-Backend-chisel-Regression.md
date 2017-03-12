@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  9 19:33:32 PST 2017
+Edited at Sat Mar 11 22:28:46 PST 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,14 +70,14 @@ Edited at Thu Mar  9 19:33:32 PST 2017
 
 Spatial commit
 ```
-commit 48098274749f56fdd0ec96e27d03e28106f9ab08
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 9 18:48:31 2017 -0800
+commit d53c44d7ff028eb0b53fadefb11db0c062afca95
+Author: raghu <raghup17@gmail.com>
+Date:   Sat Mar 11 21:29:14 2017 -0800
 
-    parfifoload strangeness
+    Force-flush VCD output every 10 cycles
 
-M	src/spatial/codegen/cppgen/CppGenDRAM.scala
-M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
+M	src/spatial/codegen/cppgen/resources/fringeSW/DUTTester.h
+M	src/spatial/codegen/cppgen/resources/fringeSW/PeekPokeTester.h
 ```
 
 Argon commit
@@ -108,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-09_18-48-32 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 48098 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-11_21-29-41 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fpga | Spatial- d53c4 | Argon- e9e2a | Virtualized- bdbad
