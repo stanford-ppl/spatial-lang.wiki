@@ -1,5 +1,5 @@
 
-Edited at Thu Mar  9 19:18:05 PST 2017
+Edited at Mon Mar 13 01:19:04 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,14 +70,14 @@ Edited at Thu Mar  9 19:18:05 PST 2017
 
 Spatial commit
 ```
-commit 48098274749f56fdd0ec96e27d03e28106f9ab08
+commit 85e9c2bc8808158ffb596c64274290ccf8eefeef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 9 18:48:31 2017 -0800
+Date:   Mon Mar 13 00:39:49 2017 -0700
 
-    parfifoload strangeness
+    fix infinite wdata push
 
-M	src/spatial/codegen/cppgen/CppGenDRAM.scala
-M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -108,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-09_18-48-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 48098 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-13_00-39-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 85e9c | Argon- e9e2a | Virtualized- bdbad
