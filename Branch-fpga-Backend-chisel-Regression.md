@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 13 01:32:07 PDT 2017
+Edited at Mon Mar 13 02:25:59 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -18,12 +18,12 @@ Edited at Mon Mar 13 01:32:07 PDT 2017
 **pass.21_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ChangingCtrMax.csv)  
 **pass.1_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FileSplitter.csv)  
 **pass.12_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleReduce.csv)  
-**pass.11_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
 **pass.10_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ParFifoLoad.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
 <----failed_execution_validation.15_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce1D.csv)  
 <----failed_execution_validation.14_Memcpy2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Memcpy2D.csv)  
 <----failed_execution_validation.13_SimpleFold[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleFold.csv)  
+<----failed_execution_validation.11_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
 <--------failed_execution_nonexistent_validation.17_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce2D.csv)  
 <----------------failed_compile_backend_crash.22_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
 <----------------failed_compile_backend_crash.20_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SequentialWrites.csv)  
@@ -70,14 +70,13 @@ Edited at Mon Mar 13 01:32:07 PDT 2017
 
 Spatial commit
 ```
-commit 85e9c2bc8808158ffb596c64274290ccf8eefeef
+commit 970940675366e969eae29a424ccc4117f7c6666b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 13 00:39:49 2017 -0700
+Date:   Mon Mar 13 00:57:19 2017 -0700
 
-    fix infinite wdata push
+    fix parfifo
 
-M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	apps/src/UnitTests.scala
 ```
 
 Argon commit
@@ -108,4 +107,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-13_00-39-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 85e9c | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-13_00-57-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 97094 | Argon- e9e2a | Virtualized- bdbad
