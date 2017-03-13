@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 13 03:18:25 PDT 2017
+Edited at Mon Mar 13 04:07:12 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,6 +7,7 @@ Edited at Mon Mar 13 03:18:25 PDT 2017
 
 
 
+**pass.9_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SingleFifoLoad.csv)  
 **pass.7_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_DeviceMemcpy.csv)  
 **pass.6_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleSequential.csv)  
 **pass.5_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_FifoLoad.csv)  
@@ -22,7 +23,6 @@ Edited at Mon Mar 13 03:18:25 PDT 2017
 <----------------failed_compile_backend_crash.19_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BubbledWriteTest.csv)  
 <----------------failed_compile_backend_crash.18_MultiplexedWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MultiplexedWriteTest.csv)  
 <--------------------failed_app_spatial_compile.16_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_UnalignedLd.csv)  
-<----------------------------failed_app_initialized.9_SingleFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SingleFifoLoad.csv)  
 <----------------------------failed_app_initialized.8_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleTileLoadStore.csv)  
 <----------------------------failed_app_initialized.21_ChangingCtrMax[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_ChangingCtrMax.csv)  
 <----------------------------failed_app_initialized.15_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BlockReduce1D.csv)  
@@ -70,11 +70,11 @@ Edited at Mon Mar 13 03:18:25 PDT 2017
 
 Spatial commit
 ```
-commit 981ff80328fbf87a643cc5d61c3bb48075594aa3
+commit 53930e355f2cdc7c1470eabeb492eca432907c21
 Author: raghu <raghup17@gmail.com>
-Date:   Mon Mar 13 01:40:07 2017 -0700
+Date:   Mon Mar 13 01:58:36 2017 -0700
 
-    Add malloc and memcpy on Zynq
+    Add source link in comment for posterity
 
 M	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContextZynq.h
 ```
@@ -107,4 +107,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-13_01-40-27 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- 981ff | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-13_01-58-59 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- 53930 | Argon- e9e2a | Virtualized- bdbad
