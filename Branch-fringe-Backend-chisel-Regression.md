@@ -1,5 +1,5 @@
 
-Edited at Sun Mar 12 16:23:41 PDT 2017
+Edited at Mon Mar 13 03:18:25 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,7 +7,6 @@ Edited at Sun Mar 12 16:23:41 PDT 2017
 
 
 
-**pass.9_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SingleFifoLoad.csv)  
 **pass.7_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_DeviceMemcpy.csv)  
 **pass.6_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleSequential.csv)  
 **pass.5_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_FifoLoad.csv)  
@@ -23,6 +22,7 @@ Edited at Sun Mar 12 16:23:41 PDT 2017
 <----------------failed_compile_backend_crash.19_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BubbledWriteTest.csv)  
 <----------------failed_compile_backend_crash.18_MultiplexedWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MultiplexedWriteTest.csv)  
 <--------------------failed_app_spatial_compile.16_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_UnalignedLd.csv)  
+<----------------------------failed_app_initialized.9_SingleFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SingleFifoLoad.csv)  
 <----------------------------failed_app_initialized.8_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_SimpleTileLoadStore.csv)  
 <----------------------------failed_app_initialized.21_ChangingCtrMax[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_ChangingCtrMax.csv)  
 <----------------------------failed_app_initialized.15_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BlockReduce1D.csv)  
@@ -70,17 +70,13 @@ Edited at Sun Mar 12 16:23:41 PDT 2017
 
 Spatial commit
 ```
-commit 21733bac19f7ce73c9fe53aff56f3639d7945100
+commit 981ff80328fbf87a643cc5d61c3bb48075594aa3
 Author: raghu <raghup17@gmail.com>
-Date:   Sun Mar 12 15:07:19 2017 -0700
+Date:   Mon Mar 13 01:40:07 2017 -0700
 
-    Decouple DRAM request and response handling. Added new API in
-    PeekPokeTester to register functions that need to be called every cycle.
-    Useful to monitor DRAM queues and poke responses.
+    Add malloc and memcpy on Zynq
 
-M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
-M	src/spatial/codegen/cppgen/resources/fringeSW/DUTTester.h
-M	src/spatial/codegen/cppgen/resources/fringeSW/PeekPokeTester.h
+M	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContextZynq.h
 ```
 
 Argon commit
@@ -111,4 +107,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-12_15-22-36 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- 21733 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-13_01-40-27 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- 981ff | Argon- e9e2a | Virtualized- bdbad
