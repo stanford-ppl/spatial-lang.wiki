@@ -1,5 +1,5 @@
 
-Edited at Tue Mar 14 10:50:01 PDT 2017
+Edited at Tue Mar 14 13:04:19 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,14 +70,15 @@ Edited at Tue Mar 14 10:50:01 PDT 2017
 
 Spatial commit
 ```
-commit 90f059fd486666d00cc39d81f1636fbe86e5ca93
+commit bda66ed33cc63e5d9ce5fdc573da45c756fb5f08
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 14 10:11:06 2017 -0700
+Date:   Tue Mar 14 12:29:56 2017 -0700
 
-    fix src quote bug
+    fix some unit etst compiles, 2d still broke
 
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/app-level/run.sh
+M	apps/src/UnitTests.scala
+M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
 ```
 
 Argon commit
@@ -108,4 +109,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-14_10-11-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 90f05 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-14_12-29-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- bda66 | Argon- e9e2a | Virtualized- bdbad
