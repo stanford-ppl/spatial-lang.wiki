@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 13 04:07:12 PDT 2017
+Edited at Mon Mar 13 21:58:59 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -49,9 +49,9 @@ Edited at Mon Mar 13 04:07:12 PDT 2017
 <--------failed_execution_nonexistent_validation.4_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MatMult_outer.csv)  
 <--------failed_execution_nonexistent_validation.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_GDA.csv)  
 <--------failed_execution_nonexistent_validation.2_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_MatMult_inner.csv)  
+<------------failed_execution_backend_crash.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_TPCHQ6.csv)  
 <----------------failed_compile_backend_crash.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_Kmeans.csv)  
 <----------------failed_compile_backend_crash.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_BlackScholes.csv)  
-<----------------------------failed_app_initialized.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fringe_chisel_TPCHQ6.csv)  
 
 
 ***
@@ -70,13 +70,14 @@ Edited at Mon Mar 13 04:07:12 PDT 2017
 
 Spatial commit
 ```
-commit 53930e355f2cdc7c1470eabeb492eca432907c21
+commit 9f3367279bbe34c4f1a68e01cbdcb2f85d198796
 Author: raghu <raghup17@gmail.com>
-Date:   Mon Mar 13 01:58:36 2017 -0700
+Date:   Mon Mar 13 20:22:40 2017 -0700
 
-    Add source link in comment for posterity
+    Widen IO port widths on AXI4Lite bridge to allow larger number of
+    registers
 
-M	src/spatial/codegen/cppgen/resources/fringeZynq/FringeContextZynq.h
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeZynq/AXI4LiteToRFBridgeVerilog.v
 ```
 
 Argon commit
@@ -107,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-13_01-58-59 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- 53930 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-13_20-23-03 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- fringe | Spatial- 9f336 | Argon- e9e2a | Virtualized- bdbad
