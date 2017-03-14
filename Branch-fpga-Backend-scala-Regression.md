@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 13 02:04:45 PDT 2017
+Edited at Mon Mar 13 20:49:53 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,13 +70,18 @@ Edited at Mon Mar 13 02:04:45 PDT 2017
 
 Spatial commit
 ```
-commit 970940675366e969eae29a424ccc4117f7c6666b
+commit a0463adef6cdcd64029352ad921be8208ea54347
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 13 00:57:19 2017 -0700
+Date:   Mon Mar 13 20:12:50 2017 -0700
 
-    fix parfifo
+    add some dram sim delay and fix stream ctr enabling
 
 M	apps/src/UnitTests.scala
+M	src/spatial/analysis/NodeClasses.scala
+M	src/spatial/analysis/StreamAnalyzer.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
 ```
 
 Argon commit
@@ -107,4 +112,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-13_00-57-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 97094 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-13_20-12-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- a0463 | Argon- e9e2a | Virtualized- bdbad
