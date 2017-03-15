@@ -1,5 +1,5 @@
 
-Edited at Tue Mar 14 20:32:53 PDT 2017
+Edited at Wed Mar 15 02:48:25 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,18 +70,18 @@ Edited at Tue Mar 14 20:32:53 PDT 2017
 
 Spatial commit
 ```
-commit 5840a2bc39277044134e35a91754b3ac4d10556a
+commit 036322ca7c470c8573415772f6a7a5214ae3c7a6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 14 19:04:06 2017 -0700
+Date:   Wed Mar 15 02:12:42 2017 -0700
 
-    make sw drain dramQ before finishing
+    fixed memcpy2d with stream stages handled the right way. not sure what may have broke along the way though
 
-M	apps/src/UnitTests.scala
 M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
-M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
-M	src/spatial/codegen/cppgen/resources/fringeSW/DUTTester.h
-M	src/spatial/codegen/cppgen/resources/fringeSW/PeekPokeTester.h
+M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiter.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
 ```
 
 Argon commit
@@ -113,4 +113,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-14_19-04-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 5840a | Argon- 28a19 | Virtualized- bdbad
+Creation Time- 2017-03-15_02-12-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 03632 | Argon- 28a19 | Virtualized- bdbad
