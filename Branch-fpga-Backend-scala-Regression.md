@@ -1,5 +1,5 @@
 
-Edited at Tue Mar 14 19:41:09 PDT 2017
+Edited at Tue Mar 14 20:32:53 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -86,13 +86,14 @@ M	src/spatial/codegen/cppgen/resources/fringeSW/PeekPokeTester.h
 
 Argon commit
 ```
-commit e9e2a5a2a9fd6e0e626855985e9b9289d989e043
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Mar 8 20:31:31 2017 -0800
+commit 28a19734b9e5cd6c7386e4bae57d4021e0b130e1
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Mar 14 19:04:28 2017 -0700
 
-    Added reverse lookup from loop index to loop
+    change file gen and array stuff
 
-M	src/argon/analysis/AccessPatternAnalyzer.scala
+M	src/argon/codegen/cppgen/CppFileGen.scala
+M	src/argon/codegen/cppgen/CppGenArray.scala
 ```
 
 Virtualized commit
@@ -112,4 +113,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-14_19-04-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 5840a | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-14_19-04-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 5840a | Argon- 28a19 | Virtualized- bdbad
