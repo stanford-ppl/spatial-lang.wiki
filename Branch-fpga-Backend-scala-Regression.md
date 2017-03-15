@@ -1,5 +1,5 @@
 
-Edited at Tue Mar 14 13:04:19 PDT 2017
+Edited at Tue Mar 14 19:41:09 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,15 +70,18 @@ Edited at Tue Mar 14 13:04:19 PDT 2017
 
 Spatial commit
 ```
-commit bda66ed33cc63e5d9ce5fdc573da45c756fb5f08
+commit 5840a2bc39277044134e35a91754b3ac4d10556a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 14 12:29:56 2017 -0700
+Date:   Tue Mar 14 19:04:06 2017 -0700
 
-    fix some unit etst compiles, 2d still broke
+    make sw drain dramQ before finishing
 
 M	apps/src/UnitTests.scala
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	src/spatial/codegen/cppgen/resources/fringeSW/Callbacks.h
+M	src/spatial/codegen/cppgen/resources/fringeSW/DUTTester.h
+M	src/spatial/codegen/cppgen/resources/fringeSW/PeekPokeTester.h
 ```
 
 Argon commit
@@ -109,4 +112,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-14_12-29-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- bda66 | Argon- e9e2a | Virtualized- bdbad
+Creation Time- 2017-03-14_19-04-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 5840a | Argon- e9e2a | Virtualized- bdbad
