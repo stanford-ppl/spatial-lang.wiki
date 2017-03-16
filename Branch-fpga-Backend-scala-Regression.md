@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 15 20:42:04 PDT 2017
+Edited at Wed Mar 15 22:46:34 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,15 +70,12 @@ Edited at Wed Mar 15 20:42:04 PDT 2017
 
 Spatial commit
 ```
-commit e2ed0e125aa4169472b2d3fb6c9f38f636c58a15
+commit 37180791947aac4b95bd503adeb448532023a0c8
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 15 20:06:06 2017 -0700
+Date:   Wed Mar 15 22:06:28 2017 -0700
 
-    working on 2d arrays but getting segfault
+    fix pointer trickiness between std vectors and mallocs
 
-M	apps/src/UnitTests.scala
-M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
@@ -111,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-15_20-06-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- e2ed0 | Argon- 1dbb0 | Virtualized- bdbad
+Creation Time- 2017-03-15_22-06-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 37180 | Argon- 1dbb0 | Virtualized- bdbad
