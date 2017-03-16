@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 16 14:17:46 PDT 2017
+Edited at Thu Mar 16 15:09:30 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,13 +70,12 @@ Edited at Thu Mar 16 14:17:46 PDT 2017
 
 Spatial commit
 ```
-commit 4a84cdc7a4518e5076c854fe6860083de0a6b8e5
+commit 69d9a62dee8e5e8d8eddedf79fcbf3e49fd71bf4
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 16 13:35:44 2017 -0700
+Date:   Thu Mar 16 13:50:42 2017 -0700
 
-    fix fifoloadstore by changing some connections with stream enable, fifo pop, and wdata valid signals.  Maybe broke other apps
+    fix multiwr apps
 
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
@@ -109,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-16_13-35-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 4a84c | Argon- 1dbb0 | Virtualized- bdbad
+Creation Time- 2017-03-16_13-50-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 69d9a | Argon- 1dbb0 | Virtualized- bdbad
