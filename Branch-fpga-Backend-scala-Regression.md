@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 16 00:26:45 PDT 2017
+Edited at Thu Mar 16 14:17:46 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,13 +70,14 @@ Edited at Thu Mar 16 00:26:45 PDT 2017
 
 Spatial commit
 ```
-commit 086de1724ba67883e375033a0bd5886441ed6faa
+commit 4a84cdc7a4518e5076c854fe6860083de0a6b8e5
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 15 23:35:30 2017 -0700
+Date:   Thu Mar 16 13:35:44 2017 -0700
 
-    fifo arbiter fix where it thought empty fifos are active
+    fix fifoloadstore by changing some connections with stream enable, fifo pop, and wdata valid signals.  Maybe broke other apps
 
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiter.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -108,4 +109,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-15_23-35-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 086de | Argon- 1dbb0 | Virtualized- bdbad
+Creation Time- 2017-03-16_13-35-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 4a84c | Argon- 1dbb0 | Virtualized- bdbad
