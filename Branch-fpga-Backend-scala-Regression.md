@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 15 02:48:25 PDT 2017
+Edited at Wed Mar 15 19:34:10 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,17 +70,13 @@ Edited at Wed Mar 15 02:48:25 PDT 2017
 
 Spatial commit
 ```
-commit 036322ca7c470c8573415772f6a7a5214ae3c7a6
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 15 02:12:42 2017 -0700
+commit a8f312b403ea14792194b24e864bcbafd02adc2e
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Wed Mar 15 14:46:01 2017 -0700
 
-    fixed memcpy2d with stream stages handled the right way. not sure what may have broke along the way though
+    changed rule for inner pipe done signalling. May be more correct
 
 M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiter.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
 ```
 
@@ -113,4 +109,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-15_02-12-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 03632 | Argon- 28a19 | Virtualized- bdbad
+Creation Time- 2017-03-15_18-54-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- a8f31 | Argon- 28a19 | Virtualized- bdbad
