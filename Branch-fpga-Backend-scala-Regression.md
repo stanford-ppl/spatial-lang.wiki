@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 16 15:09:30 PDT 2017
+Edited at Thu Mar 16 16:00:10 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,12 +70,13 @@ Edited at Thu Mar 16 15:09:30 PDT 2017
 
 Spatial commit
 ```
-commit 69d9a62dee8e5e8d8eddedf79fcbf3e49fd71bf4
+commit 014e9b4180bb064812f456cdc5d3896eda7387be
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 16 13:50:42 2017 -0700
+Date:   Thu Mar 16 14:18:51 2017 -0700
 
-    fix multiwr apps
+    change rules again for an StreamInner's hasStreamIns logic in codegen.  If it is a streaminner with a real streamIn, or a streaminner that is not a unitpipe, then we allow the done to happen when the enable is off
 
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
@@ -108,4 +109,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-16_13-50-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 69d9a | Argon- 1dbb0 | Virtualized- bdbad
+Creation Time- 2017-03-16_14-19-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 014e9 | Argon- 1dbb0 | Virtualized- bdbad
