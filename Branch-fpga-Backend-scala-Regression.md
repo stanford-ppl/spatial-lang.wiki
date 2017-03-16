@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 15 22:46:34 PDT 2017
+Edited at Wed Mar 15 23:36:17 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,13 +70,15 @@ Edited at Wed Mar 15 22:46:34 PDT 2017
 
 Spatial commit
 ```
-commit 37180791947aac4b95bd503adeb448532023a0c8
+commit 975ee7f425e2bcbb3c31b8a9fdc78c974e4e3231
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 15 22:06:28 2017 -0700
+Date:   Wed Mar 15 22:40:22 2017 -0700
 
-    fix pointer trickiness between std vectors and mallocs
+    fix bug when we alternate between loads stores
 
-M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	apps/src/OuterProduct.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
 ```
 
 Argon commit
@@ -108,4 +110,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-15_22-06-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 37180 | Argon- 1dbb0 | Virtualized- bdbad
+Creation Time- 2017-03-15_22-40-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 975ee | Argon- 1dbb0 | Virtualized- bdbad
