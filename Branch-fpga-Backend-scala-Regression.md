@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 15 23:36:17 PDT 2017
+Edited at Thu Mar 16 00:26:45 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,15 +70,13 @@ Edited at Wed Mar 15 23:36:17 PDT 2017
 
 Spatial commit
 ```
-commit 975ee7f425e2bcbb3c31b8a9fdc78c974e4e3231
+commit 086de1724ba67883e375033a0bd5886441ed6faa
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 15 22:40:22 2017 -0700
+Date:   Wed Mar 15 23:35:30 2017 -0700
 
-    fix bug when we alternate between loads stores
+    fifo arbiter fix where it thought empty fifos are active
 
-M	apps/src/OuterProduct.scala
-M	apps/src/UnitTests.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiter.scala
 ```
 
 Argon commit
@@ -110,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-15_22-40-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 975ee | Argon- 1dbb0 | Virtualized- bdbad
+Creation Time- 2017-03-15_23-35-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 086de | Argon- 1dbb0 | Virtualized- bdbad
