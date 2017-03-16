@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 15 23:01:59 PDT 2017
+Edited at Wed Mar 15 23:58:39 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -8,8 +8,10 @@ Edited at Wed Mar 15 23:01:59 PDT 2017
 
 
 **pass.9_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
+**pass.8_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.7_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DeviceMemcpy.csv)  
 **pass.6_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleSequential.csv)  
+**pass.5_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 **pass.4_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest2D.csv)  
 **pass.3_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
 **pass.2_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Niter.csv)  
@@ -22,8 +24,6 @@ Edited at Wed Mar 15 23:01:59 PDT 2017
 **pass.13_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleFold.csv)  
 **pass.12_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleReduce.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
-<----failed_execution_validation.8_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
-<----failed_execution_validation.5_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 <----failed_execution_validation.11_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
 <------------failed_execution_backend_crash.10_ParFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ParFifoLoad.csv)  
 <----------------failed_compile_backend_crash.20_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SequentialWrites.csv)  
@@ -45,7 +45,7 @@ Edited at Wed Mar 15 23:01:59 PDT 2017
 
 
 **pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
-<----failed_execution_validation.6_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
+<------------failed_execution_backend_crash.6_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 <------------failed_execution_backend_crash.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 <----------------failed_compile_cpp_crash.4_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 <----------------failed_compile_cpp_crash.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
@@ -70,13 +70,15 @@ Edited at Wed Mar 15 23:01:59 PDT 2017
 
 Spatial commit
 ```
-commit 37180791947aac4b95bd503adeb448532023a0c8
+commit 975ee7f425e2bcbb3c31b8a9fdc78c974e4e3231
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 15 22:06:28 2017 -0700
+Date:   Wed Mar 15 22:40:22 2017 -0700
 
-    fix pointer trickiness between std vectors and mallocs
+    fix bug when we alternate between loads stores
 
-M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	apps/src/OuterProduct.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
 ```
 
 Argon commit
@@ -108,4 +110,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-15_22-06-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- portland | Branch- fpga | Spatial- 37180 | Argon- 1dbb0 | Virtualized- bdbad
+Creation Time- 2017-03-15_22-40-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- portland | Branch- fpga | Spatial- 975ee | Argon- 1dbb0 | Virtualized- bdbad
