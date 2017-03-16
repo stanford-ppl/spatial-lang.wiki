@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 15 19:34:10 PDT 2017
+Edited at Wed Mar 15 20:42:04 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,26 +70,28 @@ Edited at Wed Mar 15 19:34:10 PDT 2017
 
 Spatial commit
 ```
-commit a8f312b403ea14792194b24e864bcbafd02adc2e
+commit e2ed0e125aa4169472b2d3fb6c9f38f636c58a15
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 15 14:46:01 2017 -0700
+Date:   Wed Mar 15 20:06:06 2017 -0700
 
-    changed rule for inner pipe done signalling. May be more correct
+    working on 2d arrays but getting segfault
 
+M	apps/src/UnitTests.scala
+M	bin/regression_functions.sh
 M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
+M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
 ```
-commit 28a19734b9e5cd6c7386e4bae57d4021e0b130e1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 14 19:04:28 2017 -0700
+commit 1dbb095fd71627fd85947f44982b2a3009cc0688
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Wed Mar 15 20:05:45 2017 -0700
 
-    change file gen and array stuff
+    working on 2d arrays
 
-M	src/argon/codegen/cppgen/CppFileGen.scala
 M	src/argon/codegen/cppgen/CppGenArray.scala
+M	src/argon/codegen/cppgen/CppGenArrayExt.scala
 ```
 
 Virtualized commit
@@ -109,4 +111,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-15_18-54-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- a8f31 | Argon- 28a19 | Virtualized- bdbad
+Creation Time- 2017-03-15_20-06-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- e2ed0 | Argon- 1dbb0 | Virtualized- bdbad
