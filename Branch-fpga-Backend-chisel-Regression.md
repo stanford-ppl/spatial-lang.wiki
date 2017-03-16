@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 15 23:58:39 PDT 2017
+Edited at Thu Mar 16 00:53:18 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -23,9 +23,9 @@ Edited at Wed Mar 15 23:58:39 PDT 2017
 **pass.14_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Memcpy2D.csv)  
 **pass.13_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleFold.csv)  
 **pass.12_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleReduce.csv)  
+**pass.10_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ParFifoLoad.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
 <----failed_execution_validation.11_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
-<------------failed_execution_backend_crash.10_ParFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ParFifoLoad.csv)  
 <----------------failed_compile_backend_crash.20_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SequentialWrites.csv)  
 <----------------failed_compile_backend_crash.19_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BubbledWriteTest.csv)  
 <----------------failed_compile_backend_crash.18_MultiplexedWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MultiplexedWriteTest.csv)  
@@ -45,8 +45,8 @@ Edited at Wed Mar 15 23:58:39 PDT 2017
 
 
 **pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
-<------------failed_execution_backend_crash.6_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
-<------------failed_execution_backend_crash.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
+**pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
+<----failed_execution_validation.6_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 <----------------failed_compile_cpp_crash.4_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 <----------------failed_compile_cpp_crash.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 <----------------failed_compile_cpp_crash.2_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
@@ -70,15 +70,13 @@ Edited at Wed Mar 15 23:58:39 PDT 2017
 
 Spatial commit
 ```
-commit 975ee7f425e2bcbb3c31b8a9fdc78c974e4e3231
+commit 086de1724ba67883e375033a0bd5886441ed6faa
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 15 22:40:22 2017 -0700
+Date:   Wed Mar 15 23:35:30 2017 -0700
 
-    fix bug when we alternate between loads stores
+    fifo arbiter fix where it thought empty fifos are active
 
-M	apps/src/OuterProduct.scala
-M	apps/src/UnitTests.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiter.scala
 ```
 
 Argon commit
@@ -110,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-15_22-40-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- portland | Branch- fpga | Spatial- 975ee | Argon- 1dbb0 | Virtualized- bdbad
+Creation Time- 2017-03-15_23-35-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- portland | Branch- fpga | Spatial- 086de | Argon- 1dbb0 | Virtualized- bdbad
