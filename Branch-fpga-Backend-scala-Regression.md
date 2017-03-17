@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 16 16:00:10 PDT 2017
+Edited at Thu Mar 16 19:06:48 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,13 +70,13 @@ Edited at Thu Mar 16 16:00:10 PDT 2017
 
 Spatial commit
 ```
-commit 014e9b4180bb064812f456cdc5d3896eda7387be
+commit 18b75c2cf49a9653708bf14463e8f1fed4b3e035
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 16 14:18:51 2017 -0700
+Date:   Thu Mar 16 18:27:03 2017 -0700
 
-    change rules again for an StreamInner's hasStreamIns logic in codegen.  If it is a streaminner with a real streamIn, or a streaminner that is not a unitpipe, then we allow the done to happen when the enable is off
+    try changing parfifodeq signal to see if it fixes fifoload and fifoloadstore
 
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	bin/regression_functions.sh
 M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
@@ -109,4 +109,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-16_14-19-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 014e9 | Argon- 1dbb0 | Virtualized- bdbad
+Creation Time- 2017-03-16_18-27-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 18b75 | Argon- 1dbb0 | Virtualized- bdbad
