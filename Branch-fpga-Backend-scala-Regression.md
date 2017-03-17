@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 16 22:30:16 PDT 2017
+Edited at Fri Mar 17 15:30:01 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,13 +70,13 @@ Edited at Thu Mar 16 22:30:16 PDT 2017
 
 Spatial commit
 ```
-commit 83c181b5f9eefee4d163e1557d14b9a2b8ec6c83
-Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 16 20:42:17 2017 -0700
+commit 3e683a8db45a6daf71447d8a1e8bafecde62b798
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 17 14:49:07 2017 -0700
 
-    make regression a little harder
+    fix printline in bubbled
 
-M	apps/src/MatMult_outer.scala
+M	apps/src/UnitTests.scala
 ```
 
 Argon commit
@@ -107,4 +107,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-16_20-42-19 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 83c18 | Argon- 7d772 | Virtualized- bdbad
+Creation Time- 2017-03-17_14-49-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3e683 | Argon- 7d772 | Virtualized- bdbad
