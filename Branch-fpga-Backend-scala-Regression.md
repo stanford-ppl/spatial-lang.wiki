@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 16 20:49:44 PDT 2017
+Edited at Thu Mar 16 21:45:18 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,14 +70,17 @@ Edited at Thu Mar 16 20:49:44 PDT 2017
 
 Spatial commit
 ```
-commit 18b75c2cf49a9653708bf14463e8f1fed4b3e035
+commit 80a213787ba578e6adb1a64c03cbe4fc29455292
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 16 18:27:03 2017 -0700
+Date:   Thu Mar 16 20:29:46 2017 -0700
 
-    try changing parfifodeq signal to see if it fixes fifoload and fifoloadstore
+    change matmults to be more regression friendly. add regression time. Deprecate a long-awaited thing in gencontroller
 
+M	apps/src/MatMult_inner.scala
+M	apps/src/MatMult_outer.scala
+M	apps/src/UnitTests.scala
 M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -108,4 +111,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-16_20-10-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 18b75 | Argon- 7d772 | Virtualized- bdbad
+Creation Time- 2017-03-16_20-29-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- fpga | Spatial- 80a21 | Argon- 7d772 | Virtualized- bdbad
