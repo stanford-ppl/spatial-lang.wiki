@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 16 19:23:26 PDT 2017
+Edited at Thu Mar 16 21:11:14 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -45,12 +45,12 @@ Edited at Thu Mar 16 19:23:26 PDT 2017
 
 
 **pass.6_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
+**pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
+<----failed_execution_validation.4_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 <----------------failed_compile_cpp_crash.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
-<----------------failed_compile_cpp_crash.4_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 <----------------failed_compile_cpp_crash.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
-<----------------failed_compile_cpp_crash.2_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 <----------------failed_compile_backend_crash.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlackScholes.csv)  
 
 
@@ -63,7 +63,7 @@ Edited at Thu Mar 16 19:23:26 PDT 2017
 
 # Pass Comments:
 
- (SimpleFold)  Here is an example for how to leave regression comments
+ (MatMult_outer)  Set the first bound to something greater than 4 once accumulator reset-ification exists in IR
 
 # Commits
 
@@ -82,14 +82,13 @@ M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 
 Argon commit
 ```
-commit 1dbb095fd71627fd85947f44982b2a3009cc0688
+commit 7d7721dc5d6262619911c0d670ef0ec1215963e9
 Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 15 20:05:45 2017 -0700
+Date:   Thu Mar 16 20:10:43 2017 -0700
 
-    working on 2d arrays
+    fix cpp vectors
 
 M	src/argon/codegen/cppgen/CppGenArray.scala
-M	src/argon/codegen/cppgen/CppGenArrayExt.scala
 ```
 
 Virtualized commit
@@ -109,4 +108,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-16_18-27-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- portland | Branch- fpga | Spatial- 18b75 | Argon- 1dbb0 | Virtualized- bdbad
+Creation Time- 2017-03-16_20-10-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- portland | Branch- fpga | Spatial- 18b75 | Argon- 7d772 | Virtualized- bdbad
