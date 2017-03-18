@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 17 16:22:27 PDT 2017
+Edited at Fri Mar 17 17:08:16 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,13 +70,17 @@ Edited at Fri Mar 17 16:22:27 PDT 2017
 
 Spatial commit
 ```
-commit 3e683a8db45a6daf71447d8a1e8bafecde62b798
+commit c411eb01fd60488a577942f9acbf24f1ebd1c077
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 17 14:49:07 2017 -0700
+Date:   Fri Mar 17 15:49:16 2017 -0700
 
-    fix printline in bubbled
+    fix blackscholes typing
 
-M	apps/src/UnitTests.scala
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -107,4 +111,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-17_14-52-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3e683 | Argon- 7d772 | Virtualized- bdbad
+Creation Time- 2017-03-17_15-49-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- c411e | Argon- 7d772 | Virtualized- bdbad
