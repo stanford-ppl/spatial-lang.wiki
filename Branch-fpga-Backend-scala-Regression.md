@@ -1,5 +1,5 @@
 
-Edited at Sat Mar 18 17:26:29 PDT 2017
+Edited at Sat Mar 18 20:41:20 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -20,7 +20,6 @@ Edited at Sat Mar 18 17:26:29 PDT 2017
 **pass.20_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SequentialWrites.csv)  
 **pass.1_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FileSplitter.csv)  
 **pass.19_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BubbledWriteTest.csv)  
-**pass.18_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiplexedWriteTest.csv)  
 **pass.17_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlockReduce2D.csv)  
 **pass.16_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_UnalignedLd.csv)  
 **pass.15_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlockReduce1D.csv)  
@@ -30,6 +29,7 @@ Edited at Sat Mar 18 17:26:29 PDT 2017
 **pass.11_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoadStore.csv)  
 **pass.10_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ParFifoLoad.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
+<----failed_execution_validation.18_MultiplexedWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiplexedWriteTest.csv)  
 
 
 # SPARSE:
@@ -70,28 +70,36 @@ Edited at Sat Mar 18 17:26:29 PDT 2017
 
 Spatial commit
 ```
-commit c411eb01fd60488a577942f9acbf24f1ebd1c077
+commit d0964b102bee2e31a9bd4131d0594c227ff0b2fe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 17 15:49:16 2017 -0700
+Date:   Sat Mar 18 20:01:27 2017 -0700
 
-    fix blackscholes typing
+    fix some issues with nbuf sram but it still may not work in complicated cases. Change mapping for drams to their streams because one dram needs one argin but should be on differnt streams for different directions or else the fring signals get overwritten incorrectly. matmult outer generality change
 
-M	bin/regression_functions.sh
+M	apps/src/MatMult_outer.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/Spatial.scala
+M	src/spatial/analysis/DRAMAddrAnalyzer.scala
+M	src/spatial/analysis/SpatialMetadata.scala
+M	src/spatial/analysis/UnrolledControlAnalyzer.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
+M	src/spatial/codegen/chiselgen/resources/app-level/verilator.mk
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
 ```
 
 Argon commit
 ```
-commit 7d7721dc5d6262619911c0d670ef0ec1215963e9
-Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 16 20:10:43 2017 -0700
+commit 273e8db23c28042b06ed876bb0f4bcadfdd9923c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Mar 18 19:59:08 2017 -0700
 
-    fix cpp vectors
+    make trace-to-root line cleaner
 
-M	src/argon/codegen/cppgen/CppGenArray.scala
+M	src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -111,4 +119,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-18_16-44-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- c411e | Argon- 7d772 | Virtualized- bdbad
+Creation Time- 2017-03-18_20-01-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- d0964 | Argon- 273e8 | Virtualized- bdbad
