@@ -1,5 +1,5 @@
 
-Edited at Sat Mar 18 20:41:20 PDT 2017
+Edited at Sun Mar 19 13:56:14 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,36 +70,35 @@ Edited at Sat Mar 18 20:41:20 PDT 2017
 
 Spatial commit
 ```
-commit d0964b102bee2e31a9bd4131d0594c227ff0b2fe
+commit ecdc185324b2646f3447478f704ff57a6ca572a1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 18 20:01:27 2017 -0700
+Date:   Sun Mar 19 13:14:28 2017 -0700
 
-    fix some issues with nbuf sram but it still may not work in complicated cases. Change mapping for drams to their streams because one dram needs one argin but should be on differnt streams for different directions or else the fring signals get overwritten incorrectly. matmult outer generality change
+    fix cpp dram generation. boost regression time. change dram analizer name
 
-M	apps/src/MatMult_outer.scala
 M	apps/src/UnitTests.scala
-M	src/spatial/Spatial.scala
-M	src/spatial/analysis/DRAMAddrAnalyzer.scala
+M	bin/regression_functions.sh
+A	src/spatial/analysis/ArgMappingAnalyzer.scala
+D	src/spatial/analysis/DRAMAddrAnalyzer.scala
 M	src/spatial/analysis/SpatialMetadata.scala
-M	src/spatial/analysis/UnrolledControlAnalyzer.scala
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/app-level/verilator.mk
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
+M	src/spatial/codegen/cppgen/CppGenDRAM.scala
 ```
 
 Argon commit
 ```
-commit 273e8db23c28042b06ed876bb0f4bcadfdd9923c
+commit 2eb6d68a6d7a5cefb86c688e53e493d7a9d3f25a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 18 19:59:08 2017 -0700
+Date:   Sun Mar 19 13:13:15 2017 -0700
 
-    make trace-to-root line cleaner
+    add a few exceptions and fix bubbledwritetest dram complaint and struct array hashmap gen
 
-M	src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	src/argon/codegen/cppgen/CppGenArray.scala
+M	src/argon/codegen/cppgen/CppGenArrayExt.scala
+M	src/argon/codegen/cppgen/CppGenHashMap.scala
+M	src/argon/codegen/cppgen/CppGenIfThenElse.scala
+M	src/argon/core/Exceptions.scala
 ```
 
 Virtualized commit
@@ -119,4 +118,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-18_20-01-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- d0964 | Argon- 273e8 | Virtualized- bdbad
+Creation Time- 2017-03-19_13-14-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ecdc1 | Argon- 2eb6d | Virtualized- bdbad
