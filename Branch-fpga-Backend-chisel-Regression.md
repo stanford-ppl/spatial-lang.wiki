@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 20 02:00:54 PDT 2017
+Edited at Mon Mar 20 03:03:31 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -70,21 +70,14 @@ Edited at Mon Mar 20 02:00:54 PDT 2017
 
 Spatial commit
 ```
-commit 94c78c17a92037602967435151018f16972dc489
+commit 5eea2014be1cbecd15b8faaf27b2887d24fd3f80
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Mar 19 23:55:43 2017 -0700
+Date:   Mon Mar 20 01:26:50 2017 -0700
 
-    fix unaligned load bugs and bit widths for fifo and srams
+    fix struct apply
 
-M	apps/src/UnitTests.scala
 M	src/spatial/api/DRAMTransfers.scala
-M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/FIFO.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -150,4 +143,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-19_23-56-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 94c78 | Argon- 9a391 | Virtualized- bdbad
+Creation Time- 2017-03-20_01-26-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 5eea2 | Argon- 9a391 | Virtualized- bdbad
