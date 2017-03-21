@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 20 03:03:31 PDT 2017
+Edited at Mon Mar 20 19:00:37 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,7 +14,7 @@ Edited at Mon Mar 20 03:03:31 PDT 2017
 **pass.5_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
 **pass.4_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Niter.csv)  
 **pass.3_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FileSplitter.csv)  
-**pass.2_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BubbledWriteTest.csv)  
+**pass.23_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtInOutArg.csv)  
 **pass.22_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
 **pass.21_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ChangingCtrMax.csv)  
 **pass.20_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SequentialWrites.csv)  
@@ -30,6 +30,7 @@ Edited at Mon Mar 20 03:03:31 PDT 2017
 **pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
+<----------------------------failed_app_initialized.2_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BubbledWriteTest.csv)  
 
 
 # SPARSE:
@@ -50,8 +51,8 @@ Edited at Mon Mar 20 03:03:31 PDT 2017
 **pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 <----failed_execution_validation.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
-<----------------failed_compile_cpp_crash.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
-<----------------failed_compile_backend_crash.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlackScholes.csv)  
+<----failed_execution_validation.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlackScholes.csv)  
+<----failed_execution_validation.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 
 
 ***
@@ -63,67 +64,36 @@ Edited at Mon Mar 20 03:03:31 PDT 2017
 
 # Pass Comments:
 
- (should we calloc memories in c++?)
+ (BlackScholes)  Remember to change the exp, square, and log hacks, which was a hack so we can used fix point numbers
 
 # Commits
 
 
 Spatial commit
 ```
-commit 5eea2014be1cbecd15b8faaf27b2887d24fd3f80
+commit a940b5f27cb52a551b59e609815d282bc57d0157
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 20 01:26:50 2017 -0700
+Date:   Mon Mar 20 18:27:14 2017 -0700
 
-    fix struct apply
+    fix scalar fixpt math
 
-M	src/spatial/api/DRAMTransfers.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	apps/src/MatMult_outer.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
 ```
-commit 9a3910e4048007e93e6e63ce482fe2e94b9cf1d5
-Merge: 20b3874 9fe4087
+commit 71669eb886125902d7ffd9ee8bd0575975bf80f7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Mar 19 16:15:58 2017 -0700
+Date:   Mon Mar 20 18:26:53 2017 -0700
 
-    Merge remote-tracking branch 'origin/compile' into fpga
+    change filegen and string casting
 
-commit 9fe40874ef4f9c8aa81efa3f1bec0d82c63efedc
-Merge: 932fe36 7d7721d
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Mar 17 03:34:40 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into compile
-
-commit 932fe3661b8352751b5ec14650a21e6625c88f03
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Mar 16 19:43:00 2017 -0700
-
-    Removed dependency on GenFixPt and GenFltPt in GenMixedNumeric
-
-M	src/argon/codegen/Codegen.scala
-M	src/argon/codegen/scalagen/ScalaGenMixedNumeric.scala
-M	src/argon/core/Exceptions.scala
-
-commit f85a4002c74241282df21598ef3baeaabdd8005e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Mar 14 23:58:39 2017 -0700
-
-    Don't mirror metadata with ignore flag. Prefer pre-existing Effects and Dependencies during mirroring rather than mirrored metadata
-
-M	src/argon/core/Effects.scala
-M	src/argon/core/Metadata.scala
-M	src/argon/transform/Transformer.scala
-M	src/argon/typeclasses/CustomBitWidths.scala
-
-commit bc3c8bc353af0b56e0c5daab3d53aecbe5794c7d
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Mar 13 02:13:43 2017 -0700
-
-    Fix FltConvert mirror
-
-M	src/argon/ops/FltPt.scala
+M	src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	src/argon/codegen/chiselgen/ChiselGenStringCast.scala
+M	src/argon/codegen/cppgen/CppGenStringCast.scala
 ```
 
 Virtualized commit
@@ -143,4 +113,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-20_01-26-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 5eea2 | Argon- 9a391 | Virtualized- bdbad
+Creation Time- 2017-03-20_18-27-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- a940b | Argon- 71669 | Virtualized- bdbad
