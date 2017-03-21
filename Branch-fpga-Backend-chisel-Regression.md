@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 20 19:00:37 PDT 2017
+Edited at Mon Mar 20 20:10:33 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -47,12 +47,12 @@ Edited at Mon Mar 20 19:00:37 PDT 2017
 
 **pass.6_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 **pass.4_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
+**pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 **pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 <----failed_execution_validation.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 <----failed_execution_validation.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlackScholes.csv)  
-<----failed_execution_validation.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 
 
 ***
@@ -71,16 +71,13 @@ Edited at Mon Mar 20 19:00:37 PDT 2017
 
 Spatial commit
 ```
-commit a940b5f27cb52a551b59e609815d282bc57d0157
+commit 133098d1eda5a3c673f5ede63c8d1bc807b10837
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 20 18:27:14 2017 -0700
+Date:   Mon Mar 20 19:15:39 2017 -0700
 
-    fix scalar fixpt math
+    fix gda
 
-M	apps/src/MatMult_outer.scala
-M	apps/src/UnitTests.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	apps/src/GDA.scala
 ```
 
 Argon commit
@@ -113,4 +110,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-20_18-27-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- a940b | Argon- 71669 | Virtualized- bdbad
+Creation Time- 2017-03-20_19-15-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 13309 | Argon- 71669 | Virtualized- bdbad
