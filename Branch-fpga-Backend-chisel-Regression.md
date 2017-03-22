@@ -1,5 +1,5 @@
 
-Edited at Tue Mar 21 20:49:51 PDT 2017
+Edited at Tue Mar 21 21:52:07 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -27,6 +27,7 @@ Edited at Tue Mar 21 20:49:51 PDT 2017
 **pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
+<----failed_execution_validation.24_FixPtMem[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtMem.csv)  
 <----failed_execution_validation.22_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
 <----failed_execution_validation.18_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_UnalignedLd.csv)  
 <----failed_execution_validation.15_SimpleFold[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleFold.csv)  
@@ -71,22 +72,13 @@ Edited at Tue Mar 21 20:49:51 PDT 2017
 
 Spatial commit
 ```
-commit 2252b29aaadde3312069d08516ddb154df9fa396
+commit 89bae1658554a4d610a22316c9f0bfe29eed3460
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 21 19:51:06 2017 -0700
+Date:   Tue Mar 21 20:13:40 2017 -0700
 
-    parallelize kmeans loading, remove branch in chiselgenunrolled, line 121, to see if this breaks anything because this is now the correct thing to do for kmeans
+    add mem fixpt
 
-M	apps/src/Kmeans.scala
-M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/cppgen/CppGenFIFO.scala
-M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
-M	src/spatial/codegen/cppgen/CppGenReg.scala
-M	src/spatial/codegen/cppgen/resources/fringeSW/DUTTester.h
+M	apps/src/UnitTests.scala
 ```
 
 Argon commit
@@ -119,4 +111,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-21_19-51-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 2252b | Argon- 97557 | Virtualized- bdbad
+Creation Time- 2017-03-21_20-13-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 89bae | Argon- 97557 | Virtualized- bdbad
