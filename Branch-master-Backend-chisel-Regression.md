@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 20 04:18:36 PDT 2017
+Edited at Thu Mar 23 12:35:08 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,6 +15,8 @@ Edited at Mon Mar 20 04:18:36 PDT 2017
 **pass.4_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Niter.csv)  
 **pass.3_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FileSplitter.csv)  
 **pass.2_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_BubbledWriteTest.csv)  
+**pass.24_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FixPtMem.csv)  
+**pass.23_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FixPtInOutArg.csv)  
 **pass.22_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FifoPushPop.csv)  
 **pass.21_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_ChangingCtrMax.csv)  
 **pass.20_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SequentialWrites.csv)  
@@ -46,12 +48,12 @@ Edited at Mon Mar 20 04:18:36 PDT 2017
 
 **pass.6_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_OuterProduct.csv)  
 **pass.4_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_outer.csv)  
+**pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GDA.csv)  
 **pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_inner.csv)  
 **pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DotProduct.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TPCHQ6.csv)  
 <----failed_execution_validation.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Kmeans.csv)  
-<----------------failed_compile_cpp_crash.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GDA.csv)  
-<----------------failed_compile_backend_crash.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_BlackScholes.csv)  
+<----failed_execution_validation.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_BlackScholes.csv)  
 
 
 ***
@@ -63,298 +65,161 @@ Edited at Mon Mar 20 04:18:36 PDT 2017
 
 # Pass Comments:
 
- (should we calloc memories in c++?)
+ (BlackScholes)  Remember to change the exp, square, and log hacks, which was a hack so we can used fix point numbers
 
 # Commits
 
 
 Spatial commit
 ```
-commit 053084f1bf53782889f47383db7048ffc6e72cb8
-Merge: bb79d4e 5eea201
+commit 9db6e2893387a8b9773ae1ab271ee20b93a19035
+Merge: 053084f 086e849
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 20 01:27:16 2017 -0700
+Date:   Thu Mar 23 11:28:25 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga'
 
-commit 5eea2014be1cbecd15b8faaf27b2887d24fd3f80
+commit 086e8492dcc1108c8c5d397d797212b19381d01f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 20 01:26:50 2017 -0700
+Date:   Wed Mar 22 17:59:24 2017 -0700
 
-    fix struct apply
+    fix fixpt load stores
 
-M	src/spatial/api/DRAMTransfers.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	src/spatial/codegen/cppgen/CppGenDRAM.scala
+M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 
-commit 94c78c17a92037602967435151018f16972dc489
+commit d28c47b2cb9848366eb1ff9c07fcc4d9692d2a46
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Mar 19 23:55:43 2017 -0700
+Date:   Wed Mar 22 17:14:54 2017 -0700
 
-    fix unaligned load bugs and bit widths for fifo and srams
+    fix controller gen for outer/inner level business
 
-M	apps/src/UnitTests.scala
-M	src/spatial/api/DRAMTransfers.scala
-M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/FIFO.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
 
-commit d098720c626b280b76ef3e941012a157f5520224
-Merge: 530c492 7ecfd80
+commit 5757227d75579b3967fb7ef50c02bac8b30c3439
+Merge: 89bae16 0f2a3bb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Mar 19 16:16:05 2017 -0700
+Date:   Wed Mar 22 11:01:54 2017 -0700
 
     Merge remote-tracking branch 'origin/compile' into fpga
 
-commit 7ecfd80daf62dd6a47c6038b117523f72ecca95a
+commit 0f2a3bbebcc514b6895493fb96168bfb162b6825
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Mar 17 04:54:49 2017 -0700
+Date:   Tue Mar 21 23:58:07 2017 -0700
 
-    Working sobel filter (simpler version for FPGA)
+    Fixed a few issues with tests
 
-M	apps/src/Convolution_FPGA.scala
-A	apps/src/RGBConvert.scala
-M	src/spatial/api/RegisterFile.scala
-M	src/spatial/codegen/scalagen/ScalaGenRegFile.scala
-M	src/spatial/codegen/scalagen/resources/Data.scala
-M	src/spatial/codegen/scalagen/resources/LineBuffer.scala
+M	src/spatial/api/Controllers.scala
+M	src/spatial/api/DRAMs.scala
+M	src/spatial/codegen/scalagen/ScalaGenDRAM.scala
+M	src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
+M	test/spatial/tests/SpatialTests.scala
 
-commit 492a722c8c2cc141a81bd73b7a11d3e4dd0e040c
+commit d24b8ec5d048b22fb040f66e546bc4d396168ab0
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Mar 17 03:37:47 2017 -0700
+Date:   Tue Mar 21 20:33:31 2017 -0700
 
-    fix added enable to sram loads
+    Fix bug with generated Array operations not using Number as iterators
 
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/Spatial.scala
+A	src/spatial/codegen/scalagen/ScalaGenSpatialArrayExt.scala
 
-commit 5b9a5b6339986503d6c37ab82067e63f19b95261
-Merge: 8a634ae 83c181b
+commit 89bae1658554a4d610a22316c9f0bfe29eed3460
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Mar 21 20:13:40 2017 -0700
+
+    add mem fixpt
+
+M	apps/src/UnitTests.scala
+
+commit a4238fb92b0ec5a915f9f747d935605aae935d7d
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Mar 17 03:33:58 2017 -0700
+Date:   Tue Mar 21 20:10:16 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into compile
-
-commit 8a634ae53cebd0f586654c3e16e01c89da53f84d
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Mar 17 03:33:41 2017 -0700
-
-    Convolution fix WIP. Added LineBufferLoad, fixed register file shift, added Matrix host type. Added enables to SRAM, LineBuffer, and regFile loads. Fixed bug with start/end calculation in unaligned DRAM load/store
+    Added preliminary version of state machines - still needs some debugging and frontend changes, but this is roughly how it will look. Fixed bug with users/readers of map result in outer reduce
 
 M	apps/src/Convolution_CGRA.scala
 M	apps/src/Convolution_FPGA.scala
 M	src/spatial/Spatial.scala
-M	src/spatial/analysis/MemoryAnalyzer.scala
-M	src/spatial/analysis/NodeClasses.scala
-M	src/spatial/api/Counters.scala
-M	src/spatial/api/DRAMTransfers.scala
-M	src/spatial/api/DRAMs.scala
-M	src/spatial/api/HostTransfer.scala
-M	src/spatial/api/LineBuffers.scala
-A	src/spatial/api/Matrix.scala
-M	src/spatial/api/Ranges.scala
-M	src/spatial/api/RegisterFile.scala
-M	src/spatial/api/SRAMs.scala
-M	src/spatial/api/StagedUtils.scala
-M	src/spatial/api/UnrolledOps.scala
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/cppgen/CppGenUnrolled.scala
-M	src/spatial/codegen/pirgen/PIRScheduler.scala
-M	src/spatial/codegen/scalagen/ScalaGenDRAM.scala
-M	src/spatial/codegen/scalagen/ScalaGenHostTransfer.scala
-M	src/spatial/codegen/scalagen/ScalaGenLineBuffer.scala
-M	src/spatial/codegen/scalagen/ScalaGenRegFile.scala
-M	src/spatial/codegen/scalagen/ScalaGenSRAM.scala
-M	src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
-M	src/spatial/codegen/scalagen/resources/Data.scala
-M	src/spatial/codegen/simgen/SimGenSRAM.scala
-M	src/spatial/codegen/simgen/SimGenUnrolled.scala
-M	src/spatial/transform/UnrollingTransformer.scala
-
-commit 2a6398ea81cb9d00e1bca456a9fcac1eaa721433
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Mar 16 19:42:34 2017 -0700
-
-    Scala generation for line buffer, register file. Added invalid data simulation in Scala plus array bounds exception checking - should make optional later. Convolution is nearly working, except for a mistake somewhere with line buffer addressing.
-
-M	apps/src/Convolution_FPGA.scala
-M	src/spatial/Spatial.scala
-M	src/spatial/api/DRAMTransfers.scala
-M	src/spatial/api/LineBuffers.scala
-M	src/spatial/api/RegisterFile.scala
-A	src/spatial/codegen/scalagen/ScalaGenBits.scala
-M	src/spatial/codegen/scalagen/ScalaGenDRAM.scala
-M	src/spatial/codegen/scalagen/ScalaGenFIFO.scala
-A	src/spatial/codegen/scalagen/ScalaGenLineBuffer.scala
-A	src/spatial/codegen/scalagen/ScalaGenMemories.scala
-A	src/spatial/codegen/scalagen/ScalaGenRegFile.scala
-M	src/spatial/codegen/scalagen/ScalaGenSRAM.scala
-A	src/spatial/codegen/scalagen/ScalaGenSpatialBool.scala
-A	src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
-A	src/spatial/codegen/scalagen/ScalaGenSpatialFltPt.scala
-A	src/spatial/codegen/scalagen/ScalaGenSpatialStruct.scala
-M	src/spatial/codegen/scalagen/ScalaGenStream.scala
-M	src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
-M	src/spatial/codegen/scalagen/ScalaGenVector.scala
-M	src/spatial/codegen/scalagen/resources/Counter.scala
-A	src/spatial/codegen/scalagen/resources/Data.scala
-A	src/spatial/codegen/scalagen/resources/LineBuffer.scala
-
-commit 4b78ce92bfe8063aa31680de97d4a51161f80346
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Mar 15 02:31:29 2017 -0700
-
-    Fix issue with escaping symbol calculation in Unit pipe transformer
-
-M	src/spatial/transform/UnitPipeTransformer.scala
-
-commit 5513c17f6d4d64b5ccc2b45e6caeb80eb420c78d
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Mar 14 23:57:30 2017 -0700
-
-    Add hack for Vectors to be able to have evidence of Bits - may need to fix this later, as the hack effectively means Vector frontend types don't usually have implicit evidence of Staged. Fixed mistake in setting dispatch/ports during reg read CSE
-
-M	apps/src/Convolution_FPGA.scala
-M	src/spatial/Spatial.scala
-M	src/spatial/analysis/BankingMetadata.scala
-M	src/spatial/analysis/DimensionAnalyzer.scala
-M	src/spatial/analysis/MemoryAnalyzer.scala
+M	src/spatial/analysis/ControlSignalAnalyzer.scala
 M	src/spatial/analysis/NodeClasses.scala
 M	src/spatial/analysis/NodeUtils.scala
-M	src/spatial/analysis/SpatialAccessAnalyzer.scala
+M	src/spatial/analysis/PipeLevelAnalyzer.scala
 M	src/spatial/analysis/SpatialMetadata.scala
-M	src/spatial/api/DRAMTransfers.scala
-M	src/spatial/api/LineBuffers.scala
-M	src/spatial/api/UnrolledOps.scala
-M	src/spatial/api/Vectors.scala
-M	src/spatial/transform/RegReadCSE.scala
-
-commit a147dad744198f58d09f1a39bbaf2ebd64cdd23b
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Mar 14 00:58:38 2017 -0700
-
-    FPGA convolution app
-
-A	apps/src/Convolution_FPGA.scala
-
-commit e841ccb9be31e2a33a60ff138ae46f5efd973ebc
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Mar 14 00:58:18 2017 -0700
-
-    Added infrastructure for convolution + apps for CGRA and FPGA. Convolution apps not yet compiling, no codegen rules for linebuffer or regfile
-
-A	apps/src/Convolution_CGRA.scala
-M	src/spatial/Spatial.scala
-M	src/spatial/analysis/MemoryAnalyzer.scala
-M	src/spatial/analysis/NodeClasses.scala
-M	src/spatial/api/DRAMTransfers.scala
-M	src/spatial/api/DRAMs.scala
-M	src/spatial/api/LineBuffers.scala
-M	src/spatial/api/Ranges.scala
-M	src/spatial/api/RegisterFile.scala
+M	src/spatial/api/Controllers.scala
 M	src/spatial/api/SRAMs.scala
-D	src/spatial/api/ShiftRegisters.scala
-M	src/spatial/api/Vectors.scala
-
-commit 6a8d348b593ec2272919d49b70047bdab3ee58b9
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Mar 13 02:33:32 2017 -0700
-
-    Fix issue where some dependents weren't being caught in Unit Pipe inserter. Should fix #9
-
+M	src/spatial/api/SpatialExceptions.scala
+A	src/spatial/api/StateMachines.scala
+A	src/spatial/api/Switches.scala
+M	src/spatial/api/UnrolledOps.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/pirgen/PIRCommonExp.scala
+A	src/spatial/codegen/scalagen/ScalaGenStateMachine.scala
+A	src/spatial/transform/SwitchFlattener.scala
+A	src/spatial/transform/SwitchTransformer.scala
 M	src/spatial/transform/UnitPipeTransformer.scala
+M	src/spatial/transform/UnrollingTransformer.scala
+A	test/spatial/tests/FSMTests.scala
 
-commit 613b7efc228d2a538b1b674e928fca32c06d820e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Mar 13 02:13:25 2017 -0700
+commit 2252b29aaadde3312069d08516ddb154df9fa396
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Mar 21 19:51:06 2017 -0700
 
-    Fix BlackScholes (use Float instead of Q16.16 for now)
+    parallelize kmeans loading, remove branch in chiselgenunrolled, line 121, to see if this breaks anything because this is now the correct thing to do for kmeans
+
+M	apps/src/Kmeans.scala
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/cppgen/CppGenFIFO.scala
+M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	src/spatial/codegen/cppgen/CppGenReg.scala
+M	src/spatial/codegen/cppgen/resources/fringeSW/DUTTester.h
+
+commit 133098d1eda5a3c673f5ede63c8d1bc807b10837
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Mar 20 19:15:39 2017 -0700
+
+    fix gda
+
+M	apps/src/GDA.scala
+
+commit a940b5f27cb52a551b59e609815d282bc57d0157
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Mar 20 18:27:14 2017 -0700
+
+    fix scalar fixpt math
+
+M	apps/src/MatMult_outer.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+
+commit 09e4ae288f6f611ff109ef6067508fdedb47b12e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Mar 20 16:43:51 2017 -0700
+
+    fix gdaaaaaa
 
 M	apps/src/BlackScholes.scala
-M	src/spatial/Spatial.scala
-M	src/spatial/transform/UnitPipeTransformer.scala
-
-commit a3afb173a4b0b976f382a0170397a2454b033758
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Mar 13 01:40:20 2017 -0700
-
-    Fix issue with register read CSE creating unused duplicates
-
-M	src/spatial/analysis/BankingMetadata.scala
-M	src/spatial/transform/RegReadCSE.scala
-
-commit 8a92a2a2e12df4b8e57b1721503d6bebfc89c472
-Merge: 33664c1 9709406
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Mar 13 01:00:32 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into compile
-
-commit 33664c12e61bc4d71ee8804711911f1c9088c44b
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Mar 9 19:24:56 2017 -0800
-
-    Dimension analysis - made error message clearer for DRAM
-
-M	src/spatial/analysis/DimensionAnalyzer.scala
-M	src/spatial/api/SpatialExceptions.scala
-M	test/spatial/tests/SpatialTests.scala
+M	apps/src/GDA.scala
+M	apps/src/Kmeans.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
 ```
 
 Argon commit
 ```
-commit bd95867cbfaa16cdcb9219c347aa96c0215ad5aa
-Merge: 82a837d 9a3910e
+commit 34ca350b09b79cfecae699522cb89655d973a1fe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 20 01:26:58 2017 -0700
+Date:   Wed Mar 22 17:59:08 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga'
+    add innerouter exception
 
-commit 9a3910e4048007e93e6e63ce482fe2e94b9cf1d5
-Merge: 20b3874 9fe4087
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Mar 19 16:15:58 2017 -0700
-
-    Merge remote-tracking branch 'origin/compile' into fpga
-
-commit 9fe40874ef4f9c8aa81efa3f1bec0d82c63efedc
-Merge: 932fe36 7d7721d
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Mar 17 03:34:40 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into compile
-
-commit 932fe3661b8352751b5ec14650a21e6625c88f03
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Mar 16 19:43:00 2017 -0700
-
-    Removed dependency on GenFixPt and GenFltPt in GenMixedNumeric
-
-M	src/argon/codegen/Codegen.scala
-M	src/argon/codegen/scalagen/ScalaGenMixedNumeric.scala
 M	src/argon/core/Exceptions.scala
-
-commit f85a4002c74241282df21598ef3baeaabdd8005e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Mar 14 23:58:39 2017 -0700
-
-    Don't mirror metadata with ignore flag. Prefer pre-existing Effects and Dependencies during mirroring rather than mirrored metadata
-
-M	src/argon/core/Effects.scala
-M	src/argon/core/Metadata.scala
-M	src/argon/transform/Transformer.scala
-M	src/argon/typeclasses/CustomBitWidths.scala
-
-commit bc3c8bc353af0b56e0c5daab3d53aecbe5794c7d
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon Mar 13 02:13:43 2017 -0700
-
-    Fix FltConvert mirror
-
-M	src/argon/ops/FltPt.scala
 ```
 
 Virtualized commit
@@ -374,4 +239,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-20_01-27-28 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 05308 | Argon- bd958 | Virtualized- bdbad
+Creation Time- 2017-03-23_11-28-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 9db6e | Argon- 34ca3 | Virtualized- bdbad
