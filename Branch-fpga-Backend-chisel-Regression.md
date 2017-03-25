@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 24 20:30:17 PDT 2017
+Edited at Fri Mar 24 21:42:38 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,31 +7,31 @@ Edited at Fri Mar 24 20:30:17 PDT 2017
 
 
 
-**pass.9_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DeviceMemcpy.csv)  
-**pass.8_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleSequential.csv)  
-**pass.7_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
-**pass.6_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest2D.csv)  
-**pass.5_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
-**pass.4_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Niter.csv)  
-**pass.3_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FileSplitter.csv)  
 **pass.2_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BubbledWriteTest.csv)  
 **pass.24_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtMem.csv)  
-**pass.23_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtInOutArg.csv)  
-**pass.22_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
-**pass.21_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ChangingCtrMax.csv)  
 **pass.1_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MultiplexedWriteTest.csv)  
 **pass.19_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce2D.csv)  
-**pass.18_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_UnalignedLd.csv)  
 **pass.17_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce1D.csv)  
 **pass.16_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Memcpy2D.csv)  
-**pass.15_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleFold.csv)  
-**pass.14_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleReduce.csv)  
 **pass.13_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
 **pass.12_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ParFifoLoad.csv)  
-**pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
-**pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
+<----------------failed_compile_cpp_crash.9_DeviceMemcpy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DeviceMemcpy.csv)  
+<----------------failed_compile_cpp_crash.8_SimpleSequential[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleSequential.csv)  
+<----------------failed_compile_cpp_crash.6_MemTest2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest2D.csv)  
+<----------------failed_compile_cpp_crash.5_MemTest1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
+<----------------failed_compile_cpp_crash.4_Niter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Niter.csv)  
+<----------------failed_compile_cpp_crash.3_FileSplitter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FileSplitter.csv)  
+<----------------failed_compile_cpp_crash.23_FixPtInOutArg[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtInOutArg.csv)  
+<----------------failed_compile_cpp_crash.22_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
+<----------------failed_compile_cpp_crash.21_ChangingCtrMax[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ChangingCtrMax.csv)  
+<----------------failed_compile_cpp_crash.18_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_UnalignedLd.csv)  
+<----------------failed_compile_cpp_crash.15_SimpleFold[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleFold.csv)  
+<----------------failed_compile_cpp_crash.14_SimpleReduce[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleReduce.csv)  
+<----------------failed_compile_cpp_crash.11_SingleFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
+<----------------failed_compile_cpp_crash.0_InOutArg[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
 <----------------failed_compile_backend_crash.20_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SequentialWrites.csv)  
+<----------------------------failed_app_initialized.7_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 
 
 # SPARSE:
@@ -47,8 +47,8 @@ Edited at Fri Mar 24 20:30:17 PDT 2017
 
 
 **pass.2_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProductFSM.csv)  
-<----failed_execution_validation.1_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
-<----failed_execution_validation.0_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
+<----------------failed_compile_cpp_crash.1_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
+<----------------failed_compile_cpp_crash.0_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
 
 
 # DENSE:
@@ -81,40 +81,29 @@ Edited at Fri Mar 24 20:30:17 PDT 2017
 
 Spatial commit
 ```
-commit 8b4596ba9d71d20e47cf6f4d83d624dc3588cc3a
-Merge: 10852c6 d8c3a58
+commit 0763ace9c2a7ae57049ff2dc8825b9ac131f200a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 24 18:31:31 2017 -0700
+Date:   Fri Mar 24 18:42:46 2017 -0700
 
-    fix damn chisel breaking output wire assignments in sram. merge linebuf stuff
+    get rid of some of those new damn errors that chisel3 just created
 
-commit d8c3a580dbb4f01013805c12807fef1534eb2a07
-Author: Stefan Hadjis <shadjis@stanford.edu>
-Date:   Fri Mar 24 18:00:26 2017 -0700
-
-    update lb and sr to new node API
-
-M	src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-
-commit 8d872264488376f0768971b1a088a1eaded8cb53
-Author: Stefan Hadjis <shadjis@stanford.edu>
-Date:   Fri Mar 24 17:41:53 2017 -0700
-
-    linebuf and sr templates and codegen files
-
-M	src/spatial/Spatial.scala
-A	src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-A	src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/templates/LineBuffer.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/templates/ParallelShiftReg.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/templates/ParallelShiftRegFile.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/templates/RegFile.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/ParallelShiftReg.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/ParallelShiftRegFile.scala
-A	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/RegFile.scala
+M	apps/src/DotProduct.scala
+M	src/spatial/codegen/chiselgen/resources/app-level/Top.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiter.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Fringe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FringeZynq.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MuxN.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/RegFile.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/SRAM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Fragmenter.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/Parameters.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/axi4/RegisterRouter.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/ParallelShiftRegFile.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/RegFile.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -146,4 +135,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-24_18-31-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8b459 | Argon- c070c | Virtualized- bdbad
+Creation Time- 2017-03-24_18-42-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0763a | Argon- c070c | Virtualized- bdbad
