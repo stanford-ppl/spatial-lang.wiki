@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 27 14:07:01 PDT 2017
+Edited at Mon Mar 27 15:45:26 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,29 +81,30 @@ Edited at Mon Mar 27 14:07:01 PDT 2017
 
 Spatial commit
 ```
-commit 56b7947bd8560f36e813efa27f1e609d46675662
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Mar 26 17:11:21 2017 -0700
+commit facc7322f21be20134308fe46947c48c76b5a555
+Author: raghu <raghup17@gmail.com>
+Date:   Mon Mar 27 14:46:59 2017 -0700
 
-    work on convolution
+    Add VCS Makefile rules
+    Modify Zynq Makefile rules to reflect the new directory (verilog-zynq)
+    where verilog files get generated
+    Fix spacing issues in help text
 
-M	src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	src/spatial/codegen/chiselgen/ChiselGenMath.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
+M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
 ```
 
 Argon commit
 ```
-commit 851deaca37db62b1ac4a20c93c42a73055d753e0
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Mar 26 17:11:05 2017 -0700
+commit 5c42e9ced5d802e43a7bbdb9a42170427ad59e5d
+Author: raghu <raghup17@gmail.com>
+Date:   Mon Mar 27 14:47:53 2017 -0700
 
-    add import to substreams
+    Copy over fringeVCS, vcs.mk into gen directory
+    Remove target checking from Instantiator codegen
 
 M	src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	src/argon/codegen/cppgen/CppCodegen.scala
 ```
 
 Virtualized commit
@@ -123,4 +124,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-27_12-43-53 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 56b79 | Argon- 851de | Virtualized- bdbad
+Creation Time- 2017-03-27_14-48-52 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- facc7 | Argon- 5c42e | Virtualized- bdbad
