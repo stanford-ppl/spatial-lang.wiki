@@ -1,0 +1,58 @@
+000 ▁ = failed_app_initialized
+000 ▂ = failed_app_not_written 
+000 ▃ = failed_app_spatial_compile 
+000 ▄ = failed_compile_backend_crash or failed_compile_cpp_crash  
+000 ▅ = failed_execution_backend_crash  
+000 ▆ = failed_execution_nonexistent_validation  
+000 ▇ = failed_execution_validation  
+000 █ = Success
+000 □ = unknown
+00  KEY:
+1
+1
+1
+1 
+Dense:
+Dense|BlackScholes                                ,,▄
+Dense|DotProduct                                  ,,▄
+Dense|GDA                                         ,,█
+Dense|Kmeans                                      ,,▄
+Dense|MatMult_inner                               ,,▄
+Dense|MatMult_outer                               ,,█
+Dense|OuterProduct                                ,,█
+Dense|TPCHQ6                                      ,,▄
+FSM:
+FSM|BasicCondFSM                                  ,,█
+FSM|BasicFSM                                      ,,█
+FSM|DotProductFSM                                 ,,▄
+Sparse:
+Sparse|ScatterGather                              ,,▄
+Sparse|SMV                                        ,,▂
+Unit:
+Unit|BlockReduce1D                                ,,█
+Unit|BlockReduce2D                                ,,█
+Unit|BubbledWriteTest                             ,,█
+Unit|ChangingCtrMax                               ,,▄
+Unit|DeviceMemcpy                                 ,,▄
+Unit|FifoLoad                                     ,,█
+Unit|FifoLoadStore                                ,,█
+Unit|FifoPushPop                                  ,,▄
+Unit|FileSplitter                                 ,,▄
+Unit|FixPtInOutArg                                ,,▄
+Unit|FixPtMem                                     ,,█
+Unit|InOutArg                                     ,,▄
+Unit|Memcpy2D                                     ,,█
+Unit|MemTest1D                                    ,,▄
+Unit|MemTest2D                                    ,,▄
+Unit|MultiplexedWriteTest                         ,,█
+Unit|Niter                                        ,,▄
+Unit|ParFifoLoad                                  ,,▄
+Unit|SequentialWrites                             ,,▄
+Unit|SimpleFold                                   ,,▄
+Unit|SimpleReduce                                 ,,▄
+Unit|SimpleSequential                             ,,▄
+Unit|SimpleTileLoadStore                          ,,█
+Unit|SingleFifoLoad                               ,,▄
+Unit|UnalignedLd                                  ,,▄
+Z Latest Update: 2017-03-27_12-43-53
+ZZ 2017-03-27_14-08-54 - Spatial 56b79 | Argon 851de | Virtualized bdbad
