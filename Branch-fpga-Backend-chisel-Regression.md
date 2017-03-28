@@ -1,5 +1,5 @@
 
-Edited at Tue Mar 28 15:25:19 PDT 2017
+Edited at Tue Mar 28 16:39:52 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -47,8 +47,8 @@ Edited at Tue Mar 28 15:25:19 PDT 2017
 
 
 **pass.2_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProductFSM.csv)  
+**pass.1_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
 **pass.0_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
-<----failed_execution_validation.1_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
 
 
 # DENSE:
@@ -81,15 +81,13 @@ Edited at Tue Mar 28 15:25:19 PDT 2017
 
 Spatial commit
 ```
-commit 6466cfb2901ae2c2ad0f030c9e892d8fb4fb0257
+commit 6cf4353bdd376e225f0e8446f0866c37957fa520
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 28 14:17:14 2017 -0700
+Date:   Tue Mar 28 14:26:01 2017 -0700
 
-    fix linebuf template error
+    fix BasicCondFSM because SRAM wasn't handling multiple writers' globalEns correctly'
 
-M	apps/src/Kmeans.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/LineBuffer.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -129,4 +127,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-28_14-17-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6466c | Argon- 33d03 | Virtualized- bdbad
+Creation Time- 2017-03-28_14-26-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6cf43 | Argon- 33d03 | Virtualized- bdbad
