@@ -1,5 +1,5 @@
 
-Edited at Tue Mar 28 13:22:01 PDT 2017
+Edited at Tue Mar 28 15:25:19 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,13 +81,15 @@ Edited at Tue Mar 28 13:22:01 PDT 2017
 
 Spatial commit
 ```
-commit 406b77542d6e8f904b61faafe1412729a48d9d25
+commit 6466cfb2901ae2c2ad0f030c9e892d8fb4fb0257
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 28 12:44:27 2017 -0700
+Date:   Tue Mar 28 14:17:14 2017 -0700
 
-    fix reg typo in linebuf gen
+    fix linebuf template error
 
-M	src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	apps/src/Kmeans.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/LineBuffer.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
 ```
 
 Argon commit
@@ -127,4 +129,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-28_12-44-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 406b7 | Argon- 33d03 | Virtualized- bdbad
+Creation Time- 2017-03-28_14-17-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6466c | Argon- 33d03 | Virtualized- bdbad
