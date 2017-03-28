@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 27 23:14:33 PDT 2017
+Edited at Tue Mar 28 02:58:00 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,15 +81,14 @@ Edited at Mon Mar 27 23:14:33 PDT 2017
 
 Spatial commit
 ```
-commit 2b312c861173d5d42d6bf4ba7722806284cab94a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 27 22:21:52 2017 -0700
+commit ae59f8c071c0e6c2e6cd65c12be622ed156d302e
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Mar 28 00:10:31 2017 -0700
 
-    fix hanging issue for some cases
+    Fix getArg issue - the method was not returning the read value, hence no
+    surprises that the app was not reading the right value.
 
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Sequential.scala
+M	src/spatial/codegen/cppgen/resources/fringeVCS/FringeContextVCS.h
 ```
 
 Argon commit
@@ -129,4 +128,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-27_22-21-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- vcs | Spatial- 2b312 | Argon- 33d03 | Virtualized- bdbad
+Creation Time- 2017-03-28_00-11-28 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- ae59f | Argon- 33d03 | Virtualized- bdbad
