@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 27 19:37:29 PDT 2017
+Edited at Mon Mar 27 20:35:18 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,12 +81,17 @@ Edited at Mon Mar 27 19:37:29 PDT 2017
 
 Spatial commit
 ```
-commit 54f99c494a8e6c57a4eccee5e23bd0c2cb26baff
+commit 3de8e5d854f77829def52ab0e0ee7e2fd86118a6
 Author: raghu <raghup17@gmail.com>
-Date:   Mon Mar 27 17:13:13 2017 -0700
+Date:   Mon Mar 27 18:59:21 2017 -0700
 
-    Finish simulation upon context destroy
+    Break up readReg into two stages: readRegAddr and readRegRdata.
+    Add readRegAddr to a pending list of ops which will receive a response
+    in the next cycle. This is to ensure that rdata is correctly reflected.
+    Also print out cycle count every 10000 cycles
 
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/Top-harness.sv
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
 M	src/spatial/codegen/cppgen/resources/fringeVCS/FringeContextVCS.h
 ```
 
@@ -118,4 +123,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-27_17-13-32 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 54f99 | Argon- 6910b | Virtualized- bdbad
+Creation Time- 2017-03-27_19-00-34 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 3de8e | Argon- 6910b | Virtualized- bdbad
