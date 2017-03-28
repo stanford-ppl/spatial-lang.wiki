@@ -1,5 +1,5 @@
 
-Edited at Mon Mar 27 17:55:35 PDT 2017
+Edited at Mon Mar 27 19:37:29 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,34 +81,24 @@ Edited at Mon Mar 27 17:55:35 PDT 2017
 
 Spatial commit
 ```
-commit 88a77338af8a777363f39fcd8437b87124424b4d
+commit 54f99c494a8e6c57a4eccee5e23bd0c2cb26baff
 Author: raghu <raghup17@gmail.com>
-Date:   Mon Mar 27 16:58:44 2017 -0700
+Date:   Mon Mar 27 17:13:13 2017 -0700
 
-    Add symlinks to Makefile
+    Finish simulation upon context destroy
 
-M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
+M	src/spatial/codegen/cppgen/resources/fringeVCS/FringeContextVCS.h
 ```
 
 Argon commit
 ```
-commit 0d10feba48bf6ea231ee623e07264a926105650a
-Merge: 5c42e9c 2fa5570
+commit 6910b729edde0300bbdb38b2c87bc346461f64c4
 Author: raghu <raghup17@gmail.com>
-Date:   Mon Mar 27 14:55:12 2017 -0700
+Date:   Mon Mar 27 16:59:23 2017 -0700
 
-    Merge branch 'fpga' into vcs
+    call load(), and delete context
 
-commit 2fa55705293d0b5000a4e87cbb8e6fc21a10ca82
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 27 14:55:58 2017 -0700
-
-    needsFPType push
-
-M	src/argon/codegen/Codegen.scala
-M	src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	src/argon/codegen/chiselgen/ChiselGenFltPt.scala
-M	src/argon/codegen/cppgen/CppGenFixPt.scala
+M	src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -128,4 +118,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-27_16-59-10 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 88a77 | Argon- 0d10f | Virtualized- bdbad
+Creation Time- 2017-03-27_17-13-32 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 54f99 | Argon- 6910b | Virtualized- bdbad
