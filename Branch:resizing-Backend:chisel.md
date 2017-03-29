@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 15:03:55 PDT 2017
+Edited at Wed Mar 29 16:20:35 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -21,7 +21,6 @@ Edited at Wed Mar 29 15:03:55 PDT 2017
 **pass.21_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_ChangingCtrMax.csv)  
 **pass.20_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_SequentialWrites.csv)  
 **pass.1_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_MultiplexedWriteTest.csv)  
-**pass.19_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_BlockReduce2D.csv)  
 **pass.18_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_UnalignedLd.csv)  
 **pass.17_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_BlockReduce1D.csv)  
 **pass.16_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_Memcpy2D.csv)  
@@ -32,6 +31,8 @@ Edited at Wed Mar 29 15:03:55 PDT 2017
 **pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_SimpleTileLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_InOutArg.csv)  
+<------------failed_execution_hanging.19_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_BlockReduce2D.csv)  
+<----------------------------failed_app_initialized.19_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_BlockReduce2D.csv)  
 
 
 # SPARSE:
@@ -80,17 +81,15 @@ Edited at Wed Mar 29 15:03:55 PDT 2017
 
 Spatial commit
 ```
-commit f942339604714540f850515006336b358d6ea1e4
+commit 4d89f3f53c42fdcd5c0a99dfff9b325e5769cac7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 29 11:18:13 2017 -0700
+Date:   Wed Mar 29 11:56:47 2017 -0700
 
-    go back to working linebuf changes that somehow got deleted, make convolution closer to correct
+    fix getarg negative numbers, still need to fix getmem
 
 M	apps/src/Convolution_FPGA.scala
-M	src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/LineBuffer.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
@@ -121,4 +120,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-29_11-18-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- f9423 | Argon- 75494 | Virtualized- bdbad
+Creation Time- 2017-03-29_11-56-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- 4d89f | Argon- 75494 | Virtualized- bdbad
