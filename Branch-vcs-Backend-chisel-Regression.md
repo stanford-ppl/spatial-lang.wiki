@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 01:49:36 PDT 2017
+Edited at Wed Mar 29 05:34:27 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -9,29 +9,29 @@ Edited at Wed Mar 29 01:49:36 PDT 2017
 
 **pass.9_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_DeviceMemcpy.csv)  
 **pass.8_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SimpleSequential.csv)  
+**pass.7_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FifoLoad.csv)  
 **pass.6_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_MemTest2D.csv)  
 **pass.5_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_MemTest1D.csv)  
 **pass.4_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_Niter.csv)  
 **pass.3_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FileSplitter.csv)  
+**pass.2_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BubbledWriteTest.csv)  
+**pass.24_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FixPtMem.csv)  
 **pass.23_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FixPtInOutArg.csv)  
 **pass.22_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FifoPushPop.csv)  
 **pass.21_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_ChangingCtrMax.csv)  
+**pass.20_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SequentialWrites.csv)  
+**pass.1_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_MultiplexedWriteTest.csv)  
+**pass.19_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BlockReduce2D.csv)  
+**pass.18_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_UnalignedLd.csv)  
+**pass.17_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BlockReduce1D.csv)  
+**pass.16_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_Memcpy2D.csv)  
+**pass.15_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SimpleFold.csv)  
 **pass.14_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SimpleReduce.csv)  
+**pass.13_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FifoLoadStore.csv)  
+**pass.12_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_ParFifoLoad.csv)  
+**pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SingleFifoLoad.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_InOutArg.csv)  
-<----failed_execution_validation.7_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FifoLoad.csv)  
-<----failed_execution_validation.2_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BubbledWriteTest.csv)  
-<----failed_execution_validation.24_FixPtMem[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FixPtMem.csv)  
-<----failed_execution_validation.20_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SequentialWrites.csv)  
-<----failed_execution_validation.1_MultiplexedWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_MultiplexedWriteTest.csv)  
-<----failed_execution_validation.19_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BlockReduce2D.csv)  
-<----failed_execution_validation.18_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_UnalignedLd.csv)  
-<----failed_execution_validation.17_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BlockReduce1D.csv)  
-<----failed_execution_validation.16_Memcpy2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_Memcpy2D.csv)  
-<----failed_execution_validation.15_SimpleFold[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SimpleFold.csv)  
-<----failed_execution_validation.13_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FifoLoadStore.csv)  
-<----failed_execution_validation.12_ParFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_ParFifoLoad.csv)  
-<----failed_execution_validation.11_SingleFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SingleFifoLoad.csv)  
-<----failed_execution_validation.10_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SimpleTileLoadStore.csv)  
+<----------------failed_compile_backend_crash.10_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SimpleTileLoadStore.csv)  
 
 
 # SPARSE:
@@ -46,22 +46,22 @@ Edited at Wed Mar 29 01:49:36 PDT 2017
 
 
 
+**pass.2_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_DotProductFSM.csv)  
 **pass.1_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BasicCondFSM.csv)  
 **pass.0_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BasicFSM.csv)  
-<----failed_execution_validation.2_DotProductFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_DotProductFSM.csv)  
 
 
 # DENSE:
 
 
 
+**pass.5_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_OuterProduct.csv)  
+**pass.4_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_MatMult_outer.csv)  
+**pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_GDA.csv)  
 **pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_MatMult_inner.csv)  
+**pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_DotProduct.csv)  
+**pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_TPCHQ6.csv)  
 <----failed_execution_validation.6_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_Kmeans.csv)  
-<----failed_execution_validation.5_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_OuterProduct.csv)  
-<----failed_execution_validation.4_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_MatMult_outer.csv)  
-<----failed_execution_validation.3_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_GDA.csv)  
-<----failed_execution_validation.1_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_DotProduct.csv)  
-<----failed_execution_validation.0_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_TPCHQ6.csv)  
 
 
 ***
@@ -80,14 +80,15 @@ Edited at Wed Mar 29 01:49:36 PDT 2017
 
 Spatial commit
 ```
-commit 878e44c3326c42d6bc4cb1d583b783be4d6bbcbd
-Author: raghu <raghup17@gmail.com>
-Date:   Tue Mar 28 18:56:14 2017 -0700
+commit 272ce84306ef5c4df7fdc4fd7919a7a05ffe8443
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Mar 28 20:14:00 2017 -0700
 
-    Changes for SimpleTileLoadStore. App fails beyond one burst.
+    integrate resizing
 
+M	apps/src/UnitTests.scala
 M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/WidthConverterFIFO.scala
 ```
 
 Argon commit
@@ -118,4 +119,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-28_18-56-41 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 878e4 | Argon- 75494 | Virtualized- bdbad
+Creation Time- 2017-03-28_20-14-51 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 272ce | Argon- 75494 | Virtualized- bdbad
