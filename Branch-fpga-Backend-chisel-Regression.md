@@ -1,5 +1,5 @@
 
-Edited at Tue Mar 28 16:39:52 PDT 2017
+Edited at Tue Mar 28 17:51:40 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -55,14 +55,13 @@ Edited at Tue Mar 28 16:39:52 PDT 2017
 
 
 
-**pass.6_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
+**pass.5_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 **pass.4_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 **pass.2_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
-<----failed_execution_validation.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
-<----failed_execution_validation.5_BlackScholes[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlackScholes.csv)  
+<----failed_execution_validation.6_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 
 
 ***
@@ -74,40 +73,31 @@ Edited at Tue Mar 28 16:39:52 PDT 2017
 
 # Pass Comments:
 
- (BlackScholes)  Remember to change the exp, square, and log hacks, which was a hack so we can used fix point numbers
+ (SimpleFold)  Here is an example for how to leave regression comments
 
 # Commits
 
 
 Spatial commit
 ```
-commit 6cf4353bdd376e225f0e8446f0866c37957fa520
+commit bad6e19c64f9269933d118aeb41ffb3058ee4505
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 28 14:26:01 2017 -0700
+Date:   Tue Mar 28 16:08:21 2017 -0700
 
-    fix BasicCondFSM because SRAM wasn't handling multiple writers' globalEns correctly'
+    add column to regression matrix
 
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
+M	README.md
 ```
 
 Argon commit
 ```
-commit 33d03db8a3076205924f3c5535e70d44ca283489
-Merge: 6910b72 a64450d
+commit 43a630fd3e93db1788684e9a8e3da4fced475f2b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 27 20:31:21 2017 -0700
+Date:   Tue Mar 28 16:04:03 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into vcs
+    fix assert on hashindexapply
 
-commit a64450d65f178bf545a533a923549580927cf0fe
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 27 17:00:30 2017 -0700
-
-    fix type system things and fix multifile=3 gen
-
-M	src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	src/argon/codegen/cppgen/CppGenHashMap.scala
 ```
 
 Virtualized commit
@@ -127,4 +117,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-28_14-26-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6cf43 | Argon- 33d03 | Virtualized- bdbad
+Creation Time- 2017-03-28_16-08-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- bad6e | Argon- 43a63 | Virtualized- bdbad
