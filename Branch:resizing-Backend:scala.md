@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 12:49:59 PDT 2017
+Edited at Wed Mar 29 13:42:45 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -80,17 +80,15 @@ Edited at Wed Mar 29 12:49:59 PDT 2017
 
 Spatial commit
 ```
-commit f942339604714540f850515006336b358d6ea1e4
+commit 4d89f3f53c42fdcd5c0a99dfff9b325e5769cac7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 29 11:18:13 2017 -0700
+Date:   Wed Mar 29 11:56:47 2017 -0700
 
-    go back to working linebuf changes that somehow got deleted, make convolution closer to correct
+    fix getarg negative numbers, still need to fix getmem
 
 M	apps/src/Convolution_FPGA.scala
-M	src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/LineBuffer.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
@@ -121,4 +119,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-29_11-18-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- resizing | Spatial- f9423 | Argon- 75494 | Virtualized- bdbad
+Creation Time- 2017-03-29_11-56-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- resizing | Spatial- 4d89f | Argon- 75494 | Virtualized- bdbad
