@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 04:01:10 PDT 2017
+Edited at Wed Mar 29 06:54:54 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -119,4 +119,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-28_20-14-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- 272ce | Argon- 75494 | Virtualized- bdbad
+Creation Time- 2017-03-28_20-15-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- 272ce | Argon- 75494 | Virtualized- bdbad
