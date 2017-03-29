@@ -1,5 +1,5 @@
 
-Edited at Tue Mar 28 22:16:07 PDT 2017
+Edited at Wed Mar 29 00:47:43 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -80,14 +80,17 @@ Edited at Tue Mar 28 22:16:07 PDT 2017
 
 Spatial commit
 ```
-commit ba649a8b558050120cd4c0df6e6568d049d7fb3a
+commit a4029382ea1fbc8e1de8b2870fc0107a3cbc9697
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 28 16:34:22 2017 -0700
+Date:   Tue Mar 28 17:45:13 2017 -0700
 
-    change regression file namse and make kmeans more interesting
+    change linebuf to use SRAM
 
-M	apps/src/Kmeans.scala
-M	bin/receive.sh
+M	apps/src/BlackScholes.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/LineBuffer.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
 ```
 
 Argon commit
@@ -118,4 +121,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-28_16-34-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ba649 | Argon- 43a63 | Virtualized- bdbad
+Creation Time- 2017-03-28_17-45-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- a4029 | Argon- 43a63 | Virtualized- bdbad
