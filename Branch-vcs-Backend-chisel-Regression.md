@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 08:27:46 PDT 2017
+Edited at Wed Mar 29 09:42:13 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -80,14 +80,18 @@ Edited at Wed Mar 29 08:27:46 PDT 2017
 
 Spatial commit
 ```
-commit 623892750e78b4c6ca81034bbe0d8df5d14fca7f
+commit 0c2d3b7eee7288dabe73e167c8b9b23fd95a5569
 Author: raghu <raghup17@gmail.com>
-Date:   Tue Mar 28 20:37:03 2017 -0700
+Date:   Tue Mar 28 21:00:28 2017 -0700
 
-    Add width converstion support for store streams
+    Expose MALLOC, MEMCPY, and FREE to simulator. Simulator can either
+    handle it itself or send it to other processes
 
-A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiterWidthConvert.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
+M	src/spatial/codegen/cppgen/resources/fringeVCS/FringeContextVCS.h
+M	src/spatial/codegen/cppgen/resources/fringeVCS/channel.h
+M	src/spatial/codegen/cppgen/resources/fringeVCS/commonDefs.h
+A	src/spatial/codegen/cppgen/resources/fringeVCS/simDefs.h
 ```
 
 Argon commit
@@ -118,4 +122,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-28_20-37-41 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 62389 | Argon- 75494 | Virtualized- bdbad
+Creation Time- 2017-03-28_21-01-06 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 0c2d3 | Argon- 75494 | Virtualized- bdbad
