@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 00:47:43 PDT 2017
+Edited at Wed Mar 29 03:16:14 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -80,16 +80,13 @@ Edited at Wed Mar 29 00:47:43 PDT 2017
 
 Spatial commit
 ```
-commit a4029382ea1fbc8e1de8b2870fc0107a3cbc9697
+commit a1e86bcc821108f943d0eb2e9f775da69bdbeac2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 28 17:45:13 2017 -0700
+Date:   Tue Mar 28 19:27:04 2017 -0700
 
-    change linebuf to use SRAM
+    fix linebuffer so it seems to be doing the proper thing now
 
-M	apps/src/BlackScholes.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/templates/LineBuffer.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
 ```
 
@@ -121,4 +118,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-28_17-45-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- a4029 | Argon- 43a63 | Virtualized- bdbad
+Creation Time- 2017-03-28_19-27-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- a1e86 | Argon- 43a63 | Virtualized- bdbad
