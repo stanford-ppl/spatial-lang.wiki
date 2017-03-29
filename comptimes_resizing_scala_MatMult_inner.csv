@@ -1,5 +1,6 @@
 Compile times (in seconds) by commit (0 = failure)
-times, 0, 21.6880, 22.1480, 22.8550
+times, 0, 21.6880, 22.1480, 22.8550, 21.9190
 Spatial c8778 | Argon 75494 | Virtualized bdbad
 Spatial f9423 | Argon 75494 | Virtualized bdbad
 Spatial 4d89f | Argon 75494 | Virtualized bdbad
+Spatial ea1f5 | Argon 75494 | Virtualized bdbad

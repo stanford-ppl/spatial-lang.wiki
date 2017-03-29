@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 13:42:45 PDT 2017
+Edited at Wed Mar 29 14:35:40 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -80,15 +80,14 @@ Edited at Wed Mar 29 13:42:45 PDT 2017
 
 Spatial commit
 ```
-commit 4d89f3f53c42fdcd5c0a99dfff9b325e5769cac7
+commit ea1f56d350aecc9a6f09cb91fa80255c4bbbd94a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 29 11:56:47 2017 -0700
+Date:   Wed Mar 29 12:01:12 2017 -0700
 
-    fix getarg negative numbers, still need to fix getmem
+    convolution got even closer with gold check done correctly. Fix signed comparisons in types
 
 M	apps/src/Convolution_FPGA.scala
-M	apps/src/UnitTests.scala
-M	src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
 ```
 
 Argon commit
@@ -119,4 +118,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-29_11-56-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- resizing | Spatial- 4d89f | Argon- 75494 | Virtualized- bdbad
+Creation Time- 2017-03-29_12-01-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- resizing | Spatial- ea1f5 | Argon- 75494 | Virtualized- bdbad
