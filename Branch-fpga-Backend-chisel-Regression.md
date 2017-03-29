@@ -1,5 +1,5 @@
 
-Edited at Tue Mar 28 17:51:40 PDT 2017
+Edited at Tue Mar 28 22:16:07 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -80,13 +80,14 @@ Edited at Tue Mar 28 17:51:40 PDT 2017
 
 Spatial commit
 ```
-commit bad6e19c64f9269933d118aeb41ffb3058ee4505
+commit ba649a8b558050120cd4c0df6e6568d049d7fb3a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 28 16:08:21 2017 -0700
+Date:   Tue Mar 28 16:34:22 2017 -0700
 
-    add column to regression matrix
+    change regression file namse and make kmeans more interesting
 
-M	README.md
+M	apps/src/Kmeans.scala
+M	bin/receive.sh
 ```
 
 Argon commit
@@ -117,4 +118,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-28_16-08-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- bad6e | Argon- 43a63 | Virtualized- bdbad
+Creation Time- 2017-03-28_16-34-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ba649 | Argon- 43a63 | Virtualized- bdbad
