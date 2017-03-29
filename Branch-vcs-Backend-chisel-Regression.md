@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 05:34:27 PDT 2017
+Edited at Wed Mar 29 08:27:46 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -31,7 +31,7 @@ Edited at Wed Mar 29 05:34:27 PDT 2017
 **pass.12_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_ParFifoLoad.csv)  
 **pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SingleFifoLoad.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_InOutArg.csv)  
-<----------------failed_compile_backend_crash.10_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SimpleTileLoadStore.csv)  
+<----failed_execution_validation.10_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SimpleTileLoadStore.csv)  
 
 
 # SPARSE:
@@ -80,15 +80,14 @@ Edited at Wed Mar 29 05:34:27 PDT 2017
 
 Spatial commit
 ```
-commit 272ce84306ef5c4df7fdc4fd7919a7a05ffe8443
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 28 20:14:00 2017 -0700
+commit 623892750e78b4c6ca81034bbe0d8df5d14fca7f
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Mar 28 20:37:03 2017 -0700
 
-    integrate resizing
+    Add width converstion support for store streams
 
-M	apps/src/UnitTests.scala
-M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/WidthConverterFIFO.scala
+A	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOArbiterWidthConvert.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
 ```
 
 Argon commit
@@ -119,4 +118,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-28_20-14-51 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 272ce | Argon- 75494 | Virtualized- bdbad
+Creation Time- 2017-03-28_20-37-41 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 62389 | Argon- 75494 | Virtualized- bdbad
