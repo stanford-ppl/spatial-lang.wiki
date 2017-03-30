@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 20:48:30 PDT 2017
+Edited at Thu Mar 30 01:30:28 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -80,14 +80,14 @@ Edited at Wed Mar 29 20:48:30 PDT 2017
 
 Spatial commit
 ```
-commit b60ca0d90f1a645c3e77686769f20683d4ef8f36
+commit 04bf7d0977e2d2717cb7e3c95f04601927159e23
 Author: raghu <raghup17@gmail.com>
-Date:   Wed Mar 29 14:06:03 2017 -0700
+Date:   Wed Mar 29 18:02:29 2017 -0700
 
-    Explicitly tie rst of depulser to ~command to avoid random assignments
-    and spurious hangs
+    Write and read the entire burst of DRAM data
 
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Fringe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/Top-harness.sv
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
 ```
 
 Argon commit
@@ -119,4 +119,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-29_14-06-38 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- b60ca | Argon- 45ad7 | Virtualized- bdbad
+Creation Time- 2017-03-29_18-02-50 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 04bf7 | Argon- 45ad7 | Virtualized- bdbad
