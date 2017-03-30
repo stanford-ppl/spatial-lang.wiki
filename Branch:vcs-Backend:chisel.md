@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 19:22:41 PDT 2017
+Edited at Wed Mar 29 20:48:30 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -80,20 +80,14 @@ Edited at Wed Mar 29 19:22:41 PDT 2017
 
 Spatial commit
 ```
-commit 3a3d8bad7a7561eb0ac684c975f1f33d28a2574f
+commit b60ca0d90f1a645c3e77686769f20683d4ef8f36
 Author: raghu <raghup17@gmail.com>
-Date:   Wed Mar 29 13:26:26 2017 -0700
+Date:   Wed Mar 29 14:06:03 2017 -0700
 
-    1. Add DRAM handling support to sim.cpp and Top-harness.sv.
-    2. Widen DRAM addr width and scalar reg with to 64 bits as addresses can
-    be more than 32-bits wide.
+    Explicitly tie rst of depulser to ~command to avoid random assignments
+    and spurious hangs
 
-M	src/spatial/codegen/chiselgen/resources/app-level/Top.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Fringe.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/Top-harness.sv
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
-M	src/spatial/codegen/cppgen/resources/fringeVCS/FringeContextVCS.h
 ```
 
 Argon commit
@@ -125,4 +119,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-29_13-28-20 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 3a3d8 | Argon- 45ad7 | Virtualized- bdbad
+Creation Time- 2017-03-29_14-06-38 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- b60ca | Argon- 45ad7 | Virtualized- bdbad
