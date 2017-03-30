@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 30 03:01:53 PDT 2017
+Edited at Thu Mar 30 04:13:58 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -55,13 +55,14 @@ Edited at Thu Mar 30 03:01:53 PDT 2017
 
 
 
-**pass.6_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_Kmeans.csv)  
-**pass.5_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_OuterProduct.csv)  
-**pass.4_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_MatMult_outer.csv)  
-**pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_GDA.csv)  
-**pass.1_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_DotProduct.csv)  
+**pass.7_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_Kmeans.csv)  
+**pass.6_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_OuterProduct.csv)  
+**pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_MatMult_outer.csv)  
+**pass.4_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_GDA.csv)  
+**pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_DotProduct.csv)  
+**pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_Convolution_FPGA.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_TPCHQ6.csv)  
-<----failed_execution_validation.2_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_MatMult_inner.csv)  
+<----failed_execution_validation.3_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_chisel_MatMult_inner.csv)  
 
 
 ***
@@ -80,25 +81,16 @@ Edited at Thu Mar 30 03:01:53 PDT 2017
 
 Spatial commit
 ```
-commit e2fd191d48004cfc51d22dbbdb29127bf5a5ec4d
+commit 9f7e73b6184600388ae7a629c726da1a248d9946
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 29 19:36:46 2017 -0700
+Date:   Wed Mar 29 21:28:52 2017 -0700
 
-    fix some bugs for vcs
+    fix bugs with linebuffer reading and shift reg writing to correct lane
 
 M	apps/src/Convolution_FPGA.scala
-M	apps/src/UnitTests.scala
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Parallel.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Sequential.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
+M	src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/LineBuffer.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/ParallelShiftRegFile.scala
 ```
 
 Argon commit
@@ -129,4 +121,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-29_19-36-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- e2fd1 | Argon- 607a5 | Virtualized- bdbad
+Creation Time- 2017-03-29_21-29-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- 9f7e7 | Argon- 607a5 | Virtualized- bdbad
