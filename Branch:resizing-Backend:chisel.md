@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 17:39:17 PDT 2017
+Edited at Wed Mar 29 22:27:05 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -80,14 +80,16 @@ Edited at Wed Mar 29 17:39:17 PDT 2017
 
 Spatial commit
 ```
-commit ea1f56d350aecc9a6f09cb91fa80255c4bbbd94a
+commit e00e27c99c5f42439041e26f516a4f4bef2e91b9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 29 12:01:12 2017 -0700
+Date:   Wed Mar 29 15:59:37 2017 -0700
 
-    convolution got even closer with gold check done correctly. Fix signed comparisons in types
+    fix negative fixpt mems
 
 M	apps/src/Convolution_FPGA.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -118,4 +120,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-29_12-01-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- ea1f5 | Argon- 75494 | Virtualized- bdbad
+Creation Time- 2017-03-29_15-59-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- e00e2 | Argon- 75494 | Virtualized- bdbad
