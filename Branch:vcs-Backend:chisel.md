@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 12:02:17 PDT 2017
+Edited at Wed Mar 29 19:22:41 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -80,22 +80,30 @@ Edited at Wed Mar 29 12:02:17 PDT 2017
 
 Spatial commit
 ```
-commit 09c42c5e9cf9e3c589ab6f2a2a1294b8fe0051a3
+commit 3a3d8bad7a7561eb0ac684c975f1f33d28a2574f
 Author: raghu <raghup17@gmail.com>
-Date:   Wed Mar 29 10:47:38 2017 -0700
+Date:   Wed Mar 29 13:26:26 2017 -0700
 
-    Cleanup sim.cpp
+    1. Add DRAM handling support to sim.cpp and Top-harness.sv.
+    2. Widen DRAM addr width and scalar reg with to 64 bits as addresses can
+    be more than 32-bits wide.
 
+M	src/spatial/codegen/chiselgen/resources/app-level/Top.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Fringe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/Top-harness.sv
 M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
+M	src/spatial/codegen/cppgen/resources/fringeVCS/FringeContextVCS.h
 ```
 
 Argon commit
 ```
-commit 754946565147e3d6f526a838af3d29569084c3a5
+commit 45ad7116ff3e92899972a8199551a143d05331d6
 Author: raghu <raghup17@gmail.com>
-Date:   Tue Mar 28 18:55:30 2017 -0700
+Date:   Wed Mar 29 13:27:41 2017 -0700
 
-    Flip memory stream direction for AccelTop
+    Widen argIns and argOuts to 64 bits as addresses can be more than 64
+    bits wide
 
 M	src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
@@ -117,4 +125,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-29_10-47-54 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 09c42 | Argon- 75494 | Virtualized- bdbad
+Creation Time- 2017-03-29_13-28-20 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 3a3d8 | Argon- 45ad7 | Virtualized- bdbad
