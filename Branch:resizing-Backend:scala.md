@@ -1,5 +1,5 @@
 
-Edited at Wed Mar 29 17:08:21 PDT 2017
+Edited at Wed Mar 29 20:32:36 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -21,7 +21,6 @@ Edited at Wed Mar 29 17:08:21 PDT 2017
 **pass.1_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_MultiplexedWriteTest.csv)  
 **pass.19_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_BlockReduce2D.csv)  
 **pass.18_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_UnalignedLd.csv)  
-**pass.17_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_BlockReduce1D.csv)  
 **pass.16_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_Memcpy2D.csv)  
 **pass.15_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_SimpleFold.csv)  
 **pass.14_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_SimpleReduce.csv)  
@@ -30,6 +29,7 @@ Edited at Wed Mar 29 17:08:21 PDT 2017
 **pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_SimpleTileLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_InOutArg.csv)  
+<----failed_execution_validation.17_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_BlockReduce1D.csv)  
 <--------------------failed_app_spatial_compile.24_FixPtMem[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_FixPtMem.csv)  
 <--------------------failed_app_spatial_compile.23_FixPtInOutArg[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_resizing_scala_FixPtInOutArg.csv)  
 
@@ -80,25 +80,34 @@ Edited at Wed Mar 29 17:08:21 PDT 2017
 
 Spatial commit
 ```
-commit e00e27c99c5f42439041e26f516a4f4bef2e91b9
+commit e2fd191d48004cfc51d22dbbdb29127bf5a5ec4d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 29 15:59:37 2017 -0700
+Date:   Wed Mar 29 19:36:46 2017 -0700
 
-    fix negative fixpt mems
+    fix some bugs for vcs
 
 M	apps/src/Convolution_FPGA.scala
-M	bin/regression_functions.sh
+M	apps/src/UnitTests.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Parallel.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Sequential.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
 ```
 
 Argon commit
 ```
-commit 754946565147e3d6f526a838af3d29569084c3a5
-Author: raghu <raghup17@gmail.com>
-Date:   Tue Mar 28 18:55:30 2017 -0700
+commit 607a5486746500ca7f094b53b7c9becaf2a2675e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Mar 29 19:36:06 2017 -0700
 
-    Flip memory stream direction for AccelTop
+    change bitwidth of args
 
 M	src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
@@ -120,4 +129,4 @@ M	test/org/virtualized/test/VirtualizeTest.scala
 
 
 
-Creation Time- 2017-03-29_15-59-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- resizing | Spatial- e00e2 | Argon- 75494 | Virtualized- bdbad
+Creation Time- 2017-03-29_19-36-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- resizing | Spatial- e2fd1 | Argon- 607a5 | Virtualized- bdbad
