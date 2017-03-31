@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 30 22:04:38 PDT 2017
+Edited at Thu Mar 30 22:49:27 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,14 +81,14 @@ Edited at Thu Mar 30 22:04:38 PDT 2017
 
 Spatial commit
 ```
-commit 47c20cef5a3e090eded60ab9ca1e19600507703d
+commit 0e17cb13791277bc9e6f996bbae7bf17f47cf759
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 30 21:13:34 2017 -0700
+Date:   Thu Mar 30 21:41:26 2017 -0700
 
-    fix type error that crashed chisel for convolution
+    fix 2d mem operations, since the reset and gaps were not set properly on stream-copied parent counters
 
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 ```
 
 Argon commit
@@ -144,4 +144,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-30_21-13-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 47c20 | Argon- 849ae | Virtualized- 542b3
+Creation Time- 2017-03-30_21-41-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 0e17c | Argon- 849ae | Virtualized- 542b3
