@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 30 22:08:55 PDT 2017
+Edited at Fri Mar 31 02:27:59 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,13 +81,13 @@ Edited at Thu Mar 30 22:08:55 PDT 2017
 
 Spatial commit
 ```
-commit 7bf6cf8fc99db6ef6f045a87c29e2b3cfa2e31f3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 30 17:45:42 2017 -0700
+commit a62384c8baa56d748e7910a16db21fa16d1c1832
+Author: raghu <raghup17@gmail.com>
+Date:   Fri Mar 31 00:41:32 2017 -0700
 
-    fix lanes 2-15 for stores
+    Minor update to starting print
 
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/dramShim/dram.cpp
 ```
 
 Argon commit
@@ -143,4 +143,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-30_18-42-15 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 7bf6c | Argon- 849ae | Virtualized- 542b3
+Creation Time- 2017-03-31_00-57-54 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- a6238 | Argon- 849ae | Virtualized- 542b3
