@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 30 22:49:27 PDT 2017
+Edited at Thu Mar 30 23:34:00 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,14 +81,16 @@ Edited at Thu Mar 30 22:49:27 PDT 2017
 
 Spatial commit
 ```
-commit 0e17cb13791277bc9e6f996bbae7bf17f47cf759
+commit c975d4f8611566b644236edf8cad9b2eaaa27ad5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 30 21:41:26 2017 -0700
+Date:   Thu Mar 30 22:40:10 2017 -0700
 
-    fix 2d mem operations, since the reset and gaps were not set properly on stream-copied parent counters
+    fix nbuffering buffer swap logic, floating wires, for srams and linebufs. Also fix globalEn for nbufsrams.  Fix what looked like a bug in metapipe state transition logic BUT MAY ACTUALLY BE A LUCKY HACK THAT I BROKE
 
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/LineBuffer.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -144,4 +146,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-30_21-41-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 0e17c | Argon- 849ae | Virtualized- 542b3
+Creation Time- 2017-03-30_22-40-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- c975d | Argon- 849ae | Virtualized- 542b3
