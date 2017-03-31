@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 30 19:06:01 PDT 2017
+Edited at Thu Mar 30 20:37:44 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,26 +81,14 @@ Edited at Thu Mar 30 19:06:01 PDT 2017
 
 Spatial commit
 ```
-commit b39d24e17cccbdfc2e79a3824197f94f7aed5aa2
+commit 65651f62e745ed1ea61d3d088531bd3acf24f45b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 30 16:52:03 2017 -0700
+Date:   Thu Mar 30 17:39:06 2017 -0700
 
-    lots of wiring fixes for vcs
+    closing branch since nonpar stores work.  VCS fixes
 
-M	src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/FF.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/FIFO.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Parallel.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Sequential.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -156,4 +144,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-30_16-52-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- b39d2 | Argon- 849ae | Virtualized- 542b3
+Creation Time- 2017-03-30_17-39-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- 65651 | Argon- 849ae | Virtualized- 542b3
