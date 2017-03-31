@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 31 14:03:39 PDT 2017
+Edited at Fri Mar 31 15:24:43 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -61,7 +61,7 @@ Edited at Fri Mar 31 14:03:39 PDT 2017
 **pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 **pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
-<----------------failed_compile_backend_crash.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
+<--------failed_execution_nonexistent_validation.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 <--------------------failed_app_spatial_compile.1_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
 
 
@@ -81,16 +81,17 @@ Edited at Fri Mar 31 14:03:39 PDT 2017
 
 Spatial commit
 ```
-commit ba1f8e590ce17c4037009c385c356489cad497aa
+commit 898d29e420ce02d1a4184585b3886d8b2d47fab4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 31 13:16:19 2017 -0700
+Date:   Fri Mar 31 14:29:33 2017 -0700
 
-    fix broadcast analysis which was generating too many normal writers
+    fix some template tests a little, fix linebuffer generation and issue with convolution floating wires.  Leap to vcs for regression
 
-M	apps/src/DotProduct.scala
-M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/Makefile
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/LineBuffer.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
 ```
 
@@ -137,4 +138,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-31_13-16-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ba1f8 | Argon- 6ae03 | Virtualized- aa940
+Creation Time- 2017-03-31_14-29-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 898d2 | Argon- 6ae03 | Virtualized- aa940
