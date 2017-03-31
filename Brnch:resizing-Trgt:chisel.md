@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 30 20:37:44 PDT 2017
+Edited at Thu Mar 30 21:23:08 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,13 +81,12 @@ Edited at Thu Mar 30 20:37:44 PDT 2017
 
 Spatial commit
 ```
-commit 65651f62e745ed1ea61d3d088531bd3acf24f45b
+commit 7bf6cf8fc99db6ef6f045a87c29e2b3cfa2e31f3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 30 17:39:06 2017 -0700
+Date:   Thu Mar 30 17:45:42 2017 -0700
 
-    closing branch since nonpar stores work.  VCS fixes
+    fix lanes 2-15 for stores
 
-M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
 ```
 
@@ -144,4 +143,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-30_17-39-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- 65651 | Argon- 849ae | Virtualized- 542b3
+Creation Time- 2017-03-30_17-45-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- resizing | Spatial- 7bf6c | Argon- 849ae | Virtualized- 542b3
