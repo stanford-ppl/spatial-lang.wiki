@@ -1,5 +1,5 @@
 Compile times (in seconds) by commit (0 = failure)
-times, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 64.5940, 0
+times, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 64.5940, 0, 0
 Spatial 3b70b | Argon 9b847 | Virtualized bdbad
 Spatial be1b2 | Argon 30b99 | Virtualized bdbad
 Spatial be1b2 | Argon 30b99 | Virtualized bdbad
@@ -94,3 +94,4 @@ Spatial a4029 | Argon 43a63 | Virtualized bdbad
 Spatial a1e86 | Argon 43a63 | Virtualized bdbad
 Spatial d1f00 | Argon 75494 | Virtualized bdbad
 Spatial 081ef | Argon 6ae03 | Virtualized aa940
+Spatial 8d89c | Argon 6ae03 | Virtualized aa940

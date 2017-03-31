@@ -1,3 +1,4 @@
 Compile times (in seconds) by commit (0 = failure)
-times, 0, 32.0940
+times, 0, 32.0940, 33.4700
 Spatial 081ef | Argon 6ae03 | Virtualized aa940
+Spatial 8d89c | Argon 6ae03 | Virtualized aa940
