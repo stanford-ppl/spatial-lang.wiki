@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 30 12:45:20 PDT 2017
+Edited at Thu Mar 30 17:34:59 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,13 +81,26 @@ Edited at Thu Mar 30 12:45:20 PDT 2017
 
 Spatial commit
 ```
-commit d150183a8154dc1175587260c873be3354aa046a
+commit b39d24e17cccbdfc2e79a3824197f94f7aed5aa2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 30 11:54:24 2017 -0700
+Date:   Thu Mar 30 16:52:03 2017 -0700
 
-    change bin receive to be compatible with latest directory structuring
+    lots of wiring fixes for vcs
 
-M	bin/receive.sh
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/FF.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/FIFO.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Parallel.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Sequential.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -143,4 +156,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-30_11-54-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- resizing | Spatial- d1501 | Argon- 849ae | Virtualized- 542b3
+Creation Time- 2017-03-30_16-52-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- resizing | Spatial- b39d2 | Argon- 849ae | Virtualized- 542b3
