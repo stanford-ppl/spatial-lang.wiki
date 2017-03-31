@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 31 01:09:53 PDT 2017
+Edited at Fri Mar 31 02:20:00 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,39 +81,16 @@ Edited at Fri Mar 31 01:09:53 PDT 2017
 
 Spatial commit
 ```
-commit f2dd48f97efc3b8a76303437c6a578d5c4c8a3da
-Merge: c975d4f 215e189
+commit 081ef18694f29443773b884ab3d31942dc5454d1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 30 22:41:10 2017 -0700
+Date:   Thu Mar 30 23:17:16 2017 -0700
 
-    Merge remote-tracking branch 'origin/compile' into fpga
+    fix nbuf reg chain passing floating connections, sram typo with rSel enable, and codegen for srams
 
-commit 215e18961a77fffcab23a6e3a352669e4705d1c2
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Mar 30 21:46:08 2017 -0700
-
-    Fix spatial script
-
-M	bin/spatial
-
-commit 2d8557eef62c7c07430f1108fbedeaf56a2a64ad
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Mar 30 20:24:13 2017 -0700
-
-    macros -> forge
-
-M	apps/src/RGBConvert.scala
-M	apps/src/Video.scala
-M	bin/clean-dsl.sh
-M	project/Build.scala
-M	src/spatial/api/DRAMTransfers.scala
-
-commit 45cc98dd095c6d7d2d73b5bf1c3a5aafe1b68343
-Merge: 4f0c720 d1f00d1
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Mar 30 16:19:42 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into compile
+M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/FF.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -159,4 +136,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-30_22-46-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- f2dd4 | Argon- 6ae03 | Virtualized- aa940
+Creation Time- 2017-03-30_23-17-19 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 081ef | Argon- 6ae03 | Virtualized- aa940
