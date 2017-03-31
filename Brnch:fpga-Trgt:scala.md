@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 31 10:42:59 PDT 2017
+Edited at Fri Mar 31 14:03:39 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,13 +81,17 @@ Edited at Fri Mar 31 10:42:59 PDT 2017
 
 Spatial commit
 ```
-commit 638e83a1a33e71a01c80aeecb39bffe744bcf093
+commit ba1f8e590ce17c4037009c385c356489cad497aa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 31 09:49:24 2017 -0700
+Date:   Fri Mar 31 13:16:19 2017 -0700
 
-    fix hacks for metapipes with iters fewer than stages that vcs exposed
+    fix broadcast analysis which was generating too many normal writers
 
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
+M	apps/src/DotProduct.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
 ```
 
 Argon commit
@@ -133,4 +137,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-31_09-49-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 638e8 | Argon- 6ae03 | Virtualized- aa940
+Creation Time- 2017-03-31_13-16-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ba1f8 | Argon- 6ae03 | Virtualized- aa940
