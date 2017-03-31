@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 31 15:24:43 PDT 2017
+Edited at Fri Mar 31 16:21:42 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,18 +81,15 @@ Edited at Fri Mar 31 15:24:43 PDT 2017
 
 Spatial commit
 ```
-commit 898d29e420ce02d1a4184585b3886d8b2d47fab4
+commit f325e22e6c06a5b9fe32e2db3e9b188e25b5f9e1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 31 14:29:33 2017 -0700
+Date:   Fri Mar 31 14:35:49 2017 -0700
 
-    fix some template tests a little, fix linebuffer generation and issue with convolution floating wires.  Leap to vcs for regression
+    fix floating reset and wires for regfile
 
 M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/Makefile
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/LineBuffer.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
+M	src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/ParallelShiftRegFile.scala
 ```
 
 Argon commit
@@ -138,4 +135,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-31_14-29-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 898d2 | Argon- 6ae03 | Virtualized- aa940
+Creation Time- 2017-03-31_14-35-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- f325e | Argon- 6ae03 | Virtualized- aa940
