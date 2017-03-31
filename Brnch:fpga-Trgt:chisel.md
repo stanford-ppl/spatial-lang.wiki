@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 31 11:11:50 PDT 2017
+Edited at Fri Mar 31 14:32:45 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -56,6 +56,7 @@ Edited at Fri Mar 31 11:11:50 PDT 2017
 
 
 
+**pass.7_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 **pass.6_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 **pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
@@ -63,7 +64,6 @@ Edited at Fri Mar 31 11:11:50 PDT 2017
 **pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 <----failed_execution_validation.4_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
-<----------------failed_compile_backend_crash.7_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 
 
 ***
@@ -82,13 +82,17 @@ Edited at Fri Mar 31 11:11:50 PDT 2017
 
 Spatial commit
 ```
-commit 638e83a1a33e71a01c80aeecb39bffe744bcf093
+commit ba1f8e590ce17c4037009c385c356489cad497aa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 31 09:49:24 2017 -0700
+Date:   Fri Mar 31 13:16:19 2017 -0700
 
-    fix hacks for metapipes with iters fewer than stages that vcs exposed
+    fix broadcast analysis which was generating too many normal writers
 
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
+M	apps/src/DotProduct.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
 ```
 
 Argon commit
@@ -134,4 +138,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-31_09-49-25 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 638e8 | Argon- 6ae03 | Virtualized- aa940
+Creation Time- 2017-03-31_13-16-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ba1f8 | Argon- 6ae03 | Virtualized- aa940
