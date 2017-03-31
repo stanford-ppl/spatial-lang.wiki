@@ -1,5 +1,5 @@
 
-Edited at Thu Mar 30 19:52:00 PDT 2017
+Edited at Thu Mar 30 22:08:55 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,13 +81,13 @@ Edited at Thu Mar 30 19:52:00 PDT 2017
 
 Spatial commit
 ```
-commit 3ca197256524eaa90f4f0db9af9b773558e3dc38
-Author: raghu <raghup17@gmail.com>
-Date:   Thu Mar 30 17:21:43 2017 -0700
+commit 7bf6cf8fc99db6ef6f045a87c29e2b3cfa2e31f3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Mar 30 17:45:42 2017 -0700
 
-    Fix FIFO empty logic using the chain configuration info
+    fix lanes 2-15 for stores
 
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FIFOCore.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
 ```
 
 Argon commit
@@ -143,4 +143,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-30_17-22-04 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 3ca19 | Argon- 849ae | Virtualized- 542b3
+Creation Time- 2017-03-30_18-42-15 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 7bf6c | Argon- 849ae | Virtualized- 542b3
