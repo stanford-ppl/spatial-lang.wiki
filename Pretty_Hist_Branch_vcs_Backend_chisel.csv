@@ -14,47 +14,48 @@
 1 
 Dense:
 Dense|BlackScholes                               →,,▄▄▄▄▄▇▇
-Dense|DotProduct                                  ,,▄▄▄▄▄███▄▇███████
-Dense|GDA                                         ,,██▄▄▄███▄▇███████
-Dense|Kmeans                                     →,,▄▄▄▄▄▇▇▇▄▇▇▇▇▇▇▇▇
-Dense|MatMult_inner                               ,,▄▄▄▄▄▇▇█▄████████
-Dense|MatMult_outer                               ,,██▄▄▄▇▇█▄▇███████
-Dense|OuterProduct                                ,,██▄▄▄███▄▇███████
-Dense|TPCHQ6                                      ,,▄▄▄▄▄▄▄█▄▇███████
+Dense|Convolution_FPGA                            ,,▃
+Dense|DotProduct                                 ↘,,▄▄▄▄▄███▄▇███████▃
+Dense|GDA                                        ↘,,██▄▄▄███▄▇███████▃
+Dense|Kmeans                                     ↘,,▄▄▄▄▄▇▇▇▄▇▇▇▇▇▇▇▇▃
+Dense|MatMult_inner                              ↘,,▄▄▄▄▄▇▇█▄████████▃
+Dense|MatMult_outer                              ↘,,██▄▄▄▇▇█▄▇███████▃
+Dense|OuterProduct                               ↘,,██▄▄▄███▄▇███████▃
+Dense|TPCHQ6                                     ↘,,▄▄▄▄▄▄▄█▄▇███████▃
 FSM:
-FSM|BasicCondFSM                                  ,,██▄▄▄▄▄█▄████████
-FSM|BasicFSM                                      ,,██▄▄▄███▄████████
-FSM|DotProductFSM                                 ,,▄▄▄▄▄███▄▇███████
+FSM|BasicCondFSM                                 ↘,,██▄▄▄▄▄█▄████████▃
+FSM|BasicFSM                                     ↘,,██▄▄▄███▄████████▃
+FSM|DotProductFSM                                ↘,,▄▄▄▄▄███▄▇███████▃
 Sparse:
-Sparse|ScatterGather                             →,,▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
-Sparse|SMV                                       →,,▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
+Sparse|ScatterGather                             ↘,,▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▃
+Sparse|SMV                                       →,,▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
 Unit:
-Unit|BlockReduce1D                                ,,██▄▄▄███▄▇███████
-Unit|BlockReduce2D                                ,,██▄▄▄███▄▇███████
-Unit|BubbledWriteTest                             ,,██▄▄▄▇▇█▄▇███████
-Unit|ChangingCtrMax                               ,,▄▄▄▄▄███▄████████
-Unit|DeviceMemcpy                                 ,,▄▄▄▄▄████████████
-Unit|FifoLoad                                     ,,██▄▄▄███▄▇███████
-Unit|FifoLoadStore                                ,,██▄▄▄███▄▇███████
-Unit|FifoPushPop                                  ,,▄▄▄▄▄████████████
-Unit|FileSplitter                                 ,,▄▄███▇▇██████████
-Unit|FixPtInOutArg                                ,,▄▄███████████████
-Unit|FixPtMem                                     ,,██▄▄▄███▄▇███████
-Unit|InOutArg                                     ,,▄▄███████████████
-Unit|Memcpy2D                                     ,,██▄▄▄███▄▇███████
-Unit|MemTest1D                                    ,,▄▄███████████████
-Unit|MemTest2D                                    ,,▄▄███████████████
-Unit|MultiplexedWriteTest                         ,,██▄▄▄▇▇█▄▇███████
-Unit|Niter                                        ,,▄▄▄▄▄████████████
-Unit|ParFifoLoad                                  ,,▄▄▄▄▄███▄▇███████
-Unit|SequentialWrites                             ,,▄▄▄▄▄▄▄█▄▇███████
-Unit|SimpleFold                                   ,,▄▄▄▄▄███▄▇███████
-Unit|SimpleReduce                                 ,,▄▄▄▄▄████████████
-Unit|SimpleSequential                             ,,▄▄▄▄▄████████████
-Unit|SimpleTileLoadStore                         →,,██▄▄▄███▄▇▄▇▇▇▇▇▇
-Unit|SingleFifoLoad                               ,,▄▄▄▄▄███▄▇███████
-Unit|UnalignedLd                                  ,,▄▄▄▄▄▄▄█▄▇███████
-Z Latest Update: 2017-03-29_18-02-50
+Unit|BlockReduce1D                               ↘,,██▄▄▄███▄▇███████▃
+Unit|BlockReduce2D                               ↘,,██▄▄▄███▄▇███████▃
+Unit|BubbledWriteTest                            ↘,,██▄▄▄▇▇█▄▇███████▃
+Unit|ChangingCtrMax                              ↘,,▄▄▄▄▄███▄████████▃
+Unit|DeviceMemcpy                                ↘,,▄▄▄▄▄████████████▃
+Unit|FifoLoad                                    ↘,,██▄▄▄███▄▇███████▃
+Unit|FifoLoadStore                               ↘,,██▄▄▄███▄▇███████▃
+Unit|FifoPushPop                                 ↘,,▄▄▄▄▄████████████▃
+Unit|FileSplitter                                ↘,,▄▄███▇▇██████████▃
+Unit|FixPtInOutArg                               ↘,,▄▄███████████████▃
+Unit|FixPtMem                                    ↘,,██▄▄▄███▄▇███████▃
+Unit|InOutArg                                    ↘,,▄▄███████████████▃
+Unit|Memcpy2D                                    ↘,,██▄▄▄███▄▇███████▃
+Unit|MemTest1D                                   ↘,,▄▄███████████████▃
+Unit|MemTest2D                                   ↘,,▄▄███████████████▃
+Unit|MultiplexedWriteTest                        ↘,,██▄▄▄▇▇█▄▇███████▃
+Unit|Niter                                       ↘,,▄▄▄▄▄████████████▃
+Unit|ParFifoLoad                                 ↘,,▄▄▄▄▄███▄▇███████▃
+Unit|SequentialWrites                            ↘,,▄▄▄▄▄▄▄█▄▇███████▃
+Unit|SimpleFold                                  ↘,,▄▄▄▄▄███▄▇███████▃
+Unit|SimpleReduce                                ↘,,▄▄▄▄▄████████████▃
+Unit|SimpleSequential                            ↘,,▄▄▄▄▄████████████▃
+Unit|SimpleTileLoadStore                         ↘,,██▄▄▄███▄▇▄▇▇▇▇▇▇▃
+Unit|SingleFifoLoad                              ↘,,▄▄▄▄▄███▄▇███████▃
+Unit|UnalignedLd                                 ↘,,▄▄▄▄▄▄▄█▄▇███████▃
+Z Latest Update: 2017-03-30_16-49-44
 ZZ 2017-03-27_14-08-54 - Spatial 56b79 | Argon 851de | Virtualized bdbad
 ZZ 2017-03-27_15-47-10 - Spatial facc7 | Argon 5c42e | Virtualized bdbad
 ZZ 2017-03-27_17-57-22 - Spatial 88a77 | Argon 0d10f | Virtualized bdbad
@@ -72,3 +73,4 @@ ZZ 2017-03-29_12-04-08 - Spatial 09c42 | Argon 75494 | Virtualized bdbad
 ZZ 2017-03-29_19-24-02 - Spatial 3a3d8 | Argon 45ad7 | Virtualized bdbad
 ZZ 2017-03-29_20-49-34 - Spatial b60ca | Argon 45ad7 | Virtualized bdbad
 ZZ 2017-03-30_01-31-37 - Spatial 04bf7 | Argon 45ad7 | Virtualized bdbad
+ZZ 2017-03-30_18-21-07 - Spatial f0b79 | Argon 849ae | Virtualized 542b3
