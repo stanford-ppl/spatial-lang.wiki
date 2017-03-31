@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 31 09:46:46 PDT 2017
+Edited at Fri Mar 31 11:11:50 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,6 +14,7 @@ Edited at Fri Mar 31 09:46:46 PDT 2017
 **pass.5_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
 **pass.4_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Niter.csv)  
 **pass.3_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FileSplitter.csv)  
+**pass.2_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BubbledWriteTest.csv)  
 **pass.24_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtMem.csv)  
 **pass.23_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtInOutArg.csv)  
 **pass.22_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
@@ -30,7 +31,6 @@ Edited at Fri Mar 31 09:46:46 PDT 2017
 **pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
-<----failed_execution_validation.2_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BubbledWriteTest.csv)  
 <------------failed_execution_hanging.19_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce2D.csv)  
 <----------------------------failed_app_initialized.19_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce2D.csv)  
 
@@ -82,13 +82,13 @@ Edited at Fri Mar 31 09:46:46 PDT 2017
 
 Spatial commit
 ```
-commit 8d89cbe96cece3a8978f98ae4149bba1986e1958
+commit 638e83a1a33e71a01c80aeecb39bffe744bcf093
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 31 08:10:46 2017 -0700
+Date:   Fri Mar 31 09:49:24 2017 -0700
 
-    fix a few apps with typo
+    fix hacks for metapipes with iters fewer than stages that vcs exposed
 
-M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Metapipe.scala
 ```
 
 Argon commit
@@ -134,4 +134,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-31_08-10-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8d89c | Argon- 6ae03 | Virtualized- aa940
+Creation Time- 2017-03-31_09-49-25 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 638e8 | Argon- 6ae03 | Virtualized- aa940
