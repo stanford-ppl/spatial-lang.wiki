@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 31 02:20:00 PDT 2017
+Edited at Fri Mar 31 09:06:12 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,16 +81,13 @@ Edited at Fri Mar 31 02:20:00 PDT 2017
 
 Spatial commit
 ```
-commit 081ef18694f29443773b884ab3d31942dc5454d1
+commit 8d89cbe96cece3a8978f98ae4149bba1986e1958
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 30 23:17:16 2017 -0700
+Date:   Fri Mar 31 08:10:46 2017 -0700
 
-    fix nbuf reg chain passing floating connections, sram typo with rSel enable, and codegen for srams
+    fix a few apps with typo
 
 M	src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/FF.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -136,4 +133,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-30_23-17-19 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 081ef | Argon- 6ae03 | Virtualized- aa940
+Creation Time- 2017-03-31_08-10-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 8d89c | Argon- 6ae03 | Virtualized- aa940
