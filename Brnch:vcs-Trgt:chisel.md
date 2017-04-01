@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 31 18:50:22 PDT 2017
+Edited at Sat Apr  1 01:22:05 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,30 +81,13 @@ Edited at Fri Mar 31 18:50:22 PDT 2017
 
 Spatial commit
 ```
-commit 7b2b4ceb2e852724cff3e3fca354da500f8b06cf
+commit ea6415a89caf293fd4eed9e9fcd9d1584ab0d935
 Author: raghu <raghup17@gmail.com>
-Date:   Fri Mar 31 16:10:09 2017 -0700
+Date:   Fri Mar 31 23:45:25 2017 -0700
 
-    Support DRAMSim2 with VCS simulation, part 1:
-    1. Update build scripts to copy over and build DRAMSim2 with apps.
-    Copying the entire simulator is not necessary as we only need the .so
-    file, but it works for now and reduces another dependency to be set by
-    the user.
-    2. Expose DRAMSIM_HOME and LD_LIBRARY_PATH to child (simulator) process
-    from FringeContextVCS, as only a few select variables get exposed
-    otherwise.
-    3. In the child simulator process, use DRAMSIM_HOME to set paths to the
-    DRAM config ini and system config ini.
-    4. [For now] Statically set the device clock frequency to 150 MHz and
-    system config file to 'spatial.dram.ini'. Some of these params will need
-    to be specified using a configuration file in the future for a cleaner
-    interface.
+    Complete DRAMSim2 integration with VCS. Tested on SimpleTileLoadStore.
 
-M	src/spatial/codegen/chiselgen/resources/app-level/Makefile
-M	src/spatial/codegen/chiselgen/resources/app-level/run.sh
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/Makefile
 M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
-M	src/spatial/codegen/cppgen/resources/fringeVCS/FringeContextVCS.h
 ```
 
 Argon commit
@@ -127,4 +110,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-31_16-20-10 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 7b2b4 | Argon- 0499d | Virtualized- 542b3
+Creation Time- 2017-03-31_23-46-16 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- ea641 | Argon- 0499d | Virtualized- 542b3
