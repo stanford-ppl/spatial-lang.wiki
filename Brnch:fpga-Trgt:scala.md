@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 31 16:21:42 PDT 2017
+Edited at Fri Mar 31 18:15:49 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,14 +81,13 @@ Edited at Fri Mar 31 16:21:42 PDT 2017
 
 Spatial commit
 ```
-commit f325e22e6c06a5b9fe32e2db3e9b188e25b5f9e1
+commit 96619b0aec4090016aa41927e0960dcb2f06ff4a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 31 14:35:49 2017 -0700
+Date:   Fri Mar 31 17:36:57 2017 -0700
 
-    fix floating reset and wires for regfile
+    fix conv
 
-M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	apps/src/Convolution_FPGA.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/templates/ParallelShiftRegFile.scala
 ```
 
@@ -135,4 +134,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-31_14-35-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- f325e | Argon- 6ae03 | Virtualized- aa940
+Creation Time- 2017-03-31_17-38-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 96619 | Argon- 6ae03 | Virtualized- aa940
