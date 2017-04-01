@@ -1,5 +1,5 @@
 
-Edited at Fri Mar 31 20:12:34 PDT 2017
+Edited at Fri Mar 31 22:38:57 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,14 +81,20 @@ Edited at Fri Mar 31 20:12:34 PDT 2017
 
 Spatial commit
 ```
-commit 96619b0aec4090016aa41927e0960dcb2f06ff4a
+commit 6cfa618559642b5c5a71a7ee584402794bda4c2c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 31 17:36:57 2017 -0700
+Date:   Fri Mar 31 21:31:36 2017 -0700
 
-    fix conv
+    fix tile store to look for ack per burst instead of per cmd. Fix kmeans and convolution
 
 M	apps/src/Convolution_FPGA.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/ParallelShiftRegFile.scala
+M	apps/src/Kmeans.scala
+M	apps/src/UnitTests.scala
+M	src/spatial/api/DRAMTransfers.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/Makefile
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/sim.cpp
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -134,4 +140,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-03-31_17-38-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 96619 | Argon- 6ae03 | Virtualized- aa940
+Creation Time- 2017-03-31_21-31-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6cfa6 | Argon- 6ae03 | Virtualized- aa940
