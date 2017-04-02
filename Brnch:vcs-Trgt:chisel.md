@@ -1,5 +1,5 @@
 
-Edited at Sun Apr  2 00:39:16 PDT 2017
+Edited at Sun Apr  2 02:00:30 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -82,13 +82,13 @@ Edited at Sun Apr  2 00:39:16 PDT 2017
 
 Spatial commit
 ```
-commit acd8ff9fcbf9cf99eb853084b0616e51fe902d83
+commit 07e8498f075bab1491508eb17412dfa111d7de03
 Author: raghu <raghup17@gmail.com>
-Date:   Sat Apr 1 22:14:03 2017 -0700
+Date:   Sat Apr 1 22:55:54 2017 -0700
 
-    Adding simple streaming app
+    Add pretty (color) printing macros. Unused currently.
 
-A	apps/src/StreamInOut.scala
+A	src/spatial/codegen/cppgen/resources/datastructures/static/PrettyPrintMacros.h
 ```
 
 Argon commit
@@ -111,4 +111,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-04-01_22-15-06 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- acd8f | Argon- 0499d | Virtualized- 542b3
+Creation Time- 2017-04-01_22-56-22 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 07e84 | Argon- 0499d | Virtualized- 542b3
