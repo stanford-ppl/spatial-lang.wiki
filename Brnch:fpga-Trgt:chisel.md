@@ -1,5 +1,5 @@
 
-Edited at Sat Apr  1 16:31:19 PDT 2017
+Edited at Sat Apr  1 19:41:00 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -47,9 +47,9 @@ Edited at Sat Apr  1 16:31:19 PDT 2017
 
 
 
-<----failed_execution_validation.1_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
-<----failed_execution_validation.0_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
-<------------failed_execution_backend_crash.2_DotProductFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProductFSM.csv)  
+**pass.2_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProductFSM.csv)  
+**pass.1_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
+**pass.0_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
 
 
 # DENSE:
@@ -59,10 +59,10 @@ Edited at Sat Apr  1 16:31:19 PDT 2017
 **pass.7_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 **pass.6_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
+**pass.4_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 **pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
-<----failed_execution_validation.4_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 <----failed_execution_validation.1_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 
 
@@ -75,20 +75,24 @@ Edited at Sat Apr  1 16:31:19 PDT 2017
 
 # Pass Comments:
 
- (SimpleFold)  Here is an example for how to leave regression comments
+ (GDA)  Make this work fo nontrivial test
 
 # Commits
 
 
 Spatial commit
 ```
-commit 545efd581bb4811c97391dbd6263adf037f8b312
+commit c92e8c7cade6c1edb63de7025fe98e17863ccbe5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Apr 1 15:05:40 2017 -0700
+Date:   Sat Apr 1 18:02:05 2017 -0700
 
-    fix bug with app starting too soon
+    fix FSM apps.  Verified convolution works even though regression says it fails
 
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/RegFile.scala
+M	apps/src/GDA.scala
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Sequential.scala
 ```
 
 Argon commit
@@ -134,4 +138,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-04-01_15-05-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 545ef | Argon- 6ae03 | Virtualized- aa940
+Creation Time- 2017-04-01_18-07-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- c92e8 | Argon- 6ae03 | Virtualized- aa940
