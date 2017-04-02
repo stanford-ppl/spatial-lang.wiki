@@ -1,5 +1,5 @@
 
-Edited at Sun Apr  2 13:51:24 PDT 2017
+Edited at Sun Apr  2 15:44:20 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -29,6 +29,7 @@ Edited at Sun Apr  2 13:51:24 PDT 2017
 **pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
+<------------failed_execution_hanging.19_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce2D.csv)  
 <----------------------------failed_app_initialized.24_FixPtMem[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtMem.csv)  
 <----------------------------failed_app_initialized.20_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SequentialWrites.csv)  
 <----------------------------failed_app_initialized.19_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce2D.csv)  
@@ -81,15 +82,14 @@ Edited at Sun Apr  2 13:51:24 PDT 2017
 
 Spatial commit
 ```
-commit 7691699b8f27705b10ce7fb7f778bd7a91d7e4e4
+commit 85f9592815bb80acd2c8522e7c9fa52e7a673ce8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 2 12:07:47 2017 -0700
+Date:   Sun Apr 2 14:27:45 2017 -0700
 
-    make parfifo easy to debug and fix some stream errors
+    fix proper wren signal for tile loads that consider dramsim stalls
 
-M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	src/spatial/codegen/chiselgen/resources/app-level/build.sbt
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/chiselgen/resources/app-level/run.sh
 ```
 
 Argon commit
@@ -112,4 +112,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-04-02_12-07-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 76916 | Argon- 0499d | Virtualized- aa940
+Creation Time- 2017-04-02_14-31-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 85f95 | Argon- 0499d | Virtualized- 542b3
