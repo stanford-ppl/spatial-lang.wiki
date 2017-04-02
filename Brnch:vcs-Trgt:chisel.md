@@ -1,5 +1,5 @@
 
-Edited at Sun Apr  2 03:19:31 PDT 2017
+Edited at Sun Apr  2 04:06:37 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,16 +81,32 @@ Edited at Sun Apr  2 03:19:31 PDT 2017
 
 Spatial commit
 ```
-commit d03f0cf67c4dfb5519f1b291b3c67768d9d4b55b
+commit fad44e7d9e3fac18c517c1319dc761673d2599fb
+Merge: d03f0cf c92e8c7
 Author: raghu <raghup17@gmail.com>
-Date:   Sun Apr 2 02:10:39 2017 -0700
+Date:   Sun Apr 2 02:16:05 2017 -0700
 
-    Add dummy codegen rules for streaming nodes in C++ codegen. Fix
-    whitespaces along the way.
+    Merge branch 'fpga' into vcs
 
-M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	src/spatial/codegen/cppgen/CppGenCounter.scala
-M	src/spatial/codegen/cppgen/CppGenStream.scala
+commit c92e8c7cade6c1edb63de7025fe98e17863ccbe5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Apr 1 18:02:05 2017 -0700
+
+    fix FSM apps.  Verified convolution works even though regression says it fails
+
+M	apps/src/GDA.scala
+M	bin/regression_functions.sh
+M	src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Innerpipe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Sequential.scala
+
+commit 545efd581bb4811c97391dbd6263adf037f8b312
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Apr 1 15:05:40 2017 -0700
+
+    fix bug with app starting too soon
+
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/RegFile.scala
 ```
 
 Argon commit
@@ -113,4 +129,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-04-02_02-11-35 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- d03f0 | Argon- 0499d | Virtualized- 542b3
+Creation Time- 2017-04-02_02-18-42 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- fad44 | Argon- 0499d | Virtualized- 542b3
