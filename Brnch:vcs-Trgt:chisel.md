@@ -1,5 +1,5 @@
 
-Edited at Sat Apr  1 23:22:09 PDT 2017
+Edited at Sun Apr  2 00:39:16 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,9 +15,11 @@ Edited at Sat Apr  1 23:22:09 PDT 2017
 **pass.4_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_Niter.csv)  
 **pass.3_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FileSplitter.csv)  
 **pass.2_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BubbledWriteTest.csv)  
+**pass.24_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FixPtMem.csv)  
 **pass.23_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FixPtInOutArg.csv)  
 **pass.22_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FifoPushPop.csv)  
 **pass.21_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_ChangingCtrMax.csv)  
+**pass.20_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SequentialWrites.csv)  
 **pass.1_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_MultiplexedWriteTest.csv)  
 **pass.18_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_UnalignedLd.csv)  
 **pass.17_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BlockReduce1D.csv)  
@@ -29,11 +31,7 @@ Edited at Sat Apr  1 23:22:09 PDT 2017
 **pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SimpleTileLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_InOutArg.csv)  
-<------------failed_execution_hanging.24_FixPtMem[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FixPtMem.csv)  
-<------------failed_execution_hanging.20_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SequentialWrites.csv)  
 <------------failed_execution_hanging.19_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BlockReduce2D.csv)  
-<----------------------------failed_app_initialized.24_FixPtMem[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_FixPtMem.csv)  
-<----------------------------failed_app_initialized.20_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_SequentialWrites.csv)  
 <----------------------------failed_app_initialized.19_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_vcs_chisel_BlockReduce2D.csv)  
 
 
@@ -84,18 +82,13 @@ Edited at Sat Apr  1 23:22:09 PDT 2017
 
 Spatial commit
 ```
-commit 170bcf80a92e33681801f3a738aac8c9b0b5f97b
+commit acd8ff9fcbf9cf99eb853084b0616e51fe902d83
 Author: raghu <raghup17@gmail.com>
-Date:   Sat Apr 1 21:58:51 2017 -0700
+Date:   Sat Apr 1 22:14:03 2017 -0700
 
-    Handle simultaneous inc and dec signals taking incval and decval into
-    account. This affects FIFO size/almostEmpty signals, which impacts Width
-    conversion, FIFOArbiter tag selection, and more.
-    
-    ParFifoLoad still hangs with DRAMSim2, but passes with ideal memory.
-    Waveforms seem okay.
+    Adding simple streaming app
 
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/UpDownCtr.scala
+A	apps/src/StreamInOut.scala
 ```
 
 Argon commit
@@ -118,4 +111,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-04-01_22-00-13 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- 170bc | Argon- 0499d | Virtualized- 542b3
+Creation Time- 2017-04-01_22-15-06 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- vcs | Spatial- acd8f | Argon- 0499d | Virtualized- 542b3
