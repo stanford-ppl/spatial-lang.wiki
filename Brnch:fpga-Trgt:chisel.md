@@ -1,5 +1,5 @@
 
-Edited at Sun Apr  2 23:39:53 PDT 2017
+Edited at Mon Apr  3 01:00:02 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -61,8 +61,8 @@ Edited at Sun Apr  2 23:39:53 PDT 2017
 **pass.4_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 **pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
+**pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
-<----------------failed_compile_backend_crash.1_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 
 
 ***
@@ -93,13 +93,14 @@ M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
 
 Argon commit
 ```
-commit 0499d10f7b88988efa6b2a05c86826021ababf2e
-Author: raghu <raghup17@gmail.com>
-Date:   Fri Mar 31 01:03:42 2017 -0700
+commit e87012964de5a6efb682a2fb635e274f4b5e86de
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Apr 2 22:31:37 2017 -0700
 
-    updates to scala-virtualized
+    fix some alpha renaming
 
-M	scala-virtualized
+M	src/argon/codegen/chiselgen/ChiselGenBool.scala
+M	src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -111,4 +112,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-04-02_22-31-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- de319 | Argon- 0499d | Virtualized- 542b3
+Creation Time- 2017-04-02_22-31-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- de319 | Argon- e8701 | Virtualized- 542b3
