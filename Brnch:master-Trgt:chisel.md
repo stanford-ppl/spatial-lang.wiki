@@ -1,5 +1,5 @@
 
-Edited at Mon Apr  3 02:30:31 PDT 2017
+Edited at Mon Apr  3 13:05:22 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -61,8 +61,8 @@ Edited at Mon Apr  3 02:30:31 PDT 2017
 **pass.4_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GDA.csv)  
 **pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_inner.csv)  
 **pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DotProduct.csv)  
+**pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Convolution_FPGA.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TPCHQ6.csv)  
-<----failed_execution_validation.1_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Convolution_FPGA.csv)  
 
 
 ***
@@ -105,11 +105,19 @@ M	src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 
 Virtualized commit
 ```
+commit 542b340f770c95f8174a7366c17540045dd9e85a
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Mon Mar 27 10:28:48 2017 -0700
 
+    Update build file for use as git submodule
+
+M	.gitignore
+D	build.sbt
+A	project/Build.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-04-02_22-32-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- de319 | Argon- e8701 | Virtualized- 542b3
+Creation Time- 2017-04-03_11-58-32 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- de319 | Argon- e8701 | Virtualized- 542b3
