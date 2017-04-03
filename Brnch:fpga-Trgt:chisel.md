@@ -1,5 +1,5 @@
 
-Edited at Sun Apr  2 21:13:16 PDT 2017
+Edited at Sun Apr  2 23:39:53 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -62,7 +62,7 @@ Edited at Sun Apr  2 21:13:16 PDT 2017
 **pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
-<----failed_execution_validation.1_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
+<----------------failed_compile_backend_crash.1_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 
 
 ***
@@ -81,14 +81,14 @@ Edited at Sun Apr  2 21:13:16 PDT 2017
 
 Spatial commit
 ```
-commit 8c443002fc6b0e7f2fc7dba2b34f7f9203a6dce5
+commit de3198a69a4b2e6f50c0e0f131ec8e6a235ff371
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 2 17:01:35 2017 -0700
+Date:   Sun Apr 2 22:30:51 2017 -0700
 
-    fix dramsim merge
+    fix convolution from app side because vcs pushes garbage data through the sr at first
 
-M	bin/regression_functions.sh
-M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/MAGCore.scala
+M	apps/src/Convolution_FPGA.scala
+M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -111,4 +111,4 @@ Virtualized commit
 
 
 
-Creation Time- 2017-04-02_17-19-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8c443 | Argon- 0499d | Virtualized- 542b3
+Creation Time- 2017-04-02_22-31-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- de319 | Argon- 0499d | Virtualized- 542b3
