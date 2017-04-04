@@ -1,5 +1,5 @@
 
-Edited at Mon Apr  3 01:00:02 PDT 2017
+Edited at Mon Apr  3 17:42:07 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,7 +12,6 @@ Edited at Mon Apr  3 01:00:02 PDT 2017
 **pass.7_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 **pass.6_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest2D.csv)  
 **pass.5_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
-**pass.4_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Niter.csv)  
 **pass.3_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FileSplitter.csv)  
 **pass.2_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BubbledWriteTest.csv)  
 **pass.24_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtMem.csv)  
@@ -32,6 +31,8 @@ Edited at Mon Apr  3 01:00:02 PDT 2017
 **pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
+<------------failed_execution_hanging.4_Niter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Niter.csv)  
+<----------------------------failed_app_initialized.4_Niter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Niter.csv)  
 
 
 # SPARSE:
@@ -61,8 +62,8 @@ Edited at Mon Apr  3 01:00:02 PDT 2017
 **pass.4_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 **pass.3_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.2_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
-**pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
+<----failed_execution_validation.1_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 
 
 ***
@@ -81,14 +82,19 @@ Edited at Mon Apr  3 01:00:02 PDT 2017
 
 Spatial commit
 ```
-commit de3198a69a4b2e6f50c0e0f131ec8e6a235ff371
+commit 7be35ed30cecd5ac41b3c028e6235b40563761eb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 2 22:30:51 2017 -0700
+Date:   Mon Apr 3 16:09:33 2017 -0700
 
-    fix convolution from app side because vcs pushes garbage data through the sr at first
+    add converter script for debugging fixed point apps. Clean up _ready signal generation. Fix multiplication fix pt bugs exposed by sgd. add sgd to regression
 
-M	apps/src/Convolution_FPGA.scala
+M	apps/src/SGD.scala
+A	bin/converter.py
+M	src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/Types.scala
 ```
 
 Argon commit
@@ -105,11 +111,19 @@ M	src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 
 Virtualized commit
 ```
+commit 542b340f770c95f8174a7366c17540045dd9e85a
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Mon Mar 27 10:28:48 2017 -0700
 
+    Update build file for use as git submodule
+
+M	.gitignore
+D	build.sbt
+A	project/Build.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-04-02_22-31-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- de319 | Argon- e8701 | Virtualized- 542b3
+Creation Time- 2017-04-03_16-09-37 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 7be35 | Argon- e8701 | Virtualized- 542b3
