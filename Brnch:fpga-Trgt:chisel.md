@@ -1,5 +1,5 @@
 
-Edited at Tue Apr  4 13:47:21 PDT 2017
+Edited at Tue Apr  4 14:33:21 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -132,4 +132,4 @@ A	project/Build.scala
 
 
 
-Creation Time- 2017-04-04_12-59-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8f2dd | Argon- e8701 | Virtualized- 542b3
+Creation Time- 2017-04-04_13-15-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8f2dd | Argon- e8701 | Virtualized- 542b3
