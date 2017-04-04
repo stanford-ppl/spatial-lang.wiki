@@ -1,5 +1,5 @@
 
-Edited at Tue Apr  4 01:48:42 PDT 2017
+Edited at Tue Apr  4 13:47:21 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -85,16 +85,22 @@ Edited at Tue Apr  4 01:48:42 PDT 2017
 
 Spatial commit
 ```
-commit 499b8d8ced2fa1b91baf858d33d2478fdb6b88db
+commit 8f2dd42d6f7fc9df2bd2e35da896e857ac88c17d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 4 00:23:00 2017 -0700
+Date:   Tue Apr 4 12:59:51 2017 -0700
 
-    make tests for linebuf and regfile actually check for meaningful data
+    deal with some stream interface stuff
 
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/ParallelShiftRegFile.scala
+M	src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	src/spatial/codegen/chiselgen/resources/app-level/Top.scala
+A	src/spatial/codegen/chiselgen/resources/app-level/in.txt
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/Fringe.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FringeBundles.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeHW/FringeZynq.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/fringeVCS/Top-harness.sv
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Counter.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/ParallelShiftRegFile.scala
 ```
 
 Argon commit
@@ -126,4 +132,4 @@ A	project/Build.scala
 
 
 
-Creation Time- 2017-04-04_00-23-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 499b8 | Argon- e8701 | Virtualized- 542b3
+Creation Time- 2017-04-04_12-59-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8f2dd | Argon- e8701 | Virtualized- 542b3
