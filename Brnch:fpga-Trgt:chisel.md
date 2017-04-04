@@ -1,5 +1,5 @@
 
-Edited at Tue Apr  4 01:03:07 PDT 2017
+Edited at Tue Apr  4 01:48:42 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -85,13 +85,16 @@ Edited at Tue Apr  4 01:03:07 PDT 2017
 
 Spatial commit
 ```
-commit 9784e18cf379bd623771a37815b5bd9720171739
+commit 499b8d8ced2fa1b91baf858d33d2478fdb6b88db
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Apr 3 20:44:35 2017 -0700
+Date:   Tue Apr 4 00:23:00 2017 -0700
 
-    add trsm
+    make tests for linebuf and regfile actually check for meaningful data
 
-A	apps/src/TRSM.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/templates/ParallelShiftRegFile.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Launcher.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/LineBuffer.scala
+M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/ParallelShiftRegFile.scala
 ```
 
 Argon commit
@@ -123,4 +126,4 @@ A	project/Build.scala
 
 
 
-Creation Time- 2017-04-03_20-44-37 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 9784e | Argon- e8701 | Virtualized- 542b3
+Creation Time- 2017-04-04_00-23-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 499b8 | Argon- e8701 | Virtualized- 542b3
