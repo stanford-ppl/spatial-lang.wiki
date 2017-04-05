@@ -1,5 +1,5 @@
 
-Edited at Tue Apr  4 17:59:11 PDT 2017
+Edited at Wed Apr  5 01:50:34 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -87,15 +87,13 @@ Edited at Tue Apr  4 17:59:11 PDT 2017
 
 Spatial commit
 ```
-commit 85b6101de4e0df88f2fcfb37f2d45e0c959ca0ae
+commit 40403608f4aac1857e04bbecee8b44f5166a9aba
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 4 16:58:50 2017 -0700
+Date:   Tue Apr 4 18:37:47 2017 -0700
 
-    fix counter and parallel templates
+    fix counter bug
 
-M	src/spatial/codegen/chiselgen/resources/template-level/templates/Counter.scala
 M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Counter.scala
-M	src/spatial/codegen/chiselgen/resources/template-level/tests/templates/Parallel.scala
 ```
 
 Argon commit
@@ -127,4 +125,4 @@ A	project/Build.scala
 
 
 
-Creation Time- 2017-04-04_16-58-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 85b61 | Argon- 94d8e | Virtualized- 542b3
+Creation Time- 2017-04-04_18-37-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 40403 | Argon- 94d8e | Virtualized- 542b3
