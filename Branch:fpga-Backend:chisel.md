@@ -1,5 +1,5 @@
 
-Edited at Thu Apr  6 01:55:33 PDT 2017
+Edited at Thu Apr  6 10:31:40 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -85,15 +85,15 @@ Edited at Thu Apr  6 01:55:33 PDT 2017
 
 Spatial commit
 ```
-commit 264863ac7b7b2649f8e8d373d8d3251b430ca66d
+commit 7d187922af2e6cbd08000c17b6d909223672e5b8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 6 00:21:09 2017 -0700
+Date:   Thu Apr 6 09:58:01 2017 -0700
 
-    fix another Vec List thing and change Makefile to be ok with the new dir structure
+    fix regression script
 
-M	argon
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/src/spatial/codegen/cppgen/CppGenUnrolled.scala
+M	apps/src/Kmeans.scala
+M	bin/receive.sh
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -112,4 +112,4 @@ M	core/src/argon/codegen/cppgen/CppGenStruct.scala
 
 
 
-Creation Time- 2017-04-06_00-59-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 26486 | Argon- a5638 | Virtualized- 7c882
+Creation Time- 2017-04-06_09-58-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 7d187 | Argon- a5638 | Virtualized- 7c882
