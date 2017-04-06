@@ -1,5 +1,5 @@
 
-Edited at Thu Apr  6 15:03:26 PDT 2017
+Edited at Thu Apr  6 16:36:29 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -22,6 +22,7 @@ Edited at Thu Apr  6 15:03:26 PDT 2017
 **pass.21_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SequentialWrites.csv)  
 **pass.20_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce2D.csv)  
 **pass.1_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MultiplexedWriteTest.csv)  
+**pass.19_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_UnalignedLd.csv)  
 **pass.18_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce1D.csv)  
 **pass.17_UniqueParallelLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_UniqueParallelLoad.csv)  
 **pass.16_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Memcpy2D.csv)  
@@ -32,7 +33,6 @@ Edited at Thu Apr  6 15:03:26 PDT 2017
 **pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
-<------------------------failed_app_not_written.19_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_UnalignedLd.csv)  
 
 
 # SPARSE:
@@ -65,8 +65,8 @@ Edited at Thu Apr  6 15:03:26 PDT 2017
 **pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 **pass.2_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
+**pass.10_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
-<--------------------failed_app_spatial_compile.10_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 
 
 ***
@@ -85,28 +85,24 @@ Edited at Thu Apr  6 15:03:26 PDT 2017
 
 Spatial commit
 ```
-commit 0d121318193df190953e7b79dc335a3d3e4e5258
+commit 99e07edaaa1018a97bcb10982db948641915c35b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 6 14:16:33 2017 -0700
+Date:   Thu Apr 6 14:46:26 2017 -0700
 
-    fix regression script with temporary hack
+    uncomment unalignedld
 
-D	bin/init-dsl.sh
-M	bin/regression_functions.sh
-M	bin/spatial
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	apps/src/UnitTests.scala
+M	argon
 ```
 
 Argon commit
 ```
-commit ecd7c660d05760e272db7fd71928746f9ad24cc7
+commit f2b4cf43623215d7f2c7d0aeabbdafd948a7072e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 6 12:48:12 2017 -0700
+Date:   Thu Apr 6 14:46:08 2017 -0700
 
-    resource changes
+    fix genstruct trying to copy nonexistant file, artifact of old moveDep stuff
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/cppgen/CppCodegen.scala
 M	core/src/argon/codegen/cppgen/CppGenStruct.scala
 ```
 
@@ -114,4 +110,4 @@ M	core/src/argon/codegen/cppgen/CppGenStruct.scala
 
 
 
-Creation Time- 2017-04-06_14-16-34 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0d121 | Argon- ecd7c | Virtualized- 7c882
+Creation Time- 2017-04-06_14-46-28 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 99e07 | Argon- f2b4c | Virtualized- 7c882
