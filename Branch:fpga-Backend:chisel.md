@@ -1,5 +1,5 @@
 
-Edited at Thu Apr  6 11:16:37 PDT 2017
+Edited at Thu Apr  6 13:23:07 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -85,26 +85,29 @@ Edited at Thu Apr  6 11:16:37 PDT 2017
 
 Spatial commit
 ```
-commit 7d187922af2e6cbd08000c17b6d909223672e5b8
+commit dd89e81c469a1aa9d1081cb7cd9adefd8b9f0299
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 6 09:58:01 2017 -0700
+Date:   Thu Apr 6 12:49:10 2017 -0700
 
-    fix regression script
+    change makefile
 
-M	apps/src/Kmeans.scala
-M	bin/receive.sh
+M	Makefile
+M	argon
 M	bin/regression_functions.sh
+M	spatial/core/src/spatial/api/StagedUtils.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenFringeCopy.scala
 ```
 
 Argon commit
 ```
-commit a5638cc2016f6e02f7c8fcdcf2007511ad972b9d
+commit ecd7c660d05760e272db7fd71928746f9ad24cc7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 6 00:20:34 2017 -0700
+Date:   Thu Apr 6 12:48:12 2017 -0700
 
-    clean up struct dependency
+    resource changes
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/cppgen/CppCodegen.scala
 M	core/src/argon/codegen/cppgen/CppGenStruct.scala
 ```
 
@@ -112,4 +115,4 @@ M	core/src/argon/codegen/cppgen/CppGenStruct.scala
 
 
 
-Creation Time- 2017-04-06_10-02-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 7d187 | Argon- a5638 | Virtualized- 7c882
+Creation Time- 2017-04-06_12-49-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- dd89e | Argon- ecd7c | Virtualized- 7c882
