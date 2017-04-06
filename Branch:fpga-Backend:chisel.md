@@ -1,5 +1,5 @@
 
-Edited at Thu Apr  6 10:31:40 PDT 2017
+Edited at Thu Apr  6 11:16:37 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -112,4 +112,4 @@ M	core/src/argon/codegen/cppgen/CppGenStruct.scala
 
 
 
-Creation Time- 2017-04-06_09-58-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 7d187 | Argon- a5638 | Virtualized- 7c882
+Creation Time- 2017-04-06_10-02-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 7d187 | Argon- a5638 | Virtualized- 7c882
