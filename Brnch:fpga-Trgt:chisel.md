@@ -1,5 +1,5 @@
 
-Edited at Thu Apr  6 23:24:23 PDT 2017
+Edited at Fri Apr  7 01:55:20 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -61,12 +61,12 @@ Edited at Thu Apr  6 23:24:23 PDT 2017
 **pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 **pass.6_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.5_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
+**pass.4_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 **pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 **pass.2_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 **pass.10_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
-<------------failed_execution_hanging.4_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 
 
 ***
@@ -85,33 +85,33 @@ Edited at Thu Apr  6 23:24:23 PDT 2017
 
 Spatial commit
 ```
-commit 6dc823198b315b0c5b3ed89be2836e61fba0c84a
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Apr 6 19:28:08 2017 -0700
+commit d127ed5777adb328cf48cff8d5aa8776a2cf5b7e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Apr 7 00:17:46 2017 -0700
 
-    Fix issue with toString not working in StagedUtils
+    fix makefile for vcs, change regression to hopefully speed it up with vcd off
 
-M	argon
-M	spatial/core/src/spatial/api/Controllers.scala
-M	spatial/core/src/spatial/api/StagedUtils.scala
-M	spatial/core/test/spatial/tests/SpatialTests.scala
+M	apps/src/DotProduct.scala
+M	apps/src/Kmeans.scala
+M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
 ```
-commit 28386806f09d1d58bfc3b615b8f601559824fc2b
+commit 8b929d3aa9cf9dee70d39e50b60aecedd654dc42
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Apr 6 19:27:47 2017 -0700
+Date:   Thu Apr 6 23:23:44 2017 -0700
 
-    Fix issue with toString not working on A:Meta
+    Fixed toString and __valDef not working when unstaged types are using in program
 
-M	core/src/argon/Core.scala
 M	core/src/argon/core/StagedTypes.scala
 M	core/src/argon/core/Symbols.scala
+M	core/test/argon/test/Test.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-04-06_21-50-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6dc82 | Argon- 28386 | Virtualized- dad60
+Creation Time- 2017-04-07_00-17-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- d127e | Argon- 8b929 | Virtualized- 48e10
