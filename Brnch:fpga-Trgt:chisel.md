@@ -1,5 +1,5 @@
 
-Edited at Thu Apr  6 18:44:57 PDT 2017
+Edited at Thu Apr  6 23:24:23 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -61,12 +61,12 @@ Edited at Thu Apr  6 18:44:57 PDT 2017
 **pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 **pass.6_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.5_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
-**pass.4_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 **pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 **pass.2_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 **pass.10_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
+<------------failed_execution_hanging.4_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 
 
 ***
@@ -85,31 +85,33 @@ Edited at Thu Apr  6 18:44:57 PDT 2017
 
 Spatial commit
 ```
-commit a3043611d612e7a6ecdf75adc6022e0e29e96ab9
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 6 17:21:33 2017 -0700
+commit 6dc823198b315b0c5b3ed89be2836e61fba0c84a
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Thu Apr 6 19:28:08 2017 -0700
 
-    make stream enabler change in analysis and codegen to handle when accel itself is an inner stream
+    Fix issue with toString not working in StagedUtils
 
-M	.gitignore
-M	bin/receive.sh
-M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	argon
+M	spatial/core/src/spatial/api/Controllers.scala
+M	spatial/core/src/spatial/api/StagedUtils.scala
+M	spatial/core/test/spatial/tests/SpatialTests.scala
 ```
 
 Argon commit
 ```
-commit f2b4cf43623215d7f2c7d0aeabbdafd948a7072e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 6 14:46:08 2017 -0700
+commit 28386806f09d1d58bfc3b615b8f601559824fc2b
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Thu Apr 6 19:27:47 2017 -0700
 
-    fix genstruct trying to copy nonexistant file, artifact of old moveDep stuff
+    Fix issue with toString not working on A:Meta
 
-M	core/src/argon/codegen/cppgen/CppGenStruct.scala
+M	core/src/argon/Core.scala
+M	core/src/argon/core/StagedTypes.scala
+M	core/src/argon/core/Symbols.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-04-06_17-21-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- a3043 | Argon- f2b4c | Virtualized- 7c882
+Creation Time- 2017-04-06_21-50-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6dc82 | Argon- 28386 | Virtualized- dad60
