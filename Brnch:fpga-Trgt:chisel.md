@@ -1,5 +1,5 @@
 
-Edited at Fri Apr  7 01:55:20 PDT 2017
+Edited at Fri Apr  7 14:50:05 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -85,16 +85,14 @@ Edited at Fri Apr  7 01:55:20 PDT 2017
 
 Spatial commit
 ```
-commit d127ed5777adb328cf48cff8d5aa8776a2cf5b7e
+commit 5f4645954d11cdc567888871dae06bb4e7d2aeaf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 7 00:17:46 2017 -0700
+Date:   Fri Apr 7 12:46:18 2017 -0700
 
-    fix makefile for vcs, change regression to hopefully speed it up with vcd off
+    try to make regression run faster
 
-M	apps/src/DotProduct.scala
-M	apps/src/Kmeans.scala
+M	bin/receive.sh
 M	bin/regression_functions.sh
-M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
@@ -114,4 +112,4 @@ M	core/test/argon/test/Test.scala
 
 
 
-Creation Time- 2017-04-07_00-17-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- d127e | Argon- 8b929 | Virtualized- 48e10
+Creation Time- 2017-04-07_12-46-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 5f464 | Argon-  | Virtualized- 
