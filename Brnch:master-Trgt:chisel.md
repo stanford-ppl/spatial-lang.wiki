@@ -1,5 +1,5 @@
 
-Edited at Fri Apr  7 16:35:16 PDT 2017
+Edited at Fri Apr  7 18:12:21 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -85,31 +85,30 @@ Edited at Fri Apr  7 16:35:16 PDT 2017
 
 Spatial commit
 ```
-commit 5f4645954d11cdc567888871dae06bb4e7d2aeaf
+commit d5397b3b568f442d460c16971cccf5838527cf22
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 7 12:46:18 2017 -0700
+Date:   Fri Apr 7 14:09:00 2017 -0700
 
-    try to make regression run faster
+    fix Makefile for scala to be compatible. Make regression test its own script
 
-M	bin/receive.sh
-M	bin/regression_functions.sh
+M	argon
+A	bin/run_regression.sh
+M	spatial/core/resources/scalagen/Makefile
 ```
 
 Argon commit
 ```
-commit 8b929d3aa9cf9dee70d39e50b60aecedd654dc42
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Apr 6 23:23:44 2017 -0700
+commit 2a8fba764f321a4f69ce4b4088fab1ee34bc2790
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Apr 7 14:08:07 2017 -0700
 
-    Fixed toString and __valDef not working when unstaged types are using in program
+    fix scala gen file deps
 
-M	core/src/argon/core/StagedTypes.scala
-M	core/src/argon/core/Symbols.scala
-M	core/test/argon/test/Test.scala
+M	core/src/argon/codegen/scalagen/ScalaCodegen.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-04-07_12-47-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 5f464 | Argon-  | Virtualized- 
+Creation Time- 2017-04-07_14-09-55 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- d5397 | Argon-  | Virtualized- 
