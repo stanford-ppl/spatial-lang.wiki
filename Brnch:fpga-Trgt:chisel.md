@@ -1,5 +1,5 @@
 
-Edited at Fri Apr  7 20:20:24 PDT 2017
+Edited at Fri Apr  7 21:57:43 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -30,9 +30,9 @@ Edited at Fri Apr  7 20:20:24 PDT 2017
 **pass.14_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleReduce.csv)  
 **pass.13_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
 **pass.12_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ParFifoLoad.csv)  
+**pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
-<------------failed_execution_hanging.11_SingleFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
 
 
 # SPARSE:
@@ -111,4 +111,4 @@ M	core/src/argon/codegen/scalagen/ScalaCodegen.scala
 
 
 
-Creation Time- 2017-04-07_17-44-37 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- d5397 | Argon-  | Virtualized- 
+Creation Time- 2017-04-07_17-49-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- d5397 | Argon-  | Virtualized- 
