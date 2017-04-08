@@ -1,5 +1,5 @@
 
-Edited at Fri Apr  7 21:57:43 PDT 2017
+Edited at Sat Apr  8 00:06:16 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -85,15 +85,13 @@ Edited at Fri Apr  7 21:57:43 PDT 2017
 
 Spatial commit
 ```
-commit d5397b3b568f442d460c16971cccf5838527cf22
+commit 2d360712e7e3e83712b2653822d7c180dbf90ac6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 7 14:09:00 2017 -0700
+Date:   Fri Apr 7 14:23:49 2017 -0700
 
-    fix Makefile for scala to be compatible. Make regression test its own script
+    fix streaminner with forever counter
 
-M	argon
-A	bin/run_regression.sh
-M	spatial/core/resources/scalagen/Makefile
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
 ```
 
 Argon commit
@@ -111,4 +109,4 @@ M	core/src/argon/codegen/scalagen/ScalaCodegen.scala
 
 
 
-Creation Time- 2017-04-07_17-49-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- d5397 | Argon-  | Virtualized- 
+Creation Time- 2017-04-07_17-57-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 2d360 | Argon-  | Virtualized- 
