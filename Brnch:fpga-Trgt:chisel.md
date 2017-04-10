@@ -1,5 +1,5 @@
 
-Edited at Sat Apr  8 00:06:16 PDT 2017
+Edited at Sun Apr  9 20:03:04 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -59,14 +59,14 @@ Edited at Sat Apr  8 00:06:16 PDT 2017
 **pass.9_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 **pass.8_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 **pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
-**pass.6_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.5_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.4_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 **pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 **pass.2_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
-**pass.10_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
+<----failed_execution_validation.10_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
+<----------------failed_compile_backend_crash.6_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 
 
 ***
@@ -85,28 +85,33 @@ Edited at Sat Apr  8 00:06:16 PDT 2017
 
 Spatial commit
 ```
-commit 2d360712e7e3e83712b2653822d7c180dbf90ac6
+commit e5a4cf253ec0e44a04c3eb3c7ece7d981aa50e89
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 7 14:23:49 2017 -0700
+Date:   Sun Apr 9 18:04:20 2017 -0700
 
-    fix streaminner with forever counter
+    fix new bug with mux select being read from reg
 
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	apps/src/FileIO.scala
+M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
 ```
 
 Argon commit
 ```
-commit 2a8fba764f321a4f69ce4b4088fab1ee34bc2790
+commit 645889c5547bbfc40f7ef317013a1078e5b3e3c8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 7 14:08:07 2017 -0700
+Date:   Sun Apr 9 18:03:18 2017 -0700
 
-    fix scala gen file deps
+    change string handling
 
-M	core/src/argon/codegen/scalagen/ScalaCodegen.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
+M	core/src/argon/codegen/cppgen/CppGenArray.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-04-07_17-57-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 2d360 | Argon-  | Virtualized- 
+Creation Time- 2017-04-09_18-04-27 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- e5a4c | Argon-  | Virtualized- 
