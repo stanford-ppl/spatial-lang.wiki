@@ -1,5 +1,5 @@
 
-Edited at Tue Apr 11 16:58:27 PDT 2017
+Edited at Wed Apr 12 15:01:00 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,24 +15,24 @@ Edited at Tue Apr 11 16:58:27 PDT 2017
 <----------------failed_compile_backend_crash.4_Niter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Niter.csv)  
 <----------------failed_compile_backend_crash.3_FileSplitter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FileSplitter.csv)  
 <----------------failed_compile_backend_crash.2_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BubbledWriteTest.csv)  
+<----------------failed_compile_backend_crash.25_FixPtMem[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtMem.csv)  
+<----------------failed_compile_backend_crash.24_FixPtInOutArg[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtInOutArg.csv)  
+<----------------failed_compile_backend_crash.23_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoPushPop.csv)  
+<----------------failed_compile_backend_crash.22_ChangingCtrMax[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_ChangingCtrMax.csv)  
+<----------------failed_compile_backend_crash.21_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SequentialWrites.csv)  
+<----------------failed_compile_backend_crash.20_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BlockReduce2D.csv)  
 <----------------failed_compile_backend_crash.1_MultiplexedWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MultiplexedWriteTest.csv)  
+<----------------failed_compile_backend_crash.19_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_UnalignedLd.csv)  
+<----------------failed_compile_backend_crash.18_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BlockReduce1D.csv)  
+<----------------failed_compile_backend_crash.17_UniqueParallelLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_UniqueParallelLoad.csv)  
+<----------------failed_compile_backend_crash.16_Memcpy2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Memcpy2D.csv)  
+<----------------failed_compile_backend_crash.15_SimpleFold[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleFold.csv)  
+<----------------failed_compile_backend_crash.14_SimpleReduce[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleReduce.csv)  
+<----------------failed_compile_backend_crash.13_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoLoadStore.csv)  
+<----------------failed_compile_backend_crash.12_ParFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_ParFifoLoad.csv)  
+<----------------failed_compile_backend_crash.11_SingleFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SingleFifoLoad.csv)  
+<----------------failed_compile_backend_crash.10_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleTileLoadStore.csv)  
 <----------------failed_compile_backend_crash.0_InOutArg[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_InOutArg.csv)  
-<----------------------------failed_app_initialized.25_FixPtMem[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtMem.csv)  
-<----------------------------failed_app_initialized.24_FixPtInOutArg[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtInOutArg.csv)  
-<----------------------------failed_app_initialized.23_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoPushPop.csv)  
-<----------------------------failed_app_initialized.22_ChangingCtrMax[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_ChangingCtrMax.csv)  
-<----------------------------failed_app_initialized.21_SequentialWrites[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SequentialWrites.csv)  
-<----------------------------failed_app_initialized.20_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BlockReduce2D.csv)  
-<----------------------------failed_app_initialized.19_UnalignedLd[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_UnalignedLd.csv)  
-<----------------------------failed_app_initialized.18_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BlockReduce1D.csv)  
-<----------------------------failed_app_initialized.17_UniqueParallelLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_UniqueParallelLoad.csv)  
-<----------------------------failed_app_initialized.16_Memcpy2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Memcpy2D.csv)  
-<----------------------------failed_app_initialized.15_SimpleFold[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleFold.csv)  
-<----------------------------failed_app_initialized.14_SimpleReduce[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleReduce.csv)  
-<----------------------------failed_app_initialized.13_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoLoadStore.csv)  
-<----------------------------failed_app_initialized.12_ParFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_ParFifoLoad.csv)  
-<----------------------------failed_app_initialized.11_SingleFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SingleFifoLoad.csv)  
-<----------------------------failed_app_initialized.10_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleTileLoadStore.csv)  
 
 
 # SPARSE:
@@ -64,9 +64,9 @@ Edited at Tue Apr 11 16:58:27 PDT 2017
 <----------------failed_compile_backend_crash.4_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DotProduct.csv)  
 <----------------failed_compile_backend_crash.3_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Convolution_FPGA.csv)  
 <----------------failed_compile_backend_crash.2_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SGD.csv)  
+<----------------failed_compile_backend_crash.1_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TPCHQ6.csv)  
+<----------------failed_compile_backend_crash.10_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Kmeans.csv)  
 <----------------failed_compile_backend_crash.0_SYRK_col[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SYRK_col.csv)  
-<--------------------failed_app_spatial_compile.1_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TPCHQ6.csv)  
-<----------------------------failed_app_initialized.10_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Kmeans.csv)  
 
 
 ***
@@ -85,41 +85,32 @@ Edited at Tue Apr 11 16:58:27 PDT 2017
 
 Spatial commit
 ```
-commit 352cea107f8cc23c651713283f670a7223071173
+commit 26d7e2572d72119d3beb94442727f8f06e3f5af3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 11 15:29:45 2017 -0700
+Date:   Wed Apr 12 10:31:32 2017 -0700
 
-    fix reset on non-additive reductions and fix field apply typing
+    make regression more informative
 
-M	apps/src/EdgeDetector.scala
-A	spatial/core/resources/cppgen/testdata/slacsample1d.csv
-D	spatial/core/resources/cppgen/testdata/slacsample1d.ssv
-A	spatial/core/resources/cppgen/testdata/slacsample2d.csv
-D	spatial/core/resources/cppgen/testdata/slacsample2d.ssv
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit ba0b3db324659649ba909783a9ec79ac71d3eb86
-Merge: 29db88b 644f89c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Apr 10 23:07:56 2017 -0700
+commit 141ceaea563c9cc427a0d05287887b5465483894
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Apr 11 16:58:51 2017 -0700
 
-    merge
+    Fix mirroring mistake in StringToFix/FltPt
 
-commit 644f89c9a0f58ab42930ecc71bba1fc73f384c30
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Apr 10 23:00:23 2017 -0700
-
-    files_list
-
-M	core/src/argon/codegen/FileDependencies.scala
+M	core/build.sbt
+M	core/src/argon/Config.scala
+M	core/src/argon/Core.scala
+M	core/src/argon/ops/FixPt.scala
+M	core/src/argon/ops/FltPt.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-04-11_15-30-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 352ce | Argon-  | Virtualized- 
+Creation Time- 2017-04-12_10-32-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 26d7e | Argon-  | Virtualized- 
