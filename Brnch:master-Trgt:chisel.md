@@ -1,5 +1,5 @@
 
-Edited at Thu Apr 13 18:18:07 PDT 2017
+Edited at Fri Apr 14 01:17:12 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,6 +7,7 @@ Edited at Thu Apr 13 18:18:07 PDT 2017
 
 
 
+**pass.9_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DeviceMemcpy.csv)  
 **pass.8_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SimpleSequential.csv)  
 **pass.7_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FifoLoad.csv)  
 **pass.6_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MemTest2D.csv)  
@@ -32,7 +33,6 @@ Edited at Thu Apr 13 18:18:07 PDT 2017
 **pass.11_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SingleFifoLoad.csv)  
 **pass.10_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SimpleTileLoadStore.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_InOutArg.csv)  
-<----------------failed_compile_backend_crash.9_DeviceMemcpy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DeviceMemcpy.csv)  
 
 
 # SPARSE:
@@ -56,16 +56,17 @@ Edited at Thu Apr 13 18:18:07 PDT 2017
 
 
 
-**pass.9_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_OuterProduct.csv)  
-**pass.8_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_outer.csv)  
-**pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GDA.csv)  
-**pass.6_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TRSM.csv)  
-**pass.5_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_inner.csv)  
-**pass.4_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DotProduct.csv)  
-**pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Convolution_FPGA.csv)  
+**pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_outer.csv)  
+**pass.8_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GDA.csv)  
+**pass.7_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TRSM.csv)  
+**pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_inner.csv)  
+**pass.5_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DotProduct.csv)  
+**pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Convolution_FPGA.csv)  
+**pass.3_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD_minibatch.csv)  
 **pass.2_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TPCHQ6.csv)  
-**pass.10_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Kmeans.csv)  
+**pass.11_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Kmeans.csv)  
+**pass.10_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_OuterProduct.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SYRK_col.csv)  
 
 
@@ -85,33 +86,36 @@ Edited at Thu Apr 13 18:18:07 PDT 2017
 
 Spatial commit
 ```
-commit 57e3131d830cb92e13ad3d64f98d8af2320f91ac
+commit 14a27d07df75a520dc95c0be8089f538351d71b2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 13 11:21:55 2017 -0700
+Date:   Thu Apr 13 12:02:50 2017 -0700
 
-    fix SRAM and Nbuffers fully!
+    add sgd_minibatch to regression for diag banking testing. fix bug with apps that have no argins
 
-M	apps/src/MatMult_inner.scala
-M	apps/src/MatMult_outer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/SRAM.scala
+M	apps/src/SGD.scala
+M	spatial/core/resources/chiselgen/app-level/Top.scala
 ```
 
 Argon commit
 ```
-commit 74a6787699ed340393cee0ef3e51ff92f8c76f30
+commit b46509df504540f277f8e744f9aacbc18c4b27da
+Merge: 74a6787 03cd438
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Apr 12 14:01:04 2017 -0700
+Date:   Thu Apr 13 11:24:58 2017 -0700
 
-    add more alphanumeric renaming
+    Merge remote-tracking branch 'origin/compile' into fpga
 
-M	core/src/argon/codegen/chiselgen/ChiselGenBool.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+commit 03cd43895ffd71657057d577b9e4b843d582fa4d
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Apr 12 20:06:15 2017 -0700
+
+    Added >>, <<. and >>> as FixPt operations
+
+M	core/src/argon/ops/FixPt.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-04-13_11-23-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 57e31 | Argon-  | Virtualized- 
+Creation Time- 2017-04-13_12-05-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 14a27 | Argon-  | Virtualized- 
