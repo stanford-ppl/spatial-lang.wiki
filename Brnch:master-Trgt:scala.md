@@ -1,5 +1,5 @@
 
-Edited at Thu Apr 13 20:29:20 PDT 2017
+Edited at Fri Apr 14 01:39:03 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,6 +15,8 @@ Edited at Thu Apr 13 20:29:20 PDT 2017
 **pass.4_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Niter.csv)  
 **pass.3_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FileSplitter.csv)  
 **pass.2_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BubbledWriteTest.csv)  
+**pass.27_MultiArgOut**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MultiArgOut.csv)  
+**pass.26_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DiagBanking.csv)  
 **pass.25_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtMem.csv)  
 **pass.24_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtInOutArg.csv)  
 **pass.23_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoPushPop.csv)  
@@ -58,12 +60,12 @@ Edited at Thu Apr 13 20:29:20 PDT 2017
 
 **pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MatMult_outer.csv)  
 **pass.8_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_GDA.csv)  
+**pass.7_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TRSM.csv)  
 **pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MatMult_inner.csv)  
 **pass.5_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DotProduct.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TPCHQ6.csv)  
 **pass.10_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_OuterProduct.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SYRK_col.csv)  
-<----failed_execution_validation.7_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TRSM.csv)  
 <----failed_execution_validation.3_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SGD_minibatch.csv)  
 <----failed_execution_validation.2_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SGD.csv)  
 <--------failed_execution_nonexistent_validation.4_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Convolution_FPGA.csv)  
@@ -86,14 +88,15 @@ Edited at Thu Apr 13 20:29:20 PDT 2017
 
 Spatial commit
 ```
-commit 14a27d07df75a520dc95c0be8089f538351d71b2
+commit b3f34174abf1beea3c9e63d588245e9aa61ff9d6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 13 12:02:50 2017 -0700
+Date:   Thu Apr 13 18:55:01 2017 -0700
 
-    add sgd_minibatch to regression for diag banking testing. fix bug with apps that have no argins
+    add multiArgOut unit test and prepare for hostIO
 
-M	apps/src/SGD.scala
-M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -118,4 +121,4 @@ M	core/src/argon/ops/FixPt.scala
 
 
 
-Creation Time- 2017-04-13_12-05-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 14a27 | Argon-  | Virtualized- 
+Creation Time- 2017-04-13_18-55-38 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- b3f34 | Argon-  | Virtualized- 
