@@ -1,5 +1,5 @@
 
-Edited at Sun Apr 16 18:32:09 PDT 2017
+Edited at Mon Apr 17 02:04:17 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,21 +88,18 @@ Edited at Sun Apr 16 18:32:09 PDT 2017
 
 Spatial commit
 ```
-commit da5b6e6283b4eebbfd32943c15c965cf780f4f1e
+commit ece14c38fae615ac21c1b155d1ee89dff7690b2b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 16 11:19:53 2017 -0700
+Date:   Sun Apr 16 11:44:28 2017 -0700
 
-    clean argmapping to make it a little easier to debug and remove memstream streams from genericstreams list.  Change streaminner to support fsm
+    clean up templates for controllers
 
-M	apps/src/TRSM.scala
-M	apps/src/UnitTests.scala
-M	bin/regression_functions.sh
-M	bin/run_regression.sh
 M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/analysis/ArgMappingAnalyzer.scala
-M	spatial/core/src/spatial/analysis/UnrolledControlAnalyzer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
+A	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -120,4 +117,4 @@ M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 
 
 
-Creation Time- 2017-04-16_11-19-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- da5b6 | Argon-  | Virtualized- 
+Creation Time- 2017-04-16_11-44-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ece14 | Argon-  | Virtualized- 

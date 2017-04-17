@@ -1,6 +1,7 @@
 Compile times (in seconds) by commit (0 = failure)
-times, 0, 18.0700, 21.7480, 17.5140, 16.0390
+times, 0, 18.0700, 21.7480, 17.5140, 16.0390, 18.7490
 Spatial bf66a | Argon b4650 
 Spatial bf66a | Argon b4650 
 Spatial c1eab | Argon aa286 
 Spatial da5b6 | Argon aa286 
+Spatial ece14 | Argon aa286 
