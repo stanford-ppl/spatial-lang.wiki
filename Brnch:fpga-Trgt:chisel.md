@@ -1,5 +1,5 @@
 
-Edited at Sun Apr 16 07:42:09 PDT 2017
+Edited at Sun Apr 16 18:32:09 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -81,34 +81,28 @@ Edited at Sun Apr 16 07:42:09 PDT 2017
 
 # Pass Comments:
 
- (TRSM)  Need to test with bigger dimensions!
+ (SimpleFold)  Here is an example for how to leave regression comments
 
 # Commits
 
 
 Spatial commit
 ```
-commit c1eab94e109213368d4baad934573f13bf767819
+commit da5b6e6283b4eebbfd32943c15c965cf780f4f1e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 16 00:04:49 2017 -0700
+Date:   Sun Apr 16 11:19:53 2017 -0700
 
-    fix argio and add unit test for it
+    clean argmapping to make it a little easier to debug and remove memstream streams from genericstreams list.  Change streaminner to support fsm
 
+M	apps/src/TRSM.scala
 M	apps/src/UnitTests.scala
-M	argon
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	bin/regression_functions.sh
+M	bin/run_regression.sh
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 M	spatial/core/src/spatial/analysis/ArgMappingAnalyzer.scala
 M	spatial/core/src/spatial/analysis/UnrolledControlAnalyzer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenDRAM.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
 ```
 
 Argon commit
@@ -126,4 +120,4 @@ M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 
 
 
-Creation Time- 2017-04-16_00-05-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- c1eab | Argon-  | Virtualized- 
+Creation Time- 2017-04-16_11-19-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- da5b6 | Argon-  | Virtualized- 
