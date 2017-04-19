@@ -1,5 +1,5 @@
 
-Edited at Mon Apr 17 02:04:17 PDT 2017
+Edited at Tue Apr 18 21:13:12 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,6 +15,7 @@ Edited at Mon Apr 17 02:04:17 PDT 2017
 **pass.4_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FileSplitter.csv)  
 **pass.3_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BubbledWriteTest.csv)  
 **pass.2_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MultiplexedWriteTest.csv)  
+**pass.28_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MultiWriteBuffer.csv)  
 **pass.27_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DiagBanking.csv)  
 **pass.26_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtMem.csv)  
 **pass.25_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtInOutArg.csv)  
@@ -42,7 +43,6 @@ Edited at Mon Apr 17 02:04:17 PDT 2017
 
 
 <----------------failed_compile_backend_crash.0_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
-<--------------------failed_app_spatial_compile.1_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
 
 
 # FSM:
@@ -58,18 +58,16 @@ Edited at Mon Apr 17 02:04:17 PDT 2017
 
 
 
-**pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
-**pass.8_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
-**pass.7_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
-**pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
-**pass.5_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
+**pass.9_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
+**pass.8_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
+**pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
+**pass.6_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
+**pass.5_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
-**pass.3_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
-**pass.2_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
-**pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
-**pass.11_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
-**pass.10_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
+**pass.2_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
+**pass.1_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
+<------------failed_execution_backend_crash.3_StreamingSobel[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_StreamingSobel.csv)  
 
 
 ***
@@ -88,33 +86,42 @@ Edited at Mon Apr 17 02:04:17 PDT 2017
 
 Spatial commit
 ```
-commit ece14c38fae615ac21c1b155d1ee89dff7690b2b
+commit ad193c98467545958551c04d8ce6c572b71f4093
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 16 11:44:28 2017 -0700
+Date:   Tue Apr 18 14:36:47 2017 -0700
 
-    clean up templates for controllers
+    fix fileslist issue
 
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-A	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
+M	argon
 M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
 ```
-commit aa28601716289d9399c2bde21068f2840549dbf5
+commit 2c6a3543680d473e00832301b5031f7cdbacfec8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 16 00:03:36 2017 -0700
+Date:   Tue Apr 18 14:36:28 2017 -0700
 
-    change argio stuff
+    add exceptions
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenArray.scala
+M	core/src/argon/core/Exceptions.scala
+```
+
+Virtualized commit
+```
+commit f11da0e87889b6970b45d72139bb6581d28813e0
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Mon Apr 17 00:30:57 2017 -0700
+
+    Support default arguments for struct constructors
+
+M	src/org/virtualized/Structs.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-04-16_11-44-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ece14 | Argon-  | Virtualized- 
+Creation Time- 2017-04-18_14-36-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ad193 | Argon- 2c6a3 | Virtualized- f11da
