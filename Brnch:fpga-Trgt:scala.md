@@ -1,5 +1,5 @@
 
-Edited at Wed Apr 19 08:50:00 PDT 2017
+Edited at Wed Apr 19 14:17:48 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,14 +88,15 @@ Edited at Wed Apr 19 08:50:00 PDT 2017
 
 Spatial commit
 ```
-commit bc8ef3b18dae1afebd7d8e1bc38a285f5dcc6308
+commit e8dcadf73218d5235d75e260bc9c57ae8bbff711
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 18 22:19:34 2017 -0700
+Date:   Tue Apr 18 22:31:46 2017 -0700
 
-    put dotproduct, innerproduct, and tpchq6 back in regression
+    fix argmapping analyzer (no idea what I was thinking before) and make all dramnews get mapped
 
-A	apps/src/Products.scala
-A	apps/src/TPCH.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/src/spatial/analysis/ArgMappingAnalyzer.scala
+M	spatial/core/src/spatial/analysis/UnrolledControlAnalyzer.scala
 ```
 
 Argon commit
@@ -125,4 +126,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-18_22-19-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- bc8ef | Argon- b1ee0 | Virtualized- f11da
+Creation Time- 2017-04-18_22-35-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- e8dca | Argon- b1ee0 | Virtualized- f11da
