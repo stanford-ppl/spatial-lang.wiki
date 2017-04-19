@@ -1,5 +1,5 @@
 
-Edited at Wed Apr 19 03:16:12 PDT 2017
+Edited at Wed Apr 19 08:50:00 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -58,15 +58,18 @@ Edited at Wed Apr 19 03:16:12 PDT 2017
 
 
 
-**pass.7_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
-**pass.6_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
-**pass.4_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
-**pass.1_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
+**pass.9_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
+**pass.8_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
+**pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
+**pass.5_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
+**pass.4_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
+**pass.10_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
-<----failed_execution_validation.5_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
+<----failed_execution_validation.6_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 <----failed_execution_validation.2_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
+<----failed_execution_validation.1_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
 <--------failed_execution_nonexistent_validation.3_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
-<----------------failed_compile_backend_crash.8_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
+<----------------failed_compile_backend_crash.11_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 
 
 ***
@@ -85,13 +88,14 @@ Edited at Wed Apr 19 03:16:12 PDT 2017
 
 Spatial commit
 ```
-commit 3c48b4a904a5cdf7bb4555d05438e5b3d73050b6
+commit bc8ef3b18dae1afebd7d8e1bc38a285f5dcc6308
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 18 22:15:24 2017 -0700
+Date:   Tue Apr 18 22:19:34 2017 -0700
 
-    remove sobel from regression
+    put dotproduct, innerproduct, and tpchq6 back in regression
 
-M	apps/src/StreamingSobel.scala
+A	apps/src/Products.scala
+A	apps/src/TPCH.scala
 ```
 
 Argon commit
@@ -121,4 +125,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-18_22-15-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3c48b | Argon- b1ee0 | Virtualized- f11da
+Creation Time- 2017-04-18_22-19-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- bc8ef | Argon- b1ee0 | Virtualized- f11da
