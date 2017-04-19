@@ -1,5 +1,5 @@
 
-Edited at Tue Apr 18 19:44:00 PDT 2017
+Edited at Wed Apr 19 03:16:12 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -58,16 +58,15 @@ Edited at Tue Apr 18 19:44:00 PDT 2017
 
 
 
-**pass.8_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
-**pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
-**pass.5_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
+**pass.7_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
+**pass.6_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
+**pass.4_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
+**pass.1_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
-<----failed_execution_validation.6_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
+<----failed_execution_validation.5_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 <----failed_execution_validation.2_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
-<----failed_execution_validation.1_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
-<--------failed_execution_nonexistent_validation.4_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.3_StreamingSobel[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_StreamingSobel.csv)  
-<----------------failed_compile_backend_crash.9_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
+<--------failed_execution_nonexistent_validation.3_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
+<----------------failed_compile_backend_crash.8_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 
 
 ***
@@ -86,27 +85,25 @@ Edited at Tue Apr 18 19:44:00 PDT 2017
 
 Spatial commit
 ```
-commit ad193c98467545958551c04d8ce6c572b71f4093
+commit 3c48b4a904a5cdf7bb4555d05438e5b3d73050b6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 18 14:36:47 2017 -0700
+Date:   Tue Apr 18 22:15:24 2017 -0700
 
-    fix fileslist issue
+    remove sobel from regression
 
-M	argon
-M	spatial/core/resources/files_list
+M	apps/src/StreamingSobel.scala
 ```
 
 Argon commit
 ```
-commit 2c6a3543680d473e00832301b5031f7cdbacfec8
+commit b1ee034ed1e19c142252ea8aa4b8f1654785d8a9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 18 14:36:28 2017 -0700
+Date:   Tue Apr 18 22:11:41 2017 -0700
 
-    add exceptions
+    fix cpp type naming
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenArray.scala
-M	core/src/argon/core/Exceptions.scala
+M	core/src/argon/codegen/cppgen/CppGenArray.scala
+M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
 ```
 
 Virtualized commit
@@ -124,4 +121,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-18_14-36-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ad193 | Argon- 2c6a3 | Virtualized- f11da
+Creation Time- 2017-04-18_22-15-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3c48b | Argon- b1ee0 | Virtualized- f11da
