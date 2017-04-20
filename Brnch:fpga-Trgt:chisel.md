@@ -1,5 +1,5 @@
 
-Edited at Wed Apr 19 14:51:04 PDT 2017
+Edited at Thu Apr 20 00:01:06 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -42,6 +42,7 @@ Edited at Wed Apr 19 14:51:04 PDT 2017
 
 
 
+<----------------failed_compile_backend_crash.1_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
 <----------------failed_compile_backend_crash.0_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
 
 
@@ -64,12 +65,12 @@ Edited at Wed Apr 19 14:51:04 PDT 2017
 **pass.6_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.5_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.4_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
-**pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 **pass.2_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
 **pass.1_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
-**pass.11_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 **pass.10_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
+<--------failed_execution_nonexistent_validation.11_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
+<----------------failed_compile_backend_crash.3_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 
 
 ***
@@ -88,26 +89,26 @@ Edited at Wed Apr 19 14:51:04 PDT 2017
 
 Spatial commit
 ```
-commit bc8ef3b18dae1afebd7d8e1bc38a285f5dcc6308
+commit fae95f5ce475a68f3d238617f4a9186e15d6a71e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 18 22:19:34 2017 -0700
+Date:   Wed Apr 19 16:17:10 2017 -0700
 
-    put dotproduct, innerproduct, and tpchq6 back in regression
+    allow parallel regressions from different branches
 
-A	apps/src/Products.scala
-A	apps/src/TPCH.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit b1ee034ed1e19c142252ea8aa4b8f1654785d8a9
+commit 8e2b9d7358743e851dd77aae5080bdefec6e4498
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 18 22:11:41 2017 -0700
+Date:   Wed Apr 19 16:04:37 2017 -0700
 
-    fix cpp type naming
+    add more global signal files to punt on the impending bytecode wall for file sizes
 
-M	core/src/argon/codegen/cppgen/CppGenArray.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
+M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -125,4 +126,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-18_22-19-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- bc8ef | Argon- b1ee0 | Virtualized- f11da
+Creation Time- 2017-04-19_16-24-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- fae95 | Argon- 8e2b9 | Virtualized- f11da
