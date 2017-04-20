@@ -1,5 +1,5 @@
 
-Edited at Wed Apr 19 14:17:48 PDT 2017
+Edited at Wed Apr 19 23:28:40 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -42,6 +42,7 @@ Edited at Wed Apr 19 14:17:48 PDT 2017
 
 
 
+**pass.1_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SMV.csv)  
 **pass.0_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ScatterGather.csv)  
 
 
@@ -88,27 +89,31 @@ Edited at Wed Apr 19 14:17:48 PDT 2017
 
 Spatial commit
 ```
-commit e8dcadf73218d5235d75e260bc9c57ae8bbff711
+commit 29b3ca1921a673128945b521289ed0c4d24ab436
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 18 22:31:46 2017 -0700
+Date:   Wed Apr 19 18:11:59 2017 -0700
 
-    fix argmapping analyzer (no idea what I was thinking before) and make all dramnews get mapped
+    rename delay to retimer and fix fileslist
 
-M	apps/src/UnitTests.scala
-M	spatial/core/src/spatial/analysis/ArgMappingAnalyzer.scala
-M	spatial/core/src/spatial/analysis/UnrolledControlAnalyzer.scala
+D	spatial/core/resources/chiselgen/template-level/templates/Delay.scala
+A	spatial/core/resources/chiselgen/template-level/templates/Retimer.scala
+D	spatial/core/resources/chiselgen/template-level/tests/templates/Delay.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+A	spatial/core/resources/chiselgen/template-level/tests/templates/Retimer.scala
+M	spatial/core/resources/files_list
 ```
 
 Argon commit
 ```
-commit b1ee034ed1e19c142252ea8aa4b8f1654785d8a9
+commit 8e2b9d7358743e851dd77aae5080bdefec6e4498
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 18 22:11:41 2017 -0700
+Date:   Wed Apr 19 16:04:37 2017 -0700
 
-    fix cpp type naming
+    add more global signal files to punt on the impending bytecode wall for file sizes
 
-M	core/src/argon/codegen/cppgen/CppGenArray.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
+M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -126,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-18_22-35-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- e8dca | Argon- b1ee0 | Virtualized- f11da
+Creation Time- 2017-04-19_18-12-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 29b3c | Argon- 8e2b9 | Virtualized- f11da
