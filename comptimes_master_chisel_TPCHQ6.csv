@@ -1,5 +1,5 @@
 Compile times (in seconds) by commit (0 = failure)
-times, 0, , 7.2640, 7.3520, 6.4960, 0, 8.2130, 11.5080, 18.5370, 15.7330, 11.5700, 17.7840, 23.8190, 20.1660, 27.6240, 26.1120, 0, 17.1870, 17.2920, 17.0800, 18.3580
+times, 0, , 7.2640, 7.3520, 6.4960, 0, 8.2130, 11.5080, 18.5370, 15.7330, 11.5700, 17.7840, 23.8190, 20.1660, 27.6240, 26.1120, 0, 17.1870, 17.2920, 17.0800, 18.3580, 32.3390
 Spatial 6f077 | Argon a07f0 | Virtualized bdbad
 Spatial f02e7 | Argon a07f0 | Virtualized bdbad
 Spatial 772d9 | Argon 2f505 | Virtualized bdbad
@@ -20,3 +20,4 @@ Spatial 26d7e | Argon 141ce
 Spatial 57e31 | Argon 74a67 
 Spatial 14a27 | Argon b4650 
 Spatial b3f34 | Argon b4650 
+Spatial c38ed | Argon 8e2b9 
