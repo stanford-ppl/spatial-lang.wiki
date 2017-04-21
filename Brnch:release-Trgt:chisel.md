@@ -1,5 +1,5 @@
 
-Edited at Thu Apr 20 10:21:32 PDT 2017
+Edited at Fri Apr 21 00:21:46 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,7 +12,10 @@ Edited at Thu Apr 20 10:21:32 PDT 2017
 **pass.7_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_MemTest2D.csv)  
 **pass.6_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_MemTest1D.csv)  
 **pass.5_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_Niter.csv)  
+**pass.4_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_FileSplitter.csv)  
 **pass.3_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_BubbledWriteTest.csv)  
+**pass.2_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_MultiplexedWriteTest.csv)  
+**pass.28_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_MultiWriteBuffer.csv)  
 **pass.27_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_DiagBanking.csv)  
 **pass.26_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_FixPtMem.csv)  
 **pass.25_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_FixPtInOutArg.csv)  
@@ -33,9 +36,6 @@ Edited at Thu Apr 20 10:21:32 PDT 2017
 **pass.11_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_SimpleTileLoadStore.csv)  
 **pass.10_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_DeviceMemcpy.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_InOutArg.csv)  
-<--------failed_execution_nonexistent_validation.4_FileSplitter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_FileSplitter.csv)  
-<--------failed_execution_nonexistent_validation.2_MultiplexedWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_MultiplexedWriteTest.csv)  
-<----------------failed_compile_backend_crash.28_MultiWriteBuffer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_MultiWriteBuffer.csv)  
 
 
 # SPARSE:
@@ -52,7 +52,7 @@ Edited at Thu Apr 20 10:21:32 PDT 2017
 
 **pass.2_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_DotProductFSM.csv)  
 **pass.1_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_BasicCondFSM.csv)  
-**pass.0_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_BasicFSM.csv)  
+<--------failed_execution_nonexistent_validation.0_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_release_chisel_BasicFSM.csv)  
 
 
 # DENSE:
@@ -89,20 +89,20 @@ Edited at Thu Apr 20 10:21:32 PDT 2017
 
 Spatial commit
 ```
-commit d4fba563821670979dd5e405d5f2a59c86f5c469
-Merge: d9e0443 77e0f94
+commit c38ed2b4d97a8aef2c8d57f4b2bde1f4da3f3afb
+Merge: d4fba56 f574a87
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 20 00:07:57 2017 -0700
+Date:   Thu Apr 20 00:13:32 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into release
 
-commit 77e0f94e35111982a7d3fbcf4853acc889997abd
+commit f574a872b6a13b661471203a70686369a2fa0987
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 20 00:06:55 2017 -0700
+Date:   Thu Apr 20 00:13:20 2017 -0700
 
-    quick fix to convolution
+    add tag printer to regression
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -133,4 +133,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-20_00-08-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- release | Spatial- d4fba | Argon- 1639c | Virtualized- f11da
+Creation Time- 2017-04-20_10-45-28 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- mattfel-XPS-13-9360 | Destination- portland | Branch- release | Spatial- c38ed | Argon- 8e2b9 | Virtualized- f11da
