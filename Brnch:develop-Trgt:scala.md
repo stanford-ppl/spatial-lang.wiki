@@ -1,5 +1,5 @@
 
-Edited at Tue Apr 25 06:29:02 PDT 2017
+Edited at Tue Apr 25 12:29:27 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -56,9 +56,9 @@ Edited at Tue Apr 25 06:29:02 PDT 2017
 **pass.14_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SingleFifoLoad.csv)  
 **pass.13_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleTileLoadStore.csv)  
 **pass.12_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DeviceMemcpy.csv)  
+**pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SSV1D.csv)  
-<--------failed_execution_nonexistent_validation.11_SimpleSequential[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleSequential.csv)  
 <--------------------failed_app_spatial_compile.30_SpecialMath[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SpecialMath.csv)  
 
 
@@ -95,48 +95,19 @@ Edited at Tue Apr 25 06:29:02 PDT 2017
 
 Spatial commit
 ```
-commit b8f00e151fdfc6c085a579911c571734f0460501
-Merge: 7036370 ef31cbd
+commit 1522a5ccac665370c0afae27b90ed095d2b3674a
+Merge: b8f00e1 3106fba
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 00:34:58 2017 -0700
+Date:   Tue Apr 25 00:41:01 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit ef31cbd64dcd84dc300e6f3bfcbd6289d377b173
+commit 3106fba4c24d0fb758b03a4e055fad851b102073
+Merge: ef31cbd 7036370
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 00:27:17 2017 -0700
+Date:   Tue Apr 25 00:34:04 2017 -0700
 
-    change matmult outer pars, not sure if the having both inner and mid par could be supported??
-
-M	apps/src/MatMults.scala
-
-commit 71da5a216febffdb981a0acbbff4b13d7e6ef995
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 00:17:07 2017 -0700
-
-    allow multiple writers to reg (not really tested but also not really complicated or necessary to any apps). Housekeeping on apps
-
-D	apps/src/MatMult_inner.scala
-D	apps/src/MatMult_outer.scala
-A	apps/src/MatMults.scala
-M	apps/src/Products.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/FF.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-
-commit 87cdc5c34ae6ba94aa211a9f681423af4c0dac66
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Apr 24 21:05:06 2017 -0700
-
-    fix template crash
-
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Accum.scala
+    Merge remote-tracking branch 'origin/develop' into fpga
 ```
 
 Argon commit
@@ -171,4 +142,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-25_00-35-03 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- b8f00 | Argon- 59876 | Virtualized- 3cee8
+Creation Time- 2017-04-25_00-41-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 1522a | Argon- 59876 | Virtualized- 3cee8
