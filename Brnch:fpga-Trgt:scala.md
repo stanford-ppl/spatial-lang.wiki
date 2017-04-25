@@ -1,5 +1,5 @@
 
-Edited at Mon Apr 24 20:23:35 PDT 2017
+Edited at Tue Apr 25 02:20:52 PDT 2017
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -13,10 +13,10 @@ Edited at Mon Apr 24 20:23:35 PDT 2017
 **pass.5_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
+**pass.13_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
 <----failed_execution_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
-<----failed_execution_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 <----failed_execution_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 <--------failed_execution_nonexistent_validation.2_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
 <--------failed_execution_nonexistent_validation.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
@@ -40,7 +40,6 @@ Edited at Mon Apr 24 20:23:35 PDT 2017
 **pass.29_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MaskedWrite.csv)  
 **pass.28_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtMem.csv)  
 **pass.27_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtInOutArg.csv)  
-**pass.26_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
 **pass.25_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ChangingCtrMax.csv)  
 **pass.24_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SequentialWrites.csv)  
 **pass.23_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlockReduce2D.csv)  
@@ -59,6 +58,7 @@ Edited at Mon Apr 24 20:23:35 PDT 2017
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
+<--------failed_execution_nonexistent_validation.26_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
 <--------------------failed_app_spatial_compile.30_SpecialMath[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SpecialMath.csv)  
 
 
@@ -95,82 +95,33 @@ Edited at Mon Apr 24 20:23:35 PDT 2017
 
 Spatial commit
 ```
-commit 6ea1416e9fbdb86a9715ad69fe3a035b6352c69f
+commit bb89472720f84329d3b9f3ffd18ad60b752a324d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Apr 24 14:05:53 2017 -0700
+Date:   Mon Apr 24 16:34:54 2017 -0700
 
-    ezgit only selectively deletes conflicst and regression_function fix spamming issue
+    fix missing inhibitor signals
 
-M	bin/ezgit.sh
-M	bin/regression_functions.sh
+M	argon
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
+commit 59876d4e32620577547476efe7cf111ec3f99462
+Merge: 1319207 a9545b8
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Apr 23 13:27:34 2017 -0700
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
 commit a9545b81c91552754170a7392ecf2a56af83d690
 Merge: 395931f 57ffca8
 Author: Matthew Feldman <mattfel@stanford.edu>
 Date:   Sun Apr 23 13:15:21 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into fpga
-
-commit 57ffca8f182cb1de9dbe74b88b3f0693542dda22
-Merge: d24233d 2100237
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Sat Apr 22 21:16:24 2017 -0700
-
-    Merge remote-tracking branch 'origin/compile' into develop
-
-commit 210023704eb8bb8afe0347195b24a85c10b64cd3
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Sat Apr 22 20:49:54 2017 -0700
-
-    Fix generation of -1 in HashMap
-
-M	core/src/argon/codegen/scalagen/ScalaGenHashMap.scala
-
-commit d24233d1d43844e24985e69a0f9624cc824b22af
-Merge: 425ed97 644efbb
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Sat Apr 22 17:47:54 2017 -0700
-
-    Merge remote-tracking branch 'origin/compile' into develop
-
-commit 644efbb805e676241a4014a4f0b85102eefd1dea
-Merge: 12c4b12 4954248
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Apr 21 23:32:33 2017 -0700
-
-    Merge pull request #13 from stanford-ppl/funfix
-    
-    Fix generate function for publish-local
-
-commit 495424896225257f17178cdfc84fb2a3bcd65a1b
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Apr 20 10:10:36 2017 -0700
-
-    no need to change macro
-
-M	build.sbt
-M	forge/src/forge/GenerateTransformer.scala
-
-commit acd4f93011e0820722d9fb77e17f850e0f6c6d29
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Apr 20 10:09:31 2017 -0700
-
-    no need to change build.sbt
-
-M	build.sbt
-
-commit 61e271fd317f7e3dbc2866131283816633816d55
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Apr 20 10:05:31 2017 -0700
-
-    Fix generate function for publish-local
-
-M	build.sbt
-M	core/src/argon/ops/Functions.scala
-M	forge/src/forge/GenerateTransformer.scala
 ```
 
 Virtualized commit
@@ -188,4 +139,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-24_14-28-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 6ea14 | Argon- 59876 | Virtualized- 3cee8
+Creation Time- 2017-04-24_16-35-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- bb894 | Argon- 59876 | Virtualized- 3cee8
