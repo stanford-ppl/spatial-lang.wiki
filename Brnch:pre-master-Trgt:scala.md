@@ -1,5 +1,5 @@
 
-Edited at Tue Apr 25 13:15:12 PDT 2017
+Time elapsed: 0 minutes, 19 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -42,6 +42,7 @@ Edited at Tue Apr 25 13:15:12 PDT 2017
 **pass.0_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MultiWriteBuffer.csv)  
 **pass.0_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MultiplexedWriteTest.csv)  
 **pass.0_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MemTest2D.csv)  
+**pass.0_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MemTest1D.csv)  
 **pass.0_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Memcpy2D.csv)  
 **pass.0_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MaskedWrite.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_InOutArg.csv)  
@@ -57,9 +58,8 @@ Edited at Tue Apr 25 13:15:12 PDT 2017
 **pass.0_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_BubbledWriteTest.csv)  
 **pass.0_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_BlockReduce2D.csv)  
 **pass.0_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_BlockReduce1D.csv)  
+<--------failed_execution_nonexistent_validation.0_SpecialMath[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SpecialMath.csv)  
 <--------failed_execution_nonexistent_validation.0_MixedIOTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MixedIOTest.csv)  
-<--------failed_execution_nonexistent_validation.0_MemTest1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MemTest1D.csv)  
-<--------------------failed_app_spatial_compile.0_SpecialMath[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SpecialMath.csv)  
 
 
 # SPARSE:
@@ -74,9 +74,9 @@ Edited at Tue Apr 25 13:15:12 PDT 2017
 
 
 
-**pass.0_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_DotProductFSM.csv)  
 **pass.0_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_BasicFSM.csv)  
 **pass.0_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_BasicCondFSM.csv)  
+<--------failed_execution_nonexistent_validation.0_DotProductFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_DotProductFSM.csv)  
 
 
 ***
@@ -95,66 +95,125 @@ Edited at Tue Apr 25 13:15:12 PDT 2017
 
 Spatial commit
 ```
-commit 7bc58d7d7fb1f02d968ad1e4e8a9780b26369d41
-Merge: d005e0d 49b4114
+commit ded3f458d1356f559e08e1b72223c3cf5efb68b0
+Merge: 949348f 68611e4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 12:18:57 2017 -0700
+Date:   Tue Apr 25 16:53:41 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit 49b4114864115f4e5851b20a82c78829bc363379
+commit 68611e4db595ead26d7798f2e5d8c1b2fc9972e3
+Merge: 4fd5efd badf5df
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 12:17:16 2017 -0700
+Date:   Tue Apr 25 16:53:09 2017 -0700
 
-    fix unaligned load bug because of fifo not using inhibitor correctly
+    Merge remote-tracking branch 'origin/fpga' into develop
 
+commit badf5dfcf53b0ddec2a6aacfd01caf27144fbecf
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Apr 25 16:52:55 2017 -0700
+
+    add xor and update fixed point types to support it
+
+M	argon
+M	bin/receive.sh
 M	bin/regression_functions.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 
-commit 4be9e8742b39e48516f01348a32f91be8271a5ca
-Merge: 396c899 419fb5e
+commit 4fd5efd81279e95161ad762b59864c234574fa89
+Merge: df9f6b0 fc6ee72
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Apr 25 16:46:47 2017 -0700
+
+    Merge remote-tracking branch 'origin/compile' into develop
+
+commit fc6ee722382a566019b49842e497f010a48246c0
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Apr 25 16:46:24 2017 -0700
+
+    Add support for saturating/unbiased math - unit test itself has a mistake though
+
+M	spatial/core/resources/scalagen/Data.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFltPt.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
+
+commit c38b47b8da74be9967de845fb7369e34f15ebb4c
+Merge: bb62fa8 df9f6b0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 11:41:47 2017 -0700
+Date:   Tue Apr 25 16:10:48 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into fpga
 
-commit 396c89948d694029af5f41dc3d554cb2c85b8e0e
+commit bb62fa88fadec3a471180d5ca8d5138b474f16a4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 11:41:14 2017 -0700
+Date:   Tue Apr 25 16:07:46 2017 -0700
 
-    make coordination look for exact branch name and not partial name. Inject lots of packet checks for easy quitting
+    add more dotgen
 
-M	bin/regression_functions.sh
+M	apps/resources/application.conf
+M	apps/src/TRSM.scala
+M	argon
+M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenController.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenDRAM.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenReg.scala
+A	spatial/core/src/spatial/codegen/dotgen/DotGenRetiming.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenUnrolled.scala
 
-commit 419fb5eee0354ee29347661019aae055bd7bccdf
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Tue Apr 25 02:34:58 2017 -0700
+commit df9f6b085e8c14d6d08282b20ece490c6b203c24
+Merge: 1e378ec 511e20d
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Apr 25 15:30:22 2017 -0700
 
-    Stop incremental compilation madness
-    
-    I was about to write the preprocessor when I had this epiphany:
-    We don't actually need to write a preprocessor, we just need to fix incremental compilation and by fixing I mean stop recompiling everything.
-    This is an Incremental Compilation option which tell sbt to stop invalidating every ref member whenever there is a APIChangeDueToMacroDefinition
-    TL;DR: Fast incremental compilation is back but if you make API breaking change, please clean before compiling.
+    Merge remote-tracking branch 'origin/compile' into develop
 
+commit 511e20d923d3fce0cb0e8e97bdfe1849358a647d
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Apr 25 15:29:26 2017 -0700
+
+    Added detection of loop invariant reads in innermost loops to handle extra duplicates being created unnecessarily
+
+M	apps/src/MatMults.scala
+M	apps/src/TRSM.scala
 M	build.sbt
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
+M	spatial/core/src/spatial/analysis/SpatialMetadata.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
+
+commit 8bb1d3f5ff1099cc1ea8d62adc25ae71fa9b744f
+Merge: 4c9e624 1522a5c
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Apr 25 01:46:57 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into compile
+
+commit 4c9e6240a11b7d38f99c4b39fcef337ec28334eb
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Apr 25 00:56:57 2017 -0700
+
+    Hack for single cycle reduction - only works for register reductions at the moment
+
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
 ```
 
 Argon commit
 ```
-commit 59876d4e32620577547476efe7cf111ec3f99462
-Merge: 1319207 a9545b8
+commit 3f5d7faf8f07039187357ad2447d9f4566b99d4a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 23 13:27:34 2017 -0700
+Date:   Tue Apr 25 16:51:03 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    add xor
 
-commit a9545b81c91552754170a7392ecf2a56af83d690
-Merge: 395931f 57ffca8
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 23 13:15:21 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
+M	core/src/argon/codegen/dotgen/DotGenFixPt.scala
+M	core/src/argon/codegen/scalagen/ScalaGenFixPt.scala
+M	core/src/argon/ops/FixPt.scala
 ```
 
 Virtualized commit
@@ -172,4 +231,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-25_12-19-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 7bc58 | Argon- 59876 | Virtualized- 3cee8
+Creation Time- 2017-04-25_16-53-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- ded3f | Argon- 3f5d7 | Virtualized- 3cee8
