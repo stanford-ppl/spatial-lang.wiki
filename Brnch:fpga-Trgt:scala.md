@@ -1,5 +1,5 @@
 
-Time elapsed: 428 minutes, 30 seconds
+Time elapsed: 346 minutes, 39 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -59,7 +59,7 @@ Time elapsed: 428 minutes, 30 seconds
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
-<--------------------failed_app_spatial_compile.30_SpecialMath[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SpecialMath.csv)  
+<--------failed_execution_nonexistent_validation.30_SpecialMath[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SpecialMath.csv)  
 
 
 # SPARSE:
@@ -95,11 +95,11 @@ Time elapsed: 428 minutes, 30 seconds
 
 Spatial commit
 ```
-commit 2085b3e564d3e44dcbb40577963820e44dd2715b
+commit 3086a644e69d94039c1565fa61d3408398f9e11e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 23:25:12 2017 -0700
+Date:   Wed Apr 26 10:21:17 2017 -0700
 
-    fix each packet getting assigned 0
+    hide build.sbt in regression tests, since it is probably source of delay
 
 M	bin/regression_functions.sh
 ```
@@ -134,4 +134,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-25_23-26-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 2085b | Argon- 3f5d7 | Virtualized- 3cee8
+Creation Time- 2017-04-26_10-22-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3086a | Argon- 3f5d7 | Virtualized- 3cee8
