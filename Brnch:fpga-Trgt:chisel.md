@@ -1,5 +1,5 @@
 
-Time elapsed: 385 minutes, 35 seconds
+Time elapsed: 371 minutes, 3 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -96,11 +96,11 @@ Time elapsed: 385 minutes, 35 seconds
 
 Spatial commit
 ```
-commit 2085b3e564d3e44dcbb40577963820e44dd2715b
+commit ecfe994d11bc7d13055e350faac2f3f46fd85d64
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 23:25:12 2017 -0700
+Date:   Wed Apr 26 10:56:57 2017 -0700
 
-    fix each packet getting assigned 0
+    remove scala files
 
 M	bin/regression_functions.sh
 ```
@@ -135,4 +135,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-25_23-26-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 2085b | Argon- 3f5d7 | Virtualized- 3cee8
+Creation Time- 2017-04-26_10-57-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ecfe9 | Argon- 3f5d7 | Virtualized- 3cee8
