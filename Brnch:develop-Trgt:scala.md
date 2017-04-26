@@ -1,5 +1,5 @@
 
-Time elapsed: 400 minutes, 9 seconds
+Time elapsed: 387 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,9 +15,9 @@ Time elapsed: 400 minutes, 9 seconds
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+<----failed_execution_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
 <----failed_execution_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 <----failed_execution_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
-<--------failed_execution_nonexistent_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
 <--------failed_execution_nonexistent_validation.2_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
 <--------failed_execution_nonexistent_validation.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
 <--------failed_execution_nonexistent_validation.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
@@ -95,26 +95,18 @@ Time elapsed: 400 minutes, 9 seconds
 
 Spatial commit
 ```
-commit 3ecca881827afab14d277a7aa281ed0034488435
-Merge: ddd2f6c 2085b3e
+commit fee17bbbed4d65cd53f3298a0f598e4cb7d28888
+Merge: 3ecca88 1509a8d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 23:26:46 2017 -0700
+Date:   Wed Apr 26 09:21:24 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 2085b3e564d3e44dcbb40577963820e44dd2715b
+commit 1509a8d4ea999f497ecf6fc175fbd2880fef0036
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 23:25:12 2017 -0700
+Date:   Wed Apr 26 09:21:10 2017 -0700
 
-    fix each packet getting assigned 0
-
-M	bin/regression_functions.sh
-
-commit 22e9f323f1d270c1c4b2cb937de9324d71aa0d0a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 23:12:02 2017 -0700
-
-    print correct timer
+    fix random missing Top in reg
 
 M	bin/regression_functions.sh
 ```
@@ -149,4 +141,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-25_23-26-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 3ecca | Argon- 3f5d7 | Virtualized- 3cee8
+Creation Time- 2017-04-26_09-21-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- fee17 | Argon- 3f5d7 | Virtualized- 3cee8
