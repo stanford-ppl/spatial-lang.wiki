@@ -1,5 +1,5 @@
 
-Time elapsed: 659 minutes, 7 seconds
+Time elapsed: 365 minutes, 49 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,9 +15,9 @@ Time elapsed: 659 minutes, 7 seconds
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+**pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 <----failed_execution_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
 <----failed_execution_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
-<----failed_execution_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 <--------failed_execution_nonexistent_validation.2_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
 <--------failed_execution_nonexistent_validation.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
 <--------failed_execution_nonexistent_validation.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
@@ -95,15 +95,20 @@ Time elapsed: 659 minutes, 7 seconds
 
 Spatial commit
 ```
-commit d3821b838404158b78d782184aea291561cc69b9
+commit e0afd43fea4248a2550504595fb05fc2484ca402
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Apr 26 21:27:16 2017 -0700
+Date:   Thu Apr 27 10:19:15 2017 -0700
 
-    retiming works for some basic apps
+    more work on retimng
 
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
+M	apps/src/Products.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenReg.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenRetiming.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenVector.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -139,4 +144,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-26_21-27-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- d3821 | Argon- 4e69a | Virtualized- 3cee8
+Creation Time- 2017-04-27_10-19-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- e0afd | Argon- 4e69a | Virtualized- 3cee8
