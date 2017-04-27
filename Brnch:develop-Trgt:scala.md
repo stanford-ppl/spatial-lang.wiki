@@ -1,5 +1,5 @@
 
-Time elapsed: 371 minutes, 36 seconds
+Time elapsed: 659 minutes, 7 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -66,8 +66,8 @@ Time elapsed: 371 minutes, 36 seconds
 
 
 
-**pass.1_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SMV.csv)  
-**pass.0_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
+**pass.1_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
+**pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SMV.csv)  
 
 
 # FSM:
@@ -95,24 +95,33 @@ Time elapsed: 371 minutes, 36 seconds
 
 Spatial commit
 ```
-commit b08e036c5e0bfd614213d5ef50bd39f74771ddc9
+commit d3821b838404158b78d782184aea291561cc69b9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Apr 26 20:08:08 2017 -0700
+Date:   Wed Apr 26 21:27:16 2017 -0700
 
-    fix silly bug
+    retiming works for some basic apps
 
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit e0a0d8b29b26c5d7c77bfae077f79240398bf37c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Apr 26 19:45:14 2017 -0700
+commit 4e69aa5392bcc3cce65f91564abc2c1f97f2e302
+Merge: e0a0d8b 779f6f6
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Apr 26 20:09:50 2017 -0700
 
-    reoder filegen
+    Merge remote-tracking branch 'origin/compile' into develop
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+commit 779f6f6a0cf1c7e5670452117b410cd928eec357
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Apr 26 20:09:16 2017 -0700
+
+    Allow mirror to be overridden
+
+M	core/src/argon/transform/Transformer.scala
 ```
 
 Virtualized commit
@@ -130,4 +139,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-26_20-08-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- b08e0 | Argon- e0a0d | Virtualized- 3cee8
+Creation Time- 2017-04-26_21-27-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- d3821 | Argon- 4e69a | Virtualized- 3cee8
