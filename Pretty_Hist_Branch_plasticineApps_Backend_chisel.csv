@@ -15,7 +15,7 @@
 Dense:
 Dense|Convolution_FPGA                            ,,█
 Dense|Differentiator                              ,,█
-Dense|DotProduct                                  ,,▄
+Dense|DotProduct                                 ↗,,▄█
 Dense|EdgeDetector                                ,,█
 Dense|GDA                                         ,,█
 Dense|Kmeans                                      ,,█
@@ -68,5 +68,6 @@ Unit|SSV1D                                        ,,█
 Unit|SSV2D                                        ,,█
 Unit|UnalignedLd                                  ,,█
 Unit|UniqueParallelLoad                           ,,█
-Z Latest Update: 2017-04-27_01-03-47
+Z Latest Update: 2017-04-27_02-41-45
 ZZ 2017-04-27_10-13-35 - Spatial 72177 | Argon 4e69a
+ZZ 2017-04-27_10-21-44 - Spatial 31937 | Argon 4e69a

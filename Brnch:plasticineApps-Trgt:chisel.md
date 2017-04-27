@@ -1,5 +1,5 @@
 
-Time elapsed: 561 minutes, 57 seconds
+Time elapsed: 472 minutes, 36 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,76 +7,7 @@ Time elapsed: 561 minutes, 57 seconds
 
 
 
-**pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_MatMult_outer.csv)  
-**pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_TRSM.csv)  
-**pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SYRK_col.csv)  
-**pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SGD_minibatch.csv)  
-**pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SGD.csv)  
-**pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_Kmeans.csv)  
-**pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_Differentiator.csv)  
-**pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_EdgeDetector.csv)  
-**pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_TPCHQ6.csv)  
-**pass.13_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_GDA.csv)  
-**pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_MatMult_inner.csv)  
-**pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_Convolution_FPGA.csv)  
-<----------------failed_compile_backend_crash.12_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_DotProduct.csv)  
-<----------------failed_compile_backend_crash.11_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_OuterProduct.csv)  
-
-
-# UNIT:
-
-
-
-**pass.9_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_MemTest2D.csv)  
-**pass.8_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_MemTest1D.csv)  
-**pass.7_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_Niter.csv)  
-**pass.6_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_FileSplitter.csv)  
-**pass.5_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_BubbledWriteTest.csv)  
-**pass.4_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_MultiplexedWriteTest.csv)  
-**pass.3_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_MixedIOTest.csv)  
-**pass.32_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_MultiWriteBuffer.csv)  
-**pass.31_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_DiagBanking.csv)  
-**pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_InOutArg.csv)  
-**pass.29_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_MaskedWrite.csv)  
-**pass.28_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_FixPtMem.csv)  
-**pass.27_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_FixPtInOutArg.csv)  
-**pass.26_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_FifoPushPop.csv)  
-**pass.25_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_ChangingCtrMax.csv)  
-**pass.24_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SequentialWrites.csv)  
-**pass.23_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_BlockReduce2D.csv)  
-**pass.22_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_UnalignedLd.csv)  
-**pass.21_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_BlockReduce1D.csv)  
-**pass.20_UniqueParallelLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_UniqueParallelLoad.csv)  
-**pass.1_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SSV2D.csv)  
-**pass.19_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_Memcpy2D.csv)  
-**pass.18_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SimpleFold.csv)  
-**pass.17_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SimpleReduce.csv)  
-**pass.16_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_FifoLoadStore.csv)  
-**pass.15_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_ParFifoLoad.csv)  
-**pass.14_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SingleFifoLoad.csv)  
-**pass.13_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SimpleTileLoadStore.csv)  
-**pass.12_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_DeviceMemcpy.csv)  
-**pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SimpleSequential.csv)  
-**pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_FifoLoad.csv)  
-**pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SSV1D.csv)  
-<--------failed_execution_nonexistent_validation.30_SpecialMath[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SpecialMath.csv)  
-
-
-# SPARSE:
-
-
-
-<----------------failed_compile_backend_crash.1_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_ScatterGather.csv)  
-<----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_SMV.csv)  
-
-
-# FSM:
-
-
-
-**pass.2_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_DotProductFSM.csv)  
-**pass.1_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_BasicCondFSM.csv)  
-**pass.0_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_BasicFSM.csv)  
+**pass.0_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_plasticineApps_chisel_DotProduct.csv)  
 
 
 ***
@@ -88,21 +19,34 @@ Time elapsed: 561 minutes, 57 seconds
 
 # Pass Comments:
 
- (SimpleFold)  Here is an example for how to leave regression comments
 
 # Commits
 
 
 Spatial commit
 ```
-commit 721775880e2451d375effd09887b3d29d2e714a5
+commit 31937caaba9bb25b1857fd1546a7800543d5a75a
 Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Apr 26 22:49:42 2017 -0700
+Date:   Thu Apr 27 01:18:45 2017 -0700
 
-    app parameters for plasticine
+    change apps for plasticine
 
-M	apps/resources/application.conf
+M	apps/src/Convolution_FPGA.scala
+M	apps/src/EdgeDetector.scala
+M	apps/src/FileIO.scala
+M	apps/src/GDA.scala
+M	apps/src/Kmeans.scala
+M	apps/src/MatMults.scala
 M	apps/src/Products.scala
+M	apps/src/SGD.scala
+M	apps/src/SMV.scala
+M	apps/src/SYRK.scala
+M	apps/src/TPCH.scala
+M	apps/src/TRSM.scala
+M	apps/src/UnitTests.scala
+M	bin/regression_functions.sh
+M	bin/run_regression.sh
+A	bin/runexp
 ```
 
 Argon commit
@@ -138,4 +82,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-27_01-03-47 | Status- debug | Type- chisel | tests- all | User- yaqiz | Origin- london | Destination- portland | Branch- plasticineApps | Spatial- 72177 | Argon- 4e69a | Virtualized- 3cee8
+Creation Time- 2017-04-27_02-41-45 | Status- debug | Type- chisel | tests- all | User- yaqiz | Origin- london | Destination- portland | Branch- plasticineApps | Spatial- 31937 | Argon- 4e69a | Virtualized- 3cee8
