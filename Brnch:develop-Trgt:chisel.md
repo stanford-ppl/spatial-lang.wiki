@@ -1,5 +1,5 @@
 
-Time elapsed: 385 minutes, 44 seconds
+Time elapsed: 378 minutes, 16 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -13,14 +13,14 @@ Time elapsed: 385 minutes, 44 seconds
 **pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SGD_minibatch.csv)  
 **pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SGD.csv)  
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Kmeans.csv)  
-**pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TPCHQ6.csv)  
 **pass.13_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_GDA.csv)  
 **pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProduct.csv)  
-**pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_inner.csv)  
-**pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.3_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Differentiator.csv)  
+<--------failed_execution_nonexistent_validation.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
+<----------------failed_compile_backend_crash.11_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_OuterProduct.csv)  
 
 
 # UNIT:
@@ -36,7 +36,6 @@ Time elapsed: 385 minutes, 44 seconds
 **pass.3_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MixedIOTest.csv)  
 **pass.32_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MultiWriteBuffer.csv)  
 **pass.31_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DiagBanking.csv)  
-**pass.30_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SpecialMath.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_InOutArg.csv)  
 **pass.29_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MaskedWrite.csv)  
 **pass.28_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FixPtMem.csv)  
@@ -60,6 +59,7 @@ Time elapsed: 385 minutes, 44 seconds
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SSV1D.csv)  
+<--------failed_execution_nonexistent_validation.30_SpecialMath[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SpecialMath.csv)  
 
 
 # SPARSE:
@@ -74,9 +74,9 @@ Time elapsed: 385 minutes, 44 seconds
 
 
 
+**pass.2_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProductFSM.csv)  
 **pass.1_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicCondFSM.csv)  
 **pass.0_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicFSM.csv)  
-<--------failed_execution_nonexistent_validation.2_DotProductFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProductFSM.csv)  
 
 
 ***
@@ -88,7 +88,6 @@ Time elapsed: 385 minutes, 44 seconds
 
 # Pass Comments:
 
- (SpecialMath)  Fix saturated addition check, which is currently turned off
  (SimpleFold)  Here is an example for how to leave regression comments
 
 # Commits
@@ -96,43 +95,38 @@ Time elapsed: 385 minutes, 44 seconds
 
 Spatial commit
 ```
-commit 3ecca881827afab14d277a7aa281ed0034488435
-Merge: ddd2f6c 2085b3e
+commit e0afd43fea4248a2550504595fb05fc2484ca402
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 23:26:46 2017 -0700
+Date:   Thu Apr 27 10:19:15 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    more work on retimng
 
-commit 2085b3e564d3e44dcbb40577963820e44dd2715b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 23:25:12 2017 -0700
-
-    fix each packet getting assigned 0
-
-M	bin/regression_functions.sh
-
-commit 22e9f323f1d270c1c4b2cb937de9324d71aa0d0a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 23:12:02 2017 -0700
-
-    print correct timer
-
-M	bin/regression_functions.sh
+M	apps/src/Products.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenReg.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenRetiming.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenVector.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
 ```
-commit 3f5d7faf8f07039187357ad2447d9f4566b99d4a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 16:51:03 2017 -0700
+commit 4e69aa5392bcc3cce65f91564abc2c1f97f2e302
+Merge: e0a0d8b 779f6f6
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Apr 26 20:09:50 2017 -0700
 
-    add xor
+    Merge remote-tracking branch 'origin/compile' into develop
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
-M	core/src/argon/codegen/dotgen/DotGenFixPt.scala
-M	core/src/argon/codegen/scalagen/ScalaGenFixPt.scala
-M	core/src/argon/ops/FixPt.scala
+commit 779f6f6a0cf1c7e5670452117b410cd928eec357
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Apr 26 20:09:16 2017 -0700
+
+    Allow mirror to be overridden
+
+M	core/src/argon/transform/Transformer.scala
 ```
 
 Virtualized commit
@@ -150,4 +144,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-25_23-26-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 3ecca | Argon- 3f5d7 | Virtualized- 3cee8
+Creation Time- 2017-04-27_10-19-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- e0afd | Argon- 4e69a | Virtualized- 3cee8
