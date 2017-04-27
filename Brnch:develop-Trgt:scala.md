@@ -1,5 +1,5 @@
 
-Time elapsed: 387 minutes, 9 seconds
+Time elapsed: 371 minutes, 36 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -95,35 +95,24 @@ Time elapsed: 387 minutes, 9 seconds
 
 Spatial commit
 ```
-commit fee17bbbed4d65cd53f3298a0f598e4cb7d28888
-Merge: 3ecca88 1509a8d
+commit b08e036c5e0bfd614213d5ef50bd39f74771ddc9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Apr 26 09:21:24 2017 -0700
+Date:   Wed Apr 26 20:08:08 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    fix silly bug
 
-commit 1509a8d4ea999f497ecf6fc175fbd2880fef0036
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Apr 26 09:21:10 2017 -0700
-
-    fix random missing Top in reg
-
-M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
 ```
 
 Argon commit
 ```
-commit 3f5d7faf8f07039187357ad2447d9f4566b99d4a
+commit e0a0d8b29b26c5d7c77bfae077f79240398bf37c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 16:51:03 2017 -0700
+Date:   Wed Apr 26 19:45:14 2017 -0700
 
-    add xor
+    reoder filegen
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
-M	core/src/argon/codegen/dotgen/DotGenFixPt.scala
-M	core/src/argon/codegen/scalagen/ScalaGenFixPt.scala
-M	core/src/argon/ops/FixPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -141,4 +130,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-26_09-21-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- fee17 | Argon- 3f5d7 | Virtualized- 3cee8
+Creation Time- 2017-04-26_20-08-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- b08e0 | Argon- e0a0d | Virtualized- 3cee8
