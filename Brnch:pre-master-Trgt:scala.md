@@ -1,5 +1,5 @@
 
-Time elapsed: 678 minutes, 25 seconds
+Time elapsed: 372 minutes, 3 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -11,13 +11,13 @@ Time elapsed: 678 minutes, 25 seconds
 **pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_OuterProduct.csv)  
 **pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MatMult_inner.csv)  
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MatMult_outer.csv)  
+**pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_GDA.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SYRK_col.csv)  
 <----failed_execution_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SGD.csv)  
 <----failed_execution_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_TRSM.csv)  
 <----failed_execution_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SGD_minibatch.csv)  
-<--------failed_execution_nonexistent_validation.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Kmeans.csv)  
 <--------failed_execution_nonexistent_validation.2_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Differentiator.csv)  
 <--------failed_execution_nonexistent_validation.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_EdgeDetector.csv)  
 <--------failed_execution_nonexistent_validation.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Convolution_FPGA.csv)  
@@ -67,7 +67,7 @@ Time elapsed: 678 minutes, 25 seconds
 
 
 **pass.1_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_ScatterGather.csv)  
-**pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SMV.csv)  
+<--------failed_execution_nonexistent_validation.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SMV.csv)  
 
 
 # FSM:
@@ -95,80 +95,203 @@ Time elapsed: 678 minutes, 25 seconds
 
 Spatial commit
 ```
-commit d2bdac573b94420c483956a8ac9520741f227952
-Merge: ded3f45 fee17bb
+commit 6428447e49f5a1d452abdd601a6ea0bc412a5889
+Merge: d2bdac5 e0afd43
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Apr 26 09:21:43 2017 -0700
+Date:   Thu Apr 27 10:19:49 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit fee17bbbed4d65cd53f3298a0f598e4cb7d28888
-Merge: 3ecca88 1509a8d
+commit e0afd43fea4248a2550504595fb05fc2484ca402
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Apr 26 09:21:24 2017 -0700
+Date:   Thu Apr 27 10:19:15 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    more work on retimng
 
-commit 1509a8d4ea999f497ecf6fc175fbd2880fef0036
+M	apps/src/Products.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenReg.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenRetiming.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenVector.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
+
+commit d3821b838404158b78d782184aea291561cc69b9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Apr 26 09:21:10 2017 -0700
+Date:   Wed Apr 26 21:27:16 2017 -0700
 
-    fix random missing Top in reg
+    retiming works for some basic apps
+
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+
+commit 67c567605c637424ab160135f7161abfd6da37e6
+Merge: 85851d9 3ccedd5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Apr 26 20:19:46 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
+
+commit 85851d9ac9e55bbe7f9997ed58d456cdf7f1cba3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Apr 26 20:19:10 2017 -0700
+
+    use chisel native shifting
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
+
+commit 3ccedd584900311ad382e03d28697a82bda14858
+Merge: b08e036 3af3477
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Apr 26 20:10:23 2017 -0700
+
+    PIR work - spliting, DSE
+
+commit 3af34772a73d7bac269c08680dd188b0ee6ca7eb
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Apr 26 20:09:36 2017 -0700
+
+    Fix issue with reduceType for PIR
+
+M	argon
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
+
+commit b08e036c5e0bfd614213d5ef50bd39f74771ddc9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Apr 26 20:08:08 2017 -0700
+
+    fix silly bug
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
+
+commit 4010db542f41b5509a19643b0aeb007bfbf359c6
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Apr 26 20:06:24 2017 -0700
+
+    shiftreg retiming changes to use delay instead of mutable nodes
+
+M	spatial/core/src/spatial/api/ShiftRegisters.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit b7bc5b93a030be1d4e9e473e2cc0176961081f5a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Apr 26 19:46:45 2017 -0700
+
+    more work on low prec. bugfixes for nested streams
+
+M	apps/src/UnitTests.scala
+M	argon
+M	bin/converter.py
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+
+commit 8aca7f47ac027e91268840c10eb98e6e228844e7
+Merge: b0d63ed fee17bb
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Apr 26 19:03:30 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into compile
+
+commit b0d63edd7a1861bcde2a07204d725f3aabe2c20e
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Apr 26 19:03:09 2017 -0700
+
+    Added BlackScholes back. Working on fixing Splitting and DSE in PIR
+
+A	apps/src/BlackScholes.scala
+A	apps/src/FrameStreaming.scala
+M	apps/src/MatMults.scala
+M	apps/src/StreamingSobel.scala
+M	spatial/core/src/spatial/SpatialArgParser.scala
+M	spatial/core/src/spatial/api/Math.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIR.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRCodegen.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRCommon.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRCommonExp.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRDSE.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRHacks.scala
+A	spatial/core/src/spatial/codegen/pirgen/PIRPrintout.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRRetiming.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRSplitter.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRSplitting.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRTraversal.scala
+A	spatial/core/src/spatial/codegen/pirgen/Partitions.scala
+
+commit ecfe994d11bc7d13055e350faac2f3f46fd85d64
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Apr 26 10:56:57 2017 -0700
+
+    remove scala files
 
 M	bin/regression_functions.sh
 
-commit 3ecca881827afab14d277a7aa281ed0034488435
-Merge: ddd2f6c 2085b3e
+commit 870ba46bac0d6a8419859697ca4b3f7c6242cc43
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 23:26:46 2017 -0700
+Date:   Wed Apr 26 10:45:00 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 2085b3e564d3e44dcbb40577963820e44dd2715b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 23:25:12 2017 -0700
-
-    fix each packet getting assigned 0
+    new attempt for faster regression
 
 M	bin/regression_functions.sh
 
-commit 22e9f323f1d270c1c4b2cb937de9324d71aa0d0a
+commit 3086a644e69d94039c1565fa61d3408398f9e11e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 23:12:02 2017 -0700
+Date:   Wed Apr 26 10:21:17 2017 -0700
 
-    print correct timer
+    hide build.sbt in regression tests, since it is probably source of delay
 
 M	bin/regression_functions.sh
 
-commit ddd2f6c55de203a70eb3dea481386e016d683763
-Merge: 68611e4 7d1e552
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 22:52:59 2017 -0700
+commit 9a3eeb1492da2351067d2e41c425bc169fd0875e
+Merge: 2365c9a 68611e4
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Apr 25 16:59:07 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    Merge remote-tracking branch 'origin/develop' into compile
 
-commit 7d1e552afd75acf57c68bd65d4ede159c4e180bf
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 22:52:43 2017 -0700
+commit 2365c9a5be7744139476af953610b6027994d389
+Merge: fc6ee72 e68c52a
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Apr 25 16:58:56 2017 -0700
 
-    regression better
+    Merge remote-tracking branch 'origin/pir' into compile
 
-M	bin/regression_functions.sh
+commit e68c52a5f58e77e3dbe0f86b3a89ef6e8690f8d3
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Tue Apr 25 03:05:15 2017 -0700
+
+    fixes to pirgen
+
+M	spatial/core/src/spatial/codegen/pirgen/PIR.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRGenController.scala
 ```
 
 Argon commit
 ```
-commit 3f5d7faf8f07039187357ad2447d9f4566b99d4a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 25 16:51:03 2017 -0700
+commit 4e69aa5392bcc3cce65f91564abc2c1f97f2e302
+Merge: e0a0d8b 779f6f6
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Apr 26 20:09:50 2017 -0700
 
-    add xor
+    Merge remote-tracking branch 'origin/compile' into develop
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
-M	core/src/argon/codegen/dotgen/DotGenFixPt.scala
-M	core/src/argon/codegen/scalagen/ScalaGenFixPt.scala
-M	core/src/argon/ops/FixPt.scala
+commit 779f6f6a0cf1c7e5670452117b410cd928eec357
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Apr 26 20:09:16 2017 -0700
+
+    Allow mirror to be overridden
+
+M	core/src/argon/transform/Transformer.scala
 ```
 
 Virtualized commit
@@ -186,4 +309,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-26_10-23-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- d2bda | Argon- 3f5d7 | Virtualized- 3cee8
+Creation Time- 2017-04-27_10-19-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 64284 | Argon- 4e69a | Virtualized- 3cee8
