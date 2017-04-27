@@ -1,5 +1,5 @@
 
-Time elapsed: 682 minutes, 21 seconds
+Time elapsed: 1021 minutes, 10 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -95,11 +95,11 @@ Time elapsed: 682 minutes, 21 seconds
 
 Spatial commit
 ```
-commit 870ba46bac0d6a8419859697ca4b3f7c6242cc43
+commit ecfe994d11bc7d13055e350faac2f3f46fd85d64
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Apr 26 10:45:00 2017 -0700
+Date:   Wed Apr 26 10:56:57 2017 -0700
 
-    new attempt for faster regression
+    remove scala files
 
 M	bin/regression_functions.sh
 ```
@@ -134,4 +134,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-26_10-45-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 870ba | Argon- 3f5d7 | Virtualized- 3cee8
+Creation Time- 2017-04-26_10-57-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ecfe9 | Argon- 3f5d7 | Virtualized- 3cee8
