@@ -1,5 +1,5 @@
 
-Time elapsed: 346 minutes, 39 seconds
+Time elapsed: 682 minutes, 21 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -95,11 +95,11 @@ Time elapsed: 346 minutes, 39 seconds
 
 Spatial commit
 ```
-commit 3086a644e69d94039c1565fa61d3408398f9e11e
+commit 870ba46bac0d6a8419859697ca4b3f7c6242cc43
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Apr 26 10:21:17 2017 -0700
+Date:   Wed Apr 26 10:45:00 2017 -0700
 
-    hide build.sbt in regression tests, since it is probably source of delay
+    new attempt for faster regression
 
 M	bin/regression_functions.sh
 ```
@@ -134,4 +134,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-26_10-22-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3086a | Argon- 3f5d7 | Virtualized- 3cee8
+Creation Time- 2017-04-26_10-45-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 870ba | Argon- 3f5d7 | Virtualized- 3cee8
