@@ -1,5 +1,5 @@
 
-Time elapsed: 778 minutes, 32 seconds
+Time elapsed: 857 minutes, 26 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -8,16 +8,16 @@ Time elapsed: 778 minutes, 32 seconds
 
 
 **pass.8_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
+**pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
 **pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+<----failed_execution_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
 <----failed_execution_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 <----failed_execution_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
-<--------failed_execution_nonexistent_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
-<--------failed_execution_nonexistent_validation.7_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
 <--------failed_execution_nonexistent_validation.2_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
 <--------failed_execution_nonexistent_validation.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
 <--------failed_execution_nonexistent_validation.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
@@ -88,26 +88,67 @@ Time elapsed: 778 minutes, 32 seconds
 
 Spatial commit
 ```
-commit a1bbe73a772981e088d5bd79e7746e57a3c7fa43
+commit 39cc00161eff2a39398cd0c73b0e6c72e7ed52ca
+Merge: a49fd29 57574da
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 14:36:41 2017 -0700
+Date:   Fri Apr 28 20:21:17 2017 -0700
 
-    add warning for sibling merge to ezgit and fix multifile global overflow in chisel
+    Merge remote-tracking branch 'origin/fpga' into develop
 
+commit 57574dab0f2ac994c7ecc03fed8003402ffbab77
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Apr 28 20:20:59 2017 -0700
+
+    fix hasStreamIns bug
+
+M	.gitignore
 M	argon
-M	bin/ezgit.sh
+M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenRetiming.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenStream.scala
+A	spatial/core/src/spatial/codegen/dotgen/DotGenStruct.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenVector.scala
+
+commit 87a1e401d40a3c10bf7e608547eeaefbf9adc998
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Apr 28 17:28:05 2017 -0700
+
+    fix sgd and products
+
+M	apps/src/Products.scala
+M	apps/src/SGD.scala
+
+commit 95ab60fb544ce7e73f2819eb265b3b0184c97cee
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Apr 28 16:24:21 2017 -0700
+
+    fix merge maybe
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Streams.h
+
+commit 30bc7f4d30bb1a0f4ed7beedbe9f8a7b55f94dbc
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Apr 28 14:49:34 2017 -0700
+
+    git is being so dumb right now
+
+M	apps/src/MatMults.scala
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
 ```
 
 Argon commit
 ```
-commit cdde7804c2eb1db7e19079be1c3d9f1ebd29a4c1
+commit c95800754ae75327d31bc0fb69b56cb4c299d0e6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 14:36:13 2017 -0700
+Date:   Fri Apr 28 20:20:34 2017 -0700
 
-    add more global files and fix overflow to nonexistent file
+    make dot gen a little better
 
-M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/dotgen/DotCodegen.scala
+M	core/src/argon/codegen/dotgen/DotGenBool.scala
+M	core/src/argon/codegen/dotgen/DotGenFixPt.scala
 ```
 
 Virtualized commit
@@ -125,4 +166,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-28_14-36-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- a1bbe | Argon- cdde7 | Virtualized- 3cee8
+Creation Time- 2017-04-28_20-21-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 39cc0 | Argon- c9580 | Virtualized- 3cee8
