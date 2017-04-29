@@ -1,5 +1,5 @@
 
-Time elapsed: 857 minutes, 26 seconds
+Time elapsed: 681 minutes, 52 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,54 +88,20 @@ Time elapsed: 857 minutes, 26 seconds
 
 Spatial commit
 ```
-commit 39cc00161eff2a39398cd0c73b0e6c72e7ed52ca
-Merge: a49fd29 57574da
+commit 59dbd30c9c11e58862529dc1a2b677e3b9d1a135
+Merge: a23b7e4 105f5f5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 20:21:17 2017 -0700
+Date:   Sat Apr 29 00:07:08 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 57574dab0f2ac994c7ecc03fed8003402ffbab77
+commit 105f5f5b0bc3e0720cfb8293dc2ee109706edffd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 20:20:59 2017 -0700
+Date:   Sat Apr 29 00:00:17 2017 -0700
 
-    fix hasStreamIns bug
+    fix regression slowdown
 
-M	.gitignore
-M	argon
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/dotgen/DotGenRetiming.scala
-M	spatial/core/src/spatial/codegen/dotgen/DotGenStream.scala
-A	spatial/core/src/spatial/codegen/dotgen/DotGenStruct.scala
-M	spatial/core/src/spatial/codegen/dotgen/DotGenUnrolled.scala
-M	spatial/core/src/spatial/codegen/dotgen/DotGenVector.scala
-
-commit 87a1e401d40a3c10bf7e608547eeaefbf9adc998
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 17:28:05 2017 -0700
-
-    fix sgd and products
-
-M	apps/src/Products.scala
-M	apps/src/SGD.scala
-
-commit 95ab60fb544ce7e73f2819eb265b3b0184c97cee
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 16:24:21 2017 -0700
-
-    fix merge maybe
-
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/Streams.h
-
-commit 30bc7f4d30bb1a0f4ed7beedbe9f8a7b55f94dbc
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 14:49:34 2017 -0700
-
-    git is being so dumb right now
-
-M	apps/src/MatMults.scala
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -166,4 +132,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-28_20-21-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 39cc0 | Argon- c9580 | Virtualized- 3cee8
+Creation Time- 2017-04-29_00-07-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 59dbd | Argon- c9580 | Virtualized- 3cee8
