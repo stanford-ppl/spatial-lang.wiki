@@ -1,5 +1,5 @@
 
-Time elapsed: 403 minutes, 24 seconds
+Time elapsed: 402 minutes, 26 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,6 +7,7 @@ Time elapsed: 403 minutes, 24 seconds
 
 
 
+**pass.8_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
@@ -16,7 +17,6 @@ Time elapsed: 403 minutes, 24 seconds
 <----failed_execution_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 <----failed_execution_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 <--------failed_execution_nonexistent_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
-<--------failed_execution_nonexistent_validation.8_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 <--------failed_execution_nonexistent_validation.7_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
 <--------failed_execution_nonexistent_validation.2_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
 <--------failed_execution_nonexistent_validation.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
@@ -68,8 +68,8 @@ Time elapsed: 403 minutes, 24 seconds
 
 
 
-**pass.1_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ScatterGather.csv)  
 **pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SMV.csv)  
+<--------failed_execution_nonexistent_validation.1_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ScatterGather.csv)  
 
 
 ***
@@ -88,25 +88,24 @@ Time elapsed: 403 minutes, 24 seconds
 
 Spatial commit
 ```
-commit 9a9b45d58a0f5615d19f3b35d5eae7115e5dfa18
+commit 9312f900c211bce90a1baa95fa5a2620f7df5a10
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 27 19:31:55 2017 -0700
+Date:   Fri Apr 28 14:04:52 2017 -0700
 
-    add regression tags back in
+    fix stream and controller signals.  not sure why they suddenly broke but at least they are clean and correct now
 
-M	apps/src/Convolution_FPGA.scala
-M	apps/src/EdgeDetector.scala
-M	apps/src/FileIO.scala
 M	apps/src/GDA.scala
 M	apps/src/Kmeans.scala
-M	apps/src/MatMults.scala
 M	apps/src/Products.scala
-M	apps/src/SGD.scala
-M	apps/src/SMV.scala
-M	apps/src/SYRK.scala
 M	apps/src/TPCH.scala
-M	apps/src/TRSM.scala
 M	apps/src/UnitTests.scala
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -138,4 +137,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-27_19-32-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 9a9b4 | Argon- 31eb5 | Virtualized- 3cee8
+Creation Time- 2017-04-28_14-05-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 9312f | Argon- 31eb5 | Virtualized- 3cee8
