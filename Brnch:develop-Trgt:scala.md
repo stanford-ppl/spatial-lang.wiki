@@ -1,5 +1,5 @@
 
-Time elapsed: 681 minutes, 52 seconds
+Time elapsed: 126 minutes, 5 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,33 +88,24 @@ Time elapsed: 681 minutes, 52 seconds
 
 Spatial commit
 ```
-commit 59dbd30c9c11e58862529dc1a2b677e3b9d1a135
-Merge: a23b7e4 105f5f5
+commit 6066134305ffd4b68c95c3a3360dde233ba1c8c7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Apr 29 00:07:08 2017 -0700
+Date:   Sat Apr 29 10:14:13 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    auto merge
 
-commit 105f5f5b0bc3e0720cfb8293dc2ee109706edffd
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Apr 29 00:00:17 2017 -0700
-
-    fix regression slowdown
-
-M	bin/regression_functions.sh
+M	argon
 ```
 
 Argon commit
 ```
-commit c95800754ae75327d31bc0fb69b56cb4c299d0e6
+commit ee5766175fb006c07d4c3f242305e91ce555d8dc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 20:20:34 2017 -0700
+Date:   Sat Apr 29 10:13:35 2017 -0700
 
-    make dot gen a little better
+    fix global files wrapping one def over two files
 
-M	core/src/argon/codegen/dotgen/DotCodegen.scala
-M	core/src/argon/codegen/dotgen/DotGenBool.scala
-M	core/src/argon/codegen/dotgen/DotGenFixPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -132,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-29_00-07-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 59dbd | Argon- c9580 | Virtualized- 3cee8
+Creation Time- 2017-04-29_10-14-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 60661 | Argon- ee576 | Virtualized- 3cee8
