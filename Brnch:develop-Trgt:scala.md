@@ -1,5 +1,5 @@
 
-Time elapsed: 379 minutes, 21 seconds
+Time elapsed: 778 minutes, 32 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,27 +88,26 @@ Time elapsed: 379 minutes, 21 seconds
 
 Spatial commit
 ```
-commit d63b84190171515dd8b8ab4c95dce54cc32fb2f2
+commit a1bbe73a772981e088d5bd79e7746e57a3c7fa43
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 14:11:40 2017 -0700
+Date:   Fri Apr 28 14:36:41 2017 -0700
 
-    fix merge conflict
+    add warning for sibling merge to ezgit and fix multifile global overflow in chisel
 
-M	apps/src/MatMults.scala
+M	argon
+M	bin/ezgit.sh
 ```
 
 Argon commit
 ```
-commit 31eb53f3635571f89920ad74b1270d404d0c105c
+commit cdde7804c2eb1db7e19079be1c3d9f1ebd29a4c1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 27 17:01:07 2017 -0700
+Date:   Fri Apr 28 14:36:13 2017 -0700
 
-    split global wires and modules into many files
+    add more global files and fix overflow to nonexistent file
 
 M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -126,4 +125,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-28_14-34-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- d63b8 | Argon- 31eb5 | Virtualized- 3cee8
+Creation Time- 2017-04-28_14-36-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- a1bbe | Argon- cdde7 | Virtualized- 3cee8
