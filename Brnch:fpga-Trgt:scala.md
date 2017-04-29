@@ -1,5 +1,5 @@
 
-Time elapsed: 601 minutes, 49 seconds
+Time elapsed: 265 minutes, 5 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,25 +88,26 @@ Time elapsed: 601 minutes, 49 seconds
 
 Spatial commit
 ```
-commit 87a1e401d40a3c10bf7e608547eeaefbf9adc998
+commit 105f5f5b0bc3e0720cfb8293dc2ee109706edffd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 17:28:05 2017 -0700
+Date:   Sat Apr 29 00:00:17 2017 -0700
 
-    fix sgd and products
+    fix regression slowdown
 
-M	apps/src/Products.scala
-M	apps/src/SGD.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit d5ce021595c90db05b4a8e52668bd1a7fa3a2e9e
+commit c95800754ae75327d31bc0fb69b56cb4c299d0e6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 14:45:15 2017 -0700
+Date:   Fri Apr 28 20:20:34 2017 -0700
 
-    fix global sprayer
+    make dot gen a little better
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/dotgen/DotCodegen.scala
+M	core/src/argon/codegen/dotgen/DotGenBool.scala
+M	core/src/argon/codegen/dotgen/DotGenFixPt.scala
 ```
 
 Virtualized commit
@@ -124,4 +125,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-28_17-28-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 87a1e | Argon- d5ce0 | Virtualized- 3cee8
+Creation Time- 2017-04-29_00-00-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 105f5 | Argon- c9580 | Virtualized- 3cee8
