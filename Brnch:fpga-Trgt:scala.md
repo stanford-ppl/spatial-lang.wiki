@@ -1,5 +1,5 @@
 
-Time elapsed: 265 minutes, 5 seconds
+Time elapsed: 50 minutes, 36 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,26 +88,24 @@ Time elapsed: 265 minutes, 5 seconds
 
 Spatial commit
 ```
-commit 105f5f5b0bc3e0720cfb8293dc2ee109706edffd
+commit cc202d470886caa5d609609a1f96b1d02aa48bc8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Apr 29 00:00:17 2017 -0700
+Date:   Sat Apr 29 22:47:13 2017 -0700
 
-    fix regression slowdown
+    aonther dumb typo
 
-M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit c95800754ae75327d31bc0fb69b56cb4c299d0e6
+commit 394464e2e19e11a3c13c017edc1dace1ba47438c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Apr 28 20:20:34 2017 -0700
+Date:   Sat Apr 29 16:13:14 2017 -0700
 
-    make dot gen a little better
+    fix wire connections getting split to next global fire
 
-M	core/src/argon/codegen/dotgen/DotCodegen.scala
-M	core/src/argon/codegen/dotgen/DotGenBool.scala
-M	core/src/argon/codegen/dotgen/DotGenFixPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -125,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-29_00-00-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 105f5 | Argon- c9580 | Virtualized- 3cee8
+Creation Time- 2017-04-29_22-47-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- cc202 | Argon- 39446 | Virtualized- 3cee8
