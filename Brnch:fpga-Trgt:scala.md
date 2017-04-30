@@ -1,5 +1,5 @@
 
-Time elapsed: 50 minutes, 36 seconds
+Time elapsed: 157 minutes, 47 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -39,11 +39,9 @@ Time elapsed: 50 minutes, 36 seconds
 **pass.31_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtMem.csv)  
 **pass.30_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtInOutArg.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
-**pass.29_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProductFSM.csv)  
 **pass.28_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BasicCondFSM.csv)  
 **pass.27_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BasicFSM.csv)  
 **pass.26_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
-**pass.25_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ChangingCtrMax.csv)  
 **pass.24_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SequentialWrites.csv)  
 **pass.23_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlockReduce2D.csv)  
 **pass.22_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_UnalignedLd.csv)  
@@ -62,6 +60,8 @@ Time elapsed: 50 minutes, 36 seconds
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
 <--------failed_execution_nonexistent_validation.32_SpecialMath[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SpecialMath.csv)  
+<--------failed_execution_nonexistent_validation.29_DotProductFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProductFSM.csv)  
+<--------failed_execution_nonexistent_validation.25_ChangingCtrMax[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ChangingCtrMax.csv)  
 
 
 # SPARSE:
@@ -88,24 +88,26 @@ Time elapsed: 50 minutes, 36 seconds
 
 Spatial commit
 ```
-commit cc202d470886caa5d609609a1f96b1d02aa48bc8
+commit a7a5d7385a78fa77bbc8300cafe60e599784db6a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Apr 29 22:47:13 2017 -0700
+Date:   Sun Apr 30 02:16:29 2017 -0700
 
-    aonther dumb typo
+    fix specialmath because neg sign
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit 394464e2e19e11a3c13c017edc1dace1ba47438c
+commit 7b13bd1470bf853042fa288e08b0e25856be68ac
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Apr 29 16:13:14 2017 -0700
+Date:   Sun Apr 30 02:05:06 2017 -0700
 
-    fix wire connections getting split to next global fire
+    chisel file splitting added
 
+M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -123,4 +125,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-29_22-47-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- cc202 | Argon- 39446 | Virtualized- 3cee8
+Creation Time- 2017-04-30_02-16-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- a7a5d | Argon- 7b13b | Virtualized- 3cee8
