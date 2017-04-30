@@ -1,5 +1,5 @@
 
-Time elapsed: 94 minutes, 57 seconds
+Time elapsed: 52 minutes, 6 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,7 +7,6 @@ Time elapsed: 94 minutes, 57 seconds
 
 
 
-**pass.9_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
 **pass.8_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
 **pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
@@ -16,6 +15,7 @@ Time elapsed: 94 minutes, 57 seconds
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
+<----failed_execution_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
 <----failed_execution_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 <----failed_execution_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 <--------failed_execution_nonexistent_validation.2_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
@@ -57,19 +57,19 @@ Time elapsed: 94 minutes, 57 seconds
 **pass.15_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ParFifoLoad.csv)  
 **pass.14_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SingleFifoLoad.csv)  
 **pass.13_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleTileLoadStore.csv)  
+**pass.12_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DeviceMemcpy.csv)  
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
 <--------failed_execution_nonexistent_validation.32_SpecialMath[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SpecialMath.csv)  
-<----------------failed_compile_backend_crash.12_DeviceMemcpy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DeviceMemcpy.csv)  
 
 
 # SPARSE:
 
 
 
-**pass.1_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ScatterGather.csv)  
-**pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SMV.csv)  
+**pass.1_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SMV.csv)  
+**pass.0_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ScatterGather.csv)  
 
 
 ***
@@ -88,25 +88,37 @@ Time elapsed: 94 minutes, 57 seconds
 
 Spatial commit
 ```
-commit 924c9ffa9885c3b75e68e2794ab22e1f784dfb23
+commit 3e09f5206c8c8c525fff83e28e61bdea912c2f9e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 30 11:50:01 2017 -0700
+Date:   Sun Apr 30 13:38:25 2017 -0700
 
-    add second chance for vcs assertion in regression
+    better dot gen. better retiming gen. Regression gives second chance for compiling vcs error
 
+M	apps/src/UnitTests.scala
+M	argon
 M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenMath.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenReg.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 9755b24cb84f2820bcd0fa8ff3ffe380de8ee044
+commit 4f6c324b27209401a7021e2a59005c2bd76403f5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 30 11:27:24 2017 -0700
+Date:   Sun Apr 30 13:29:00 2017 -0700
 
-    split acceltop into mixer files
+    make dot printer slightly better and add chisel3 util to import
 
-M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/dotgen/DotCodegen.scala
+M	core/src/argon/codegen/dotgen/DotGenFixPt.scala
 ```
 
 Virtualized commit
@@ -124,4 +136,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-30_11-50-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 924c9 | Argon- 9755b | Virtualized- 3cee8
+Creation Time- 2017-04-30_13-38-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3e09f | Argon- 4f6c3 | Virtualized- 3cee8
