@@ -1,5 +1,5 @@
 
-Time elapsed: 157 minutes, 47 seconds
+Time elapsed: 94 minutes, 57 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,6 +7,7 @@ Time elapsed: 157 minutes, 47 seconds
 
 
 
+**pass.9_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
 **pass.8_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
 **pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
@@ -15,7 +16,6 @@ Time elapsed: 157 minutes, 47 seconds
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
-<----failed_execution_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
 <----failed_execution_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 <----failed_execution_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 <--------failed_execution_nonexistent_validation.2_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
@@ -39,9 +39,11 @@ Time elapsed: 157 minutes, 47 seconds
 **pass.31_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtMem.csv)  
 **pass.30_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtInOutArg.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
+**pass.29_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProductFSM.csv)  
 **pass.28_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BasicCondFSM.csv)  
 **pass.27_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BasicFSM.csv)  
 **pass.26_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
+**pass.25_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ChangingCtrMax.csv)  
 **pass.24_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SequentialWrites.csv)  
 **pass.23_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BlockReduce2D.csv)  
 **pass.22_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_UnalignedLd.csv)  
@@ -55,13 +57,11 @@ Time elapsed: 157 minutes, 47 seconds
 **pass.15_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ParFifoLoad.csv)  
 **pass.14_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SingleFifoLoad.csv)  
 **pass.13_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleTileLoadStore.csv)  
-**pass.12_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DeviceMemcpy.csv)  
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
 <--------failed_execution_nonexistent_validation.32_SpecialMath[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SpecialMath.csv)  
-<--------failed_execution_nonexistent_validation.29_DotProductFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProductFSM.csv)  
-<--------failed_execution_nonexistent_validation.25_ChangingCtrMax[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ChangingCtrMax.csv)  
+<----------------failed_compile_backend_crash.12_DeviceMemcpy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DeviceMemcpy.csv)  
 
 
 # SPARSE:
@@ -88,25 +88,24 @@ Time elapsed: 157 minutes, 47 seconds
 
 Spatial commit
 ```
-commit a7a5d7385a78fa77bbc8300cafe60e599784db6a
+commit 924c9ffa9885c3b75e68e2794ab22e1f784dfb23
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 30 02:16:29 2017 -0700
+Date:   Sun Apr 30 11:50:01 2017 -0700
 
-    fix specialmath because neg sign
+    add second chance for vcs assertion in regression
 
 M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit 7b13bd1470bf853042fa288e08b0e25856be68ac
+commit 9755b24cb84f2820bcd0fa8ff3ffe380de8ee044
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 30 02:05:06 2017 -0700
+Date:   Sun Apr 30 11:27:24 2017 -0700
 
-    chisel file splitting added
+    split acceltop into mixer files
 
 M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
@@ -125,4 +124,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-30_02-16-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- a7a5d | Argon- 7b13b | Virtualized- 3cee8
+Creation Time- 2017-04-30_11-50-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 924c9 | Argon- 9755b | Virtualized- 3cee8
