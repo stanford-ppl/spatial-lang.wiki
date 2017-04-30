@@ -1,5 +1,5 @@
 
-Time elapsed: 104 minutes, 37 seconds
+Time elapsed: 79 minutes, 23 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,7 +7,6 @@ Time elapsed: 104 minutes, 37 seconds
 
 
 
-**pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_outer.csv)  
 **pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TRSM.csv)  
 **pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SYRK_col.csv)  
 **pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SGD_minibatch.csv)  
@@ -21,6 +20,7 @@ Time elapsed: 104 minutes, 37 seconds
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_inner.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.9_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_outer.csv)  
 
 
 # UNIT:
@@ -39,9 +39,9 @@ Time elapsed: 104 minutes, 37 seconds
 **pass.32_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SpecialMath.csv)  
 **pass.31_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FixPtMem.csv)  
 **pass.30_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FixPtInOutArg.csv)  
-**pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_InOutArg.csv)  
 **pass.29_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProductFSM.csv)  
 **pass.28_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicCondFSM.csv)  
+**pass.27_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicFSM.csv)  
 **pass.26_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoPushPop.csv)  
 **pass.25_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_ChangingCtrMax.csv)  
 **pass.24_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SequentialWrites.csv)  
@@ -61,7 +61,7 @@ Time elapsed: 104 minutes, 37 seconds
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SSV1D.csv)  
-<--------failed_execution_nonexistent_validation.27_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicFSM.csv)  
+<--------failed_execution_nonexistent_validation.2_InOutArg[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_InOutArg.csv)  
 
 
 # SPARSE:
@@ -89,32 +89,31 @@ Time elapsed: 104 minutes, 37 seconds
 
 Spatial commit
 ```
-commit d8d537f2ef0d27a3eeac18ca7ea83152fe527447
-Merge: 5158a9b a7a5d73
+commit cf6c3d60b61ea9c7a7ebb4fff07bf6af60fc9b4d
+Merge: d8d537f bd180d6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 30 02:16:46 2017 -0700
+Date:   Sun Apr 30 11:28:10 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a7a5d7385a78fa77bbc8300cafe60e599784db6a
+commit bd180d64ee1a9436ff45b7bc375e0c67239cfb45
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 30 02:16:29 2017 -0700
+Date:   Sun Apr 30 11:27:38 2017 -0700
 
-    fix specialmath because neg sign
+    argon update
 
-M	bin/regression_functions.sh
+M	argon
 ```
 
 Argon commit
 ```
-commit 7b13bd1470bf853042fa288e08b0e25856be68ac
+commit 9755b24cb84f2820bcd0fa8ff3ffe380de8ee044
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 30 02:05:06 2017 -0700
+Date:   Sun Apr 30 11:27:24 2017 -0700
 
-    chisel file splitting added
+    split acceltop into mixer files
 
 M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
@@ -133,4 +132,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-30_02-16-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- d8d53 | Argon- 7b13b | Virtualized- 3cee8
+Creation Time- 2017-04-30_11-28-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- cf6c3 | Argon- 9755b | Virtualized- 3cee8
