@@ -1,5 +1,5 @@
 
-Time elapsed: 126 minutes, 5 seconds
+Time elapsed: 51 minutes, 52 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,22 +88,31 @@ Time elapsed: 126 minutes, 5 seconds
 
 Spatial commit
 ```
-commit 6066134305ffd4b68c95c3a3360dde233ba1c8c7
+commit 51a97d33edc960d4d5e7629bae12b37c01e57ec8
+Merge: c2a0498 2e3ea39
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Apr 29 10:14:13 2017 -0700
+Date:   Sat Apr 29 21:29:46 2017 -0700
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 2e3ea39c94dc90c9038a223bb0513fa6c456bf05
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Apr 29 21:29:34 2017 -0700
+
+    such a dumb mistake fixed with inhibitor signals
 
 M	argon
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
 ```
-commit ee5766175fb006c07d4c3f242305e91ce555d8dc
+commit 394464e2e19e11a3c13c017edc1dace1ba47438c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Apr 29 10:13:35 2017 -0700
+Date:   Sat Apr 29 16:13:14 2017 -0700
 
-    fix global files wrapping one def over two files
+    fix wire connections getting split to next global fire
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
@@ -123,4 +132,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-29_10-14-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 60661 | Argon- ee576 | Virtualized- 3cee8
+Creation Time- 2017-04-29_21-29-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 51a97 | Argon- 39446 | Virtualized- 3cee8
