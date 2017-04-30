@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 52 seconds
+Time elapsed: 128 minutes, 28 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,33 +88,60 @@ Time elapsed: 51 minutes, 52 seconds
 
 Spatial commit
 ```
-commit 51a97d33edc960d4d5e7629bae12b37c01e57ec8
-Merge: c2a0498 2e3ea39
+commit 5158a9b3fc1b2c08e49b0568b2dd46f2e577050e
+Merge: 51a97d3 997dfbc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Apr 29 21:29:46 2017 -0700
+Date:   Sun Apr 30 02:06:10 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 2e3ea39c94dc90c9038a223bb0513fa6c456bf05
+commit 997dfbc2fc0d7c02afa8ffbc8b905f7aff8dca06
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Apr 29 21:29:34 2017 -0700
+Date:   Sun Apr 30 02:05:54 2017 -0700
 
-    such a dumb mistake fixed with inhibitor signals
+    file splitting and more cat utils
 
 M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Streams.h
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+
+commit cc202d470886caa5d609609a1f96b1d02aa48bc8
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Apr 29 22:47:13 2017 -0700
+
+    aonther dumb typo
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+
+commit fa50a38c44d0a666f905cb7b02c88ff3acddf00e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Apr 29 22:46:02 2017 -0700
+
+    stupid typo
+
+M	spatial/core/src/spatial/codegen/cppgen/CppGenVector.scala
+
+commit 80d159227bf03a2a5bbc61b81ad0b19b5c1ecd47
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Apr 29 22:42:15 2017 -0700
+
+    fix reversal
+
+M	spatial/core/src/spatial/api/BitOps.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenVector.scala
 ```
 
 Argon commit
 ```
-commit 394464e2e19e11a3c13c017edc1dace1ba47438c
+commit 7b13bd1470bf853042fa288e08b0e25856be68ac
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Apr 29 16:13:14 2017 -0700
+Date:   Sun Apr 30 02:05:06 2017 -0700
 
-    fix wire connections getting split to next global fire
+    chisel file splitting added
 
+M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -132,4 +159,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-29_21-29-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 51a97 | Argon- 39446 | Virtualized- 3cee8
+Creation Time- 2017-04-30_02-06-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 5158a | Argon- 7b13b | Virtualized- 3cee8
