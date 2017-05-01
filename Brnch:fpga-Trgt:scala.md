@@ -1,5 +1,5 @@
 
-Time elapsed: 56 minutes, 35 seconds
+Time elapsed: 54 minutes, 49 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,19 +7,20 @@ Time elapsed: 56 minutes, 35 seconds
 
 
 
+**pass.8_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
 **pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
-**pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
-**pass.10_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
+**pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
+**pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
+**pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
 **pass.0_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
-<----failed_execution_validation.8_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
-<----failed_execution_validation.12_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
-<--------failed_execution_nonexistent_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
-<--------failed_execution_nonexistent_validation.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
+<----failed_execution_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
+<----failed_execution_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 <--------failed_execution_nonexistent_validation.3_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
 <--------failed_execution_nonexistent_validation.2_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
 <--------failed_execution_nonexistent_validation.1_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 
 
 # UNIT:
@@ -89,13 +90,17 @@ Time elapsed: 56 minutes, 35 seconds
 
 Spatial commit
 ```
-commit 09e5f70dd254b1ad0ab4f8c1651b449011ad9fa4
+commit 6b9c0c2b3a571e6717b1fd3ed96fb10b3dff32f4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 30 20:46:00 2017 -0700
+Date:   Mon May 1 00:04:45 2017 -0700
 
-    fix gda merge
+    fix some unit etstst
 
-M	apps/src/GDA.scala
+M	apps/src/Kmeans.scala
+M	apps/src/Products.scala
+M	apps/src/SGD.scala
+M	apps/src/TPCH.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
@@ -126,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-04-30_20-46-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 09e5f | Argon- 270c3 | Virtualized- 3cee8
+Creation Time- 2017-05-01_00-04-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 6b9c0 | Argon- 270c3 | Virtualized- 3cee8
