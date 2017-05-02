@@ -1,5 +1,5 @@
 
-Time elapsed: 90 minutes, 26 seconds
+Time elapsed: 87 minutes, 56 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -17,10 +17,10 @@ Time elapsed: 90 minutes, 26 seconds
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TPCHQ6.csv)  
 **pass.13_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_GDA.csv)  
-**pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProduct.csv)  
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_inner.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.12_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProduct.csv)  
 
 
 # UNIT:
@@ -90,25 +90,22 @@ Time elapsed: 90 minutes, 26 seconds
 
 Spatial commit
 ```
-commit 368d9a0542611aca8bf8e69ab84edd6c8e2292bd
-Merge: c2a8091 795c809
+commit a384a138edf4be270b39491a9679be5f72e03489
+Merge: 368d9a0 42c37be
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 16:22:32 2017 -0700
+Date:   Mon May 1 20:04:43 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 795c80948a121f54c566cb00976aa662cde89d57
+commit 42c37be7139925fbad1d12b1270bef81497d4c35
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 16:22:00 2017 -0700
+Date:   Mon May 1 20:04:32 2017 -0700
 
-    fix counters with start != 0. Fix fixpt saturation and casting
+    fix innerpipe send to init logic because it was wrong and hangs big parallel fringe operations
 
-M	apps/src/UnitTests.scala
-M	bin/regression_functions.sh
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	apps/src/BlackScholes.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -137,4 +134,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-01_16-22-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 368d9 | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-01_20-04-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- a384a | Argon- f3817 | Virtualized- 3cee8
