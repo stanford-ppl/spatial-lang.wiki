@@ -1,5 +1,5 @@
 
-Time elapsed: 87 minutes, 56 seconds
+Time elapsed: 75 minutes, 41 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -17,10 +17,10 @@ Time elapsed: 87 minutes, 56 seconds
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TPCHQ6.csv)  
 **pass.13_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_GDA.csv)  
+**pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProduct.csv)  
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_inner.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.12_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProduct.csv)  
 
 
 # UNIT:
@@ -90,22 +90,24 @@ Time elapsed: 87 minutes, 56 seconds
 
 Spatial commit
 ```
-commit a384a138edf4be270b39491a9679be5f72e03489
-Merge: 368d9a0 42c37be
+commit b66a8d1554c4cc53ede5e929f22ee697af76062f
+Merge: a384a13 650b243
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 20:04:43 2017 -0700
+Date:   Mon May 1 22:45:40 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 42c37be7139925fbad1d12b1270bef81497d4c35
+commit 650b243f55571d500c57fd21de1a23344713f74a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 20:04:32 2017 -0700
+Date:   Mon May 1 22:44:46 2017 -0700
 
-    fix innerpipe send to init logic because it was wrong and hangs big parallel fringe operations
+    minor fixes to mux, reg test, play around with sgd special math
 
-M	apps/src/BlackScholes.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps/src/SGD.scala
+M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Innerpipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
 ```
 
 Argon commit
@@ -134,4 +136,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-01_20-04-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- a384a | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-01_22-45-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- b66a8 | Argon- f3817 | Virtualized- 3cee8
