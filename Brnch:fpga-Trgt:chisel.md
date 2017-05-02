@@ -1,5 +1,5 @@
 
-Time elapsed: 89 minutes, 5 seconds
+Time elapsed: 95 minutes, 34 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,8 +68,8 @@ Time elapsed: 89 minutes, 5 seconds
 
 
 
-<--------failed_execution_nonexistent_validation.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
 <----------------failed_compile_backend_crash.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GatherStore.csv)  
+<----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
 <--------------------failed_app_spatial_compile.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
 
 
@@ -82,23 +82,23 @@ Time elapsed: 89 minutes, 5 seconds
 
 # Pass Comments:
 
- (SimpleFold)  Here is an example for how to leave regression comments
- (SpecialMath)  Need to check subtraction and division 
 
 # Commits
 
 
 Spatial commit
 ```
-commit 42c37be7139925fbad1d12b1270bef81497d4c35
+commit c39836c428a8e3bd5dc1abc809a530e0af4f20fc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 20:04:32 2017 -0700
+Date:   Tue May 2 10:21:31 2017 -0700
 
-    fix innerpipe send to init logic because it was wrong and hangs big parallel fringe operations
+    some fixes and updates to make scala backend validate.
 
-M	apps/src/BlackScholes.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps/src/Convolution_FPGA.scala
+M	apps/src/EdgeDetector.scala
+M	apps/src/Products.scala
+M	apps/src/SGD.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -127,4 +127,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-01_20-05-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 42c37 | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-02_10-21-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- c3983 | Argon- f3817 | Virtualized- 3cee8
