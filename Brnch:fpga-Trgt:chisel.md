@@ -1,5 +1,5 @@
 
-Time elapsed: 95 minutes, 34 seconds
+Time elapsed: 96 minutes, 23 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,9 +68,9 @@ Time elapsed: 95 minutes, 34 seconds
 
 
 
+<----------------failed_compile_backend_crash.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
 <----------------failed_compile_backend_crash.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GatherStore.csv)  
 <----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
-<--------------------failed_app_spatial_compile.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
 
 
 ***
@@ -88,17 +88,13 @@ Time elapsed: 95 minutes, 34 seconds
 
 Spatial commit
 ```
-commit c39836c428a8e3bd5dc1abc809a530e0af4f20fc
+commit 333f91ca22f84c0e46885681e1cf1a9a6dc8130c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 10:21:31 2017 -0700
+Date:   Tue May 2 12:07:20 2017 -0700
 
-    some fixes and updates to make scala backend validate.
+    add dummy target to scala mkfile
 
-M	apps/src/Convolution_FPGA.scala
-M	apps/src/EdgeDetector.scala
-M	apps/src/Products.scala
-M	apps/src/SGD.scala
-M	bin/regression_functions.sh
+M	spatial/core/resources/scalagen/Makefile
 ```
 
 Argon commit
@@ -127,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-02_10-21-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- c3983 | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-02_12-07-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 333f9 | Argon- f3817 | Virtualized- 3cee8
