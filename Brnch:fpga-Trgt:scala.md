@@ -1,5 +1,5 @@
 
-Time elapsed: 54 minutes, 49 seconds
+Time elapsed: 66 minutes, 20 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -83,37 +83,36 @@ Time elapsed: 54 minutes, 49 seconds
 # Pass Comments:
 
  (SimpleFold)  Here is an example for how to leave regression comments
- (SpecialMath)  Worth adding checks for saturation nodes when they don't saturate and lower bound saturation. Saturating unbiased mult not working
+ (SpecialMath)  Need to check subtraction and division 
 
 # Commits
 
 
 Spatial commit
 ```
-commit 6b9c0c2b3a571e6717b1fd3ed96fb10b3dff32f4
+commit 795c80948a121f54c566cb00976aa662cde89d57
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 00:04:45 2017 -0700
+Date:   Mon May 1 16:22:00 2017 -0700
 
-    fix some unit etstst
+    fix counters with start != 0. Fix fixpt saturation and casting
 
-M	apps/src/Kmeans.scala
-M	apps/src/Products.scala
-M	apps/src/SGD.scala
-M	apps/src/TPCH.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	apps/src/UnitTests.scala
+M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
 ```
 
 Argon commit
 ```
-commit 270c3d8cd25d373b55487f61f648fdd5d315670b
+commit f38179aad7737aa0ae1d7ea9bf7e55535835f7ac
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 30 19:14:09 2017 -0700
+Date:   Mon May 1 14:48:25 2017 -0700
 
-    unify global wire file splitting
+    fix c++ types
 
-M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
 ```
 
 Virtualized commit
@@ -131,4 +130,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-01_00-04-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 6b9c0 | Argon- 270c3 | Virtualized- 3cee8
+Creation Time- 2017-05-01_16-22-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 795c8 | Argon- f3817 | Virtualized- 3cee8
