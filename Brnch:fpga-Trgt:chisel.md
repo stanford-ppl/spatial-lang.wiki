@@ -1,5 +1,5 @@
 
-Time elapsed: 96 minutes, 23 seconds
+Time elapsed: 122 minutes, 34 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -8,7 +8,6 @@ Time elapsed: 96 minutes, 23 seconds
 
 
 **pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
-**pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
 **pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
 **pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
@@ -21,6 +20,7 @@ Time elapsed: 96 minutes, 23 seconds
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.8_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 
 
 # UNIT:
@@ -68,9 +68,9 @@ Time elapsed: 96 minutes, 23 seconds
 
 
 
-<----------------failed_compile_backend_crash.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
+<--------failed_execution_nonexistent_validation.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
 <----------------failed_compile_backend_crash.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GatherStore.csv)  
-<----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
+<--------------------failed_app_spatial_compile.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
 
 
 ***
@@ -88,13 +88,13 @@ Time elapsed: 96 minutes, 23 seconds
 
 Spatial commit
 ```
-commit 333f91ca22f84c0e46885681e1cf1a9a6dc8130c
+commit 265aabaae9ba6b01b21173e451a82f339656dcb6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 12:07:20 2017 -0700
+Date:   Tue May 2 13:26:37 2017 -0700
 
-    add dummy target to scala mkfile
+    fix scala reg
 
-M	spatial/core/resources/scalagen/Makefile
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -123,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-02_12-07-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 333f9 | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-02_13-27-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 265aa | Argon- f3817 | Virtualized- 3cee8
