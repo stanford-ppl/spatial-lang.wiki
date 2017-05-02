@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 47 seconds
+Time elapsed: 51 minutes, 20 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,16 +7,16 @@ Time elapsed: 58 minutes, 47 seconds
 
 
 
-**pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
+**pass.9_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
+**pass.7_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
 **pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
-<----failed_execution_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
-<----failed_execution_validation.8_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
-<----failed_execution_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
+**pass.10_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
+<----failed_execution_validation.8_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 <--------failed_execution_nonexistent_validation.2_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
 <--------failed_execution_nonexistent_validation.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
 <--------failed_execution_nonexistent_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
@@ -90,22 +90,24 @@ Time elapsed: 58 minutes, 47 seconds
 
 Spatial commit
 ```
-commit a384a138edf4be270b39491a9679be5f72e03489
-Merge: 368d9a0 42c37be
+commit b66a8d1554c4cc53ede5e929f22ee697af76062f
+Merge: a384a13 650b243
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 20:04:43 2017 -0700
+Date:   Mon May 1 22:45:40 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 42c37be7139925fbad1d12b1270bef81497d4c35
+commit 650b243f55571d500c57fd21de1a23344713f74a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 20:04:32 2017 -0700
+Date:   Mon May 1 22:44:46 2017 -0700
 
-    fix innerpipe send to init logic because it was wrong and hangs big parallel fringe operations
+    minor fixes to mux, reg test, play around with sgd special math
 
-M	apps/src/BlackScholes.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps/src/SGD.scala
+M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Innerpipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
 ```
 
 Argon commit
@@ -134,4 +136,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-01_20-04-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- a384a | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-01_22-45-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- b66a8 | Argon- f3817 | Virtualized- 3cee8
