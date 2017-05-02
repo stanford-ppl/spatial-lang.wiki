@@ -1,5 +1,5 @@
 
-Time elapsed: 42 minutes, 21 seconds
+Time elapsed: 49 minutes, 27 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,9 +7,9 @@ Time elapsed: 42 minutes, 21 seconds
 
 
 
-<----------------failed_compile_backend_crash.9_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
-<----------------failed_compile_backend_crash.8_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
-<----------------failed_compile_backend_crash.7_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
+<----------------failed_compile_backend_crash.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
+<----------------failed_compile_backend_crash.8_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
+<----------------failed_compile_backend_crash.7_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
 <----------------failed_compile_backend_crash.6_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 <----------------failed_compile_backend_crash.5_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
 <----------------failed_compile_backend_crash.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
@@ -19,7 +19,7 @@ Time elapsed: 42 minutes, 21 seconds
 <----------------failed_compile_backend_crash.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 <----------------failed_compile_backend_crash.12_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 <----------------failed_compile_backend_crash.11_SYRK_col[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
-<----------------failed_compile_backend_crash.10_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
+<----------------failed_compile_backend_crash.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 <----------------failed_compile_backend_crash.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
 
 
@@ -88,13 +88,17 @@ Time elapsed: 42 minutes, 21 seconds
 
 Spatial commit
 ```
-commit 756425999685a2fb885062627e63c40481a33dbb
+commit c39836c428a8e3bd5dc1abc809a530e0af4f20fc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 09:39:52 2017 -0700
+Date:   Tue May 2 10:21:31 2017 -0700
 
-    fix parfifoload scala
+    some fixes and updates to make scala backend validate.
 
-M	apps/src/UnitTests.scala
+M	apps/src/Convolution_FPGA.scala
+M	apps/src/EdgeDetector.scala
+M	apps/src/Products.scala
+M	apps/src/SGD.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -123,4 +127,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-02_09-40-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 75642 | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-02_10-21-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- c3983 | Argon- f3817 | Virtualized- 3cee8
