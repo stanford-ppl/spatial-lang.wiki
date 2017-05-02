@@ -1,5 +1,5 @@
 
-Time elapsed: 97 minutes, 12 seconds
+Time elapsed: 123 minutes, 25 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,7 +68,7 @@ Time elapsed: 97 minutes, 12 seconds
 
 
 
-<--------failed_execution_nonexistent_validation.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_GatherStore.csv)  
+<----------------failed_compile_backend_crash.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_GatherStore.csv)  
 <----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SMV.csv)  
 <--------------------failed_app_spatial_compile.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_ScatterGather.csv)  
 
@@ -88,27 +88,27 @@ Time elapsed: 97 minutes, 12 seconds
 
 Spatial commit
 ```
-commit 4750f2acc5c03d7b33d8c165d267076fcde21066
-Merge: 765b198 15ee9e7
+commit d4481a6a35d2173ac9ce04379424ba2f9c390f79
+Merge: 4750f2a a54d3ef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 12:07:54 2017 -0700
+Date:   Tue May 2 13:28:43 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit 15ee9e7a4464b7a147c0435d0b3b53eb1f60df09
-Merge: d94e076 333f91c
+commit a54d3ef78377c1c7364ddaa73775598bb537e7a8
+Merge: 15ee9e7 265aaba
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 12:07:43 2017 -0700
+Date:   Tue May 2 13:28:10 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 333f91ca22f84c0e46885681e1cf1a9a6dc8130c
+commit 265aabaae9ba6b01b21173e451a82f339656dcb6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 12:07:20 2017 -0700
+Date:   Tue May 2 13:26:37 2017 -0700
 
-    add dummy target to scala mkfile
+    fix scala reg
 
-M	spatial/core/resources/scalagen/Makefile
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -137,4 +137,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-02_12-07-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 4750f | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-02_13-28-47 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- d4481 | Argon- f3817 | Virtualized- 3cee8
