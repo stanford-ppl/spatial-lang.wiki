@@ -1,5 +1,5 @@
 
-Time elapsed: 74 minutes, 25 seconds
+Time elapsed: 89 minutes, 5 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,6 +7,7 @@ Time elapsed: 74 minutes, 25 seconds
 
 
 
+**pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 **pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
 **pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
@@ -20,7 +21,6 @@ Time elapsed: 74 minutes, 25 seconds
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
-<----------------failed_compile_backend_crash.9_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 
 
 # UNIT:
@@ -68,8 +68,8 @@ Time elapsed: 74 minutes, 25 seconds
 
 
 
+<--------failed_execution_nonexistent_validation.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
 <----------------failed_compile_backend_crash.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GatherStore.csv)  
-<----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
 <--------------------failed_app_spatial_compile.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
 
 
@@ -83,37 +83,33 @@ Time elapsed: 74 minutes, 25 seconds
 # Pass Comments:
 
  (SimpleFold)  Here is an example for how to leave regression comments
- (SpecialMath)  Worth adding checks for saturation nodes when they don't saturate and lower bound saturation. Saturating unbiased mult not working
+ (SpecialMath)  Need to check subtraction and division 
 
 # Commits
 
 
 Spatial commit
 ```
-commit 6b9c0c2b3a571e6717b1fd3ed96fb10b3dff32f4
+commit 42c37be7139925fbad1d12b1270bef81497d4c35
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 00:04:45 2017 -0700
+Date:   Mon May 1 20:04:32 2017 -0700
 
-    fix some unit etstst
+    fix innerpipe send to init logic because it was wrong and hangs big parallel fringe operations
 
-M	apps/src/Kmeans.scala
-M	apps/src/Products.scala
-M	apps/src/SGD.scala
-M	apps/src/TPCH.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	apps/src/BlackScholes.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
 ```
-commit 270c3d8cd25d373b55487f61f648fdd5d315670b
+commit f38179aad7737aa0ae1d7ea9bf7e55535835f7ac
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Apr 30 19:14:09 2017 -0700
+Date:   Mon May 1 14:48:25 2017 -0700
 
-    unify global wire file splitting
+    fix c++ types
 
-M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
 ```
 
 Virtualized commit
@@ -131,4 +127,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-01_00-04-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6b9c0 | Argon- 270c3 | Virtualized- 3cee8
+Creation Time- 2017-05-01_20-05-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 42c37 | Argon- f3817 | Virtualized- 3cee8
