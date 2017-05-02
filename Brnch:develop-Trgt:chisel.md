@@ -1,5 +1,5 @@
 
-Time elapsed: 75 minutes, 41 seconds
+Time elapsed: 95 minutes, 38 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,9 +68,9 @@ Time elapsed: 75 minutes, 41 seconds
 
 
 
+<----------------failed_compile_backend_crash.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_ScatterGather.csv)  
 <----------------failed_compile_backend_crash.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_GatherStore.csv)  
 <----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SMV.csv)  
-<--------------------failed_app_spatial_compile.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_ScatterGather.csv)  
 
 
 ***
@@ -82,32 +82,72 @@ Time elapsed: 75 minutes, 41 seconds
 
 # Pass Comments:
 
- (SimpleFold)  Here is an example for how to leave regression comments
- (SpecialMath)  Need to check subtraction and division 
 
 # Commits
 
 
 Spatial commit
 ```
-commit b66a8d1554c4cc53ede5e929f22ee697af76062f
-Merge: a384a13 650b243
+commit d94e076355b085c6bc881756ecfade769acc4c47
+Merge: b66a8d1 c39836c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 22:45:40 2017 -0700
+Date:   Tue May 2 10:21:54 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 650b243f55571d500c57fd21de1a23344713f74a
+commit c39836c428a8e3bd5dc1abc809a530e0af4f20fc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 22:44:46 2017 -0700
+Date:   Tue May 2 10:21:31 2017 -0700
 
-    minor fixes to mux, reg test, play around with sgd special math
+    some fixes and updates to make scala backend validate.
 
+M	apps/src/Convolution_FPGA.scala
+M	apps/src/EdgeDetector.scala
+M	apps/src/Products.scala
 M	apps/src/SGD.scala
 M	bin/regression_functions.sh
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Innerpipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+
+commit 756425999685a2fb885062627e63c40481a33dbb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue May 2 09:39:52 2017 -0700
+
+    fix parfifoload scala
+
+M	apps/src/UnitTests.scala
+
+commit d91c822347b3d172bafd019cf018614a302e8863
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue May 2 09:37:46 2017 -0700
+
+    make specialmath test requirements looser
+
+M	apps/src/UnitTests.scala
+
+commit 06651ba372ff4998479c21b2dfc7e71054f12380
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue May 2 09:37:24 2017 -0700
+
+    fix reg comments and fix saturating math with nonzero f bits
+
+M	bin/regression_functions.sh
+M	spatial/core/resources/scalagen/Data.scala
+
+commit efac3f903a8ca002e3fcf35ed548add411765809
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue May 2 09:13:40 2017 -0700
+
+    more shuffling with readme
+
+M	README.md
+
+commit f2a49e34babcabe80725431847e3677ed0cc16ac
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue May 2 09:08:50 2017 -0700
+
+    clean readme buttons
+
+M	README.md
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -136,4 +176,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-01_22-45-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- b66a8 | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-02_10-21-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- d94e0 | Argon- f3817 | Virtualized- 3cee8
