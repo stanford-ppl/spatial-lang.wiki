@@ -1,5 +1,5 @@
 
-Time elapsed: 95 minutes, 37 seconds
+Time elapsed: 118 minutes, 36 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,7 +7,6 @@ Time elapsed: 95 minutes, 37 seconds
 
 
 
-**pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_outer.csv)  
 **pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TRSM.csv)  
 **pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SYRK_col.csv)  
 **pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SGD_minibatch.csv)  
@@ -20,7 +19,8 @@ Time elapsed: 95 minutes, 37 seconds
 **pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProduct.csv)  
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_inner.csv)  
-**pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
+<----------------failed_compile_backend_crash.9_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_outer.csv)  
+<----------------failed_compile_backend_crash.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
 
 
 # UNIT:
@@ -88,20 +88,20 @@ Time elapsed: 95 minutes, 37 seconds
 
 Spatial commit
 ```
-commit 15ee9e7a4464b7a147c0435d0b3b53eb1f60df09
-Merge: d94e076 333f91c
+commit a54d3ef78377c1c7364ddaa73775598bb537e7a8
+Merge: 15ee9e7 265aaba
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 12:07:43 2017 -0700
+Date:   Tue May 2 13:28:10 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 333f91ca22f84c0e46885681e1cf1a9a6dc8130c
+commit 265aabaae9ba6b01b21173e451a82f339656dcb6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 12:07:20 2017 -0700
+Date:   Tue May 2 13:26:37 2017 -0700
 
-    add dummy target to scala mkfile
+    fix scala reg
 
-M	spatial/core/resources/scalagen/Makefile
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -130,4 +130,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-02_12-07-47 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 15ee9 | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-02_13-28-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- a54d3 | Argon- f3817 | Virtualized- 3cee8
