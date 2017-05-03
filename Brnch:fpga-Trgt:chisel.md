@@ -1,5 +1,5 @@
 
-Time elapsed: 83 minutes, 56 seconds
+Time elapsed: 85 minutes, 10 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -8,6 +8,7 @@ Time elapsed: 83 minutes, 56 seconds
 
 
 **pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
+**pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
 **pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
 **pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
@@ -20,7 +21,6 @@ Time elapsed: 83 minutes, 56 seconds
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.8_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 
 
 # UNIT:
@@ -87,15 +87,14 @@ Time elapsed: 83 minutes, 56 seconds
 
 Spatial commit
 ```
-commit d8bf9b92e51c6b4454d906e549788ef0fe359236
+commit 5dbc25a75af7124d477eaa66c99906dade6a4eb7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 18:27:31 2017 -0700
+Date:   Tue May 2 23:26:02 2017 -0700
 
-    fix all kinds of gather hanging issues. Pagerank needed app changes to prevent gather segfault
+    fix trsm. make reg try twice for particular error
 
-M	apps/src/PageRank.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/src/spatial/api/DRAMTransfers.scala
+M	apps/src/TRSM.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -124,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-02_18-31-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- d8bf9 | Argon- 05a21 | Virtualized- 3cee8
+Creation Time- 2017-05-02_23-26-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 5dbc2 | Argon- 05a21 | Virtualized- 3cee8
