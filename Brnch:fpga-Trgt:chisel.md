@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 10 seconds
+Time elapsed: 88 minutes, 7 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -87,14 +87,14 @@ Time elapsed: 85 minutes, 10 seconds
 
 Spatial commit
 ```
-commit 5dbc25a75af7124d477eaa66c99906dade6a4eb7
+commit 262efd0b55fbca421ea1b2933f9facb6d98e3f69
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 23:26:02 2017 -0700
+Date:   Wed May 3 14:10:52 2017 -0700
 
-    fix trsm. make reg try twice for particular error
+    fix trsm on scala. Fix scatter ticker
 
 M	apps/src/TRSM.scala
-M	bin/regression_functions.sh
+M	spatial/core/src/spatial/api/DRAMTransfers.scala
 ```
 
 Argon commit
@@ -123,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-02_23-26-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 5dbc2 | Argon- 05a21 | Virtualized- 3cee8
+Creation Time- 2017-05-03_14-11-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 262ef | Argon- 05a21 | Virtualized- 3cee8
