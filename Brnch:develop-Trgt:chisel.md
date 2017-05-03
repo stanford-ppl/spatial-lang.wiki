@@ -1,5 +1,5 @@
 
-Time elapsed: 83 minutes, 11 seconds
+Time elapsed: 89 minutes, 17 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -8,6 +8,7 @@ Time elapsed: 83 minutes, 11 seconds
 
 
 **pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_outer.csv)  
+**pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TRSM.csv)  
 **pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SYRK_col.csv)  
 **pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SGD_minibatch.csv)  
 **pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SGD.csv)  
@@ -20,7 +21,6 @@ Time elapsed: 83 minutes, 11 seconds
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_inner.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.8_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TRSM.csv)  
 
 
 # UNIT:
@@ -41,6 +41,7 @@ Time elapsed: 83 minutes, 11 seconds
 **pass.30_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FixPtInOutArg.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_InOutArg.csv)  
 **pass.29_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProductFSM.csv)  
+**pass.28_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicCondFSM.csv)  
 **pass.27_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicFSM.csv)  
 **pass.26_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoPushPop.csv)  
 **pass.25_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_ChangingCtrMax.csv)  
@@ -61,7 +62,6 @@ Time elapsed: 83 minutes, 11 seconds
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SSV1D.csv)  
-<----------------failed_compile_backend_crash.28_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicCondFSM.csv)  
 
 
 # SPARSE:
@@ -87,13 +87,14 @@ Time elapsed: 83 minutes, 11 seconds
 
 Spatial commit
 ```
-commit c57e5167997d43e252f97f26671fc5a41c5fc6ff
+commit 5dbc25a75af7124d477eaa66c99906dade6a4eb7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 18:43:02 2017 -0700
+Date:   Tue May 2 23:26:02 2017 -0700
 
-    pagerank closer to validating. still need to work out mux but mem ahccesses are correct now
+    fix trsm. make reg try twice for particular error
 
-M	apps/src/PageRank.scala
+M	apps/src/TRSM.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -122,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-02_18-43-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- c57e5 | Argon- 05a21 | Virtualized- 3cee8
+Creation Time- 2017-05-02_23-27-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 5dbc2 | Argon- 05a21 | Virtualized- 3cee8
