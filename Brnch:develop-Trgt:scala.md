@@ -1,5 +1,5 @@
 
-Time elapsed: 219 minutes, 8 seconds
+Time elapsed: 176 minutes, 6 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -20,7 +20,7 @@ Time elapsed: 219 minutes, 8 seconds
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
-<----failed_execution_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
+<--------failed_execution_nonexistent_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 
 
 # UNIT:
@@ -68,9 +68,8 @@ Time elapsed: 219 minutes, 8 seconds
 
 
 
-**pass.1_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
-<--------failed_execution_nonexistent_validation.2_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SMV.csv)  
-<--------failed_execution_nonexistent_validation.0_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
+**pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
+**pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SMV.csv)  
 
 
 ***
@@ -88,31 +87,175 @@ Time elapsed: 219 minutes, 8 seconds
 
 Spatial commit
 ```
-commit a54d3ef78377c1c7364ddaa73775598bb537e7a8
-Merge: 15ee9e7 265aaba
+commit b777250cef975ebd4fe5c90f8eb1a88195f8c4fc
+Merge: a54d3ef 779f3d3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 13:28:10 2017 -0700
+Date:   Tue May 2 15:00:29 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 265aabaae9ba6b01b21173e451a82f339656dcb6
+commit 779f3d350679a85eb15a1e177d35ae95bf287b10
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 13:26:37 2017 -0700
+Date:   Tue May 2 15:00:17 2017 -0700
 
-    fix scala reg
+    stop sparse copy ignoring len value
 
+M	apps/src/UnitTests.scala
 M	bin/regression_functions.sh
+M	spatial/core/src/spatial/api/DRAMTransfers.scala
+
+commit 91f172fa813899372cca4b136cc6f5ee4ee678a0
+Merge: 510faed 3331c78
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue May 2 14:01:09 2017 -0700
+
+    Merge remote-tracking branch 'origin/plasticine_fpga' into fpga
+
+commit 510faedfece9014c5cf4c9e42facc9082c3a9556
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue May 2 14:00:36 2017 -0700
+
+    fix typo with var gen
+
+M	argon
+
+commit 2c964519b844cc4ebae649ee4ed992736de4ecad
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue May 2 13:58:24 2017 -0700
+
+    add vars for cpp to mixer
+
+M	argon
+M	spatial/core/src/spatial/Spatial.scala
+
+commit 3331c78d8d49a752d6f6dd6dce4d80f1ff5eaf83
+Author: raghu <raghup17@gmail.com>
+Date:   Tue May 2 13:42:41 2017 -0700
+
+    Guard all debug prints with debug flag, expose this as environment variable
+
+M	spatial/core/resources/chiselgen/app-level/run.sh
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+
+commit 0d671ff2686c0cdccf33e0031ec00ebc501e2c22
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue May 2 13:33:51 2017 -0700
+
+    final print message to ezgit
+
+M	bin/ezgit.sh
+
+commit ac442cc1ee2c5d96dbe574e7ffb2d791493f7309
+Merge: 8543ce4 15ee9e7
+Author: raghu <raghup17@gmail.com>
+Date:   Tue May 2 13:12:43 2017 -0700
+
+    Merge branch 'develop' into plasticine_fpga
+    
+    Conflicts:
+    	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+
+commit 8543ce4bf7b401d0a563f14edc665a7ee2c0028f
+Author: raghu <raghup17@gmail.com>
+Date:   Tue May 2 12:31:40 2017 -0700
+
+    SMV work in progress. Generate VPD files for waveforms, VCD gets too big. Temporarily disable SMV parallelization.
+
+M	apps/src/SMV.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/sim.cpp
+
+commit 7354bee354b96b5ac3a939207a04b5b570f65cd8
+Author: raghu <raghup17@gmail.com>
+Date:   Tue May 2 04:08:38 2017 -0700
+
+    Slightly improved error messages
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+
+commit 3d22b3ebe13bae20c193afe9c2d49f069706f569
+Author: raghu <raghup17@gmail.com>
+Date:   Tue May 2 03:38:38 2017 -0700
+
+    Use larger tile sizes and memories for GatherStore
+
+M	apps/src/UnitTests.scala
+
+commit dc50677e978df86e734b0b40432dace4f8c174d1
+Author: raghu <raghup17@gmail.com>
+Date:   Tue May 2 03:38:10 2017 -0700
+
+    Working gather with DRAMSim2
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+
+commit f6ba26dc220268c591048505473fb35ddf694fb4
+Author: raghu <raghup17@gmail.com>
+Date:   Mon May 1 15:42:32 2017 -0700
+
+    Resolve weird compiler hang which should've really been a scalac error
+
+M	apps/src/UnitTests.scala
+
+commit 07f6112239e46fa895dc02611916c9ad33795f36
+Author: raghu <raghup17@gmail.com>
+Date:   Mon May 1 14:55:46 2017 -0700
+
+    Minor update to GatherStore
+
+M	apps/src/UnitTests.scala
+
+commit 7259808e206cf998f330949d34cbf37e818910b3
+Author: raghu <raghup17@gmail.com>
+Date:   Mon May 1 14:52:56 2017 -0700
+
+    Add support to move SG implementation to software
+
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+A	spatial/core/resources/chiselgen/template-level/fringeVCS/CoalescingCache.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
+
+commit e80bd78ba7fcac84356be6d33687b1b5b9eea489
+Author: raghu <raghup17@gmail.com>
+Date:   Mon May 1 04:29:40 2017 -0700
+
+    Use sgWaitForDRAM to stop both addrFifo and counter, as they need to be in sync
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+
+commit d706da77d399dd82e2a8232c893ae994b41af3bd
+Author: raghu <raghup17@gmail.com>
+Date:   Mon May 1 04:15:06 2017 -0700
+
+    Gather WIP. Fixed many bugs but still have issues with stopping requests when a metadata line is fully occupied
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/CoalescingCache.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+
+commit ed5ccab098900edd0672b55de16c9cef016bfc15
+Author: raghu <raghup17@gmail.com>
+Date:   Sun Apr 30 21:06:55 2017 -0700
+
+    Fix sparse load signal generation. Generated app compiles
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
 ```
-commit f38179aad7737aa0ae1d7ea9bf7e55535835f7ac
+commit 05a21c14d063aced1769d13de17e07f929bae008
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 14:48:25 2017 -0700
+Date:   Tue May 2 14:00:20 2017 -0700
 
-    fix c++ types
+    bug with var type
 
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
+M	core/src/argon/codegen/cppgen/CppGenVariables.scala
 ```
 
 Virtualized commit
@@ -130,4 +273,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-02_13-28-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- a54d3 | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-02_15-01-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- b7772 | Argon- 05a21 | Virtualized- 3cee8
