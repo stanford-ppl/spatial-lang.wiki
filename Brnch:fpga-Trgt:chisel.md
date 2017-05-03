@@ -1,5 +1,5 @@
 
-Time elapsed: 122 minutes, 34 seconds
+Time elapsed: 83 minutes, 56 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,9 +68,8 @@ Time elapsed: 122 minutes, 34 seconds
 
 
 
-<--------failed_execution_nonexistent_validation.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
-<----------------failed_compile_backend_crash.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GatherStore.csv)  
-<--------------------failed_app_spatial_compile.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
+**pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GatherStore.csv)  
+**pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
 
 
 ***
@@ -88,24 +87,26 @@ Time elapsed: 122 minutes, 34 seconds
 
 Spatial commit
 ```
-commit 265aabaae9ba6b01b21173e451a82f339656dcb6
+commit d8bf9b92e51c6b4454d906e549788ef0fe359236
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 13:26:37 2017 -0700
+Date:   Tue May 2 18:27:31 2017 -0700
 
-    fix scala reg
+    fix all kinds of gather hanging issues. Pagerank needed app changes to prevent gather segfault
 
-M	bin/regression_functions.sh
+M	apps/src/PageRank.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/src/spatial/api/DRAMTransfers.scala
 ```
 
 Argon commit
 ```
-commit f38179aad7737aa0ae1d7ea9bf7e55535835f7ac
+commit 05a21c14d063aced1769d13de17e07f929bae008
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 1 14:48:25 2017 -0700
+Date:   Tue May 2 14:00:20 2017 -0700
 
-    fix c++ types
+    bug with var type
 
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
+M	core/src/argon/codegen/cppgen/CppGenVariables.scala
 ```
 
 Virtualized commit
@@ -123,4 +124,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-02_13-27-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 265aa | Argon- f3817 | Virtualized- 3cee8
+Creation Time- 2017-05-02_18-31-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- d8bf9 | Argon- 05a21 | Virtualized- 3cee8
