@@ -1,5 +1,5 @@
 
-Time elapsed: 89 minutes, 17 seconds
+Time elapsed: 84 minutes, 36 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -87,14 +87,13 @@ Time elapsed: 89 minutes, 17 seconds
 
 Spatial commit
 ```
-commit 5dbc25a75af7124d477eaa66c99906dade6a4eb7
+commit 2a7a9d7505667ff516eea3dfa65103537d85bbd1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 23:26:02 2017 -0700
+Date:   Wed May 3 11:09:42 2017 -0700
 
-    fix trsm. make reg try twice for particular error
+    fix struct slicing on scatter
 
-M	apps/src/TRSM.scala
-M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
@@ -123,4 +122,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-02_23-27-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 5dbc2 | Argon- 05a21 | Virtualized- 3cee8
+Creation Time- 2017-05-03_11-09-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 2a7a9 | Argon- 05a21 | Virtualized- 3cee8
