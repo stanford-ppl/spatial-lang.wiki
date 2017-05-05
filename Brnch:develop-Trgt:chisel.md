@@ -1,5 +1,5 @@
 
-Time elapsed: 84 minutes, 36 seconds
+Time elapsed: 93 minutes, 33 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,6 +68,7 @@ Time elapsed: 84 minutes, 36 seconds
 
 
 
+**pass.2_LoadScatter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_LoadScatter.csv)  
 **pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_GatherStore.csv)  
 **pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SMV.csv)  
 
@@ -87,13 +88,13 @@ Time elapsed: 84 minutes, 36 seconds
 
 Spatial commit
 ```
-commit 2a7a9d7505667ff516eea3dfa65103537d85bbd1
+commit 3e4ead570b0790417cb40a7d7660ce644754528f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 11:09:42 2017 -0700
+Date:   Thu May 4 00:46:14 2017 -0700
 
-    fix struct slicing on scatter
+    bfs app fix
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	apps/src/BFS.scala
 ```
 
 Argon commit
@@ -122,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-03_11-09-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 2a7a9 | Argon- 05a21 | Virtualized- 3cee8
+Creation Time- 2017-05-04_19-00-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 3e4ea | Argon- 05a21 | Virtualized- 3cee8
