@@ -1,5 +1,5 @@
 
-Time elapsed: 68 minutes, 15 seconds
+Time elapsed: 504 minutes, 41 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,20 +7,20 @@ Time elapsed: 68 minutes, 15 seconds
 
 
 
-**pass.9_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
-**pass.8_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
-**pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
-**pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
-**pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
-**pass.13_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
-**pass.12_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
-**pass.11_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
-**pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
+**pass.13_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+**pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
+<----failed_execution_validation.12_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
+<--------failed_execution_nonexistent_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
+<--------failed_execution_nonexistent_validation.8_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
+<--------failed_execution_nonexistent_validation.7_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
+<--------failed_execution_nonexistent_validation.6_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
+<--------failed_execution_nonexistent_validation.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
+<--------failed_execution_nonexistent_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 
 
 # UNIT:
@@ -68,9 +68,9 @@ Time elapsed: 68 minutes, 15 seconds
 
 
 
-<----------------failed_compile_backend_crash.2_LoadScatter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_LoadScatter.csv)  
-<----------------failed_compile_backend_crash.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
-<----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SMV.csv)  
+**pass.2_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
+**pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
+**pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SMV.csv)  
 
 
 ***
@@ -88,24 +88,72 @@ Time elapsed: 68 minutes, 15 seconds
 
 Spatial commit
 ```
-commit 3e4ead570b0790417cb40a7d7660ce644754528f
+commit 7f0930bb6b8f0b2349eb87d70db671182d4f225c
+Merge: 54461a9 4c3d057
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 00:46:14 2017 -0700
+Date:   Thu May 4 23:52:41 2017 -0700
 
-    bfs app fix
+    merge
 
-M	apps/src/BFS.scala
+commit 4c3d057127705ca21a356c006a4180f392ca3710
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 21:33:19 2017 -0700
+
+    testing travisci
+
+M	spatial/core/resources/chiselgen/template-level/run-templates.sh
+
+commit 0804dcd1c752fe2277732d86af7c395e85909e9a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 21:22:09 2017 -0700
+
+    try to catch more mistakes in regression
+
+M	bin/regression_functions.sh
+
+commit bc4f23ff7068bd28a5d8074ce01fea21b358616a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 19:42:55 2017 -0700
+
+    fix scala gather
+
+M	apps/src/UnitTests.scala
+M	argon
+M	spatial/core/src/spatial/api/DRAMTransfers.scala
 ```
 
 Argon commit
 ```
-commit 05a21c14d063aced1769d13de17e07f929bae008
+commit 78620361ed89376be90bd7ee33ad5ff01276dda9
+Merge: 2b7f769 e4e47ed
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 14:00:20 2017 -0700
+Date:   Thu May 4 23:52:19 2017 -0700
 
-    bug with var type
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	core/src/argon/codegen/cppgen/CppGenVariables.scala
+commit e4e47ed651c3752b21774d13552df374135caff3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 23:52:05 2017 -0700
+
+    fix filesplit overflow fo real this time
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit 8a9910fe439861fe8319724268a4599c0a784571
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 23:39:57 2017 -0700
+
+    fix filesplitting accumulating too many lines in later files
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit 5746619094219a7319a07c60c2de9b56d61861c6
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 19:42:20 2017 -0700
+
+    add random to hw
+
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -123,4 +171,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-04_19-00-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 3e4ea | Argon- 05a21 | Virtualized- 3cee8
+Creation Time- 2017-05-04_23-52-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 7f093 | Argon- 78620 | Virtualized- 3cee8
