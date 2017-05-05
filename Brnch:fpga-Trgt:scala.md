@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 51 seconds
+Time elapsed: 51 minutes, 5 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -18,9 +18,9 @@ Time elapsed: 58 minutes, 51 seconds
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
 **pass.13_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 **pass.12_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
+**pass.11_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
-<----failed_execution_validation.11_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 
 
 # UNIT:
@@ -68,6 +68,7 @@ Time elapsed: 58 minutes, 51 seconds
 
 
 
+<----------------failed_compile_backend_crash.2_LoadScatter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_LoadScatter.csv)  
 <----------------failed_compile_backend_crash.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GatherStore.csv)  
 <----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SMV.csv)  
 
@@ -87,14 +88,13 @@ Time elapsed: 58 minutes, 51 seconds
 
 Spatial commit
 ```
-commit 262efd0b55fbca421ea1b2933f9facb6d98e3f69
+commit 3e4ead570b0790417cb40a7d7660ce644754528f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 14:10:52 2017 -0700
+Date:   Thu May 4 00:46:14 2017 -0700
 
-    fix trsm on scala. Fix scatter ticker
+    bfs app fix
 
-M	apps/src/TRSM.scala
-M	spatial/core/src/spatial/api/DRAMTransfers.scala
+M	apps/src/BFS.scala
 ```
 
 Argon commit
@@ -123,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-03_14-11-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 262ef | Argon- 05a21 | Virtualized- 3cee8
+Creation Time- 2017-05-04_17-06-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3e4ea | Argon- 05a21 | Virtualized- 3cee8
