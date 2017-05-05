@@ -1,5 +1,5 @@
 
-Time elapsed: 78 minutes, 49 seconds
+Time elapsed: 89 minutes, 35 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -60,15 +60,15 @@ Time elapsed: 78 minutes, 49 seconds
 **pass.13_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.12_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DeviceMemcpy.csv)  
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleSequential.csv)  
-**pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SSV1D.csv)  
+<----------------failed_compile_backend_crash.10_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 
 
 # SPARSE:
 
 
 
-**pass.2_LoadScatter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_LoadScatter.csv)  
+**pass.2_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
 **pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GatherStore.csv)  
 **pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
 
@@ -88,24 +88,26 @@ Time elapsed: 78 minutes, 49 seconds
 
 Spatial commit
 ```
-commit 3e4ead570b0790417cb40a7d7660ce644754528f
+commit bc4f23ff7068bd28a5d8074ce01fea21b358616a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 00:46:14 2017 -0700
+Date:   Thu May 4 19:42:55 2017 -0700
 
-    bfs app fix
+    fix scala gather
 
-M	apps/src/BFS.scala
+M	apps/src/UnitTests.scala
+M	argon
+M	spatial/core/src/spatial/api/DRAMTransfers.scala
 ```
 
 Argon commit
 ```
-commit 05a21c14d063aced1769d13de17e07f929bae008
+commit 5746619094219a7319a07c60c2de9b56d61861c6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 14:00:20 2017 -0700
+Date:   Thu May 4 19:42:20 2017 -0700
 
-    bug with var type
+    add random to hw
 
-M	core/src/argon/codegen/cppgen/CppGenVariables.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -123,4 +125,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-04_17-06-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 3e4ea | Argon- 05a21 | Virtualized- 3cee8
+Creation Time- 2017-05-04_19-43-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- bc4f2 | Argon- 57466 | Virtualized- 3cee8
