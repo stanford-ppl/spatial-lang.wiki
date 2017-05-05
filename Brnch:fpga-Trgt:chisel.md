@@ -1,5 +1,5 @@
 
-Time elapsed: 89 minutes, 35 seconds
+Time elapsed: 191 minutes, 28 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -60,8 +60,8 @@ Time elapsed: 89 minutes, 35 seconds
 **pass.13_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.12_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DeviceMemcpy.csv)  
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleSequential.csv)  
+**pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SSV1D.csv)  
-<----------------failed_compile_backend_crash.10_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 
 
 # SPARSE:
@@ -88,15 +88,13 @@ Time elapsed: 89 minutes, 35 seconds
 
 Spatial commit
 ```
-commit bc4f23ff7068bd28a5d8074ce01fea21b358616a
+commit 0804dcd1c752fe2277732d86af7c395e85909e9a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 19:42:55 2017 -0700
+Date:   Thu May 4 21:22:09 2017 -0700
 
-    fix scala gather
+    try to catch more mistakes in regression
 
-M	apps/src/UnitTests.scala
-M	argon
-M	spatial/core/src/spatial/api/DRAMTransfers.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -125,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-04_19-43-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- bc4f2 | Argon- 57466 | Virtualized- 3cee8
+Creation Time- 2017-05-04_21-22-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0804d | Argon- 57466 | Virtualized- 3cee8
