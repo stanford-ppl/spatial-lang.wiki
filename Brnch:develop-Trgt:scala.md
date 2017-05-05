@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 4 seconds
+Time elapsed: 68 minutes, 15 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -18,9 +18,9 @@ Time elapsed: 51 minutes, 4 seconds
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
 **pass.13_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
 **pass.12_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+**pass.11_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.11_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 
 
 # UNIT:
@@ -68,6 +68,7 @@ Time elapsed: 51 minutes, 4 seconds
 
 
 
+<----------------failed_compile_backend_crash.2_LoadScatter[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_LoadScatter.csv)  
 <----------------failed_compile_backend_crash.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
 <----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SMV.csv)  
 
@@ -87,13 +88,13 @@ Time elapsed: 51 minutes, 4 seconds
 
 Spatial commit
 ```
-commit 2a7a9d7505667ff516eea3dfa65103537d85bbd1
+commit 3e4ead570b0790417cb40a7d7660ce644754528f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 11:09:42 2017 -0700
+Date:   Thu May 4 00:46:14 2017 -0700
 
-    fix struct slicing on scatter
+    bfs app fix
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	apps/src/BFS.scala
 ```
 
 Argon commit
@@ -122,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-03_11-09-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 2a7a9 | Argon- 05a21 | Virtualized- 3cee8
+Creation Time- 2017-05-04_19-00-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 3e4ea | Argon- 05a21 | Virtualized- 3cee8
