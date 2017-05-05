@@ -1,5 +1,5 @@
 
-Time elapsed: 191 minutes, 28 seconds
+Time elapsed: 92 minutes, 33 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,20 +7,20 @@ Time elapsed: 191 minutes, 28 seconds
 
 
 
-**pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 **pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
-**pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
-**pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
-**pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 **pass.13_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
-**pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
-**pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
-**pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
+<----failed_execution_validation.6_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
+<----------------failed_compile_backend_crash.12_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
+<--------------------failed_app_spatial_compile.9_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
+<--------------------failed_app_spatial_compile.5_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
+<--------------------failed_app_spatial_compile.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
+<--------------------failed_app_spatial_compile.11_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
+<--------------------failed_app_spatial_compile.10_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 
 
 # UNIT:
@@ -88,17 +88,40 @@ Time elapsed: 191 minutes, 28 seconds
 
 Spatial commit
 ```
-commit 0804dcd1c752fe2277732d86af7c395e85909e9a
+commit 6cdff22447e3d013c7bde0adb35190389a2548e7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 21:22:09 2017 -0700
+Date:   Fri May 5 14:35:00 2017 -0700
 
-    try to catch more mistakes in regression
+    travis better work now
 
-M	bin/regression_functions.sh
+M	.travis.yml
 ```
 
 Argon commit
 ```
+commit 78620361ed89376be90bd7ee33ad5ff01276dda9
+Merge: 2b7f769 e4e47ed
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 23:52:19 2017 -0700
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit e4e47ed651c3752b21774d13552df374135caff3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 23:52:05 2017 -0700
+
+    fix filesplit overflow fo real this time
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit 8a9910fe439861fe8319724268a4599c0a784571
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 23:39:57 2017 -0700
+
+    fix filesplitting accumulating too many lines in later files
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
 commit 5746619094219a7319a07c60c2de9b56d61861c6
 Author: Matthew Feldman <mattfel@stanford.edu>
 Date:   Thu May 4 19:42:20 2017 -0700
@@ -123,4 +146,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-04_21-22-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0804d | Argon- 57466 | Virtualized- 3cee8
+Creation Time- 2017-05-05_14-40-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6cdff | Argon- 78620 | Virtualized- 3cee8
