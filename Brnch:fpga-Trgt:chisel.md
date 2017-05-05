@@ -1,5 +1,5 @@
 
-Time elapsed: 88 minutes, 7 seconds
+Time elapsed: 78 minutes, 49 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -68,6 +68,7 @@ Time elapsed: 88 minutes, 7 seconds
 
 
 
+**pass.2_LoadScatter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_LoadScatter.csv)  
 **pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GatherStore.csv)  
 **pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
 
@@ -87,14 +88,13 @@ Time elapsed: 88 minutes, 7 seconds
 
 Spatial commit
 ```
-commit 262efd0b55fbca421ea1b2933f9facb6d98e3f69
+commit 3e4ead570b0790417cb40a7d7660ce644754528f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 14:10:52 2017 -0700
+Date:   Thu May 4 00:46:14 2017 -0700
 
-    fix trsm on scala. Fix scatter ticker
+    bfs app fix
 
-M	apps/src/TRSM.scala
-M	spatial/core/src/spatial/api/DRAMTransfers.scala
+M	apps/src/BFS.scala
 ```
 
 Argon commit
@@ -123,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-03_14-11-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 262ef | Argon- 05a21 | Virtualized- 3cee8
+Creation Time- 2017-05-04_17-06-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 3e4ea | Argon- 05a21 | Virtualized- 3cee8
