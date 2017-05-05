@@ -1,5 +1,5 @@
 
-Time elapsed: 96 minutes, 19 seconds
+Time elapsed: 92 minutes, 5 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,20 +7,20 @@ Time elapsed: 96 minutes, 19 seconds
 
 
 
-**pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MatMult_outer.csv)  
 **pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_TRSM.csv)  
 **pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SYRK_col.csv)  
-**pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SGD_minibatch.csv)  
-**pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SGD.csv)  
-**pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Kmeans.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_TPCHQ6.csv)  
 **pass.13_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_GDA.csv)  
-**pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_DotProduct.csv)  
-**pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_OuterProduct.csv)  
-**pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MatMult_inner.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Convolution_FPGA.csv)  
+<----failed_execution_validation.6_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SGD_minibatch.csv)  
+<----------------failed_compile_backend_crash.12_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_DotProduct.csv)  
+<--------------------failed_app_spatial_compile.9_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MatMult_outer.csv)  
+<--------------------failed_app_spatial_compile.5_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SGD.csv)  
+<--------------------failed_app_spatial_compile.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Kmeans.csv)  
+<--------------------failed_app_spatial_compile.11_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_OuterProduct.csv)  
+<--------------------failed_app_spatial_compile.10_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MatMult_inner.csv)  
 
 
 # UNIT:
@@ -68,9 +68,9 @@ Time elapsed: 96 minutes, 19 seconds
 
 
 
-**pass.2_LoadScatter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_LoadScatter.csv)  
+**pass.2_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_ScatterGather.csv)  
 **pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_GatherStore.csv)  
-<----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SMV.csv)  
+**pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SMV.csv)  
 
 
 ***
@@ -88,155 +88,79 @@ Time elapsed: 96 minutes, 19 seconds
 
 Spatial commit
 ```
-commit a08242cec190f1998ad43b499648b4ef9a9ad717
-Merge: b14514e 3e4ead5
+commit e36a92f0f28d25ac53e925edbce67c228f54294b
+Merge: 1e0d34d 6cdff22
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 19:00:54 2017 -0700
+Date:   Fri May 5 14:47:01 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit 3e4ead570b0790417cb40a7d7660ce644754528f
+commit 6cdff22447e3d013c7bde0adb35190389a2548e7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 00:46:14 2017 -0700
+Date:   Fri May 5 14:35:00 2017 -0700
 
-    bfs app fix
+    travis better work now
 
-M	apps/src/BFS.scala
+M	.travis.yml
 
-commit 0bc779bfc258d39ef5de6345dd08211eb352b7dd
-Merge: c149457 57bac47
+commit 859a7537047b44919781b88957d72b4f91a618bd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 00:00:38 2017 -0700
+Date:   Fri May 5 14:32:27 2017 -0700
 
-    Merge remote-tracking branch 'origin/plasticine_fpga' into fpga
+    fix tpch from hanging. More damn travis poking
 
-commit c14945771e37a08b3ae7e33098fb5e86c28851ab
+M	.travis.yml
+M	apps/src/TPCH.scala
+
+commit 478ee3a968e8922a0a994dce8e4c7270e5c759a1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 23:42:43 2017 -0700
+Date:   Fri May 5 14:17:29 2017 -0700
 
-    bfs
+    travis sucks so much
 
-M	apps/src/BFS.scala
+M	.travis.yml
 
-commit c301fc5f57933f70fb03c2914bf2a1b599307428
+commit ca650f020a9ad19bac16ffd8c940f156b515977e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 20:54:40 2017 -0700
+Date:   Fri May 5 14:15:42 2017 -0700
 
-    quick fix to sparse scatter hang
+    travis sucks so much
 
-M	apps/src/BFS.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-
-commit 57bac47ddc88538a3ddb3938c626a0a702e1c1f7
-Author: raghu <raghup17@gmail.com>
-Date:   Wed May 3 17:24:10 2017 -0700
-
-    Support env variable DRAM_NUM_OUTSTANDING_BURSTS to control max number of outstanding bursts. Fix Chisel3 update issue
-
-M	spatial/core/resources/chiselgen/app-level/run.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/CommonMain.scala
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-
-commit 989dcee5f0a9ed7a38b4e8226533717387a91a7c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 16:48:55 2017 -0700
-
-    syntax error fix on bFS
-
-M	apps/src/BFS.scala
-
-commit 827e20daf48186d00492b852cb19c6e40a3cfe73
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 16:48:15 2017 -0700
-
-    fix scatter and new chisel bug with their may 3 update. bfs seems to work
-
-M	apps/src/BFS.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/CommonMain.scala
-M	spatial/core/src/spatial/api/DRAMTransfers.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-
-commit 01c83a35f329ea0d16e8cec098a653f11d5aecfb
-Merge: b227edd fa384a3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 15:10:41 2017 -0700
-
-    Merge remote-tracking branch 'origin/plasticine_fpga' into fpga
-
-commit b227edd365d818d6f6c8f9b65093169d0874a819
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 15:09:46 2017 -0700
-
-    add reverse on vars
-
-M	spatial/core/src/spatial/api/BitOps.scala
-
-commit fa384a366315f9dbe8f3bd8d5524ae100589bfaf
-Author: raghu <raghup17@gmail.com>
-Date:   Wed May 3 15:02:33 2017 -0700
-
-    Working strawman scatter
-
-M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/src/spatial/api/DRAMTransfers.scala
-
-commit 262efd0b55fbca421ea1b2933f9facb6d98e3f69
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 14:10:52 2017 -0700
-
-    fix trsm on scala. Fix scatter ticker
-
-M	apps/src/TRSM.scala
-M	spatial/core/src/spatial/api/DRAMTransfers.scala
-
-commit 2a7a9d7505667ff516eea3dfa65103537d85bbd1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 3 11:09:42 2017 -0700
-
-    fix struct slicing on scatter
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-
-commit 26ba0e1889b6fabbe509965ca22e54045ae55523
-Merge: 977560b 5dbc25a
-Author: raghu <raghup17@gmail.com>
-Date:   Wed May 3 04:46:00 2017 -0700
-
-    Merge branch 'develop' into plasticine_fpga
-
-commit 977560b152766925ec2deb071108c8bb9c6aeae6
-Author: raghu <raghup17@gmail.com>
-Date:   Wed May 3 03:11:10 2017 -0700
-
-    Add scatter ack support. Generated unit test compiles but hangs
-
-M	spatial/core/src/spatial/analysis/UnrolledControlAnalyzer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit b90b80dcbd660d16db637191eeb95a01127af347
-Author: raghu <raghup17@gmail.com>
-Date:   Tue May 2 23:38:17 2017 -0700
-
-    Enable SMV multiply
-
-M	apps/src/SMV.scala
+M	.travis.yml
 ```
 
 Argon commit
 ```
-commit 05a21c14d063aced1769d13de17e07f929bae008
+commit 78620361ed89376be90bd7ee33ad5ff01276dda9
+Merge: 2b7f769 e4e47ed
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 2 14:00:20 2017 -0700
+Date:   Thu May 4 23:52:19 2017 -0700
 
-    bug with var type
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	core/src/argon/codegen/cppgen/CppGenVariables.scala
+commit e4e47ed651c3752b21774d13552df374135caff3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 23:52:05 2017 -0700
+
+    fix filesplit overflow fo real this time
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit 8a9910fe439861fe8319724268a4599c0a784571
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 23:39:57 2017 -0700
+
+    fix filesplitting accumulating too many lines in later files
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit 5746619094219a7319a07c60c2de9b56d61861c6
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 19:42:20 2017 -0700
+
+    add random to hw
+
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -254,4 +178,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-04_19-00-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- a0824 | Argon- 05a21 | Virtualized- 3cee8
+Creation Time- 2017-05-05_14-47-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- e36a9 | Argon- 78620 | Virtualized- 3cee8
