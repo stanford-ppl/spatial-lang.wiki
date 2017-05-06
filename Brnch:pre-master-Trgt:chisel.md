@@ -1,5 +1,5 @@
 
-Time elapsed: 92 minutes, 5 seconds
+Time elapsed: 101 minutes, 35 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,20 +7,20 @@ Time elapsed: 92 minutes, 5 seconds
 
 
 
+**pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MatMult_outer.csv)  
 **pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_TRSM.csv)  
 **pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SYRK_col.csv)  
+**pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SGD_minibatch.csv)  
+**pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SGD.csv)  
+**pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Kmeans.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_TPCHQ6.csv)  
 **pass.13_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_GDA.csv)  
+**pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_DotProduct.csv)  
+**pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_OuterProduct.csv)  
+**pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MatMult_inner.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Convolution_FPGA.csv)  
-<----failed_execution_validation.6_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SGD_minibatch.csv)  
-<----------------failed_compile_backend_crash.12_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_DotProduct.csv)  
-<--------------------failed_app_spatial_compile.9_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MatMult_outer.csv)  
-<--------------------failed_app_spatial_compile.5_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SGD.csv)  
-<--------------------failed_app_spatial_compile.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Kmeans.csv)  
-<--------------------failed_app_spatial_compile.11_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_OuterProduct.csv)  
-<--------------------failed_app_spatial_compile.10_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MatMult_inner.csv)  
 
 
 # UNIT:
@@ -40,9 +40,6 @@ Time elapsed: 92 minutes, 5 seconds
 **pass.31_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_FixPtMem.csv)  
 **pass.30_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_FixPtInOutArg.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_InOutArg.csv)  
-**pass.29_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_DotProductFSM.csv)  
-**pass.28_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_BasicCondFSM.csv)  
-**pass.27_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_BasicFSM.csv)  
 **pass.26_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_FifoPushPop.csv)  
 **pass.25_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_ChangingCtrMax.csv)  
 **pass.24_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SequentialWrites.csv)  
@@ -62,6 +59,9 @@ Time elapsed: 92 minutes, 5 seconds
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SSV1D.csv)  
+<----failed_execution_validation.29_DotProductFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_DotProductFSM.csv)  
+<----failed_execution_validation.28_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_BasicCondFSM.csv)  
+<----failed_execution_validation.27_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_BasicFSM.csv)  
 
 
 # SPARSE:
@@ -88,45 +88,36 @@ Time elapsed: 92 minutes, 5 seconds
 
 Spatial commit
 ```
-commit e36a92f0f28d25ac53e925edbce67c228f54294b
-Merge: 1e0d34d 6cdff22
+commit 29e5d3a9cbff2049c4236786568fc1c7ab5f2b46
+Merge: 9158328 5b593b8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 5 14:47:01 2017 -0700
+Date:   Sat May 6 11:57:44 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit 6cdff22447e3d013c7bde0adb35190389a2548e7
+commit 5b593b84ed587eb7a21172b39cd4ecef9e7520d2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 5 14:35:00 2017 -0700
+Date:   Sat May 6 11:57:20 2017 -0700
 
-    travis better work now
+    make backend fifo signals have good names. add empty/full api to fifo
 
-M	.travis.yml
+M	apps/src/BFS.scala
+M	apps/src/UnitTests.scala
+A	spatial/core/resources/chiselgen/template-level/project/build.properties
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/MemController.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/FIFO.scala
+M	spatial/core/src/spatial/api/FIFOs.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 
-commit 859a7537047b44919781b88957d72b4f91a618bd
+commit e909e4efa1a51234c1a8d7608107450a6f1f9bdf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 5 14:32:27 2017 -0700
+Date:   Sat May 6 11:46:46 2017 -0700
 
-    fix tpch from hanging. More damn travis poking
+    fix stupid syntax error
 
-M	.travis.yml
-M	apps/src/TPCH.scala
-
-commit 478ee3a968e8922a0a994dce8e4c7270e5c759a1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 5 14:17:29 2017 -0700
-
-    travis sucks so much
-
-M	.travis.yml
-
-commit ca650f020a9ad19bac16ffd8c940f156b515977e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 5 14:15:42 2017 -0700
-
-    travis sucks so much
-
-M	.travis.yml
+M	apps/src/UnitTests.scala
 ```
 
 Argon commit
@@ -178,4 +169,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-05_14-47-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- e36a9 | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-06_11-57-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 29e5d | Argon- 78620 | Virtualized- 3cee8
