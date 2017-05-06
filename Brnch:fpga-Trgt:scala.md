@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 17 seconds
+Time elapsed: 66 minutes, 23 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -16,11 +16,11 @@ Time elapsed: 51 minutes, 17 seconds
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
-**pass.13_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
-**pass.12_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
+**pass.13_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
+**pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
-<----failed_execution_validation.11_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
+<----failed_execution_validation.12_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 
 
 # UNIT:
@@ -88,17 +88,48 @@ Time elapsed: 51 minutes, 17 seconds
 
 Spatial commit
 ```
-commit 0804dcd1c752fe2277732d86af7c395e85909e9a
+commit 5b593b84ed587eb7a21172b39cd4ecef9e7520d2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 21:22:09 2017 -0700
+Date:   Sat May 6 11:57:20 2017 -0700
 
-    try to catch more mistakes in regression
+    make backend fifo signals have good names. add empty/full api to fifo
 
-M	bin/regression_functions.sh
+M	apps/src/BFS.scala
+M	apps/src/UnitTests.scala
+A	spatial/core/resources/chiselgen/template-level/project/build.properties
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/MemController.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/FIFO.scala
+M	spatial/core/src/spatial/api/FIFOs.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
+commit 78620361ed89376be90bd7ee33ad5ff01276dda9
+Merge: 2b7f769 e4e47ed
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 23:52:19 2017 -0700
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit e4e47ed651c3752b21774d13552df374135caff3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 23:52:05 2017 -0700
+
+    fix filesplit overflow fo real this time
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit 8a9910fe439861fe8319724268a4599c0a784571
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 4 23:39:57 2017 -0700
+
+    fix filesplitting accumulating too many lines in later files
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
 commit 5746619094219a7319a07c60c2de9b56d61861c6
 Author: Matthew Feldman <mattfel@stanford.edu>
 Date:   Thu May 4 19:42:20 2017 -0700
@@ -123,4 +154,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-04_21-22-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 0804d | Argon- 57466 | Virtualized- 3cee8
+Creation Time- 2017-05-06_11-57-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 5b593 | Argon- 78620 | Virtualized- 3cee8
