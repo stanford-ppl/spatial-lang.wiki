@@ -1,5 +1,5 @@
 
-Time elapsed: 504 minutes, 41 seconds
+Time elapsed: 73 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,20 +7,20 @@ Time elapsed: 504 minutes, 41 seconds
 
 
 
+**pass.9_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
+**pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
+**pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
+**pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
 **pass.13_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+**pass.12_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 **pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
+**pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
-<----failed_execution_validation.12_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
-<--------failed_execution_nonexistent_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
-<--------failed_execution_nonexistent_validation.8_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
-<--------failed_execution_nonexistent_validation.7_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
-<--------failed_execution_nonexistent_validation.6_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
-<--------failed_execution_nonexistent_validation.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
-<--------failed_execution_nonexistent_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
+<----failed_execution_validation.8_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
 
 
 # UNIT:
@@ -41,7 +41,6 @@ Time elapsed: 504 minutes, 41 seconds
 **pass.30_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FixPtInOutArg.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_InOutArg.csv)  
 **pass.29_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProductFSM.csv)  
-**pass.28_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BasicCondFSM.csv)  
 **pass.27_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BasicFSM.csv)  
 **pass.26_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoPushPop.csv)  
 **pass.25_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ChangingCtrMax.csv)  
@@ -62,6 +61,7 @@ Time elapsed: 504 minutes, 41 seconds
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SSV1D.csv)  
+<--------failed_execution_nonexistent_validation.28_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BasicCondFSM.csv)  
 
 
 # SPARSE:
@@ -88,38 +88,21 @@ Time elapsed: 504 minutes, 41 seconds
 
 Spatial commit
 ```
-commit 7f0930bb6b8f0b2349eb87d70db671182d4f225c
-Merge: 54461a9 4c3d057
+commit 5b593b84ed587eb7a21172b39cd4ecef9e7520d2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 23:52:41 2017 -0700
+Date:   Sat May 6 11:57:20 2017 -0700
 
-    merge
+    make backend fifo signals have good names. add empty/full api to fifo
 
-commit 4c3d057127705ca21a356c006a4180f392ca3710
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 21:33:19 2017 -0700
-
-    testing travisci
-
-M	spatial/core/resources/chiselgen/template-level/run-templates.sh
-
-commit 0804dcd1c752fe2277732d86af7c395e85909e9a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 21:22:09 2017 -0700
-
-    try to catch more mistakes in regression
-
-M	bin/regression_functions.sh
-
-commit bc4f23ff7068bd28a5d8074ce01fea21b358616a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 19:42:55 2017 -0700
-
-    fix scala gather
-
+M	apps/src/BFS.scala
 M	apps/src/UnitTests.scala
-M	argon
-M	spatial/core/src/spatial/api/DRAMTransfers.scala
+A	spatial/core/resources/chiselgen/template-level/project/build.properties
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/MemController.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/FIFO.scala
+M	spatial/core/src/spatial/api/FIFOs.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -171,4 +154,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-04_23-52-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 7f093 | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-06_11-57-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 5b593 | Argon- 78620 | Virtualized- 3cee8
