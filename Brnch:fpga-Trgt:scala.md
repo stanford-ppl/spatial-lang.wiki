@@ -1,5 +1,5 @@
 
-Time elapsed: 66 minutes, 23 seconds
+Time elapsed: 53 minutes, 52 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -8,7 +8,6 @@ Time elapsed: 66 minutes, 23 seconds
 
 
 **pass.9_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
-**pass.8_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
 **pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
@@ -17,10 +16,11 @@ Time elapsed: 66 minutes, 23 seconds
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
 **pass.13_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
+**pass.12_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 **pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
-<----failed_execution_validation.12_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
+<----failed_execution_validation.8_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 
 
 # UNIT:
@@ -88,21 +88,29 @@ Time elapsed: 66 minutes, 23 seconds
 
 Spatial commit
 ```
-commit 5b593b84ed587eb7a21172b39cd4ecef9e7520d2
+commit 369b3a09f3a2d1afc5b96fcb4093c7a6d1507928
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 6 11:57:20 2017 -0700
+Date:   Sat May 6 13:51:50 2017 -0700
 
-    make backend fifo signals have good names. add empty/full api to fifo
+    add FILO but doesn't work yet
 
-M	apps/src/BFS.scala
+M	apps/src/TRSM.scala
 M	apps/src/UnitTests.scala
-A	spatial/core/resources/chiselgen/template-level/project/build.properties
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/MemController.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+A	spatial/core/resources/chiselgen/template-level/templates/FILO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+A	spatial/core/resources/chiselgen/template-level/tests/templates/FILO.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/analysis/NodeClasses.scala
 M	spatial/core/src/spatial/api/FIFOs.scala
+A	spatial/core/src/spatial/api/FILOs.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFIFO.scala
 ```
 
 Argon commit
@@ -154,4 +162,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-06_11-57-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 5b593 | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-06_13-51-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 369b3 | Argon- 78620 | Virtualized- 3cee8
