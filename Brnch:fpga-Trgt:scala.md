@@ -1,5 +1,5 @@
 
-Time elapsed: 81 minutes, 49 seconds
+Time elapsed: 216 minutes, 26 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -34,11 +34,12 @@ Time elapsed: 81 minutes, 49 seconds
 **pass.5_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BubbledWriteTest.csv)  
 **pass.4_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiplexedWriteTest.csv)  
 **pass.3_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MixedIOTest.csv)  
-**pass.34_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiWriteBuffer.csv)  
-**pass.33_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DiagBanking.csv)  
-**pass.32_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SpecialMath.csv)  
-**pass.31_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtMem.csv)  
-**pass.30_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtInOutArg.csv)  
+**pass.35_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiWriteBuffer.csv)  
+**pass.34_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DiagBanking.csv)  
+**pass.33_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SpecialMath.csv)  
+**pass.32_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtMem.csv)  
+**pass.31_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtInOutArg.csv)  
+**pass.30_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoStackFSM.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
 **pass.29_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProductFSM.csv)  
 **pass.28_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BasicCondFSM.csv)  
@@ -88,31 +89,14 @@ Time elapsed: 81 minutes, 49 seconds
 
 Spatial commit
 ```
-commit 5adaa3d206a1aef6a7c8b0cf046d60c21f672cb1
+commit a58e12b5de2376ddb1c092e22f688a5fff8d013b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 7 00:14:48 2017 -0700
+Date:   Sun May 7 10:06:03 2017 -0700
 
-    add FILO (aka stack) with template tester and unit test
+    fix a hiccup in regression, add fifostack to reg tests
 
-M	apps/src/Products.scala
 M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/FILO.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/FILO.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/analysis/NodeClasses.scala
-M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
-M	spatial/core/src/spatial/api/FILOs.scala
-M	spatial/core/src/spatial/api/UnrolledOps.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFIFO.scala
-A	spatial/core/src/spatial/codegen/scalagen/ScalaGenFILO.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -164,4 +148,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-07_00-15-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 5adaa | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-07_10-06-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- a58e1 | Argon- 78620 | Virtualized- 3cee8
