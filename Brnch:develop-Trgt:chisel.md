@@ -1,5 +1,5 @@
 
-Time elapsed: 100 minutes, 48 seconds
+Time elapsed: 101 minutes, 54 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -40,6 +40,9 @@ Time elapsed: 100 minutes, 48 seconds
 **pass.31_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FixPtMem.csv)  
 **pass.30_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FixPtInOutArg.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_InOutArg.csv)  
+**pass.29_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProductFSM.csv)  
+**pass.28_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicCondFSM.csv)  
+**pass.27_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicFSM.csv)  
 **pass.26_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoPushPop.csv)  
 **pass.25_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_ChangingCtrMax.csv)  
 **pass.24_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SequentialWrites.csv)  
@@ -59,9 +62,6 @@ Time elapsed: 100 minutes, 48 seconds
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SSV1D.csv)  
-<----failed_execution_validation.29_DotProductFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProductFSM.csv)  
-<----failed_execution_validation.28_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicCondFSM.csv)  
-<----failed_execution_validation.27_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicFSM.csv)  
 
 
 # SPARSE:
@@ -88,21 +88,31 @@ Time elapsed: 100 minutes, 48 seconds
 
 Spatial commit
 ```
-commit 5b593b84ed587eb7a21172b39cd4ecef9e7520d2
+commit 5adaa3d206a1aef6a7c8b0cf046d60c21f672cb1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 6 11:57:20 2017 -0700
+Date:   Sun May 7 00:14:48 2017 -0700
 
-    make backend fifo signals have good names. add empty/full api to fifo
+    add FILO (aka stack) with template tester and unit test
 
-M	apps/src/BFS.scala
+M	apps/src/Products.scala
 M	apps/src/UnitTests.scala
-A	spatial/core/resources/chiselgen/template-level/project/build.properties
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
 M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/MemController.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/FIFO.scala
-M	spatial/core/src/spatial/api/FIFOs.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FILO.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/FILO.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
+M	spatial/core/src/spatial/analysis/NodeClasses.scala
+M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
+M	spatial/core/src/spatial/api/FILOs.scala
+M	spatial/core/src/spatial/api/UnrolledOps.scala
+A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFIFO.scala
+A	spatial/core/src/spatial/codegen/scalagen/ScalaGenFILO.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
 ```
 
 Argon commit
@@ -154,4 +164,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-06_11-57-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 5b593 | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-07_00-15-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 5adaa | Argon- 78620 | Virtualized- 3cee8
