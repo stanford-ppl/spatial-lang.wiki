@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 25 seconds
+Time elapsed: 103 minutes, 0 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,29 +88,31 @@ Time elapsed: 85 minutes, 25 seconds
 
 Spatial commit
 ```
-commit 369b3a09f3a2d1afc5b96fcb4093c7a6d1507928
+commit 5adaa3d206a1aef6a7c8b0cf046d60c21f672cb1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 6 13:51:50 2017 -0700
+Date:   Sun May 7 00:14:48 2017 -0700
 
-    add FILO but doesn't work yet
+    add FILO (aka stack) with template tester and unit test
 
-M	apps/src/TRSM.scala
+M	apps/src/Products.scala
 M	apps/src/UnitTests.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-A	spatial/core/resources/chiselgen/template-level/templates/FILO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-A	spatial/core/resources/chiselgen/template-level/tests/templates/FILO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FILO.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/FILO.scala
 M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
 M	spatial/core/resources/files_list
 M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
 M	spatial/core/src/spatial/analysis/NodeClasses.scala
-M	spatial/core/src/spatial/api/FIFOs.scala
-A	spatial/core/src/spatial/api/FILOs.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
+M	spatial/core/src/spatial/api/FILOs.scala
+M	spatial/core/src/spatial/api/UnrolledOps.scala
+A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
 M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFIFO.scala
+A	spatial/core/src/spatial/codegen/scalagen/ScalaGenFILO.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
 ```
 
 Argon commit
@@ -162,4 +164,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-06_13-51-55 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 369b3 | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-07_00-15-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 5adaa | Argon- 78620 | Virtualized- 3cee8
