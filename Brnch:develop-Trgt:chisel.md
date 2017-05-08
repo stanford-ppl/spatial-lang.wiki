@@ -1,5 +1,5 @@
 
-Time elapsed: 130 minutes, 58 seconds
+Time elapsed: 83 minutes, 43 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -89,13 +89,12 @@ Time elapsed: 130 minutes, 58 seconds
 
 Spatial commit
 ```
-commit a58e12b5de2376ddb1c092e22f688a5fff8d013b
+commit 746889681ac98fd87f29d107de099d994567311b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 7 10:06:03 2017 -0700
+Date:   Sun May 7 19:45:34 2017 -0700
 
-    fix a hiccup in regression, add fifostack to reg tests
+    try to make reg more robust still. Sbt conflict causes crashes
 
-M	apps/src/UnitTests.scala
 M	bin/regression_functions.sh
 ```
 
@@ -148,4 +147,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-07_10-07-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- a58e1 | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-07_22-45-28 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 74688 | Argon- 78620 | Virtualized- 3cee8
