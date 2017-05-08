@@ -1,5 +1,5 @@
 
-Time elapsed: 218 minutes, 1 seconds
+Time elapsed: 55 minutes, 43 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -90,34 +90,29 @@ Time elapsed: 218 minutes, 1 seconds
 
 Spatial commit
 ```
-commit 024013c9b4c0bce660d593b24728307ec1e9dd96
-Merge: 832a01b 1c87c26
+commit 824edb836e2985993484c0784d615ea45a07398f
+Merge: 024013c 3fe2082
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 8 01:58:08 2017 -0700
+Date:   Mon May 8 12:12:28 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit 1c87c26a1170d96b8722db3620a7d12990db855d
+commit 3fe2082e73b0dac3a407737a21c702e5d667729c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 8 01:57:30 2017 -0700
+Date:   Mon May 8 12:11:22 2017 -0700
 
-    fix dumb bugs I put in empty/full/filo. Add stackloadstore unit test. Unparallelize regression
+    ignore hotfix app
 
-M	apps/src/UnitTests.scala
-M	bin/regression_functions.sh
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/api/DRAMs.scala
-M	spatial/core/src/spatial/api/FIFOs.scala
-M	spatial/core/src/spatial/api/FILOs.scala
-M	spatial/core/src/spatial/api/Vectors.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFIFO.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFILO.scala
+M	.gitignore
+
+commit aa938672f705766eab64097efedb430d4fd0e1ac
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon May 8 12:03:23 2017 -0700
+
+    implement pow in scala
+
+M	spatial/core/resources/scalagen/Data.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenMath.scala
 ```
 
 Argon commit
@@ -169,4 +164,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-08_01-58-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 02401 | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-08_12-13-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 824ed | Argon- 78620 | Virtualized- 3cee8
