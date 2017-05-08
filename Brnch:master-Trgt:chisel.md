@@ -1,5 +1,5 @@
 
-Time elapsed: 122 minutes, 39 seconds
+Time elapsed: 82 minutes, 36 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -71,7 +71,7 @@ Time elapsed: 122 minutes, 39 seconds
 
 **pass.2_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_ScatterGather.csv)  
 **pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GatherStore.csv)  
-<----------------failed_compile_backend_crash.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SMV.csv)  
+**pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SMV.csv)  
 
 
 ***
@@ -89,20 +89,19 @@ Time elapsed: 122 minutes, 39 seconds
 
 Spatial commit
 ```
-commit fc79d09f47296fd6bf8c410fa14100487b764a6c
-Merge: 28a0f3c a58e12b
+commit 832a01b80a59d09206d49ab63eb44dadbb30c898
+Merge: fc79d09 7468896
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 7 10:07:19 2017 -0700
+Date:   Sun May 7 19:46:05 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit a58e12b5de2376ddb1c092e22f688a5fff8d013b
+commit 746889681ac98fd87f29d107de099d994567311b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 7 10:06:03 2017 -0700
+Date:   Sun May 7 19:45:34 2017 -0700
 
-    fix a hiccup in regression, add fifostack to reg tests
+    try to make reg more robust still. Sbt conflict causes crashes
 
-M	apps/src/UnitTests.scala
 M	bin/regression_functions.sh
 ```
 
@@ -155,4 +154,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-07_10-10-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- fc79d | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-07_21-16-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 832a0 | Argon- 78620 | Virtualized- 3cee8
