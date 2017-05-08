@@ -1,5 +1,5 @@
 
-Time elapsed: 216 minutes, 12 seconds
+Time elapsed: 52 minutes, 50 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -16,9 +16,9 @@ Time elapsed: 216 minutes, 12 seconds
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
-**pass.13_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
-**pass.12_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
-**pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
+**pass.13_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
+**pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
+**pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
 
@@ -69,9 +69,9 @@ Time elapsed: 216 minutes, 12 seconds
 
 
 
+**pass.2_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
 **pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
 **pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SMV.csv)  
-<--------failed_execution_nonexistent_validation.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
 
 
 ***
@@ -89,13 +89,12 @@ Time elapsed: 216 minutes, 12 seconds
 
 Spatial commit
 ```
-commit a58e12b5de2376ddb1c092e22f688a5fff8d013b
+commit 746889681ac98fd87f29d107de099d994567311b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 7 10:06:03 2017 -0700
+Date:   Sun May 7 19:45:34 2017 -0700
 
-    fix a hiccup in regression, add fifostack to reg tests
+    try to make reg more robust still. Sbt conflict causes crashes
 
-M	apps/src/UnitTests.scala
 M	bin/regression_functions.sh
 ```
 
@@ -148,4 +147,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-07_10-07-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- a58e1 | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-07_22-45-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 74688 | Argon- 78620 | Virtualized- 3cee8
