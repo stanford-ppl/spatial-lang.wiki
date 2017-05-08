@@ -1,5 +1,5 @@
 
-Time elapsed: 218 minutes, 21 seconds
+Time elapsed: 54 minutes, 11 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -37,8 +37,11 @@ Time elapsed: 218 minutes, 21 seconds
 **pass.35_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MultiWriteBuffer.csv)  
 **pass.34_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DiagBanking.csv)  
 **pass.33_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SpecialMath.csv)  
+**pass.32_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtMem.csv)  
 **pass.31_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtInOutArg.csv)  
+**pass.30_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoStackFSM.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_InOutArg.csv)  
+**pass.29_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DotProductFSM.csv)  
 **pass.28_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BasicCondFSM.csv)  
 **pass.27_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BasicFSM.csv)  
 **pass.26_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoPushPop.csv)  
@@ -60,9 +63,6 @@ Time elapsed: 218 minutes, 21 seconds
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SSV1D.csv)  
-<--------failed_execution_nonexistent_validation.32_FixPtMem[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtMem.csv)  
-<--------failed_execution_nonexistent_validation.30_FifoStackFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoStackFSM.csv)  
-<--------failed_execution_nonexistent_validation.29_DotProductFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DotProductFSM.csv)  
 
 
 # SPARSE:
@@ -89,20 +89,19 @@ Time elapsed: 218 minutes, 21 seconds
 
 Spatial commit
 ```
-commit fc79d09f47296fd6bf8c410fa14100487b764a6c
-Merge: 28a0f3c a58e12b
+commit 832a01b80a59d09206d49ab63eb44dadbb30c898
+Merge: fc79d09 7468896
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 7 10:07:19 2017 -0700
+Date:   Sun May 7 19:46:05 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit a58e12b5de2376ddb1c092e22f688a5fff8d013b
+commit 746889681ac98fd87f29d107de099d994567311b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 7 10:06:03 2017 -0700
+Date:   Sun May 7 19:45:34 2017 -0700
 
-    fix a hiccup in regression, add fifostack to reg tests
+    try to make reg more robust still. Sbt conflict causes crashes
 
-M	apps/src/UnitTests.scala
 M	bin/regression_functions.sh
 ```
 
@@ -155,4 +154,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-07_10-10-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- fc79d | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-07_21-16-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 832a0 | Argon- 78620 | Virtualized- 3cee8
