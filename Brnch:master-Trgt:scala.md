@@ -1,5 +1,5 @@
 
-Time elapsed: 56 minutes, 30 seconds
+Time elapsed: 54 minutes, 51 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -90,63 +90,44 @@ Time elapsed: 56 minutes, 30 seconds
 
 Spatial commit
 ```
-commit 824edb836e2985993484c0784d615ea45a07398f
-Merge: 024013c 3fe2082
+commit f10bf7b9b47d1156291db63fc71f5c744bf11665
+Merge: 824edb8 f9d006d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 8 12:12:28 2017 -0700
+Date:   Tue May 9 13:13:17 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit 3fe2082e73b0dac3a407737a21c702e5d667729c
+commit f9d006d8a8cab6ea396dc802646a1e899620e457
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 8 12:11:22 2017 -0700
+Date:   Tue May 9 13:12:29 2017 -0700
 
-    ignore hotfix app
+    implement fixxor here
 
-M	.gitignore
+M	argon
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
 
-commit aa938672f705766eab64097efedb430d4fd0e1ac
+commit 38ab700a8f9fe83af4ae130902a08dc05805235a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 8 12:03:23 2017 -0700
+Date:   Mon May 8 15:15:20 2017 -0700
 
-    implement pow in scala
+    fix reduce on loops of size 0
 
-M	spatial/core/resources/scalagen/Data.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenMath.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 78620361ed89376be90bd7ee33ad5ff01276dda9
-Merge: 2b7f769 e4e47ed
+commit 6b0f56219c507123dc29d453daa6a1c4a0559328
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 23:52:19 2017 -0700
+Date:   Tue May 9 13:12:10 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    scalagen fixpt not working???
 
-commit e4e47ed651c3752b21774d13552df374135caff3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 23:52:05 2017 -0700
-
-    fix filesplit overflow fo real this time
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit 8a9910fe439861fe8319724268a4599c0a784571
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 23:39:57 2017 -0700
-
-    fix filesplitting accumulating too many lines in later files
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit 5746619094219a7319a07c60c2de9b56d61861c6
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 19:42:20 2017 -0700
-
-    add random to hw
-
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/codegen/scalagen/ScalaGenFixPt.scala
 ```
 
 Virtualized commit
@@ -164,4 +145,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-08_16-47-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 824ed | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-09_13-13-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- f10bf | Argon- 6b0f5 | Virtualized- 3cee8
