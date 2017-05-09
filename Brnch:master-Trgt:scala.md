@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 7 seconds
+Time elapsed: 61 minutes, 14 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -90,33 +90,21 @@ Time elapsed: 53 minutes, 7 seconds
 
 Spatial commit
 ```
-commit f10bf7b9b47d1156291db63fc71f5c744bf11665
-Merge: 824edb8 f9d006d
+commit aa618b218c055cf49d9851ec48d08414136f1edb
+Merge: f10bf7b 22a825f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 9 13:13:17 2017 -0700
+Date:   Tue May 9 15:47:43 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit f9d006d8a8cab6ea396dc802646a1e899620e457
+commit 22a825f0f2478caae7fa036336304f959fdf8f46
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 9 13:12:29 2017 -0700
+Date:   Tue May 9 15:04:19 2017 -0700
 
-    implement fixxor here
+    fix parallel with root controller as parent
 
-M	argon
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
-
-commit 38ab700a8f9fe83af4ae130902a08dc05805235a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 8 15:15:20 2017 -0700
-
-    fix reduce on loops of size 0
-
+M	spatial/core/src/spatial/Spatial.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -145,4 +133,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-09_15-04-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- f10bf | Argon- 6b0f5 | Virtualized- 3cee8
+Creation Time- 2017-05-09_15-49-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- aa618 | Argon- 6b0f5 | Virtualized- 3cee8
