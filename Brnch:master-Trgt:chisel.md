@@ -1,5 +1,5 @@
 
-Time elapsed: 84 minutes, 25 seconds
+Time elapsed: 87 minutes, 25 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -90,21 +90,20 @@ Time elapsed: 84 minutes, 25 seconds
 
 Spatial commit
 ```
-commit aa618b218c055cf49d9851ec48d08414136f1edb
-Merge: f10bf7b 22a825f
+commit d3dfd0d078c96ddefc7c3732f200ef4f5054a127
+Merge: aa618b2 37d52c0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 9 15:47:43 2017 -0700
+Date:   Wed May 10 00:05:34 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit 22a825f0f2478caae7fa036336304f959fdf8f46
+commit 37d52c028ee6cf9ce0fc1b02a1af34d03bac6c68
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 9 15:04:19 2017 -0700
+Date:   Wed May 10 00:05:03 2017 -0700
 
-    fix parallel with root controller as parent
+    fix forever counter tied to hwblock crash
 
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 ```
 
 Argon commit
@@ -133,4 +132,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-09_15-49-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- aa618 | Argon- 6b0f5 | Virtualized- 3cee8
+Creation Time- 2017-05-10_00-05-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- d3dfd | Argon- 6b0f5 | Virtualized- 3cee8
