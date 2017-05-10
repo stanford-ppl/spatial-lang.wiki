@@ -1,5 +1,5 @@
 
-Time elapsed: 81 minutes, 0 seconds
+Time elapsed: 84 minutes, 25 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -8,6 +8,7 @@ Time elapsed: 81 minutes, 0 seconds
 
 
 **pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_outer.csv)  
+**pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TRSM.csv)  
 **pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SYRK_col.csv)  
 **pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD_minibatch.csv)  
 **pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD.csv)  
@@ -15,12 +16,11 @@ Time elapsed: 81 minutes, 0 seconds
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TPCHQ6.csv)  
+**pass.13_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GDA.csv)  
 **pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DotProduct.csv)  
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_inner.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Convolution_FPGA.csv)  
-<--------------------failed_app_spatial_compile.8_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TRSM.csv)  
-<--------------------failed_app_spatial_compile.13_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GDA.csv)  
 
 
 # UNIT:
@@ -50,6 +50,7 @@ Time elapsed: 81 minutes, 0 seconds
 **pass.24_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_BlockReduce2D.csv)  
 **pass.23_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_UnalignedLd.csv)  
 **pass.22_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_BlockReduce1D.csv)  
+**pass.21_UniqueParallelLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_UniqueParallelLoad.csv)  
 **pass.20_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Memcpy2D.csv)  
 **pass.1_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SSV2D.csv)  
 **pass.19_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SimpleFold.csv)  
@@ -63,7 +64,6 @@ Time elapsed: 81 minutes, 0 seconds
 **pass.11_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SimpleSequential.csv)  
 **pass.10_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FifoLoad.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SSV1D.csv)  
-<--------------------failed_app_spatial_compile.21_UniqueParallelLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_UniqueParallelLoad.csv)  
 
 
 # SPARSE:
@@ -90,33 +90,21 @@ Time elapsed: 81 minutes, 0 seconds
 
 Spatial commit
 ```
-commit f10bf7b9b47d1156291db63fc71f5c744bf11665
-Merge: 824edb8 f9d006d
+commit aa618b218c055cf49d9851ec48d08414136f1edb
+Merge: f10bf7b 22a825f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 9 13:13:17 2017 -0700
+Date:   Tue May 9 15:47:43 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit f9d006d8a8cab6ea396dc802646a1e899620e457
+commit 22a825f0f2478caae7fa036336304f959fdf8f46
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 9 13:12:29 2017 -0700
+Date:   Tue May 9 15:04:19 2017 -0700
 
-    implement fixxor here
+    fix parallel with root controller as parent
 
-M	argon
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
-
-commit 38ab700a8f9fe83af4ae130902a08dc05805235a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 8 15:15:20 2017 -0700
-
-    fix reduce on loops of size 0
-
+M	spatial/core/src/spatial/Spatial.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -145,4 +133,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-09_13-13-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- f10bf | Argon- 6b0f5 | Virtualized- 3cee8
+Creation Time- 2017-05-09_15-49-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- aa618 | Argon- 6b0f5 | Virtualized- 3cee8
