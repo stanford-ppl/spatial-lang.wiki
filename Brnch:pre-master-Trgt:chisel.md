@@ -1,5 +1,5 @@
 
-Time elapsed: 83 minutes, 25 seconds
+Time elapsed: 85 minutes, 43 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -90,63 +90,31 @@ Time elapsed: 83 minutes, 25 seconds
 
 Spatial commit
 ```
-commit 824edb836e2985993484c0784d615ea45a07398f
-Merge: 024013c 3fe2082
+commit d3dfd0d078c96ddefc7c3732f200ef4f5054a127
+Merge: aa618b2 37d52c0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 8 12:12:28 2017 -0700
+Date:   Wed May 10 00:05:34 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit 3fe2082e73b0dac3a407737a21c702e5d667729c
+commit 37d52c028ee6cf9ce0fc1b02a1af34d03bac6c68
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 8 12:11:22 2017 -0700
+Date:   Wed May 10 00:05:03 2017 -0700
 
-    ignore hotfix app
+    fix forever counter tied to hwblock crash
 
-M	.gitignore
-
-commit aa938672f705766eab64097efedb430d4fd0e1ac
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 8 12:03:23 2017 -0700
-
-    implement pow in scala
-
-M	spatial/core/resources/scalagen/Data.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenMath.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 ```
 
 Argon commit
 ```
-commit 78620361ed89376be90bd7ee33ad5ff01276dda9
-Merge: 2b7f769 e4e47ed
+commit 6b0f56219c507123dc29d453daa6a1c4a0559328
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 23:52:19 2017 -0700
+Date:   Tue May 9 13:12:10 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    scalagen fixpt not working???
 
-commit e4e47ed651c3752b21774d13552df374135caff3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 23:52:05 2017 -0700
-
-    fix filesplit overflow fo real this time
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit 8a9910fe439861fe8319724268a4599c0a784571
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 23:39:57 2017 -0700
-
-    fix filesplitting accumulating too many lines in later files
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit 5746619094219a7319a07c60c2de9b56d61861c6
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 4 19:42:20 2017 -0700
-
-    add random to hw
-
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/codegen/scalagen/ScalaGenFixPt.scala
 ```
 
 Virtualized commit
@@ -164,4 +132,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-08_15-17-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 824ed | Argon- 78620 | Virtualized- 3cee8
+Creation Time- 2017-05-10_16-46-27 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- d3dfd | Argon- 6b0f5 | Virtualized- 3cee8
