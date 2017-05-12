@@ -1,5 +1,5 @@
 
-Time elapsed: 164 minutes, 32 seconds
+Time elapsed: 84 minutes, 51 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,28 +88,29 @@ Time elapsed: 164 minutes, 32 seconds
 
 Spatial commit
 ```
-commit 946d5bfc7c1eb3136d19f3c63601621cfc14e358
+commit 0778fd1be9ec65e532d8e055fa853ae0b13823f8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 11 20:10:42 2017 -0700
+Date:   Fri May 12 11:04:04 2017 -0700
 
-    fix merging woes
+    more retiming work. changing control signals
 
-M	apps/src/Kmeans.scala
-M	apps/src/MatMults.scala
-M	apps/src/Products.scala
-M	apps/src/SGD.scala
-M	apps/src/TPCH.scala
+M	argon
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
 ```
-commit 43215ad93ab8ce13bcc5064a04ea959f595592b2
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed May 10 15:36:06 2017 -0700
+commit fb01a3ac22b65bd7252380530bba028577742e27
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri May 12 11:03:44 2017 -0700
 
-    More user-friendly errors on exceptions
+    small update to cg
 
-M	core/src/argon/Core.scala
+M	core/src/argon/codegen/Codegen.scala
 ```
 
 Virtualized commit
@@ -127,4 +128,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-11_20-11-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 946d5 | Argon- 43215 | Virtualized- 3cee8
+Creation Time- 2017-05-12_11-04-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0778f | Argon- fb01a | Virtualized- 3cee8
