@@ -1,5 +1,5 @@
 
-Time elapsed: 539 minutes, 6 seconds
+Time elapsed: 57 minutes, 57 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,20 +7,20 @@ Time elapsed: 539 minutes, 6 seconds
 
 
 
-**pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
-**pass.4_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
-**pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
-**pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
-**pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
+**pass.9_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
+**pass.8_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
+**pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
+**pass.6_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
+**pass.5_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
+**pass.4_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
+**pass.3_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
+**pass.2_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
+**pass.1_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
 **pass.13_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
 **pass.12_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 **pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
-<--------failed_execution_nonexistent_validation.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
-<--------failed_execution_nonexistent_validation.8_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
-<--------failed_execution_nonexistent_validation.7_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
-<--------failed_execution_nonexistent_validation.6_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
-<--------failed_execution_nonexistent_validation.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
-<--------failed_execution_nonexistent_validation.0_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
+**pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
+**pass.0_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
 
 
 # UNIT:
@@ -88,13 +88,24 @@ Time elapsed: 539 minutes, 6 seconds
 
 Spatial commit
 ```
-commit 5705161913d433bc2802c4b1f3ff4abe1c36a5e5
+commit cf57746f91644b6a3bef1ea290d654e5736a6b19
+Merge: 6477309 946d5bf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 10 19:29:11 2017 -0700
+Date:   Thu May 11 20:10:55 2017 -0700
 
-    fix stream as nbuffer vertex ctrl
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	spatial/core/src/spatial/analysis/NodeUtils.scala
+commit 946d5bfc7c1eb3136d19f3c63601621cfc14e358
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 11 20:10:42 2017 -0700
+
+    fix merging woes
+
+M	apps/src/Kmeans.scala
+M	apps/src/MatMults.scala
+M	apps/src/Products.scala
+M	apps/src/SGD.scala
+M	apps/src/TPCH.scala
 ```
 
 Argon commit
@@ -123,4 +134,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-10_19-29-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 57051 | Argon- 43215 | Virtualized- 3cee8
+Creation Time- 2017-05-11_20-11-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- cf577 | Argon- 43215 | Virtualized- 3cee8
