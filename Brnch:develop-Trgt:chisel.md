@@ -1,5 +1,5 @@
 
-Time elapsed: 171 minutes, 29 seconds
+Time elapsed: 85 minutes, 51 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,19 +88,18 @@ Time elapsed: 171 minutes, 29 seconds
 
 Spatial commit
 ```
-commit 5d95b3a4d884e0580f103ed90bb2e1c6f359c4be
+commit 0acdb4d81c8dc2240e0aa8460d55c296b93fedfc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 12 17:15:36 2017 -0700
+Date:   Sat May 13 13:30:13 2017 -0700
 
-    retime works for fifo load apps, breaks for mem reduce
+    retiming fix
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps/src/TRSM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenCounter.scala
+M	spatial/core/src/spatial/codegen/dotgen/DotGenUnrolled.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
@@ -129,4 +128,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-12_17-16-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 5d95b | Argon- 88b93 | Virtualized- 3cee8
+Creation Time- 2017-05-13_13-31-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 0acdb | Argon- 88b93 | Virtualized- 3cee8
