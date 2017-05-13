@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 29 seconds
+Time elapsed: 157 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -16,11 +16,11 @@ Time elapsed: 61 minutes, 29 seconds
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
+**pass.13_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
-<----failed_execution_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 
 
 # UNIT:
@@ -88,19 +88,13 @@ Time elapsed: 61 minutes, 29 seconds
 
 Spatial commit
 ```
-commit 5d95b3a4d884e0580f103ed90bb2e1c6f359c4be
+commit 28b0c2cd2dab0e4872d35b9807188f6abce50671
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 12 17:15:36 2017 -0700
+Date:   Sat May 13 13:32:40 2017 -0700
 
-    retime works for fifo load apps, breaks for mem reduce
+    add retime flag for retim branches
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -129,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-12_17-15-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 5d95b | Argon- 88b93 | Virtualized- 3cee8
+Creation Time- 2017-05-13_13-34-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 28b0c | Argon- 88b93 | Virtualized- 3cee8
