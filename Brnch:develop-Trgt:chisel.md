@@ -1,5 +1,5 @@
 
-Time elapsed: 82 minutes, 0 seconds
+Time elapsed: 163 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,24 +88,24 @@ Time elapsed: 82 minutes, 0 seconds
 
 Spatial commit
 ```
-commit 56d84550380e1d1a7d2f2585af1bd26462283b46
+commit be506f29536400db7b4e4d655389837adb7cc564
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 14 00:07:32 2017 -0700
+Date:   Sun May 14 09:55:06 2017 -0700
 
-    fix reg write
+    fix reg picture
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit 88b933e33083089d538f4f300ed96127f324f7be
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 12 17:12:31 2017 -0700
+commit 09b6d83f939a739e858e8827b8410d2177f429d2
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Sun May 14 00:18:37 2017 -0700
 
-    remove method that was used in one placeo
+    Change Bound to Exp in access pattern metadata
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/analysis/AccessPatternAnalyzer.scala
 ```
 
 Virtualized commit
@@ -123,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-14_00-09-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 56d84 | Argon- 88b93 | Virtualized- 3cee8
+Creation Time- 2017-05-14_09-55-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- be506 | Argon- 09b6d | Virtualized- 3cee8
