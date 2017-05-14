@@ -1,5 +1,5 @@
 
-Time elapsed: 100 minutes, 14 seconds
+Time elapsed: 79 minutes, 28 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,13 +88,14 @@ Time elapsed: 100 minutes, 14 seconds
 
 Spatial commit
 ```
-commit 28b0c2cd2dab0e4872d35b9807188f6abce50671
+commit 5dcb2f6d52a4063472f6a62abfa8e8d46c974e60
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 13 13:32:40 2017 -0700
+Date:   Sat May 13 17:14:02 2017 -0700
 
-    add retime flag for retim branches
+    dumb fix to innerpipe spin delay counter width
 
-M	bin/regression_functions.sh
+M	README.md
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
 ```
 
 Argon commit
@@ -123,4 +124,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-13_13-34-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 28b0c | Argon- 88b93 | Virtualized- 3cee8
+Creation Time- 2017-05-13_17-14-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 5dcb2 | Argon- 88b93 | Virtualized- 3cee8
