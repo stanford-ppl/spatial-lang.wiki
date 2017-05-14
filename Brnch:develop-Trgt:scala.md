@@ -1,5 +1,5 @@
 
-Time elapsed: 65 minutes, 28 seconds
+Time elapsed: 108 minutes, 6 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,18 +88,14 @@ Time elapsed: 65 minutes, 28 seconds
 
 Spatial commit
 ```
-commit 0acdb4d81c8dc2240e0aa8460d55c296b93fedfc
+commit 5dcb2f6d52a4063472f6a62abfa8e8d46c974e60
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 13 13:30:13 2017 -0700
+Date:   Sat May 13 17:14:02 2017 -0700
 
-    retiming fix
+    dumb fix to innerpipe spin delay counter width
 
-M	apps/src/TRSM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	spatial/core/src/spatial/codegen/dotgen/DotGenCounter.scala
-M	spatial/core/src/spatial/codegen/dotgen/DotGenUnrolled.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	README.md
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
 ```
 
 Argon commit
@@ -128,4 +124,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-13_13-31-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 0acdb | Argon- 88b93 | Virtualized- 3cee8
+Creation Time- 2017-05-13_17-44-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 5dcb2 | Argon- 88b93 | Virtualized- 3cee8
