@@ -1,5 +1,5 @@
 
-Time elapsed: 86 minutes, 14 seconds
+Time elapsed: 162 minutes, 47 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,19 +88,13 @@ Time elapsed: 86 minutes, 14 seconds
 
 Spatial commit
 ```
-commit 5d95b3a4d884e0580f103ed90bb2e1c6f359c4be
+commit 56d84550380e1d1a7d2f2585af1bd26462283b46
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 12 17:15:36 2017 -0700
+Date:   Sun May 14 00:07:32 2017 -0700
 
-    retime works for fifo load apps, breaks for mem reduce
+    fix reg write
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -129,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-12_17-15-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 5d95b | Argon- 88b93 | Virtualized- 3cee8
+Creation Time- 2017-05-14_00-10-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 56d84 | Argon- 88b93 | Virtualized- 3cee8
