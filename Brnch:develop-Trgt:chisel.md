@@ -1,5 +1,5 @@
 
-Time elapsed: 328 minutes, 42 seconds
+Time elapsed: 82 minutes, 0 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,14 +88,13 @@ Time elapsed: 328 minutes, 42 seconds
 
 Spatial commit
 ```
-commit 5dcb2f6d52a4063472f6a62abfa8e8d46c974e60
+commit 56d84550380e1d1a7d2f2585af1bd26462283b46
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 13 17:14:02 2017 -0700
+Date:   Sun May 14 00:07:32 2017 -0700
 
-    dumb fix to innerpipe spin delay counter width
+    fix reg write
 
-M	README.md
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -124,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-13_17-44-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 5dcb2 | Argon- 88b93 | Virtualized- 3cee8
+Creation Time- 2017-05-14_00-09-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 56d84 | Argon- 88b93 | Virtualized- 3cee8
