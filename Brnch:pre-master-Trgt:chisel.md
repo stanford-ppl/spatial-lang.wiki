@@ -1,5 +1,5 @@
 
-Time elapsed: 253 minutes, 19 seconds
+Time elapsed: 243 minutes, 1 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,30 +88,24 @@ Time elapsed: 253 minutes, 19 seconds
 
 Spatial commit
 ```
-commit 5d95b3a4d884e0580f103ed90bb2e1c6f359c4be
+commit be506f29536400db7b4e4d655389837adb7cc564
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 12 17:15:36 2017 -0700
+Date:   Sun May 14 09:55:06 2017 -0700
 
-    retime works for fifo load apps, breaks for mem reduce
+    fix reg picture
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit 88b933e33083089d538f4f300ed96127f324f7be
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 12 17:12:31 2017 -0700
+commit 09b6d83f939a739e858e8827b8410d2177f429d2
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Sun May 14 00:18:37 2017 -0700
 
-    remove method that was used in one placeo
+    Change Bound to Exp in access pattern metadata
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/analysis/AccessPatternAnalyzer.scala
 ```
 
 Virtualized commit
@@ -129,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-12_17-18-18 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 5d95b | Argon- 88b93 | Virtualized- 3cee8
+Creation Time- 2017-05-14_09-57-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- be506 | Argon- 09b6d | Virtualized- 3cee8
