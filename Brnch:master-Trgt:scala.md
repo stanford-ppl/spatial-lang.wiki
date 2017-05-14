@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 35 seconds
+Time elapsed: 164 minutes, 30 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -16,11 +16,11 @@ Time elapsed: 61 minutes, 35 seconds
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_EdgeDetector.csv)  
+**pass.13_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TRSM.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Convolution_FPGA.csv)  
-<----failed_execution_validation.13_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TRSM.csv)  
 
 
 # UNIT:
@@ -88,30 +88,24 @@ Time elapsed: 61 minutes, 35 seconds
 
 Spatial commit
 ```
-commit 5d95b3a4d884e0580f103ed90bb2e1c6f359c4be
+commit be506f29536400db7b4e4d655389837adb7cc564
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 12 17:15:36 2017 -0700
+Date:   Sun May 14 09:55:06 2017 -0700
 
-    retime works for fifo load apps, breaks for mem reduce
+    fix reg picture
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit 88b933e33083089d538f4f300ed96127f324f7be
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 12 17:12:31 2017 -0700
+commit 09b6d83f939a739e858e8827b8410d2177f429d2
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Sun May 14 00:18:37 2017 -0700
 
-    remove method that was used in one placeo
+    Change Bound to Exp in access pattern metadata
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/analysis/AccessPatternAnalyzer.scala
 ```
 
 Virtualized commit
@@ -129,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-13_16-53-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 5d95b | Argon- 88b93 | Virtualized- 3cee8
+Creation Time- 2017-05-14_12-44-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- be506 | Argon- 09b6d | Virtualized- 3cee8
