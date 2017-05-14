@@ -1,5 +1,5 @@
 
-Time elapsed: 157 minutes, 59 seconds
+Time elapsed: 123 minutes, 23 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,13 +88,13 @@ Time elapsed: 157 minutes, 59 seconds
 
 Spatial commit
 ```
-commit 28b0c2cd2dab0e4872d35b9807188f6abce50671
+commit 56d84550380e1d1a7d2f2585af1bd26462283b46
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 13 13:32:40 2017 -0700
+Date:   Sun May 14 00:07:32 2017 -0700
 
-    add retime flag for retim branches
+    fix reg write
 
-M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -123,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-13_13-34-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 28b0c | Argon- 88b93 | Virtualized- 3cee8
+Creation Time- 2017-05-14_00-10-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 56d84 | Argon- 88b93 | Virtualized- 3cee8
