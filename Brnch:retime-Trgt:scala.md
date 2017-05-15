@@ -1,5 +1,5 @@
 
-Time elapsed: 54 minutes, 59 seconds
+Time elapsed: 55 minutes, 22 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,15 +88,13 @@ Time elapsed: 54 minutes, 59 seconds
 
 Spatial commit
 ```
-commit e9966c2677547eb2e4d734ee00f4fac4e2c1d521
+commit 80c665b0340dd59cf0a5ad90f88be8fa77a2589e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 14 23:15:45 2017 -0700
+Date:   Mon May 15 13:11:22 2017 -0700
 
-    fix retime mask
+    add timeout to safegaurd reg tests
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -125,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-15_00-09-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- e9966 | Argon- aeb8f | Virtualized- 3cee8
+Creation Time- 2017-05-15_13-11-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 80c66 | Argon- aeb8f | Virtualized- 3cee8
