@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 30 seconds
+Time elapsed: 61 minutes, 18 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,15 +88,13 @@ Time elapsed: 59 minutes, 30 seconds
 
 Spatial commit
 ```
-commit 69fbac849dc34a94a3f753e3434049301e1f51a3
+commit 4410bbd1594ae42e8cc95da017d956117eac773d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 14:03:52 2017 -0700
+Date:   Mon May 15 14:53:05 2017 -0700
 
-    fix shiftreg par ops
+    another missing timeout added
 
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -125,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-15_14-04-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 69fba | Argon- aeb8f | Virtualized- 3cee8
+Creation Time- 2017-05-15_14-53-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 4410b | Argon- aeb8f | Virtualized- 3cee8
