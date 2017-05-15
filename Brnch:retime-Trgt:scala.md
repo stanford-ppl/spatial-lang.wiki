@@ -1,5 +1,5 @@
 
-Time elapsed: 116 minutes, 13 seconds
+Time elapsed: 52 minutes, 15 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,18 +88,15 @@ Time elapsed: 116 minutes, 13 seconds
 
 Spatial commit
 ```
-commit 5565d7cc3570e50080a7bd66ec3a95a669968006
+commit e9966c2677547eb2e4d734ee00f4fac4e2c1d521
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 14 12:33:36 2017 -0700
+Date:   Sun May 14 23:15:45 2017 -0700
 
-    add global max retime counter to mask out noise that comes out of shiftregisters and things seem to validate now, although I don't think I use this counter so not sure what changed
+    fix retime mask
 
-M	argon
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -128,4 +125,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-14_12-33-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 5565d | Argon- aeb8f | Virtualized- 3cee8
+Creation Time- 2017-05-14_23-15-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- e9966 | Argon- aeb8f | Virtualized- 3cee8
