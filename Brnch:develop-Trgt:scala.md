@@ -1,5 +1,5 @@
 
-Time elapsed: 117 minutes, 11 seconds
+Time elapsed: 178 minutes, 38 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,13 +88,13 @@ Time elapsed: 117 minutes, 11 seconds
 
 Spatial commit
 ```
-commit be506f29536400db7b4e4d655389837adb7cc564
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 14 09:55:06 2017 -0700
+commit 2bb975cc3fdb3ad92a268149aec7859aa6aba4a0
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Mon May 15 14:50:35 2017 -0700
 
-    fix reg picture
+    Fix typo causing -1 delays in reduction loops
 
-M	bin/regression_functions.sh
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
 ```
 
 Argon commit
@@ -123,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-14_09-55-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- be506 | Argon- 09b6d | Virtualized- 3cee8
+Creation Time- 2017-05-15_16-57-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 2bb97 | Argon- 09b6d | Virtualized- 3cee8
