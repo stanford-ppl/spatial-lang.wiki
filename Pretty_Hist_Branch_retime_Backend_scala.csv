@@ -13,61 +13,61 @@
 1
 1 
 Dense:
-Dense|Convolution_FPGA                            ,,▃▃███████
-Dense|Differentiator                              ,,▃▃███████
-Dense|DotProduct                                  ,,█████████
-Dense|EdgeDetector                                ,,▃▃███████
-Dense|GDA                                        →,,▃▃▃▃▃▃▃▃▃
-Dense|Kmeans                                     →,,▃▃▃▃▃▃▃▃▃
-Dense|MatMult_inner                              →,,▃▃▃▃▃▃▃▃▃
-Dense|MatMult_outer                               ,,▃▃███████
-Dense|OuterProduct                                ,,▃▃███████
-Dense|SGD                                         ,,▃▃███████
-Dense|SGD_minibatch                              →,,▃▃▃▃▃▃▃▃▃
-Dense|SYRK_col                                    ,,▃▃███████
-Dense|TPCHQ6                                      ,,█████████
-Dense|TRSM                                        ,,▃▃███████
+Dense|Convolution_FPGA                            ,,▃▃████████
+Dense|Differentiator                              ,,▃▃████████
+Dense|DotProduct                                  ,,██████████
+Dense|EdgeDetector                                ,,▃▃████████
+Dense|GDA                                        →,,▃▃▃▃▃▃▃▃▃▃
+Dense|Kmeans                                     →,,▃▃▃▃▃▃▃▃▃▃
+Dense|MatMult_inner                              →,,▃▃▃▃▃▃▃▃▃▃
+Dense|MatMult_outer                               ,,▃▃████████
+Dense|OuterProduct                                ,,▃▃████████
+Dense|SGD                                         ,,▃▃████████
+Dense|SGD_minibatch                              →,,▃▃▃▃▃▃▃▃▃▃
+Dense|SYRK_col                                    ,,▃▃████████
+Dense|TPCHQ6                                      ,,██████████
+Dense|TRSM                                        ,,▃▃████████
 Sparse:
-Sparse|GatherStore                                ,,█████████
-Sparse|LoadScatter                                ,,█████████
-Sparse|SMV                                        ,,▃▃███████
+Sparse|GatherStore                                ,,██████████
+Sparse|LoadScatter                                ,,██████████
+Sparse|SMV                                        ,,▃▃████████
 Unit:
-Unit|BasicCondFSM                                 ,,█████████
-Unit|BasicFSM                                     ,,█████████
-Unit|BlockReduce1D                                ,,█████████
-Unit|BlockReduce2D                                ,,▃▃███████
-Unit|BubbledWriteTest                             ,,█████████
-Unit|ChangingCtrMax                               ,,▃▃███████
-Unit|DeviceMemcpy                                 ,,█████████
-Unit|DiagBanking                                  ,,▃▃███████
-Unit|DotProductFSM                                ,,█████████
-Unit|FifoLoad                                     ,,█████████
-Unit|FifoLoadStore                                ,,█████████
-Unit|FifoPushPop                                  ,,█████████
-Unit|FileSplitter                                 ,,█████████
-Unit|FixPtInOutArg                                ,,█████████
-Unit|FixPtMem                                     ,,█████████
-Unit|InOutArg                                     ,,█████████
-Unit|Memcpy2D                                     ,,▃▃███████
-Unit|MemTest1D                                    ,,█████████
-Unit|MemTest2D                                    ,,█████████
-Unit|MixedIOTest                                  ,,█████████
-Unit|MultiplexedWriteTest                         ,,█████████
-Unit|MultiWriteBuffer                             ,,▃▃███████
-Unit|Niter                                        ,,█████████
-Unit|ParFifoLoad                                  ,,█████████
-Unit|SequentialWrites                             ,,█████████
-Unit|SimpleFold                                   ,,█████████
-Unit|SimpleReduce                                 ,,█████████
-Unit|SimpleSequential                             ,,█████████
-Unit|SimpleTileLoadStore                          ,,█████████
-Unit|SingleFifoLoad                               ,,█████████
-Unit|SpecialMath                                  ,,█████████
-Unit|SSV1D                                        ,,█████████
-Unit|SSV2D                                        ,,▃▃███████
-Unit|UnalignedLd                                  ,,█████████
-Unit|UniqueParallelLoad                           ,,▃▃███████
-Z Latest Update: 2017-05-15_16-21-28
+Unit|BasicCondFSM                                 ,,██████████
+Unit|BasicFSM                                     ,,██████████
+Unit|BlockReduce1D                                ,,██████████
+Unit|BlockReduce2D                                ,,▃▃████████
+Unit|BubbledWriteTest                             ,,██████████
+Unit|ChangingCtrMax                               ,,▃▃████████
+Unit|DeviceMemcpy                                 ,,██████████
+Unit|DiagBanking                                  ,,▃▃████████
+Unit|DotProductFSM                                ,,██████████
+Unit|FifoLoad                                     ,,██████████
+Unit|FifoLoadStore                                ,,██████████
+Unit|FifoPushPop                                  ,,██████████
+Unit|FileSplitter                                 ,,██████████
+Unit|FixPtInOutArg                                ,,██████████
+Unit|FixPtMem                                     ,,██████████
+Unit|InOutArg                                     ,,██████████
+Unit|Memcpy2D                                     ,,▃▃████████
+Unit|MemTest1D                                    ,,██████████
+Unit|MemTest2D                                    ,,██████████
+Unit|MixedIOTest                                  ,,██████████
+Unit|MultiplexedWriteTest                         ,,██████████
+Unit|MultiWriteBuffer                             ,,▃▃████████
+Unit|Niter                                        ,,██████████
+Unit|ParFifoLoad                                  ,,██████████
+Unit|SequentialWrites                             ,,██████████
+Unit|SimpleFold                                   ,,██████████
+Unit|SimpleReduce                                 ,,██████████
+Unit|SimpleSequential                             ,,██████████
+Unit|SimpleTileLoadStore                          ,,██████████
+Unit|SingleFifoLoad                               ,,██████████
+Unit|SpecialMath                                  ,,██████████
+Unit|SSV1D                                        ,,██████████
+Unit|SSV2D                                        ,,▃▃████████
+Unit|UnalignedLd                                  ,,██████████
+Unit|UniqueParallelLoad                           ,,▃▃████████
+Z Latest Update: 2017-05-15_16-30-01
 ZZ 2017-05-13_15-09-59 - Spatial 28b0c | Argon 88b93
 ZZ 2017-05-13_18-29-20 - Spatial 5dcb2 | Argon 88b93
 ZZ 2017-05-14_14-25-11 - Spatial 5565d | Argon aeb8f
@@ -77,3 +77,4 @@ ZZ 2017-05-15_14-02-03 - Spatial 80c66 | Argon aeb8f
 ZZ 2017-05-15_14-58-40 - Spatial 69fba | Argon aeb8f
 ZZ 2017-05-15_15-49-34 - Spatial 4410b | Argon aeb8f
 ZZ 2017-05-15_17-09-44 - Spatial 5c67b | Argon aeb8f
+ZZ 2017-05-15_18-01-39 - Spatial 5c67b | Argon aeb8f
