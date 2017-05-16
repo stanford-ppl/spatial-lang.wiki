@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 29 seconds
+Time elapsed: 118 minutes, 47 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,7 +12,6 @@ Time elapsed: 59 minutes, 29 seconds
 **pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_OuterProduct.csv)  
 **pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
-**pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
@@ -21,6 +20,7 @@ Time elapsed: 59 minutes, 29 seconds
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
+<----failed_execution_validation.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
 
 
 # UNIT:
@@ -88,21 +88,13 @@ Time elapsed: 59 minutes, 29 seconds
 
 Spatial commit
 ```
-commit 2ea39edcf20f4515b155f53f7d344c3c73ff988b
-Merge: 5c67bc7 5b07665
+commit 4d7d81b3a24124508eec1587b770ae3a8ca47180
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 19:03:53 2017 -0700
+Date:   Tue May 16 15:00:09 2017 -0700
 
-    merge
+    add ampm to timestamp
 
-commit 5b0766512d2e0b742b6ff77a066280ae0d420d59
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon May 15 17:38:08 2017 -0700
-
-    Fixed effects ordering exception in retiming
-
-M	argon
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -140,4 +132,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-16_14-59-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 2ea39 | Argon- bde34 | Virtualized- 3cee8
+Creation Time- 2017-05-16_15-00-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 4d7d8 | Argon- bde34 | Virtualized- 3cee8
