@@ -1,5 +1,5 @@
 
-Time elapsed: 97 minutes, 59 seconds
+Time elapsed: 103 minutes, 24 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -8,19 +8,19 @@ Time elapsed: 97 minutes, 59 seconds
 
 
 **pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TRSM.csv)  
+**pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD_minibatch.csv)  
 **pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_EdgeDetector.csv)  
 **pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProduct.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolution_FPGA.csv)  
 <----failed_execution_validation.7_SYRK_col[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
+<----failed_execution_validation.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
 <----failed_execution_validation.1_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
+<----failed_execution_validation.13_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
 <----failed_execution_validation.11_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_OuterProduct.csv)  
+<----failed_execution_validation.10_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_inner.csv)  
 <--------failed_execution_nonexistent_validation.9_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_outer.csv)  
-<--------------------failed_app_spatial_compile.6_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD_minibatch.csv)  
-<--------------------failed_app_spatial_compile.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
-<--------------------failed_app_spatial_compile.13_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
-<--------------------failed_app_spatial_compile.10_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_inner.csv)  
 
 
 # UNIT:
@@ -88,24 +88,33 @@ Time elapsed: 97 minutes, 59 seconds
 
 Spatial commit
 ```
-commit 5c67bc7f335f8bbce9b96d95eba9e26832cd8510
+commit 4d7d81b3a24124508eec1587b770ae3a8ca47180
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 16:21:23 2017 -0700
+Date:   Tue May 16 15:00:09 2017 -0700
 
-    more debugging for reg
+    add ampm to timestamp
 
 M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit aeb8f6a126df75684ee98ec5510bbdf66cdc049d
+commit bde3407d8495811fb0294c8cdfeeb67d122980bf
+Merge: aeb8f6a 5045294
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 14 12:31:54 2017 -0700
+Date:   Mon May 15 19:03:43 2017 -0700
 
-    add maxretime int
+    Merge remote-tracking branch 'origin/develop' into retime
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+commit 5045294e8fd3ee15fcea3e497b7034bf7e94455e
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Mon May 15 17:36:57 2017 -0700
+
+    added more debugging to scheduling
+
+M	core/src/argon/core/Exceptions.scala
+M	core/src/argon/core/Scheduling.scala
+M	core/src/argon/graphs/Graph.scala
 ```
 
 Virtualized commit
@@ -123,4 +132,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-15_16-39-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 5c67b | Argon- aeb8f | Virtualized- 3cee8
+Creation Time- 2017-05-16_15-00-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 4d7d8 | Argon- bde34 | Virtualized- 3cee8
