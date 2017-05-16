@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 18 seconds
+Time elapsed: 53 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -88,11 +88,11 @@ Time elapsed: 61 minutes, 18 seconds
 
 Spatial commit
 ```
-commit 4410bbd1594ae42e8cc95da017d956117eac773d
+commit 5c67bc7f335f8bbce9b96d95eba9e26832cd8510
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 14:53:05 2017 -0700
+Date:   Mon May 15 16:21:23 2017 -0700
 
-    another missing timeout added
+    more debugging for reg
 
 M	bin/regression_functions.sh
 ```
@@ -123,4 +123,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-15_14-53-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 4410b | Argon- aeb8f | Virtualized- 3cee8
+Creation Time- 2017-05-15_16-21-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 5c67b | Argon- aeb8f | Virtualized- 3cee8
