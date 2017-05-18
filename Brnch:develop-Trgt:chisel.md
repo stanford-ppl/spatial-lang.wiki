@@ -1,5 +1,5 @@
 
-Time elapsed: 191 minutes, 57 seconds
+Time elapsed: 194 minutes, 7 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -64,7 +64,7 @@ Time elapsed: 191 minutes, 57 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MemTest2D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SSV1D.csv)  
-<--------------------failed_app_spatial_compile.3_LUTTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_LUTTest.csv)  
+<----failed_execution_validation.3_LUTTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_LUTTest.csv)  
 
 
 # SPARSE:
@@ -91,142 +91,47 @@ Time elapsed: 191 minutes, 57 seconds
 
 Spatial commit
 ```
-commit a17d461108758f0344bfe5f9da20975fb9bc7fdb
-Merge: 9c50b10 a75fee8
+commit 0161f3e0d827bf201eca14e31c6c154200475c62
+Merge: a17d461 09b1380
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 16 18:52:10 2017 -0700
+Date:   Wed May 17 17:03:58 2017 -0700
 
     Merge remote-tracking branch 'origin/retime' into develop
 
-commit a75fee8f84d94b4fcb43ae7ab45abaa82e23d69d
+commit 09b1380dde031ed52257dd99cc2bc18a05508d27
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 16 18:50:47 2017 -0700
+Date:   Wed May 17 17:03:36 2017 -0700
 
-    put some lost unit tests back in
+    fixed valid retiming for stearms
 
 M	apps/src/UnitTests.scala
-
-commit 09b8f7174fc170acc7d06ee2e41d677acd67d1a2
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 16 18:46:30 2017 -0700
-
-    fix fsm
-
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
+M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
+M	spatial/core/resources/files_list
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenFringeCopy.scala
 
-commit 4d7d81b3a24124508eec1587b770ae3a8ca47180
+commit 184ece0f0c8cd5f878df77b59bc51b892afce0a4
+Merge: a75fee8 9c50b10
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 16 15:00:09 2017 -0700
-
-    add ampm to timestamp
-
-M	bin/regression_functions.sh
-
-commit 2ea39edcf20f4515b155f53f7d344c3c73ff988b
-Merge: 5c67bc7 5b07665
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 19:03:53 2017 -0700
-
-    merge
-
-commit 5c67bc7f335f8bbce9b96d95eba9e26832cd8510
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 16:21:23 2017 -0700
-
-    more debugging for reg
-
-M	bin/regression_functions.sh
-
-commit 28c7647dab48810995987dabf1c7fbe943f9de7b
-Merge: 4410bbd 2bb975c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 15:01:02 2017 -0700
+Date:   Tue May 16 18:51:49 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
-
-commit 4410bbd1594ae42e8cc95da017d956117eac773d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 14:53:05 2017 -0700
-
-    another missing timeout added
-
-M	bin/regression_functions.sh
-
-commit 69fbac849dc34a94a3f753e3434049301e1f51a3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 14:03:52 2017 -0700
-
-    fix shiftreg par ops
-
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit de2399e502a1ca567605b3afff4378dce39763d3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 13:53:08 2017 -0700
-
-    add timeout to retries
-
-M	bin/regression_functions.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-
-commit 80c665b0340dd59cf0a5ad90f88be8fa77a2589e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 13:11:22 2017 -0700
-
-    add timeout to safegaurd reg tests
-
-M	bin/regression_functions.sh
-
-commit e9966c2677547eb2e4d734ee00f4fac4e2c1d521
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 14 23:15:45 2017 -0700
-
-    fix retime mask
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit 5565d7cc3570e50080a7bd66ec3a95a669968006
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 14 12:33:36 2017 -0700
-
-    add global max retime counter to mask out noise that comes out of shiftregisters and things seem to validate now, although I don't think I use this counter so not sure what changed
-
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit bde3407d8495811fb0294c8cdfeeb67d122980bf
-Merge: aeb8f6a 5045294
+commit 609996c5160e89112aef7b8d4d55cea4a458c543
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 19:03:43 2017 -0700
+Date:   Wed May 17 17:01:56 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into retime
+    fix verilator bug
 
-commit 5045294e8fd3ee15fcea3e497b7034bf7e94455e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon May 15 17:36:57 2017 -0700
-
-    added more debugging to scheduling
-
-M	core/src/argon/core/Exceptions.scala
-M	core/src/argon/core/Scheduling.scala
-M	core/src/argon/graphs/Graph.scala
+M	core/src/argon/codegen/cppgen/CppCodegen.scala
 ```
 
 Virtualized commit
@@ -244,4 +149,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-16_18-52-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- a17d4 | Argon- bde34 | Virtualized- 3cee8
+Creation Time- 2017-05-17_17-04-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 0161f | Argon- 60999 | Virtualized- 3cee8
