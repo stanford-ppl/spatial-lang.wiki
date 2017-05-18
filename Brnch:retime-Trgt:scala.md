@@ -1,5 +1,5 @@
 
-Time elapsed: 63 minutes, 49 seconds
+Time elapsed: 112 minutes, 4 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -33,6 +33,7 @@ Time elapsed: 63 minutes, 49 seconds
 **pass.6_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BubbledWriteTest.csv)  
 **pass.5_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MultiplexedWriteTest.csv)  
 **pass.4_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MixedIOTest.csv)  
+**pass.3_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_LUTTest.csv)  
 **pass.37_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MultiWriteBuffer.csv)  
 **pass.36_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DiagBanking.csv)  
 **pass.35_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SpecialMath.csv)  
@@ -64,7 +65,6 @@ Time elapsed: 63 minutes, 49 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MemTest2D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SSV1D.csv)  
-<----failed_execution_validation.3_LUTTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_LUTTest.csv)  
 
 
 # SPARSE:
@@ -91,22 +91,13 @@ Time elapsed: 63 minutes, 49 seconds
 
 Spatial commit
 ```
-commit 09b1380dde031ed52257dd99cc2bc18a05508d27
+commit ff7d50b542d2f63eaaba1583b3a871c9bb8c01f7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 17:03:36 2017 -0700
+Date:   Wed May 17 22:54:39 2017 -0700
 
-    fixed valid retiming for stearms
+    update argon?
 
-M	apps/src/UnitTests.scala
 M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenFringeCopy.scala
 ```
 
 Argon commit
@@ -135,4 +126,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_17-03-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 09b13 | Argon- 60999 | Virtualized- 3cee8
+Creation Time- 2017-05-17_22-54-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- ff7d5 | Argon- 60999 | Virtualized- 3cee8
