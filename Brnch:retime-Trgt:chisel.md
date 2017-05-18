@@ -1,5 +1,5 @@
 
-Time elapsed: 291 minutes, 30 seconds
+Time elapsed: 369 minutes, 8 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,13 +91,13 @@ Time elapsed: 291 minutes, 30 seconds
 
 Spatial commit
 ```
-commit ff7d50b542d2f63eaaba1583b3a871c9bb8c01f7
+commit 2d280b5dcbd0302d7bc88cb7de840701577f6ac7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 22:54:39 2017 -0700
+Date:   Wed May 17 23:24:40 2017 -0700
 
-    update argon?
+    delay all dram associated signals. Seems like nothing new passes but need to make sure nothing old broke
 
-M	argon
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
@@ -126,4 +126,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_22-54-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- ff7d5 | Argon- 60999 | Virtualized- 3cee8
+Creation Time- 2017-05-17_23-24-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 2d280 | Argon- 60999 | Virtualized- 3cee8
