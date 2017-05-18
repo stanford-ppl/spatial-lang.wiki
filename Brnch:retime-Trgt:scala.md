@@ -1,5 +1,5 @@
 
-Time elapsed: 98 minutes, 18 seconds
+Time elapsed: 63 minutes, 49 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,58 +91,33 @@ Time elapsed: 98 minutes, 18 seconds
 
 Spatial commit
 ```
-commit 184ece0f0c8cd5f878df77b59bc51b892afce0a4
-Merge: a75fee8 9c50b10
+commit 09b1380dde031ed52257dd99cc2bc18a05508d27
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 16 18:51:49 2017 -0700
+Date:   Wed May 17 17:03:36 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 9c50b10c7efafab1a03a1e8eda7216453f671fe5
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon May 15 19:50:54 2017 -0700
-
-    Updated documentation, added LUT syntax
+    fixed valid retiming for stearms
 
 M	apps/src/UnitTests.scala
-M	docs/source/accel/memories.rst
-A	docs/source/accel/memories/bus.rst
-M	docs/source/accel/memories/dram.rst
-M	docs/source/accel/memories/fifo.rst
-A	docs/source/accel/memories/filo.rst
-A	docs/source/accel/memories/linebuffer.rst
-A	docs/source/accel/memories/lut.rst
-M	docs/source/accel/memories/reg.rst
-A	docs/source/accel/memories/regfile.rst
-M	docs/source/accel/memories/sram.rst
-A	docs/source/accel/memories/streamin.rst
-A	docs/source/accel/memories/streamout.rst
-M	docs/source/accel/memories/tile.rst
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/analysis/NodeClasses.scala
-A	spatial/core/src/spatial/api/LUTs.scala
-A	spatial/core/src/spatial/codegen/scalagen/ScalaGenLUTs.scala
+M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenFringeCopy.scala
 ```
 
 Argon commit
 ```
-commit bde3407d8495811fb0294c8cdfeeb67d122980bf
-Merge: aeb8f6a 5045294
+commit 609996c5160e89112aef7b8d4d55cea4a458c543
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 19:03:43 2017 -0700
+Date:   Wed May 17 17:01:56 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into retime
+    fix verilator bug
 
-commit 5045294e8fd3ee15fcea3e497b7034bf7e94455e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon May 15 17:36:57 2017 -0700
-
-    added more debugging to scheduling
-
-M	core/src/argon/core/Exceptions.scala
-M	core/src/argon/core/Scheduling.scala
-M	core/src/argon/graphs/Graph.scala
+M	core/src/argon/codegen/cppgen/CppCodegen.scala
 ```
 
 Virtualized commit
@@ -160,4 +135,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_11-08-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 184ec | Argon- bde34 | Virtualized- 3cee8
+Creation Time- 2017-05-17_17-03-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 09b13 | Argon- 60999 | Virtualized- 3cee8
