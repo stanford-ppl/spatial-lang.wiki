@@ -1,5 +1,5 @@
 
-Time elapsed: 170 minutes, 53 seconds
+Time elapsed: 109 minutes, 35 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -10,12 +10,12 @@ Time elapsed: 170 minutes, 53 seconds
 **pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TRSM.csv)  
 **pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD_minibatch.csv)  
 **pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD.csv)  
-**pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_EdgeDetector.csv)  
 **pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProduct.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolution_FPGA.csv)  
 <----failed_execution_validation.7_SYRK_col[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
 <----failed_execution_validation.4_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
 <----failed_execution_validation.3_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Differentiator.csv)  
+<----failed_execution_validation.2_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_EdgeDetector.csv)  
 <----failed_execution_validation.1_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
 <----failed_execution_validation.13_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
 <----failed_execution_validation.11_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_OuterProduct.csv)  
@@ -34,6 +34,7 @@ Time elapsed: 170 minutes, 53 seconds
 **pass.5_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MultiplexedWriteTest.csv)  
 **pass.4_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MixedIOTest.csv)  
 **pass.37_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MultiWriteBuffer.csv)  
+**pass.36_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DiagBanking.csv)  
 **pass.35_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SpecialMath.csv)  
 **pass.34_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FixPtMem.csv)  
 **pass.33_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FixPtInOutArg.csv)  
@@ -46,6 +47,7 @@ Time elapsed: 170 minutes, 53 seconds
 **pass.26_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SequentialWrites.csv)  
 **pass.25_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BlockReduce2D.csv)  
 **pass.24_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_UnalignedLd.csv)  
+**pass.23_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BlockReduce1D.csv)  
 **pass.21_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Memcpy2D.csv)  
 **pass.20_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SimpleFold.csv)  
 **pass.1_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SSV2D.csv)  
@@ -60,11 +62,9 @@ Time elapsed: 170 minutes, 53 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MemTest2D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SSV1D.csv)  
-<----failed_execution_validation.36_DiagBanking[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DiagBanking.csv)  
+<----failed_execution_validation.3_LUTTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_LUTTest.csv)  
 <----failed_execution_validation.30_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicCondFSM.csv)  
-<----failed_execution_validation.23_BlockReduce1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BlockReduce1D.csv)  
 <----failed_execution_validation.22_UniqueParallelLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_UniqueParallelLoad.csv)  
-<--------------------failed_app_spatial_compile.3_LUTTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_LUTTest.csv)  
 
 
 # SPARSE:
@@ -91,58 +91,33 @@ Time elapsed: 170 minutes, 53 seconds
 
 Spatial commit
 ```
-commit 184ece0f0c8cd5f878df77b59bc51b892afce0a4
-Merge: a75fee8 9c50b10
+commit 09b1380dde031ed52257dd99cc2bc18a05508d27
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 16 18:51:49 2017 -0700
+Date:   Wed May 17 17:03:36 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 9c50b10c7efafab1a03a1e8eda7216453f671fe5
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon May 15 19:50:54 2017 -0700
-
-    Updated documentation, added LUT syntax
+    fixed valid retiming for stearms
 
 M	apps/src/UnitTests.scala
-M	docs/source/accel/memories.rst
-A	docs/source/accel/memories/bus.rst
-M	docs/source/accel/memories/dram.rst
-M	docs/source/accel/memories/fifo.rst
-A	docs/source/accel/memories/filo.rst
-A	docs/source/accel/memories/linebuffer.rst
-A	docs/source/accel/memories/lut.rst
-M	docs/source/accel/memories/reg.rst
-A	docs/source/accel/memories/regfile.rst
-M	docs/source/accel/memories/sram.rst
-A	docs/source/accel/memories/streamin.rst
-A	docs/source/accel/memories/streamout.rst
-M	docs/source/accel/memories/tile.rst
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/analysis/NodeClasses.scala
-A	spatial/core/src/spatial/api/LUTs.scala
-A	spatial/core/src/spatial/codegen/scalagen/ScalaGenLUTs.scala
+M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenFringeCopy.scala
 ```
 
 Argon commit
 ```
-commit bde3407d8495811fb0294c8cdfeeb67d122980bf
-Merge: aeb8f6a 5045294
+commit 609996c5160e89112aef7b8d4d55cea4a458c543
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 19:03:43 2017 -0700
+Date:   Wed May 17 17:01:56 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into retime
+    fix verilator bug
 
-commit 5045294e8fd3ee15fcea3e497b7034bf7e94455e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon May 15 17:36:57 2017 -0700
-
-    added more debugging to scheduling
-
-M	core/src/argon/core/Exceptions.scala
-M	core/src/argon/core/Scheduling.scala
-M	core/src/argon/graphs/Graph.scala
+M	core/src/argon/codegen/cppgen/CppCodegen.scala
 ```
 
 Virtualized commit
@@ -160,4 +135,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_11-08-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 184ec | Argon- bde34 | Virtualized- 3cee8
+Creation Time- 2017-05-17_17-03-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 09b13 | Argon- 60999 | Virtualized- 3cee8
