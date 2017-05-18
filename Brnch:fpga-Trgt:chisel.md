@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 8 seconds
+Time elapsed: 204 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -33,6 +33,7 @@ Time elapsed: 85 minutes, 8 seconds
 **pass.6_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BubbledWriteTest.csv)  
 **pass.5_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MultiplexedWriteTest.csv)  
 **pass.4_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MixedIOTest.csv)  
+**pass.3_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_LUTTest.csv)  
 **pass.37_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MultiWriteBuffer.csv)  
 **pass.36_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DiagBanking.csv)  
 **pass.35_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SpecialMath.csv)  
@@ -64,7 +65,6 @@ Time elapsed: 85 minutes, 8 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest2D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SSV1D.csv)  
-<--------------------failed_app_spatial_compile.3_LUTTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_LUTTest.csv)  
 
 
 # SPARSE:
@@ -91,33 +91,27 @@ Time elapsed: 85 minutes, 8 seconds
 
 Spatial commit
 ```
-commit bb962de5fe13da1a634226c880844e1f649d6469
+commit c78fbb3bef155fe3fa5e08ea8cfa8db85fc207c9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 10:46:14 2017 -0700
+Date:   Wed May 17 18:18:14 2017 -0700
 
-    fix an fsm
+    fix LUT unit test
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	apps/src/UnitTests.scala
+M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
 ```
-commit bde3407d8495811fb0294c8cdfeeb67d122980bf
-Merge: aeb8f6a 5045294
+commit 9df6b3c9ff08b5313ceab3b5ee70eb6256938d6a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 19:03:43 2017 -0700
+Date:   Wed May 17 18:17:46 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into retime
+    fix random in chisel
 
-commit 5045294e8fd3ee15fcea3e497b7034bf7e94455e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon May 15 17:36:57 2017 -0700
-
-    added more debugging to scheduling
-
-M	core/src/argon/core/Exceptions.scala
-M	core/src/argon/core/Scheduling.scala
-M	core/src/argon/graphs/Graph.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -135,4 +129,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_10-46-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- bb962 | Argon- bde34 | Virtualized- 3cee8
+Creation Time- 2017-05-17_18-18-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- c78fb | Argon- 9df6b | Virtualized- 3cee8
