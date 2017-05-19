@@ -1,5 +1,5 @@
 
-Time elapsed: 360 minutes, 7 seconds
+Time elapsed: 193 minutes, 5 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,16 +91,21 @@ Time elapsed: 360 minutes, 7 seconds
 
 Spatial commit
 ```
-commit c78fbb3bef155fe3fa5e08ea8cfa8db85fc207c9
+commit af97a1edace56d7205be75ea6fbc9d45c788c7cb
+Merge: b229568 ad49996
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 18:18:14 2017 -0700
+Date:   Fri May 19 11:40:59 2017 -0700
 
-    fix LUT unit test
+    Merge remote-tracking branch 'origin/retime' into develop
+
+commit ad49996857b565be1f3c8064096ab0bde1c78379
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri May 19 11:40:46 2017 -0700
+
+    try to make regression use less space, nuclear option instead of surgical
 
 M	apps/src/UnitTests.scala
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -129,4 +134,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_18-32-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- c78fb | Argon- 9df6b | Virtualized- 3cee8
+Creation Time- 2017-05-19_11-41-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- af97a | Argon- 9df6b | Virtualized- 3cee8
