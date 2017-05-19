@@ -1,5 +1,5 @@
 
-Time elapsed: 212 minutes, 34 seconds
+Time elapsed: 126 minutes, 6 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,16 +91,24 @@ Time elapsed: 212 minutes, 34 seconds
 
 Spatial commit
 ```
-commit c78fbb3bef155fe3fa5e08ea8cfa8db85fc207c9
+commit b229568824c067df61a05060fb10beb6fe175841
+Merge: 14031cb 722cfe7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 18:18:14 2017 -0700
+Date:   Fri May 19 11:15:35 2017 -0700
 
-    fix LUT unit test
+    Merge remote-tracking branch 'origin/retime' into develop
 
-M	apps/src/UnitTests.scala
-M	argon
+commit 722cfe76cd90e78e11d596f9dba152f5b28ad45f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri May 19 11:15:16 2017 -0700
+
+    fix luts with neg values
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
 M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -129,4 +137,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_18-32-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- c78fb | Argon- 9df6b | Virtualized- 3cee8
+Creation Time- 2017-05-19_11-15-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- b2295 | Argon- 9df6b | Virtualized- 3cee8
