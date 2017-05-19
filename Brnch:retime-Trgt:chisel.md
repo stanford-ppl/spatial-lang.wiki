@@ -1,5 +1,5 @@
 
-Time elapsed: 369 minutes, 8 seconds
+Time elapsed: 106 minutes, 50 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,13 +91,14 @@ Time elapsed: 369 minutes, 8 seconds
 
 Spatial commit
 ```
-commit 2d280b5dcbd0302d7bc88cb7de840701577f6ac7
+commit ad49996857b565be1f3c8064096ab0bde1c78379
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 23:24:40 2017 -0700
+Date:   Fri May 19 11:40:46 2017 -0700
 
-    delay all dram associated signals. Seems like nothing new passes but need to make sure nothing old broke
+    try to make regression use less space, nuclear option instead of surgical
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	apps/src/UnitTests.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -126,4 +127,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_23-24-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 2d280 | Argon- 60999 | Virtualized- 3cee8
+Creation Time- 2017-05-19_11-40-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- ad499 | Argon- 60999 | Virtualized- 3cee8
