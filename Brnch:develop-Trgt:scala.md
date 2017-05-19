@@ -1,5 +1,5 @@
 
-Time elapsed: 126 minutes, 6 seconds
+Time elapsed: 224 minutes, 15 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,24 +91,21 @@ Time elapsed: 126 minutes, 6 seconds
 
 Spatial commit
 ```
-commit b229568824c067df61a05060fb10beb6fe175841
-Merge: 14031cb 722cfe7
+commit af97a1edace56d7205be75ea6fbc9d45c788c7cb
+Merge: b229568 ad49996
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 19 11:15:35 2017 -0700
+Date:   Fri May 19 11:40:59 2017 -0700
 
     Merge remote-tracking branch 'origin/retime' into develop
 
-commit 722cfe76cd90e78e11d596f9dba152f5b28ad45f
+commit ad49996857b565be1f3c8064096ab0bde1c78379
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 19 11:15:16 2017 -0700
+Date:   Fri May 19 11:40:46 2017 -0700
 
-    fix luts with neg values
+    try to make regression use less space, nuclear option instead of surgical
 
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	apps/src/UnitTests.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -137,4 +134,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-19_11-15-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- b2295 | Argon- 9df6b | Virtualized- 3cee8
+Creation Time- 2017-05-19_11-41-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- af97a | Argon- 9df6b | Virtualized- 3cee8
