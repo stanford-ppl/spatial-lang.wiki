@@ -1,5 +1,5 @@
 
-Time elapsed: 144 minutes, 13 seconds
+Time elapsed: 61 minutes, 33 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,13 +91,17 @@ Time elapsed: 144 minutes, 13 seconds
 
 Spatial commit
 ```
-commit 2d280b5dcbd0302d7bc88cb7de840701577f6ac7
+commit 722cfe76cd90e78e11d596f9dba152f5b28ad45f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 23:24:40 2017 -0700
+Date:   Fri May 19 11:15:16 2017 -0700
 
-    delay all dram associated signals. Seems like nothing new passes but need to make sure nothing old broke
+    fix luts with neg values
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -126,4 +130,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_23-24-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 2d280 | Argon- 60999 | Virtualized- 3cee8
+Creation Time- 2017-05-19_11-15-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 722cf | Argon- 60999 | Virtualized- 3cee8
