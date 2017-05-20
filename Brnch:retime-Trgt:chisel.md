@@ -1,5 +1,5 @@
 
-Time elapsed: 106 minutes, 50 seconds
+Time elapsed: 192 minutes, 37 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,25 +91,18 @@ Time elapsed: 106 minutes, 50 seconds
 
 Spatial commit
 ```
-commit ad49996857b565be1f3c8064096ab0bde1c78379
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 19 11:40:46 2017 -0700
 
-    try to make regression use less space, nuclear option instead of surgical
-
-M	apps/src/UnitTests.scala
-M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit 609996c5160e89112aef7b8d4d55cea4a458c543
+commit 9df6b3c9ff08b5313ceab3b5ee70eb6256938d6a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 17:01:56 2017 -0700
+Date:   Wed May 17 18:17:46 2017 -0700
 
-    fix verilator bug
+    fix random in chisel
 
-M	core/src/argon/codegen/cppgen/CppCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -127,4 +120,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-19_11-40-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- ad499 | Argon- 60999 | Virtualized- 3cee8
+Creation Time- 2017-05-19_15-15-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 5c39f | Argon- 9df6b | Virtualized- 3cee8
