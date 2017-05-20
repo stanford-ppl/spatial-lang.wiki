@@ -1,5 +1,5 @@
 
-Time elapsed: 62 minutes, 2 seconds
+Time elapsed: 60 minutes, 38 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,17 +91,14 @@ Time elapsed: 62 minutes, 2 seconds
 
 Spatial commit
 ```
-commit 329a376775f10853060e6bd629e314c28df327a6
+commit 1285bcf49233cf107f6bf44316b614b13bd387fe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 11:29:44 2017 -0700
+Date:   Sat May 20 15:18:24 2017 -0700
 
-    fix streaming interfaces finally maybe??
+    fix missing _now_valid signals for other streams
 
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -201,4 +198,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-20_11-29-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 329a3 | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-20_15-18-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 1285b | Argon- 029d9 | Virtualized- 3cee8
