@@ -1,5 +1,5 @@
 
-Time elapsed: 204 minutes, 9 seconds
+Time elapsed: 277 minutes, 15 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,16 +91,13 @@ Time elapsed: 204 minutes, 9 seconds
 
 Spatial commit
 ```
-commit c78fbb3bef155fe3fa5e08ea8cfa8db85fc207c9
+commit 2d72ad27d10defbcb5a895a75f7faaeab7f3f8ca
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 18:18:14 2017 -0700
+Date:   Fri May 19 15:15:13 2017 -0700
 
-    fix LUT unit test
+    auto merge
 
-M	apps/src/UnitTests.scala
 M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
@@ -129,4 +126,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_18-18-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- c78fb | Argon- 9df6b | Virtualized- 3cee8
+Creation Time- 2017-05-19_15-15-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 2d72a | Argon- 9df6b | Virtualized- 3cee8
