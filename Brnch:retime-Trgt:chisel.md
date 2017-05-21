@@ -1,5 +1,5 @@
 
-Time elapsed: 110 minutes, 25 seconds
+Time elapsed: 330 minutes, 29 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -56,6 +56,7 @@ Time elapsed: 110 minutes, 25 seconds
 **pass.1_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SSV2D.csv)  
 **pass.19_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SimpleReduce.csv)  
 **pass.18_StackLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_StackLoadStore.csv)  
+**pass.17_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoLoadStore.csv)  
 **pass.16_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_ParFifoLoad.csv)  
 **pass.15_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SingleFifoLoad.csv)  
 **pass.14_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SimpleTileLoadStore.csv)  
@@ -64,7 +65,6 @@ Time elapsed: 110 minutes, 25 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MemTest2D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SSV1D.csv)  
-<--------failed_execution_nonexistent_validation.17_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoLoadStore.csv)  
 
 
 # SPARSE:
@@ -91,14 +91,13 @@ Time elapsed: 110 minutes, 25 seconds
 
 Spatial commit
 ```
-commit 1285bcf49233cf107f6bf44316b614b13bd387fe
+commit c1839cf89f07ef6ba91a909da21ef004a8d0d35f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 15:18:24 2017 -0700
+Date:   Sat May 20 19:10:21 2017 -0700
 
-    fix missing _now_valid signals for other streams
+    fix lots of hangs with new stream datapath_en signalling
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -198,4 +197,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-20_15-18-30 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 1285b | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-20_19-32-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- c1839 | Argon- 029d9 | Virtualized- 3cee8
