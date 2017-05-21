@@ -1,5 +1,5 @@
 
-Time elapsed: 254 minutes, 30 seconds
+Time elapsed: 164 minutes, 48 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -41,6 +41,7 @@ Time elapsed: 254 minutes, 30 seconds
 **pass.33_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FixPtInOutArg.csv)  
 **pass.32_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoStackFSM.csv)  
 **pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProductFSM.csv)  
+**pass.30_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicCondFSM.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_InOutArg.csv)  
 **pass.29_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicFSM.csv)  
 **pass.28_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoPushPop.csv)  
@@ -64,7 +65,6 @@ Time elapsed: 254 minutes, 30 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MemTest2D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SSV1D.csv)  
-<----failed_execution_validation.30_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicCondFSM.csv)  
 
 
 # SPARSE:
@@ -91,13 +91,22 @@ Time elapsed: 254 minutes, 30 seconds
 
 Spatial commit
 ```
-commit c1839cf89f07ef6ba91a909da21ef004a8d0d35f
+commit 1b2fbb1791f0be50bae7e92daee6083a7e2cc6eb
+Merge: 5886bd0 73367af
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 19:10:21 2017 -0700
+Date:   Sun May 21 10:57:56 2017 -0700
 
-    fix lots of hangs with new stream datapath_en signalling
+    Merge remote-tracking branch 'origin/retime' into develop
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+commit 73367afbbfadcf664cd9a81d67352c26ec9ee7ad
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun May 21 10:50:38 2017 -0700
+
+    fix smv
+
+M	apps/src/SMV.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
 ```
 
 Argon commit
@@ -197,4 +206,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-20_19-10-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- c1839 | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-21_10-58-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 1b2fb | Argon- 029d9 | Virtualized- 3cee8
