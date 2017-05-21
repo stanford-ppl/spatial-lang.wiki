@@ -1,5 +1,5 @@
 
-Time elapsed: 181 minutes, 27 seconds
+Time elapsed: 59 minutes, 14 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,77 +91,13 @@ Time elapsed: 181 minutes, 27 seconds
 
 Spatial commit
 ```
-commit 9cb8500b944e0410f2f085b987bfd74bc9a758d3
-Merge: e3c0f57 c06d648
+commit c1839cf89f07ef6ba91a909da21ef004a8d0d35f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 15:18:58 2017 -0700
+Date:   Sat May 20 19:10:21 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into fpga
+    fix lots of hangs with new stream datapath_en signalling
 
-commit c06d648dfd06a42a1dde744c5d93f1aaf73d6395
-Merge: 449369d 1285bcf
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 15:18:42 2017 -0700
-
-    Merge remote-tracking branch 'origin/retime' into develop
-
-commit 1285bcf49233cf107f6bf44316b614b13bd387fe
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 15:18:24 2017 -0700
-
-    fix missing _now_valid signals for other streams
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-
-commit 449369d55e30262bb48a24dc07145f0062dc3d39
-Merge: af97a1e 329a376
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 11:30:43 2017 -0700
-
-    Merge remote-tracking branch 'origin/retime' into develop
-
-commit b2a884f4b5af10e7ed55bf271dc30ae2053313ce
-Merge: 329a376 af97a1e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 11:30:21 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 329a376775f10853060e6bd629e314c28df327a6
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 11:29:44 2017 -0700
-
-    fix streaming interfaces finally maybe??
-
-M	argon
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit 5c39f10735df1feff5ed03cef71d6a0dcf9eca5a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 19 15:14:58 2017 -0700
-
-    merge sobel branch up here
-
-M	argon
-M	scala-virtualized
-
-commit ef1dffa442a9bcd75927c2960eb093714b9403c9
-Merge: 50812fa 6f9128d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 19 15:14:35 2017 -0700
-
-    Merge branch 'fixStreamingSobel' into retime
-
-commit af97a1edace56d7205be75ea6fbc9d45c788c7cb
-Merge: b229568 ad49996
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 19 11:40:59 2017 -0700
-
-    Merge remote-tracking branch 'origin/retime' into develop
 ```
 
 Argon commit
@@ -261,4 +197,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-20_15-19-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 9cb85 | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-20_19-10-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- c1839 | Argon- 029d9 | Virtualized- 3cee8
