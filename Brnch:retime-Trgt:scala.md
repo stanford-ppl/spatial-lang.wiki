@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 26 seconds
+Time elapsed: 117 minutes, 43 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -20,7 +20,7 @@ Time elapsed: 59 minutes, 26 seconds
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
-**pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
 
 
 # UNIT:
@@ -91,15 +91,13 @@ Time elapsed: 59 minutes, 26 seconds
 
 Spatial commit
 ```
-commit 73367afbbfadcf664cd9a81d67352c26ec9ee7ad
+commit 16fff65008eea62693bbae0911916f19b628ccb1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 10:50:38 2017 -0700
+Date:   Sun May 21 14:28:13 2017 -0700
 
-    fix smv
+    ignore out dirs
 
-M	apps/src/SMV.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	.gitignore
 ```
 
 Argon commit
@@ -199,4 +197,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-21_10-50-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 73367 | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-21_14-28-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 16fff | Argon- 029d9 | Virtualized- 3cee8
