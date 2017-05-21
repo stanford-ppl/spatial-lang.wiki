@@ -1,5 +1,5 @@
 
-Time elapsed: 123 minutes, 5 seconds
+Time elapsed: 119 minutes, 1 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,28 +91,13 @@ Time elapsed: 123 minutes, 5 seconds
 
 Spatial commit
 ```
-commit c06d648dfd06a42a1dde744c5d93f1aaf73d6395
-Merge: 449369d 1285bcf
+commit c1839cf89f07ef6ba91a909da21ef004a8d0d35f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 15:18:42 2017 -0700
+Date:   Sat May 20 19:10:21 2017 -0700
 
-    Merge remote-tracking branch 'origin/retime' into develop
+    fix lots of hangs with new stream datapath_en signalling
 
-commit 1285bcf49233cf107f6bf44316b614b13bd387fe
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 15:18:24 2017 -0700
-
-    fix missing _now_valid signals for other streams
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-
-commit b2a884f4b5af10e7ed55bf271dc30ae2053313ce
-Merge: 329a376 af97a1e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 11:30:21 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into retime
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -212,4 +197,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-20_15-18-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- c06d6 | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-20_19-10-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- c1839 | Argon- 029d9 | Virtualized- 3cee8
