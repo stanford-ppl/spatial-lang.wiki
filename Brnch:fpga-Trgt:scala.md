@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 14 seconds
+Time elapsed: 147 minutes, 31 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,12 +15,12 @@ Time elapsed: 59 minutes, 14 seconds
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
-**pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
 **pass.13_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
 
 
 # UNIT:
@@ -91,12 +91,13 @@ Time elapsed: 59 minutes, 14 seconds
 
 Spatial commit
 ```
-commit c1839cf89f07ef6ba91a909da21ef004a8d0d35f
+commit 5886bd0a89e0e2ad54bef299421947b44bec32aa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 19:10:21 2017 -0700
+Date:   Sun May 21 10:57:14 2017 -0700
 
-    fix lots of hangs with new stream datapath_en signalling
+    fix fsms
 
+M	bin/regression_functions.sh
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
@@ -197,4 +198,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-20_19-10-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- c1839 | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-21_11-20-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 5886b | Argon- 029d9 | Virtualized- 3cee8
