@@ -1,5 +1,5 @@
 
-Time elapsed: 326 minutes, 0 seconds
+Time elapsed: 87 minutes, 2 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -71,9 +71,9 @@ Time elapsed: 326 minutes, 0 seconds
 
 
 
-<----failed_execution_validation.2_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_ScatterGather.csv)  
-<----failed_execution_validation.1_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GatherStore.csv)  
-<--------failed_execution_nonexistent_validation.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SMV.csv)  
+**pass.2_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_ScatterGather.csv)  
+**pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GatherStore.csv)  
+**pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SMV.csv)  
 
 
 ***
@@ -91,13 +91,15 @@ Time elapsed: 326 minutes, 0 seconds
 
 Spatial commit
 ```
-commit c1839cf89f07ef6ba91a909da21ef004a8d0d35f
+commit 73367afbbfadcf664cd9a81d67352c26ec9ee7ad
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 19:10:21 2017 -0700
+Date:   Sun May 21 10:50:38 2017 -0700
 
-    fix lots of hangs with new stream datapath_en signalling
+    fix smv
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps/src/SMV.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
 ```
 
 Argon commit
@@ -197,4 +199,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-20_21-14-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- c1839 | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-21_10-50-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 73367 | Argon- 029d9 | Virtualized- 3cee8
