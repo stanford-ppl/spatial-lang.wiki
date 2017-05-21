@@ -1,5 +1,5 @@
 
-Time elapsed: 60 minutes, 38 seconds
+Time elapsed: 157 minutes, 58 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,14 +91,13 @@ Time elapsed: 60 minutes, 38 seconds
 
 Spatial commit
 ```
-commit 1285bcf49233cf107f6bf44316b614b13bd387fe
+commit c1839cf89f07ef6ba91a909da21ef004a8d0d35f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 15:18:24 2017 -0700
+Date:   Sat May 20 19:10:21 2017 -0700
 
-    fix missing _now_valid signals for other streams
+    fix lots of hangs with new stream datapath_en signalling
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -198,4 +197,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-20_15-18-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 1285b | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-20_19-32-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- c1839 | Argon- 029d9 | Virtualized- 3cee8
