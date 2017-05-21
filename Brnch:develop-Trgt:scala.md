@@ -1,5 +1,5 @@
 
-Time elapsed: 121 minutes, 16 seconds
+Time elapsed: 123 minutes, 5 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -91,79 +91,28 @@ Time elapsed: 121 minutes, 16 seconds
 
 Spatial commit
 ```
-commit 449369d55e30262bb48a24dc07145f0062dc3d39
-Merge: af97a1e 329a376
+commit c06d648dfd06a42a1dde744c5d93f1aaf73d6395
+Merge: 449369d 1285bcf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 11:30:43 2017 -0700
+Date:   Sat May 20 15:18:42 2017 -0700
 
     Merge remote-tracking branch 'origin/retime' into develop
 
-commit 329a376775f10853060e6bd629e314c28df327a6
+commit 1285bcf49233cf107f6bf44316b614b13bd387fe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 20 11:29:44 2017 -0700
+Date:   Sat May 20 15:18:24 2017 -0700
 
-    fix streaming interfaces finally maybe??
+    fix missing _now_valid signals for other streams
 
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 
-commit 5c39f10735df1feff5ed03cef71d6a0dcf9eca5a
+commit b2a884f4b5af10e7ed55bf271dc30ae2053313ce
+Merge: 329a376 af97a1e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 19 15:14:58 2017 -0700
+Date:   Sat May 20 11:30:21 2017 -0700
 
-    merge sobel branch up here
-
-M	argon
-M	scala-virtualized
-
-commit ef1dffa442a9bcd75927c2960eb093714b9403c9
-Merge: 50812fa 6f9128d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 19 15:14:35 2017 -0700
-
-    Merge branch 'fixStreamingSobel' into retime
-
-commit 50812fa11cc96a305429a69b127c81a8607ac0a4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 19 15:11:39 2017 -0700
-
-    unify nbuffer control connection logic and change linebuf to take explicit number of accesses arg
-
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit 6f9128d9229c1610946bd7722ff99ef42432e3da
-Author: kelayamatoz <tianzhao@tucson.Stanford.EDU>
-Date:   Fri May 12 15:46:30 2017 -0700
-
-    added testbench
-
-A	Top_tb.v
-
-commit be32f6047d75cf1f1e643768ba6dc8b9f95851c5
-Merge: dd3749e a12607d
-Author: kelayamatoz <tianzhao@tucson.Stanford.EDU>
-Date:   Fri May 12 15:07:39 2017 -0700
-
-    added supports for GPIO pins
-
-commit dd3749e5544e89c99b2d8728bca0257de3fd8c7e
-Author: kelayamatoz <tianzhao@tucson.Stanford.EDU>
-Date:   Thu May 11 20:20:53 2017 -0700
-
-    working on adding GPIO cores
-
-A	apps/src/BOStreamingSobel.scala
-M	apps/src/StreamingSobel.scala
-M	scala-virtualized
+    Merge remote-tracking branch 'origin/develop' into retime
 ```
 
 Argon commit
@@ -263,4 +212,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-20_11-30-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 44936 | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-20_15-18-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- c06d6 | Argon- 029d9 | Virtualized- 3cee8
