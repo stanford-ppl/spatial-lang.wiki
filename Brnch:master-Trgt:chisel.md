@@ -1,5 +1,5 @@
 
-Time elapsed: 86 minutes, 35 seconds
+Time elapsed: 141 minutes, 58 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -34,10 +34,11 @@ Time elapsed: 86 minutes, 35 seconds
 **pass.5_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MultiplexedWriteTest.csv)  
 **pass.4_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MixedIOTest.csv)  
 **pass.3_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_LUTTest.csv)  
-**pass.37_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MultiWriteBuffer.csv)  
-**pass.36_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DiagBanking.csv)  
-**pass.35_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SpecialMath.csv)  
-**pass.34_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FixPtMem.csv)  
+**pass.38_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MultiWriteBuffer.csv)  
+**pass.37_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DiagBanking.csv)  
+**pass.36_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SpecialMath.csv)  
+**pass.35_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FixPtMem.csv)  
+**pass.34_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MaskedWrite.csv)  
 **pass.33_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FixPtInOutArg.csv)  
 **pass.32_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FifoStackFSM.csv)  
 **pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DotProductFSM.csv)  
@@ -91,27 +92,70 @@ Time elapsed: 86 minutes, 35 seconds
 
 Spatial commit
 ```
-commit c78fbb3bef155fe3fa5e08ea8cfa8db85fc207c9
+commit 2c43d89f5464f20203073269b1f7b6a6a0079f85
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 18:18:14 2017 -0700
+Date:   Mon May 22 14:27:38 2017 -0700
 
-    fix LUT unit test
+    auto merge
 
-M	apps/src/UnitTests.scala
 M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
 ```
-commit 9df6b3c9ff08b5313ceab3b5ee70eb6256938d6a
+commit 3ffd9a0d1e613099aee698f079fd4e4878aa39dc
+Merge: 0371833 2bb03fe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 18:17:46 2017 -0700
+Date:   Mon May 22 14:27:29 2017 -0700
 
-    fix random in chisel
+    Merge remote-tracking branch 'origin/pre-master'
+
+commit 2bb03feb1f830836cbe584c99f2c8f2596cfe2e8
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon May 22 12:46:32 2017 -0700
+
+    implement shifts
 
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+
+commit b69826ffa2d81f84b49f32848e7448b62be19c81
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun May 21 21:43:03 2017 -0700
+
+    fix fixconvert
+
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+
+commit 096632274c9481e06cb2dc0696675c62ff747192
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun May 21 17:28:51 2017 -0700
+
+    fix fixpt const gen
+
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+
+commit 029d90d637d2b4f0fd1eeae88bfd2d1490d00301
+Merge: c78b1c7 9df6b3c
+Author: Matthew <mattfel@stanford.edu>
+Date:   Thu May 18 17:44:25 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fixStreamingSobel
+
+commit c78b1c7941fb061a7527f07827d332f7bdbb6a26
+Author: Matthew <mattfel@stanford.edu>
+Date:   Thu May 18 17:38:39 2017 -0700
+
+    fdix rand
+
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+
+commit f87f0513701ca96b21b4afe5bf5bb6db39842ac6
+Author: kelayamatoz <tianzhao@tucson.Stanford.EDU>
+Date:   Fri May 12 15:08:21 2017 -0700
+
+    added changes for gpio
+
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -129,4 +173,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-19_15-14-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- c78fb | Argon- 9df6b | Virtualized- 3cee8
+Creation Time- 2017-05-22_14-27-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 2c43d | Argon- 3ffd9 | Virtualized- 3cee8
