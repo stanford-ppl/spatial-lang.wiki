@@ -1,5 +1,5 @@
 
-Time elapsed: 171 minutes, 56 seconds
+Time elapsed: 86 minutes, 30 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -20,7 +20,7 @@ Time elapsed: 171 minutes, 56 seconds
 **pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProduct.csv)  
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_inner.csv)  
-<----------------failed_compile_backend_crash.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
+**pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
 
 
 # UNIT:
@@ -130,4 +130,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-21_21-43-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- c6053 | Argon- b6982 | Virtualized- 3cee8
+Creation Time- 2017-05-22_10-00-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- c6053 | Argon- b6982 | Virtualized- 3cee8
