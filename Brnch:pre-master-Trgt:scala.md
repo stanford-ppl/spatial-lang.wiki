@@ -1,5 +1,5 @@
 
-Time elapsed: 246 minutes, 12 seconds
+Time elapsed: 105 minutes, 47 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,13 +14,13 @@ Time elapsed: 246 minutes, 12 seconds
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MatMult_outer.csv)  
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_GDA.csv)  
+**pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_EdgeDetector.csv)  
 **pass.13_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_TRSM.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.2_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Differentiator.csv)  
 
 
 # UNIT:
@@ -130,4 +130,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-21_21-44-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- c6053 | Argon- b6982 | Virtualized- 3cee8
+Creation Time- 2017-05-22_11-18-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- c6053 | Argon- b6982 | Virtualized- 3cee8
