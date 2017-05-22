@@ -1,5 +1,5 @@
 
-Time elapsed: 191 minutes, 46 seconds
+Time elapsed: 348 minutes, 3 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -20,7 +20,7 @@ Time elapsed: 191 minutes, 46 seconds
 **pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_DotProduct.csv)  
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MatMult_inner.csv)  
-**pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Convolution_FPGA.csv)  
+<----------------failed_compile_backend_crash.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Convolution_FPGA.csv)  
 
 
 # UNIT:
@@ -34,10 +34,11 @@ Time elapsed: 191 minutes, 46 seconds
 **pass.5_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MultiplexedWriteTest.csv)  
 **pass.4_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MixedIOTest.csv)  
 **pass.3_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_LUTTest.csv)  
-**pass.37_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MultiWriteBuffer.csv)  
-**pass.36_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_DiagBanking.csv)  
-**pass.35_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SpecialMath.csv)  
-**pass.34_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_FixPtMem.csv)  
+**pass.38_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MultiWriteBuffer.csv)  
+**pass.37_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_DiagBanking.csv)  
+**pass.36_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SpecialMath.csv)  
+**pass.35_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_FixPtMem.csv)  
+**pass.34_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MaskedWrite.csv)  
 **pass.33_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_FixPtInOutArg.csv)  
 **pass.32_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_FifoStackFSM.csv)  
 **pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_DotProductFSM.csv)  
@@ -91,25 +92,25 @@ Time elapsed: 191 minutes, 46 seconds
 
 Spatial commit
 ```
-commit c78fbb3bef155fe3fa5e08ea8cfa8db85fc207c9
+commit c6053aed69c072c919a22435624e06173b4b7bc6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 18:18:14 2017 -0700
+Date:   Sun May 21 21:43:27 2017 -0700
 
-    fix LUT unit test
+    fix edgedetector by fixing casting of raw bits from field apply
 
-M	apps/src/UnitTests.scala
 M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 9df6b3c9ff08b5313ceab3b5ee70eb6256938d6a
+commit b69826ffa2d81f84b49f32848e7448b62be19c81
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 18:17:46 2017 -0700
+Date:   Sun May 21 21:43:03 2017 -0700
 
-    fix random in chisel
+    fix fixconvert
 
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
@@ -129,4 +130,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_22-46-57 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- c78fb | Argon- 9df6b | Virtualized- 3cee8
+Creation Time- 2017-05-21_21-44-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- c6053 | Argon- b6982 | Virtualized- 3cee8
