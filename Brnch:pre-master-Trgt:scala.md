@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 16 seconds
+Time elapsed: 179 minutes, 39 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -20,7 +20,7 @@ Time elapsed: 59 minutes, 16 seconds
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SGD_minibatch.csv)  
-**pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Convolution_FPGA.csv)  
 
 
 # UNIT:
@@ -34,10 +34,11 @@ Time elapsed: 59 minutes, 16 seconds
 **pass.5_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MultiplexedWriteTest.csv)  
 **pass.4_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MixedIOTest.csv)  
 **pass.3_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_LUTTest.csv)  
-**pass.37_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MultiWriteBuffer.csv)  
-**pass.36_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_DiagBanking.csv)  
-**pass.35_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SpecialMath.csv)  
-**pass.34_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_FixPtMem.csv)  
+**pass.38_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MultiWriteBuffer.csv)  
+**pass.37_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_DiagBanking.csv)  
+**pass.36_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SpecialMath.csv)  
+**pass.35_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_FixPtMem.csv)  
+**pass.34_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MaskedWrite.csv)  
 **pass.33_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_FixPtInOutArg.csv)  
 **pass.32_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_FifoStackFSM.csv)  
 **pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_DotProductFSM.csv)  
@@ -91,25 +92,26 @@ Time elapsed: 59 minutes, 16 seconds
 
 Spatial commit
 ```
-commit c78fbb3bef155fe3fa5e08ea8cfa8db85fc207c9
+commit 3cb05630cca16136934cd8ca19e7350084d5ab39
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 18:18:14 2017 -0700
+Date:   Sun May 21 17:29:29 2017 -0700
 
-    fix LUT unit test
+    fix fixpt grabbing from mems
 
 M	apps/src/UnitTests.scala
 M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 9df6b3c9ff08b5313ceab3b5ee70eb6256938d6a
+commit 096632274c9481e06cb2dc0696675c62ff747192
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 18:17:46 2017 -0700
+Date:   Sun May 21 17:28:51 2017 -0700
 
-    fix random in chisel
+    fix fixpt const gen
 
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
@@ -129,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-17_22-46-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- c78fb | Argon- 9df6b | Virtualized- 3cee8
+Creation Time- 2017-05-21_17-30-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 3cb05 | Argon- 09663 | Virtualized- 3cee8
