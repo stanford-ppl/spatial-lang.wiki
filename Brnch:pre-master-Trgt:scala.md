@@ -1,5 +1,5 @@
 
-Time elapsed: 179 minutes, 39 seconds
+Time elapsed: 246 minutes, 12 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,13 +14,13 @@ Time elapsed: 179 minutes, 39 seconds
 **pass.5_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MatMult_outer.csv)  
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_GDA.csv)  
-**pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_EdgeDetector.csv)  
 **pass.13_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_TRSM.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SGD_minibatch.csv)  
-<--------failed_execution_nonexistent_validation.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Convolution_FPGA.csv)  
+**pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.2_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Differentiator.csv)  
 
 
 # UNIT:
@@ -92,26 +92,25 @@ Time elapsed: 179 minutes, 39 seconds
 
 Spatial commit
 ```
-commit 3cb05630cca16136934cd8ca19e7350084d5ab39
+commit c6053aed69c072c919a22435624e06173b4b7bc6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 17:29:29 2017 -0700
+Date:   Sun May 21 21:43:27 2017 -0700
 
-    fix fixpt grabbing from mems
+    fix edgedetector by fixing casting of raw bits from field apply
 
-M	apps/src/UnitTests.scala
 M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 096632274c9481e06cb2dc0696675c62ff747192
+commit b69826ffa2d81f84b49f32848e7448b62be19c81
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 17:28:51 2017 -0700
+Date:   Sun May 21 21:43:03 2017 -0700
 
-    fix fixpt const gen
+    fix fixconvert
 
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
@@ -131,4 +130,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-21_17-30-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 3cb05 | Argon- 09663 | Virtualized- 3cee8
+Creation Time- 2017-05-21_21-44-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- c6053 | Argon- b6982 | Virtualized- 3cee8
