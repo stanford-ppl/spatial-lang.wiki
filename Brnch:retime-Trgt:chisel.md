@@ -1,5 +1,5 @@
 
-Time elapsed: 164 minutes, 50 seconds
+Time elapsed: 259 minutes, 2 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -34,10 +34,11 @@ Time elapsed: 164 minutes, 50 seconds
 **pass.5_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MultiplexedWriteTest.csv)  
 **pass.4_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MixedIOTest.csv)  
 **pass.3_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_LUTTest.csv)  
-**pass.37_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MultiWriteBuffer.csv)  
-**pass.36_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DiagBanking.csv)  
-**pass.35_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SpecialMath.csv)  
-**pass.34_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FixPtMem.csv)  
+**pass.38_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MultiWriteBuffer.csv)  
+**pass.37_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DiagBanking.csv)  
+**pass.36_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SpecialMath.csv)  
+**pass.35_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FixPtMem.csv)  
+**pass.34_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MaskedWrite.csv)  
 **pass.33_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FixPtInOutArg.csv)  
 **pass.32_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoStackFSM.csv)  
 **pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProductFSM.csv)  
@@ -91,95 +92,27 @@ Time elapsed: 164 minutes, 50 seconds
 
 Spatial commit
 ```
-commit 16fff65008eea62693bbae0911916f19b628ccb1
+commit c6053aed69c072c919a22435624e06173b4b7bc6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 14:28:13 2017 -0700
+Date:   Sun May 21 21:43:27 2017 -0700
 
-    ignore out dirs
+    fix edgedetector by fixing casting of raw bits from field apply
 
-M	.gitignore
+M	argon
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 029d90d637d2b4f0fd1eeae88bfd2d1490d00301
-Merge: c78b1c7 9df6b3c
-Author: Matthew <mattfel@stanford.edu>
-Date:   Thu May 18 17:44:25 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fixStreamingSobel
-
-commit 9df6b3c9ff08b5313ceab3b5ee70eb6256938d6a
+commit b69826ffa2d81f84b49f32848e7448b62be19c81
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 18:17:46 2017 -0700
+Date:   Sun May 21 21:43:03 2017 -0700
 
-    fix random in chisel
+    fix fixconvert
 
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-
-commit 609996c5160e89112aef7b8d4d55cea4a458c543
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 17 17:01:56 2017 -0700
-
-    fix verilator bug
-
-M	core/src/argon/codegen/cppgen/CppCodegen.scala
-
-commit bde3407d8495811fb0294c8cdfeeb67d122980bf
-Merge: aeb8f6a 5045294
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 15 19:03:43 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 5045294e8fd3ee15fcea3e497b7034bf7e94455e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon May 15 17:36:57 2017 -0700
-
-    added more debugging to scheduling
-
-M	core/src/argon/core/Exceptions.scala
-M	core/src/argon/core/Scheduling.scala
-M	core/src/argon/graphs/Graph.scala
-
-commit aeb8f6a126df75684ee98ec5510bbdf66cdc049d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 14 12:31:54 2017 -0700
-
-    add maxretime int
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit 09b6d83f939a739e858e8827b8410d2177f429d2
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Sun May 14 00:18:37 2017 -0700
-
-    Change Bound to Exp in access pattern metadata
-
-M	core/src/argon/analysis/AccessPatternAnalyzer.scala
-
-commit 88b933e33083089d538f4f300ed96127f324f7be
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 12 17:12:31 2017 -0700
-
-    remove method that was used in one placeo
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit f328507ee1601a581200b0ea818e71e5b6612fd2
-Merge: fb01a3a 5b0bdac
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 12 12:15:47 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
-
-commit fb01a3ac22b65bd7252380530bba028577742e27
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 12 11:03:44 2017 -0700
-
-    small update to cg
-
-M	core/src/argon/codegen/Codegen.scala
 ```
 
 Virtualized commit
@@ -197,4 +130,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-21_14-28-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 16fff | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-21_21-44-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- c6053 | Argon- b6982 | Virtualized- 3cee8
