@@ -1,5 +1,5 @@
 
-Time elapsed: 111 minutes, 40 seconds
+Time elapsed: 179 minutes, 31 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,12 +15,12 @@ Time elapsed: 111 minutes, 40 seconds
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
-**pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
 **pass.13_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
 
 
 # UNIT:
@@ -91,22 +91,13 @@ Time elapsed: 111 minutes, 40 seconds
 
 Spatial commit
 ```
-commit 1b2fbb1791f0be50bae7e92daee6083a7e2cc6eb
-Merge: 5886bd0 73367af
+commit 16fff65008eea62693bbae0911916f19b628ccb1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 10:57:56 2017 -0700
+Date:   Sun May 21 14:28:13 2017 -0700
 
-    Merge remote-tracking branch 'origin/retime' into develop
+    ignore out dirs
 
-commit 73367afbbfadcf664cd9a81d67352c26ec9ee7ad
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 10:50:38 2017 -0700
-
-    fix smv
-
-M	apps/src/SMV.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	.gitignore
 ```
 
 Argon commit
@@ -206,4 +197,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-21_10-58-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 1b2fb | Argon- 029d9 | Virtualized- 3cee8
+Creation Time- 2017-05-21_14-29-19 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 16fff | Argon- 029d9 | Virtualized- 3cee8
