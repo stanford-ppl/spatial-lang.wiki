@@ -1,5 +1,5 @@
 
-Time elapsed: 88 minutes, 40 seconds
+Time elapsed: 241 minutes, 37 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -92,18 +92,14 @@ Time elapsed: 88 minutes, 40 seconds
 
 Spatial commit
 ```
-commit dc6db05d850860e9db8e6f66989aa850f5dd5dc5
+commit 732e07ed40f02221042e694359c83cc780453abe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 22 12:47:10 2017 -0700
+Date:   Mon May 22 17:58:52 2017 -0700
 
-    implement shifts, deprecate Utils.Cat
+    fix unit test to use reset
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	apps/src/UnitTests.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
 ```
 
 Argon commit
@@ -132,4 +128,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-22_12-47-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- dc6db | Argon- 2bb03 | Virtualized- 3cee8
+Creation Time- 2017-05-22_18-01-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 732e0 | Argon- 2bb03 | Virtualized- 3cee8
