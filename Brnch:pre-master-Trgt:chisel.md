@@ -1,5 +1,5 @@
 
-Time elapsed: 241 minutes, 37 seconds
+Time elapsed: 255 minutes, 2 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -92,14 +92,13 @@ Time elapsed: 241 minutes, 37 seconds
 
 Spatial commit
 ```
-commit 732e07ed40f02221042e694359c83cc780453abe
+commit 4348524ffa118c3c0da0e11423e7d122e111e1a9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 22 17:58:52 2017 -0700
+Date:   Mon May 22 22:23:47 2017 -0700
 
-    fix unit test to use reset
+    implement reg reset in scala
 
-M	apps/src/UnitTests.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenReg.scala
 ```
 
 Argon commit
@@ -128,4 +127,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-22_18-01-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 732e0 | Argon- 2bb03 | Virtualized- 3cee8
+Creation Time- 2017-05-22_22-24-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 43485 | Argon- 2bb03 | Virtualized- 3cee8
