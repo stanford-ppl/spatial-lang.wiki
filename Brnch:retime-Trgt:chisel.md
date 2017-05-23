@@ -1,5 +1,5 @@
 
-Time elapsed: 259 minutes, 2 seconds
+Time elapsed: 219 minutes, 19 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -13,14 +13,14 @@ Time elapsed: 259 minutes, 2 seconds
 **pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD_minibatch.csv)  
 **pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD.csv)  
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
+**pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
 **pass.13_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
 **pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProduct.csv)  
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_inner.csv)  
-<----failed_execution_validation.3_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Differentiator.csv)  
-<----------------failed_compile_backend_crash.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolution_FPGA.csv)  
+**pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolution_FPGA.csv)  
 
 
 # UNIT:
@@ -92,25 +92,22 @@ Time elapsed: 259 minutes, 2 seconds
 
 Spatial commit
 ```
-commit c6053aed69c072c919a22435624e06173b4b7bc6
+commit caa9667d237840ce482b9df2482d4ec00fada5d2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 21:43:27 2017 -0700
+Date:   Mon May 22 15:25:09 2017 -0700
 
-    fix edgedetector by fixing casting of raw bits from field apply
+    try to fix convolution strangeness on retime branch
 
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit b69826ffa2d81f84b49f32848e7448b62be19c81
+commit 2bb03feb1f830836cbe584c99f2c8f2596cfe2e8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 21:43:03 2017 -0700
+Date:   Mon May 22 12:46:32 2017 -0700
 
-    fix fixconvert
+    implement shifts
 
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
@@ -130,4 +127,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-21_21-44-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- c6053 | Argon- b6982 | Virtualized- 3cee8
+Creation Time- 2017-05-22_15-25-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- caa96 | Argon- 2bb03 | Virtualized- 3cee8
