@@ -1,5 +1,5 @@
 
-Time elapsed: 86 minutes, 30 seconds
+Time elapsed: 152 minutes, 40 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -92,25 +92,23 @@ Time elapsed: 86 minutes, 30 seconds
 
 Spatial commit
 ```
-commit c6053aed69c072c919a22435624e06173b4b7bc6
+commit 732e07ed40f02221042e694359c83cc780453abe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 21:43:27 2017 -0700
+Date:   Mon May 22 17:58:52 2017 -0700
 
-    fix edgedetector by fixing casting of raw bits from field apply
+    fix unit test to use reset
 
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
 ```
-commit b69826ffa2d81f84b49f32848e7448b62be19c81
+commit 2bb03feb1f830836cbe584c99f2c8f2596cfe2e8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 21:43:03 2017 -0700
+Date:   Mon May 22 12:46:32 2017 -0700
 
-    fix fixconvert
+    implement shifts
 
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
@@ -130,4 +128,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-22_10-00-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- c6053 | Argon- b6982 | Virtualized- 3cee8
+Creation Time- 2017-05-22_17-59-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 732e0 | Argon- 2bb03 | Virtualized- 3cee8
