@@ -1,5 +1,5 @@
 
-Time elapsed: 60 minutes, 8 seconds
+Time elapsed: 59 minutes, 45 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -92,25 +92,22 @@ Time elapsed: 60 minutes, 8 seconds
 
 Spatial commit
 ```
-commit c6053aed69c072c919a22435624e06173b4b7bc6
+commit 4348524ffa118c3c0da0e11423e7d122e111e1a9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 21:43:27 2017 -0700
+Date:   Mon May 22 22:23:47 2017 -0700
 
-    fix edgedetector by fixing casting of raw bits from field apply
+    implement reg reset in scala
 
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenReg.scala
 ```
 
 Argon commit
 ```
-commit b69826ffa2d81f84b49f32848e7448b62be19c81
+commit 2bb03feb1f830836cbe584c99f2c8f2596cfe2e8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 21 21:43:03 2017 -0700
+Date:   Mon May 22 12:46:32 2017 -0700
 
-    fix fixconvert
+    implement shifts
 
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
@@ -130,4 +127,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-21_21-43-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- c6053 | Argon- b6982 | Virtualized- 3cee8
+Creation Time- 2017-05-23_10-52-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 43485 | Argon- 2bb03 | Virtualized- 3cee8
