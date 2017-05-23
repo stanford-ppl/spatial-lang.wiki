@@ -1,5 +1,5 @@
 
-Time elapsed: 110 minutes, 53 seconds
+Time elapsed: 59 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -92,13 +92,72 @@ Time elapsed: 110 minutes, 53 seconds
 
 Spatial commit
 ```
-commit 2c43d89f5464f20203073269b1f7b6a6a0079f85
+commit c152d4705f9d9ea06fe7036113502033afb91a9a
+Merge: 2c43d89 4348524
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 22 14:27:38 2017 -0700
+Date:   Tue May 23 09:50:04 2017 -0700
 
-    auto merge
+    Merge remote-tracking branch 'origin/pre-master'
 
-M	argon
+commit 4348524ffa118c3c0da0e11423e7d122e111e1a9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon May 22 22:23:47 2017 -0700
+
+    implement reg reset in scala
+
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenReg.scala
+
+commit 732e07ed40f02221042e694359c83cc780453abe
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon May 22 17:58:52 2017 -0700
+
+    fix unit test to use reset
+
+M	apps/src/UnitTests.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+
+commit d1bdab88b99ccce0f9f0ead76630dc1305d7c174
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon May 22 17:31:20 2017 -0700
+
+    add reset to registers
+
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
+M	spatial/core/src/spatial/analysis/NodeClasses.scala
+M	spatial/core/src/spatial/analysis/SpatialMetadata.scala
+M	spatial/core/src/spatial/api/Registers.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
+
+commit caa9667d237840ce482b9df2482d4ec00fada5d2
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon May 22 15:25:09 2017 -0700
+
+    try to fix convolution strangeness on retime branch
+
+M	bin/regression_functions.sh
+
+commit a3e482652eb4ff43704386940901dc0826e02883
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon May 22 15:19:33 2017 -0700
+
+    strange fix for differentiator
+
+M	apps/src/EdgeDetector.scala
+
+commit 3e935c1c0cb78d15cddc9254d2db7a41250ed73a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon May 22 15:10:19 2017 -0700
+
+    implement floor/ceil
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Makefile
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/scalagen/Data.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenMath.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenMath.scala
 ```
 
 Argon commit
@@ -173,4 +232,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-22_14-27-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 2c43d | Argon- 3ffd9 | Virtualized- 3cee8
+Creation Time- 2017-05-23_09-50-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- c152d | Argon- 3ffd9 | Virtualized- 3cee8
