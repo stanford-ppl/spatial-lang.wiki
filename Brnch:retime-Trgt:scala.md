@@ -1,5 +1,5 @@
 
-Time elapsed: 71 minutes, 45 seconds
+Time elapsed: 177 minutes, 51 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,12 +15,12 @@ Time elapsed: 71 minutes, 45 seconds
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
-**pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
 **pass.13_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TRSM.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
 
 
 # UNIT:
@@ -92,18 +92,13 @@ Time elapsed: 71 minutes, 45 seconds
 
 Spatial commit
 ```
-commit dc6db05d850860e9db8e6f66989aa850f5dd5dc5
+commit a3e482652eb4ff43704386940901dc0826e02883
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 22 12:47:10 2017 -0700
+Date:   Mon May 22 15:19:33 2017 -0700
 
-    implement shifts, deprecate Utils.Cat
+    strange fix for differentiator
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	apps/src/EdgeDetector.scala
 ```
 
 Argon commit
@@ -132,4 +127,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-22_14-02-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- dc6db | Argon- 2bb03 | Virtualized- 3cee8
+Creation Time- 2017-05-22_15-20-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- a3e48 | Argon- 2bb03 | Virtualized- 3cee8
