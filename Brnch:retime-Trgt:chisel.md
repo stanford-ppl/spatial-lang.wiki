@@ -1,5 +1,5 @@
 
-Time elapsed: 219 minutes, 19 seconds
+Time elapsed: 268 minutes, 32 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -92,13 +92,14 @@ Time elapsed: 219 minutes, 19 seconds
 
 Spatial commit
 ```
-commit caa9667d237840ce482b9df2482d4ec00fada5d2
+commit 732e07ed40f02221042e694359c83cc780453abe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 22 15:25:09 2017 -0700
+Date:   Mon May 22 17:58:52 2017 -0700
 
-    try to fix convolution strangeness on retime branch
+    fix unit test to use reset
 
-M	bin/regression_functions.sh
+M	apps/src/UnitTests.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -127,4 +128,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-22_15-25-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- caa96 | Argon- 2bb03 | Virtualized- 3cee8
+Creation Time- 2017-05-22_19-07-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 732e0 | Argon- 2bb03 | Virtualized- 3cee8
