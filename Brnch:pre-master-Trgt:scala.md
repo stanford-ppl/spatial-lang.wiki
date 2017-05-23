@@ -1,5 +1,5 @@
 
-Time elapsed: 125 minutes, 35 seconds
+Time elapsed: 201 minutes, 14 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,12 +15,12 @@ Time elapsed: 125 minutes, 35 seconds
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Differentiator.csv)  
+**pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_EdgeDetector.csv)  
 **pass.13_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_TRSM.csv)  
 **pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_TPCHQ6.csv)  
 **pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SYRK_col.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SGD_minibatch.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_EdgeDetector.csv)  
 
 
 # UNIT:
@@ -59,13 +59,13 @@ Time elapsed: 125 minutes, 35 seconds
 **pass.18_StackLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_StackLoadStore.csv)  
 **pass.17_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_FifoLoadStore.csv)  
 **pass.16_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_ParFifoLoad.csv)  
-**pass.15_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SingleFifoLoad.csv)  
 **pass.14_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SimpleTileLoadStore.csv)  
 **pass.13_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_DeviceMemcpy.csv)  
 **pass.12_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SimpleSequential.csv)  
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MemTest2D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SSV1D.csv)  
+<--------------------failed_app_spatial_compile.15_SingleFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SingleFifoLoad.csv)  
 
 
 # SPARSE:
@@ -92,19 +92,14 @@ Time elapsed: 125 minutes, 35 seconds
 
 Spatial commit
 ```
-commit 3e935c1c0cb78d15cddc9254d2db7a41250ed73a
+commit 732e07ed40f02221042e694359c83cc780453abe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 22 15:10:19 2017 -0700
+Date:   Mon May 22 17:58:52 2017 -0700
 
-    implement floor/ceil
+    fix unit test to use reset
 
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/Makefile
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/resources/scalagen/Data.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenMath.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenMath.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -133,4 +128,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-22_15-11-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 3e935 | Argon- 2bb03 | Virtualized- 3cee8
+Creation Time- 2017-05-22_18-01-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 732e0 | Argon- 2bb03 | Virtualized- 3cee8
