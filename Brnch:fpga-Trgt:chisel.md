@@ -1,5 +1,5 @@
 
-Time elapsed: 88 minutes, 14 seconds
+Time elapsed: 89 minutes, 31 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -92,24 +92,29 @@ Time elapsed: 88 minutes, 14 seconds
 
 Spatial commit
 ```
-commit 4348524ffa118c3c0da0e11423e7d122e111e1a9
+commit 6793c8e9bd9eb2b2ea8ef904323cc9834090fe54
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 22 22:23:47 2017 -0700
+Date:   Thu May 25 09:56:54 2017 -0700
 
-    implement reg reset in scala
+    add tensors and add fast numeric ops on regs
 
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenReg.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/src/spatial/api/DRAMs.scala
+M	spatial/core/src/spatial/api/HostTransfer.scala
+M	spatial/core/src/spatial/api/Matrix.scala
+M	spatial/core/src/spatial/api/Registers.scala
+M	spatial/core/src/spatial/api/StagedUtils.scala
 ```
 
 Argon commit
 ```
-commit 2bb03feb1f830836cbe584c99f2c8f2596cfe2e8
+commit 7508ca5208ee9f8cca36e4456ccf6995fdb007c1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 22 12:46:32 2017 -0700
+Date:   Tue May 23 17:46:01 2017 -0700
 
-    implement shifts
+    add Array.const
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/ops/ArraysExt.scala
 ```
 
 Virtualized commit
@@ -127,4 +132,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-23_15-30-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 43485 | Argon- 2bb03 | Virtualized- 3cee8
+Creation Time- 2017-05-25_09-57-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6793c | Argon- 7508c | Virtualized- 3cee8
