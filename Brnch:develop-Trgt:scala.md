@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 27 seconds
+Time elapsed: 125 minutes, 15 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -92,28 +92,25 @@ Time elapsed: 58 minutes, 27 seconds
 
 Spatial commit
 ```
-commit 09a1481a43535d91b9cb0659d808164513492fed
+commit 0716174a51bdfe600e744161f8599a9cf55b7fb3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 23 17:58:34 2017 -0700
+Date:   Thu May 25 11:17:51 2017 -0700
 
-    paralell reads on regfile and Array.const added
+    fix virtulazie macro on tensor prints
 
-M	apps/src/UnitTests.scala
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/api/StagedUtils.scala
 ```
 
 Argon commit
 ```
-commit 7508ca5208ee9f8cca36e4456ccf6995fdb007c1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 23 17:46:01 2017 -0700
+commit e666a87e551890e7ab35d0b7dcca509d5953adb0
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed May 24 15:06:37 2017 -0700
 
-    add Array.const
+    transformer minor fix
 
-M	core/src/argon/ops/ArraysExt.scala
+M	core/src/argon/transform/ForwardTransformer.scala
+M	core/src/argon/transform/Transformer.scala
 ```
 
 Virtualized commit
@@ -131,4 +128,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-23_17-58-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 09a14 | Argon- 7508c | Virtualized- 3cee8
+Creation Time- 2017-05-25_11-18-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 07161 | Argon- e666a | Virtualized- 3cee8
