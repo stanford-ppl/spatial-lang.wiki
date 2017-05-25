@@ -1,5 +1,5 @@
 
-Time elapsed: 60 minutes, 9 seconds
+Time elapsed: 61 minutes, 41 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -92,29 +92,25 @@ Time elapsed: 60 minutes, 9 seconds
 
 Spatial commit
 ```
-commit 6793c8e9bd9eb2b2ea8ef904323cc9834090fe54
+commit 0716174a51bdfe600e744161f8599a9cf55b7fb3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu May 25 09:56:54 2017 -0700
+Date:   Thu May 25 11:17:51 2017 -0700
 
-    add tensors and add fast numeric ops on regs
+    fix virtulazie macro on tensor prints
 
-M	apps/src/UnitTests.scala
-M	spatial/core/src/spatial/api/DRAMs.scala
-M	spatial/core/src/spatial/api/HostTransfer.scala
-M	spatial/core/src/spatial/api/Matrix.scala
-M	spatial/core/src/spatial/api/Registers.scala
 M	spatial/core/src/spatial/api/StagedUtils.scala
 ```
 
 Argon commit
 ```
-commit 7508ca5208ee9f8cca36e4456ccf6995fdb007c1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 23 17:46:01 2017 -0700
+commit e666a87e551890e7ab35d0b7dcca509d5953adb0
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed May 24 15:06:37 2017 -0700
 
-    add Array.const
+    transformer minor fix
 
-M	core/src/argon/ops/ArraysExt.scala
+M	core/src/argon/transform/ForwardTransformer.scala
+M	core/src/argon/transform/Transformer.scala
 ```
 
 Virtualized commit
@@ -132,4 +128,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-25_09-57-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 6793c | Argon- 7508c | Virtualized- 3cee8
+Creation Time- 2017-05-25_11-18-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 07161 | Argon- e666a | Virtualized- 3cee8
