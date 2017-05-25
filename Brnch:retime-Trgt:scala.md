@@ -1,5 +1,5 @@
 
-Time elapsed: 124 minutes, 20 seconds
+Time elapsed: 151 minutes, 2 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -92,24 +92,26 @@ Time elapsed: 124 minutes, 20 seconds
 
 Spatial commit
 ```
-commit 4348524ffa118c3c0da0e11423e7d122e111e1a9
+commit 129239f9296f0c9a6dd2942e490ed26fc69ab842
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 22 22:23:47 2017 -0700
+Date:   Thu May 25 11:54:51 2017 -0700
 
-    implement reg reset in scala
+    remove argin for bfs and fix layer reg
 
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenReg.scala
+M	apps/src/BFS.scala
+M	spatial/core/src/spatial/api/SpatialExceptions.scala
 ```
 
 Argon commit
 ```
-commit 2bb03feb1f830836cbe584c99f2c8f2596cfe2e8
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 22 12:46:32 2017 -0700
+commit e666a87e551890e7ab35d0b7dcca509d5953adb0
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed May 24 15:06:37 2017 -0700
 
-    implement shifts
+    transformer minor fix
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/transform/ForwardTransformer.scala
+M	core/src/argon/transform/Transformer.scala
 ```
 
 Virtualized commit
@@ -127,4 +129,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-23_15-31-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 43485 | Argon- 2bb03 | Virtualized- 3cee8
+Creation Time- 2017-05-25_11-55-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 12923 | Argon- e666a | Virtualized- 3cee8
