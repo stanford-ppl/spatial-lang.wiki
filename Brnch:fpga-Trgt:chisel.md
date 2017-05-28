@@ -1,5 +1,5 @@
 
-Time elapsed: 88 minutes, 22 seconds
+Time elapsed: 88 minutes, 21 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -20,7 +20,7 @@ Time elapsed: 88 minutes, 22 seconds
 **pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
 **pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
 **pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
-<----failed_execution_validation.0_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
+**pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 
 
 # UNIT:
@@ -93,17 +93,15 @@ Time elapsed: 88 minutes, 22 seconds
 
 Spatial commit
 ```
-commit 6098fdeee316351dec0c801b1a53c58d6ad1156b
+commit b037b22c1d8876743a9e16ddd6ed54295cd857fb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 27 11:14:15 2017 -0700
+Date:   Sat May 27 17:16:00 2017 -0700
 
-    revamped regfiles in chisel for infinite dimesions
+    finally fixed stupid convolution. dump_en was the issue
 
 M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -135,4 +133,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-27_11-14-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6098f | Argon- 4a75d | Virtualized- 3cee8
+Creation Time- 2017-05-27_17-21-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- b037b | Argon- 4a75d | Virtualized- 3cee8
