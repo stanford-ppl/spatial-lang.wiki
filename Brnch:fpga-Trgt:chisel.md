@@ -1,5 +1,5 @@
 
-Time elapsed: 88 minutes, 21 seconds
+Time elapsed: 87 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -93,15 +93,22 @@ Time elapsed: 88 minutes, 21 seconds
 
 Spatial commit
 ```
-commit b037b22c1d8876743a9e16ddd6ed54295cd857fb
+commit 86f1dde7a5e943a5ba605f68b45237015b149db4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 27 17:16:00 2017 -0700
+Date:   Sun May 28 12:55:15 2017 -0700
 
-    finally fixed stupid convolution. dump_en was the issue
+    revamp fifo and filos to support multiwriters
 
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/MemController.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/FILO.scala
 M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/MemController.scala
+M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -133,4 +140,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-27_17-21-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- b037b | Argon- 4a75d | Virtualized- 3cee8
+Creation Time- 2017-05-28_12-55-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 86f1d | Argon- 4a75d | Virtualized- 3cee8
