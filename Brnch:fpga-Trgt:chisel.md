@@ -1,5 +1,5 @@
 
-Time elapsed: 89 minutes, 22 seconds
+Time elapsed: 114 minutes, 12 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -94,17 +94,16 @@ Time elapsed: 89 minutes, 22 seconds
 
 Spatial commit
 ```
-commit 6896c1168d7740597c2f8cd5d861df4f017aba44
+commit 6b1a0a06b1a04e8f42369e9361c1e6f714c2b64f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 28 18:43:01 2017 -0700
+Date:   Mon May 29 14:23:10 2017 -0700
 
-    fix minor bugs to get AES validating
+    add reshaping and transpose to matrix apis
 
 M	apps/src/MachSuite.scala
-M	apps/src/MatMults.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	apps/src/SMV.scala
+M	spatial/core/resources/scalagen/Data.scala
+M	spatial/core/src/spatial/api/Matrix.scala
 ```
 
 Argon commit
@@ -136,4 +135,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-29_10-03-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6896c | Argon- 4a75d | Virtualized- 3cee8
+Creation Time- 2017-05-29_14-23-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6b1a0 | Argon- 4a75d | Virtualized- 3cee8
