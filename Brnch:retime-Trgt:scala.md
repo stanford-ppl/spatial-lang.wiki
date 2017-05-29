@@ -1,5 +1,5 @@
 
-Time elapsed: 138 minutes, 32 seconds
+Time elapsed: 103 minutes, 44 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,20 +7,21 @@ Time elapsed: 138 minutes, 32 seconds
 
 
 
-**pass.9_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD.csv)  
-**pass.8_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProduct.csv)  
-**pass.7_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_OuterProduct.csv)  
-**pass.6_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
+**pass.9_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProduct.csv)  
+**pass.8_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_OuterProduct.csv)  
+**pass.7_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
+**pass.6_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
-**pass.13_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TRSM.csv)  
-**pass.12_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
-**pass.11_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
-**pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
+**pass.14_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TRSM.csv)  
+**pass.13_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
+**pass.12_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
+**pass.11_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
+**pass.10_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.5_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
+<----------------failed_compile_backend_crash.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_AES.csv)  
 
 
 # UNIT:
@@ -93,21 +94,17 @@ Time elapsed: 138 minutes, 32 seconds
 
 Spatial commit
 ```
-commit c2c75fc2f5feb5f66e1525cddcbf1bb8ca9e2f5b
-Merge: 44dfd77 86a0dd5
+commit 6896c1168d7740597c2f8cd5d861df4f017aba44
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 28 13:05:03 2017 -0700
+Date:   Sun May 28 18:43:01 2017 -0700
 
-    merge
+    fix minor bugs to get AES validating
 
-commit 86a0dd5c069915c8ec583c4806f32e5fbe2ed7e1
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri May 26 16:11:06 2017 -0700
-
-    Allow sequential writing to FIFO - may not be supported by Chisel yet
-
-M	apps/src/VideoStabilization.scala
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
+M	apps/src/MachSuite.scala
+M	apps/src/MatMults.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -139,4 +136,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-28_16-25-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- c2c75 | Argon- 4a75d | Virtualized- 3cee8
+Creation Time- 2017-05-29_10-20-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 6896c | Argon- 4a75d | Virtualized- 3cee8
