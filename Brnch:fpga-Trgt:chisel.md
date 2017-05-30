@@ -1,5 +1,5 @@
 
-Time elapsed: 91 minutes, 59 seconds
+Time elapsed: 92 minutes, 31 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -47,7 +47,6 @@ Time elapsed: 91 minutes, 59 seconds
 **pass.31_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
 **pass.30_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
-**pass.29_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
 **pass.28_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ChangingCtrMax.csv)  
 **pass.27_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SequentialWrites.csv)  
 **pass.26_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce2D.csv)  
@@ -69,6 +68,7 @@ Time elapsed: 91 minutes, 59 seconds
 **pass.11_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest2D.csv)  
 **pass.10_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SSV1D.csv)  
+<----------------failed_compile_backend_crash.29_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
 
 
 # SPARSE:
@@ -95,27 +95,25 @@ Time elapsed: 91 minutes, 59 seconds
 
 Spatial commit
 ```
-commit 099dc1fb2960a4fdadd58020cf92fc278cae52bc
+commit 67b24990e6228240bbeefd05182b686fe5dc421e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 23:35:40 2017 -0700
+Date:   Tue May 30 13:41:08 2017 -0700
 
-    fix viterbi arg required
+    hopefully fixed SMV, and more generally issue with retimed fifo deq
 
-M	apps/src/MachSuite.scala
+M	apps/src/SMV.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
 ```
 
 Argon commit
 ```
-commit 4a75de8c6eb967c2f842d20a474af40f2fa39a56
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 26 11:02:04 2017 -0700
+commit 74078d777de63f7e5f77ba3033d7c4c1142888bf
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue May 30 00:16:13 2017 -0700
 
-    fix some cpp fixpt typing and make array const declaration an apply
+    Added stageIsolatedBlock
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
-M	core/src/argon/ops/ArraysExt.scala
-M	core/src/argon/ops/FixPt.scala
+M	core/src/argon/core/Blocks.scala
 ```
 
 Virtualized commit
@@ -133,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-29_23-35-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 099dc | Argon- 4a75d | Virtualized- 3cee8
+Creation Time- 2017-05-30_13-41-30 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 67b24 | Argon- 74078 | Virtualized- 3cee8
