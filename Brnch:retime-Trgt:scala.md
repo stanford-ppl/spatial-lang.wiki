@@ -1,5 +1,5 @@
 
-Time elapsed: 119 minutes, 17 seconds
+Time elapsed: 249 minutes, 31 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,20 +7,21 @@ Time elapsed: 119 minutes, 17 seconds
 
 
 
-**pass.9_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProduct.csv)  
-**pass.8_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_OuterProduct.csv)  
-**pass.7_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
-**pass.6_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
+**pass.9_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_OuterProduct.csv)  
+**pass.8_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
+**pass.7_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
-**pass.14_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TRSM.csv)  
-**pass.13_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
-**pass.12_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
-**pass.11_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
-**pass.10_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD.csv)  
+**pass.15_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TRSM.csv)  
+**pass.14_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
+**pass.13_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
+**pass.12_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
+**pass.11_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD.csv)  
+**pass.10_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProduct.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.6_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Viterbi.csv)  
 <--------failed_execution_nonexistent_validation.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_AES.csv)  
 
 
@@ -46,7 +47,6 @@ Time elapsed: 119 minutes, 17 seconds
 **pass.31_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BasicCondFSM.csv)  
 **pass.30_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BasicFSM.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_InOutArg.csv)  
-**pass.29_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FifoPushPop.csv)  
 **pass.28_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_ChangingCtrMax.csv)  
 **pass.27_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SequentialWrites.csv)  
 **pass.26_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BlockReduce2D.csv)  
@@ -68,6 +68,7 @@ Time elapsed: 119 minutes, 17 seconds
 **pass.11_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MemTest2D.csv)  
 **pass.10_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MemTest1D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SSV1D.csv)  
+<--------failed_execution_nonexistent_validation.29_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FifoPushPop.csv)  
 
 
 # SPARSE:
@@ -94,16 +95,13 @@ Time elapsed: 119 minutes, 17 seconds
 
 Spatial commit
 ```
-commit 6b1a0a06b1a04e8f42369e9361c1e6f714c2b64f
+commit 099dc1fb2960a4fdadd58020cf92fc278cae52bc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 14:23:10 2017 -0700
+Date:   Mon May 29 23:35:40 2017 -0700
 
-    add reshaping and transpose to matrix apis
+    fix viterbi arg required
 
 M	apps/src/MachSuite.scala
-M	apps/src/SMV.scala
-M	spatial/core/resources/scalagen/Data.scala
-M	spatial/core/src/spatial/api/Matrix.scala
 ```
 
 Argon commit
@@ -135,4 +133,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-29_14-23-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 6b1a0 | Argon- 4a75d | Virtualized- 3cee8
+Creation Time- 2017-05-29_23-38-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 099dc | Argon- 4a75d | Virtualized- 3cee8
