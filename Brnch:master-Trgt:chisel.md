@@ -1,5 +1,5 @@
 
-Time elapsed: 323 minutes, 18 seconds
+Time elapsed: 481 minutes, 3 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,19 +7,21 @@ Time elapsed: 323 minutes, 18 seconds
 
 
 
-**pass.9_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_outer.csv)  
-**pass.8_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TRSM.csv)  
-**pass.7_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SYRK_col.csv)  
-**pass.6_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD_minibatch.csv)  
-**pass.5_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD.csv)  
-**pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Kmeans.csv)  
+**pass.9_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SYRK_col.csv)  
+**pass.8_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD_minibatch.csv)  
+**pass.7_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD.csv)  
+**pass.6_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Kmeans.csv)  
+**pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Viterbi.csv)  
+**pass.4_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_AES.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TPCHQ6.csv)  
-**pass.13_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GDA.csv)  
-**pass.12_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DotProduct.csv)  
-**pass.11_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_OuterProduct.csv)  
-**pass.10_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_inner.csv)  
+**pass.15_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GDA.csv)  
+**pass.14_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DotProduct.csv)  
+**pass.13_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_OuterProduct.csv)  
+**pass.12_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_inner.csv)  
+**pass.11_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_outer.csv)  
+**pass.10_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TRSM.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Convolution_FPGA.csv)  
 
 
@@ -93,108 +95,80 @@ Time elapsed: 323 minutes, 18 seconds
 
 Spatial commit
 ```
-commit 8e612aff255b4aa1b1629ee86b434ce6dd9faee6
-Merge: f97da25 c2c75fc
+commit 0a2851af4095a5043b381e8add034369b30ca1fc
+Merge: 8e612af 099dc1f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 28 13:33:53 2017 -0700
+Date:   Mon May 29 23:43:47 2017 -0700
 
-    fix multiwrite fifo
+    Manual merge fix
 
-commit c2c75fc2f5feb5f66e1525cddcbf1bb8ca9e2f5b
-Merge: 44dfd77 86a0dd5
+commit 099dc1fb2960a4fdadd58020cf92fc278cae52bc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 28 13:05:03 2017 -0700
+Date:   Mon May 29 23:35:40 2017 -0700
 
-    merge
+    fix viterbi arg required
 
-commit 44dfd778f496be39d86f2d2862a6b04b43485755
+M	apps/src/MachSuite.scala
+
+commit 33f6a49f8e6f8f2c7ebbd088f79347b9ac3202c7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 28 13:04:22 2017 -0700
+Date:   Mon May 29 23:05:54 2017 -0700
 
-    fix multipusher and multienqer
+    fix chisel doing something very wrong for 0.U.asSInt
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
 
-commit 86f1dde7a5e943a5ba605f68b45237015b149db4
+commit d015b0dc94253a7f69d1f7e70d33bd85bf55f714
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 28 12:55:15 2017 -0700
+Date:   Mon May 29 22:43:49 2017 -0700
 
-    revamp fifo and filos to support multiwriters
+    fix fifo bug
 
 M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/MemController.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/FILO.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/MemController.scala
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 
-commit b037b22c1d8876743a9e16ddd6ed54295cd857fb
+commit f958f9ca37bc51fc5b6de1d03b33521bbb5043e5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 27 17:16:00 2017 -0700
+Date:   Mon May 29 19:19:37 2017 -0700
 
-    finally fixed stupid convolution. dump_en was the issue
+    change all counters to be sints so we can have loops that count backwards
 
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-
-commit 6098fdeee316351dec0c801b1a53c58d6ad1156b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat May 27 11:14:15 2017 -0700
-
-    revamped regfiles in chisel for infinite dimesions
-
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit 86a0dd5c069915c8ec583c4806f32e5fbe2ed7e1
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri May 26 16:11:06 2017 -0700
-
-    Allow sequential writing to FIFO - may not be supported by Chisel yet
-
-M	apps/src/VideoStabilization.scala
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-
-commit 946bb46f13d18042b5b2926f936558dc12ea67d9
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 26 14:22:39 2017 -0700
-
-    fix reg test hopefully, string parsing issue
-
+M	apps/src/MachSuite.scala
 M	apps/src/UnitTests.scala
-
-commit 75ff5f1a7b269605796508f3a169b124184b88dd
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 26 11:39:21 2017 -0700
-
-    add aes
-
-A	apps/src/MachSuite.scala
-
-commit 6475d771c832bc0e7914fc084ba2ad53ae8f74b1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 26 11:03:01 2017 -0700
-
-    work on aes and some changes to codegen
-
-M	apps/src/BFS.scala
-M	apps/src/MatMults.scala
-M	apps/src/UnitTests.scala
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Counter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+
+commit 6b1a0a06b1a04e8f42369e9361c1e6f714c2b64f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon May 29 14:23:10 2017 -0700
+
+    add reshaping and transpose to matrix apis
+
+M	apps/src/MachSuite.scala
+M	apps/src/SMV.scala
+M	spatial/core/resources/scalagen/Data.scala
+M	spatial/core/src/spatial/api/Matrix.scala
+
+commit 6896c1168d7740597c2f8cd5d861df4f017aba44
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun May 28 18:43:01 2017 -0700
+
+    fix minor bugs to get AES validating
+
+M	apps/src/MachSuite.scala
+M	apps/src/MatMults.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
@@ -235,4 +209,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-28_13-34-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 8e612 | Argon- 0baf4 | Virtualized- 3cee8
+Creation Time- 2017-05-29_23-43-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 0a285 | Argon- 0baf4 | Virtualized- 3cee8
