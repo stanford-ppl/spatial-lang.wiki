@@ -1,5 +1,5 @@
 Compile times (in seconds) by commit (0 = failure)
-times, 0, 15.8900, 15.4590, 16.2310, 16.3820, 16.2700, 16.9180, 17.8700, 16.4780, 16.8750, 16.6190
+times, 0, 15.8900, 15.4590, 16.2310, 16.3820, 16.2700, 16.9180, 17.8700, 16.4780, 16.8750, 16.6190, 17.7880
 Spatial be506 | Argon 09b6d 
 Spatial c78fb | Argon 9df6b 
 Spatial 3cb05 | Argon 09663 
@@ -10,3 +10,4 @@ Spatial 3e935 | Argon 2bb03
 Spatial 732e0 | Argon 2bb03 
 Spatial 43485 | Argon 2bb03 
 Spatial 09a14 | Argon 7508c 
+Spatial 099dc | Argon 4a75d 
