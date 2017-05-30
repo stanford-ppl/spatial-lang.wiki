@@ -1,5 +1,5 @@
 
-Time elapsed: 216 minutes, 43 seconds
+Time elapsed: 295 minutes, 15 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,19 +7,20 @@ Time elapsed: 216 minutes, 43 seconds
 
 
 
-**pass.9_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TRSM.csv)  
-**pass.8_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
-**pass.7_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD_minibatch.csv)  
-**pass.6_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD.csv)  
-**pass.5_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
+**pass.9_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
+**pass.8_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD_minibatch.csv)  
+**pass.7_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD.csv)  
+**pass.6_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
+**pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Viterbi.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
-**pass.14_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
-**pass.13_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProduct.csv)  
-**pass.12_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_OuterProduct.csv)  
-**pass.11_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_inner.csv)  
-**pass.10_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_outer.csv)  
+**pass.15_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
+**pass.14_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProduct.csv)  
+**pass.13_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_OuterProduct.csv)  
+**pass.12_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_inner.csv)  
+**pass.11_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_outer.csv)  
+**pass.10_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TRSM.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolution_FPGA.csv)  
 <----------------failed_compile_backend_crash.4_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
 
@@ -94,16 +95,13 @@ Time elapsed: 216 minutes, 43 seconds
 
 Spatial commit
 ```
-commit 6b1a0a06b1a04e8f42369e9361c1e6f714c2b64f
+commit 099dc1fb2960a4fdadd58020cf92fc278cae52bc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 14:23:10 2017 -0700
+Date:   Mon May 29 23:35:40 2017 -0700
 
-    add reshaping and transpose to matrix apis
+    fix viterbi arg required
 
 M	apps/src/MachSuite.scala
-M	apps/src/SMV.scala
-M	spatial/core/resources/scalagen/Data.scala
-M	spatial/core/src/spatial/api/Matrix.scala
 ```
 
 Argon commit
@@ -135,4 +133,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-29_14-23-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 6b1a0 | Argon- 4a75d | Virtualized- 3cee8
+Creation Time- 2017-05-29_23-38-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 099dc | Argon- 4a75d | Virtualized- 3cee8
