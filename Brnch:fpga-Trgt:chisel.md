@@ -1,5 +1,5 @@
 
-Time elapsed: 307 minutes, 6 seconds
+Time elapsed: 104 minutes, 16 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -46,7 +46,6 @@ Time elapsed: 307 minutes, 6 seconds
 **pass.31_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
 **pass.30_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
-**pass.29_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
 **pass.28_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ChangingCtrMax.csv)  
 **pass.27_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SequentialWrites.csv)  
 **pass.26_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BlockReduce2D.csv)  
@@ -60,14 +59,15 @@ Time elapsed: 307 minutes, 6 seconds
 **pass.19_StackLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_StackLoadStore.csv)  
 **pass.18_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoadStore.csv)  
 **pass.17_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ParFifoLoad.csv)  
-**pass.16_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
 **pass.15_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleTileLoadStore.csv)  
 **pass.14_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DeviceMemcpy.csv)  
 **pass.13_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SimpleSequential.csv)  
-**pass.12_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 **pass.11_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest2D.csv)  
 **pass.10_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SSV1D.csv)  
+<----failed_execution_validation.29_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
+<----------------failed_compile_backend_crash.16_SingleFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SingleFifoLoad.csv)  
+<----------------failed_compile_backend_crash.12_FifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 
 
 # SPARSE:
@@ -94,16 +94,27 @@ Time elapsed: 307 minutes, 6 seconds
 
 Spatial commit
 ```
-commit 6b1a0a06b1a04e8f42369e9361c1e6f714c2b64f
+commit f958f9ca37bc51fc5b6de1d03b33521bbb5043e5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 14:23:10 2017 -0700
+Date:   Mon May 29 19:19:37 2017 -0700
 
-    add reshaping and transpose to matrix apis
+    change all counters to be sints so we can have loops that count backwards
 
 M	apps/src/MachSuite.scala
-M	apps/src/SMV.scala
-M	spatial/core/resources/scalagen/Data.scala
-M	spatial/core/src/spatial/api/Matrix.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Counter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 ```
 
 Argon commit
@@ -135,4 +146,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-29_14-23-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6b1a0 | Argon- 4a75d | Virtualized- 3cee8
+Creation Time- 2017-05-29_19-19-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- f958f | Argon- 4a75d | Virtualized- 3cee8
