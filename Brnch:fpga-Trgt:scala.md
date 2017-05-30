@@ -1,5 +1,5 @@
 
-Time elapsed: 57 minutes, 46 seconds
+Time elapsed: 93 minutes, 58 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -94,14 +94,13 @@ Time elapsed: 57 minutes, 46 seconds
 
 Spatial commit
 ```
-commit d015b0dc94253a7f69d1f7e70d33bd85bf55f714
+commit 33f6a49f8e6f8f2c7ebbd088f79347b9ac3202c7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 22:43:49 2017 -0700
+Date:   Mon May 29 23:05:54 2017 -0700
 
-    fix fifo bug
+    fix chisel doing something very wrong for 0.U.asSInt
 
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
 ```
 
 Argon commit
@@ -133,4 +132,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-29_22-44-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- d015b | Argon- 4a75d | Virtualized- 3cee8
+Creation Time- 2017-05-29_23-07-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 33f6a | Argon- 4a75d | Virtualized- 3cee8
