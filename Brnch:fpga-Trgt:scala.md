@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 9 seconds
+Time elapsed: 57 minutes, 46 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -94,27 +94,14 @@ Time elapsed: 58 minutes, 9 seconds
 
 Spatial commit
 ```
-commit f958f9ca37bc51fc5b6de1d03b33521bbb5043e5
+commit d015b0dc94253a7f69d1f7e70d33bd85bf55f714
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 19:19:37 2017 -0700
+Date:   Mon May 29 22:43:49 2017 -0700
 
-    change all counters to be sints so we can have loops that count backwards
+    fix fifo bug
 
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
 M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Counter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 ```
 
 Argon commit
@@ -146,4 +133,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-29_19-19-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- f958f | Argon- 4a75d | Virtualized- 3cee8
+Creation Time- 2017-05-29_22-44-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- d015b | Argon- 4a75d | Virtualized- 3cee8
