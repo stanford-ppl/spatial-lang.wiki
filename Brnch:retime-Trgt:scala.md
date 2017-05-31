@@ -1,5 +1,5 @@
 
-Time elapsed: 745 minutes, 21 seconds
+Time elapsed: 799 minutes, 21 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -95,14 +95,14 @@ Time elapsed: 745 minutes, 21 seconds
 
 Spatial commit
 ```
-commit f32d03e47048807513ab1671d410ba4a05a04502
+commit 0c9fce25a25e8a2bda8d7ffda6fccd75b7b87508
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 17:21:54 2017 -0700
+Date:   Tue May 30 17:34:10 2017 -0700
 
-    fix typo in reg
+    add stencil2d for debugging
 
 M	apps/src/MachSuite.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
@@ -131,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_17-22-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- f32d0 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-30_17-34-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 0c9fc | Argon- 74078 | Virtualized- 3cee8
