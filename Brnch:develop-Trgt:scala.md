@@ -1,5 +1,5 @@
 
-Time elapsed: 549 minutes, 53 seconds
+Time elapsed: 861 minutes, 51 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -95,13 +95,14 @@ Time elapsed: 549 minutes, 53 seconds
 
 Spatial commit
 ```
-commit 3d002f5274e6073c94ca2809092663de3f219249
+commit 0c9fce25a25e8a2bda8d7ffda6fccd75b7b87508
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 15:16:57 2017 -0700
+Date:   Tue May 30 17:34:10 2017 -0700
 
-    revert fifo par wirter port
+    add stencil2d for debugging
 
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	apps/src/MachSuite.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
@@ -130,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_15-17-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 3d002 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-30_17-35-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 0c9fc | Argon- 74078 | Virtualized- 3cee8
