@@ -1,5 +1,5 @@
 
-Time elapsed: 295 minutes, 15 seconds
+Time elapsed: 347 minutes, 1 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -11,7 +11,6 @@ Time elapsed: 295 minutes, 15 seconds
 **pass.8_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD_minibatch.csv)  
 **pass.7_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD.csv)  
 **pass.6_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
-**pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Viterbi.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
@@ -22,7 +21,8 @@ Time elapsed: 295 minutes, 15 seconds
 **pass.11_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_outer.csv)  
 **pass.10_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TRSM.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolution_FPGA.csv)  
-<----------------failed_compile_backend_crash.4_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
+<----failed_execution_validation.5_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Viterbi.csv)  
+<--------failed_execution_nonexistent_validation.4_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
 
 
 # UNIT:
@@ -77,7 +77,7 @@ Time elapsed: 295 minutes, 15 seconds
 
 **pass.2_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_ScatterGather.csv)  
 **pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GatherStore.csv)  
-<--------failed_execution_nonexistent_validation.0_SMV[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SMV.csv)  
+**pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SMV.csv)  
 
 
 ***
@@ -95,27 +95,25 @@ Time elapsed: 295 minutes, 15 seconds
 
 Spatial commit
 ```
-commit 099dc1fb2960a4fdadd58020cf92fc278cae52bc
+commit 0c9fce25a25e8a2bda8d7ffda6fccd75b7b87508
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 23:35:40 2017 -0700
+Date:   Tue May 30 17:34:10 2017 -0700
 
-    fix viterbi arg required
+    add stencil2d for debugging
 
 M	apps/src/MachSuite.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
 ```
-commit 4a75de8c6eb967c2f842d20a474af40f2fa39a56
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 26 11:02:04 2017 -0700
+commit 74078d777de63f7e5f77ba3033d7c4c1142888bf
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue May 30 00:16:13 2017 -0700
 
-    fix some cpp fixpt typing and make array const declaration an apply
+    Added stageIsolatedBlock
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
-M	core/src/argon/ops/ArraysExt.scala
-M	core/src/argon/ops/FixPt.scala
+M	core/src/argon/core/Blocks.scala
 ```
 
 Virtualized commit
@@ -133,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-29_23-38-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 099dc | Argon- 4a75d | Virtualized- 3cee8
+Creation Time- 2017-05-30_17-34-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 0c9fc | Argon- 74078 | Virtualized- 3cee8
