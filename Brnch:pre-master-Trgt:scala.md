@@ -1,5 +1,5 @@
 
-Time elapsed: 453 minutes, 59 seconds
+Time elapsed: 678 minutes, 15 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -95,14 +95,13 @@ Time elapsed: 453 minutes, 59 seconds
 
 Spatial commit
 ```
-commit 67b24990e6228240bbeefd05182b686fe5dc421e
+commit 3d002f5274e6073c94ca2809092663de3f219249
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 13:41:08 2017 -0700
+Date:   Tue May 30 15:16:57 2017 -0700
 
-    hopefully fixed SMV, and more generally issue with retimed fifo deq
+    revert fifo par wirter port
 
-M	apps/src/SMV.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
 ```
 
 Argon commit
@@ -131,4 +130,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_13-51-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 67b24 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-30_15-20-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 3d002 | Argon- 74078 | Virtualized- 3cee8
