@@ -1,5 +1,5 @@
 
-Time elapsed: 481 minutes, 3 seconds
+Time elapsed: 382 minutes, 15 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -95,103 +95,63 @@ Time elapsed: 481 minutes, 3 seconds
 
 Spatial commit
 ```
-commit 0a2851af4095a5043b381e8add034369b30ca1fc
-Merge: 8e612af 099dc1f
+commit 8b1390681a579a66c67fa92bd45a336635be2a7f
+Merge: bf09fad 3d002f5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 23:43:47 2017 -0700
+Date:   Tue May 30 15:20:41 2017 -0700
 
-    Manual merge fix
+    Merge remote-tracking branch 'origin/pre-master'
 
-commit 099dc1fb2960a4fdadd58020cf92fc278cae52bc
+commit 3d002f5274e6073c94ca2809092663de3f219249
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 23:35:40 2017 -0700
+Date:   Tue May 30 15:16:57 2017 -0700
 
-    fix viterbi arg required
-
-M	apps/src/MachSuite.scala
-
-commit 33f6a49f8e6f8f2c7ebbd088f79347b9ac3202c7
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 23:05:54 2017 -0700
-
-    fix chisel doing something very wrong for 0.U.asSInt
-
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-
-commit d015b0dc94253a7f69d1f7e70d33bd85bf55f714
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 22:43:49 2017 -0700
-
-    fix fifo bug
+    revert fifo par wirter port
 
 M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 
-commit f958f9ca37bc51fc5b6de1d03b33521bbb5043e5
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 19:19:37 2017 -0700
+commit e8011899f67a11d2f62865c132ffa88c8e8e625a
+Merge: 67b2499 34d0e62
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue May 30 14:35:53 2017 -0700
 
-    change all counters to be sints so we can have loops that count backwards
+    Merge remote-tracking branch 'origin/compile' into develop
 
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Counter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+commit 34d0e62a071df2ac4e6b9404a1d66ba859b33696
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue May 30 14:35:26 2017 -0700
 
-commit 6b1a0a06b1a04e8f42369e9361c1e6f714c2b64f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 14:23:10 2017 -0700
+    Fixed bugs in retiming
 
-    add reshaping and transpose to matrix apis
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 
-M	apps/src/MachSuite.scala
-M	apps/src/SMV.scala
-M	spatial/core/resources/scalagen/Data.scala
-M	spatial/core/src/spatial/api/Matrix.scala
+commit 741f4046ec565637d27dcc3f393bb99359120551
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue May 30 00:29:42 2017 -0700
 
-commit 6896c1168d7740597c2f8cd5d861df4f017aba44
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 28 18:43:01 2017 -0700
+    Fix memory analyzer warning on LUTs with no writers
 
-    fix minor bugs to get AES validating
-
-M	apps/src/MachSuite.scala
-M	apps/src/MatMults.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
+M	spatial/core/src/spatial/analysis/NodeClasses.scala
 ```
 
 Argon commit
 ```
-commit 0baf4dfcd737afdfaf4b474759f22b3510356c6c
-Merge: 3cc907b 4a75de8
+commit e9740b87349e940cdc952e4c0fc39a5580cc6057
+Merge: 0baf4df 74078d7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 28 13:06:36 2017 -0700
+Date:   Tue May 30 12:16:51 2017 -0700
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 4a75de8c6eb967c2f842d20a474af40f2fa39a56
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri May 26 11:02:04 2017 -0700
+commit 74078d777de63f7e5f77ba3033d7c4c1142888bf
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue May 30 00:16:13 2017 -0700
 
-    fix some cpp fixpt typing and make array const declaration an apply
+    Added stageIsolatedBlock
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
-M	core/src/argon/ops/ArraysExt.scala
-M	core/src/argon/ops/FixPt.scala
+M	core/src/argon/core/Blocks.scala
 ```
 
 Virtualized commit
@@ -209,4 +169,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-29_23-43-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 0a285 | Argon- 0baf4 | Virtualized- 3cee8
+Creation Time- 2017-05-30_15-20-47 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 8b139 | Argon- e9740 | Virtualized- 3cee8
