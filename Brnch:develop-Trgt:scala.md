@@ -1,5 +1,5 @@
 
-Time elapsed: 123 minutes, 56 seconds
+Time elapsed: 337 minutes, 14 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -95,14 +95,14 @@ Time elapsed: 123 minutes, 56 seconds
 
 Spatial commit
 ```
-commit b78d12262afd43acaab479cc28177ffdb6cbcc22
+commit 67b24990e6228240bbeefd05182b686fe5dc421e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 12:12:26 2017 -0700
+Date:   Tue May 30 13:41:08 2017 -0700
 
-    make fifopushpop harder
+    hopefully fixed SMV, and more generally issue with retimed fifo deq
 
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
+M	apps/src/SMV.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
 ```
 
 Argon commit
@@ -131,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_12-12-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- b78d1 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-30_13-41-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 67b24 | Argon- 74078 | Virtualized- 3cee8
