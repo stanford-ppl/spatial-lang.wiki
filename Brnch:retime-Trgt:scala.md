@@ -1,5 +1,5 @@
 
-Time elapsed: 614 minutes, 41 seconds
+Time elapsed: 696 minutes, 54 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -95,13 +95,14 @@ Time elapsed: 614 minutes, 41 seconds
 
 Spatial commit
 ```
-commit 3d002f5274e6073c94ca2809092663de3f219249
+commit c4312dd07a4ccdf42ea864ba7cd383a9ab5be1f1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 15:16:57 2017 -0700
+Date:   Tue May 30 16:58:56 2017 -0700
 
-    revert fifo par wirter port
+    fix aes temporarily for retime
 
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	apps/src/MachSuite.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -130,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_15-19-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 3d002 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-30_17-07-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- c4312 | Argon- 74078 | Virtualized- 3cee8
