@@ -1,5 +1,5 @@
 
-Time elapsed: 696 minutes, 54 seconds
+Time elapsed: 745 minutes, 21 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -95,11 +95,11 @@ Time elapsed: 696 minutes, 54 seconds
 
 Spatial commit
 ```
-commit c4312dd07a4ccdf42ea864ba7cd383a9ab5be1f1
+commit f32d03e47048807513ab1671d410ba4a05a04502
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 16:58:56 2017 -0700
+Date:   Tue May 30 17:21:54 2017 -0700
 
-    fix aes temporarily for retime
+    fix typo in reg
 
 M	apps/src/MachSuite.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
@@ -131,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_17-07-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- c4312 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-30_17-22-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- f32d0 | Argon- 74078 | Virtualized- 3cee8
