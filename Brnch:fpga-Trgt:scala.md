@@ -1,5 +1,5 @@
 
-Time elapsed: 921 minutes, 27 seconds
+Time elapsed: 59 minutes, 55 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -21,8 +21,8 @@ Time elapsed: 921 minutes, 27 seconds
 **pass.11_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
 **pass.10_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.6_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Viterbi.csv)  
-<--------failed_execution_nonexistent_validation.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
+<----failed_execution_validation.6_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Viterbi.csv)  
+<----failed_execution_validation.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
 
 
 # UNIT:
@@ -68,7 +68,7 @@ Time elapsed: 921 minutes, 27 seconds
 **pass.11_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest2D.csv)  
 **pass.10_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest1D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
-<--------failed_execution_nonexistent_validation.29_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
+<----failed_execution_validation.29_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
 
 
 # SPARSE:
@@ -95,14 +95,17 @@ Time elapsed: 921 minutes, 27 seconds
 
 Spatial commit
 ```
-commit 0c9fce25a25e8a2bda8d7ffda6fccd75b7b87508
+commit 07ee64ee2172e34244d32aeb9ccd7c2e62b675b3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 17:34:10 2017 -0700
+Date:   Wed May 31 12:26:55 2017 -0700
 
-    add stencil2d for debugging
+    fix some regression annoyances and work on reduction loops in retiming
 
 M	apps/src/MachSuite.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	apps/src/UnitTests.scala
+M	bin/receive.sh
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -131,4 +134,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_17-38-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 0c9fc | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-31_12-38-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 07ee6 | Argon- 74078 | Virtualized- 3cee8
