@@ -1,5 +1,5 @@
 
-Time elapsed: 242 minutes, 8 seconds
+Time elapsed: 277 minutes, 4 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -13,7 +13,6 @@ Time elapsed: 242 minutes, 8 seconds
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
-**pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
 **pass.15_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
 **pass.14_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 **pass.13_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
@@ -23,6 +22,7 @@ Time elapsed: 242 minutes, 8 seconds
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
 <--------failed_execution_nonexistent_validation.6_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Viterbi.csv)  
 <--------failed_execution_nonexistent_validation.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
+<--------------------failed_app_spatial_compile.1_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
 
 
 # UNIT:
@@ -95,14 +95,14 @@ Time elapsed: 242 minutes, 8 seconds
 
 Spatial commit
 ```
-commit b78d12262afd43acaab479cc28177ffdb6cbcc22
+commit 67b24990e6228240bbeefd05182b686fe5dc421e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 12:12:26 2017 -0700
+Date:   Tue May 30 13:41:08 2017 -0700
 
-    make fifopushpop harder
+    hopefully fixed SMV, and more generally issue with retimed fifo deq
 
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
+M	apps/src/SMV.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
 ```
 
 Argon commit
@@ -131,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_12-16-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- b78d1 | Argon- e9740 | Virtualized- 3cee8
+Creation Time- 2017-05-30_13-41-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 67b24 | Argon- 74078 | Virtualized- 3cee8
