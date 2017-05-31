@@ -1,5 +1,5 @@
 
-Time elapsed: 535 minutes, 9 seconds
+Time elapsed: 91 minutes, 56 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,6 +12,7 @@ Time elapsed: 535 minutes, 9 seconds
 **pass.7_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
 **pass.6_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 **pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Viterbi.csv)  
+**pass.4_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_AES.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
@@ -22,7 +23,6 @@ Time elapsed: 535 minutes, 9 seconds
 **pass.11_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 **pass.10_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.4_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_AES.csv)  
 
 
 # UNIT:
@@ -95,14 +95,17 @@ Time elapsed: 535 minutes, 9 seconds
 
 Spatial commit
 ```
-commit 0c9fce25a25e8a2bda8d7ffda6fccd75b7b87508
+commit 07ee64ee2172e34244d32aeb9ccd7c2e62b675b3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 17:34:10 2017 -0700
+Date:   Wed May 31 12:26:55 2017 -0700
 
-    add stencil2d for debugging
+    fix some regression annoyances and work on reduction loops in retiming
 
 M	apps/src/MachSuite.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	apps/src/UnitTests.scala
+M	bin/receive.sh
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -131,4 +134,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_17-38-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0c9fc | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-31_12-38-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 07ee6 | Argon- 74078 | Virtualized- 3cee8
