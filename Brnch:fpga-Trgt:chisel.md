@@ -1,5 +1,5 @@
 
-Time elapsed: 97 minutes, 11 seconds
+Time elapsed: 535 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,7 +12,6 @@ Time elapsed: 97 minutes, 11 seconds
 **pass.7_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
 **pass.6_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 **pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Viterbi.csv)  
-**pass.4_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_AES.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
@@ -23,6 +22,7 @@ Time elapsed: 97 minutes, 11 seconds
 **pass.11_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 **pass.10_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.4_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_AES.csv)  
 
 
 # UNIT:
@@ -95,13 +95,14 @@ Time elapsed: 97 minutes, 11 seconds
 
 Spatial commit
 ```
-commit 3d002f5274e6073c94ca2809092663de3f219249
+commit 0c9fce25a25e8a2bda8d7ffda6fccd75b7b87508
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 15:16:57 2017 -0700
+Date:   Tue May 30 17:34:10 2017 -0700
 
-    revert fifo par wirter port
+    add stencil2d for debugging
 
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	apps/src/MachSuite.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
@@ -130,4 +131,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_15-17-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 3d002 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-30_17-38-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0c9fc | Argon- 74078 | Virtualized- 3cee8
