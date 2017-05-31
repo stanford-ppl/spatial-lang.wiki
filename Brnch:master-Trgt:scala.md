@@ -1,5 +1,5 @@
 
-Time elapsed: 514 minutes, 16 seconds
+Time elapsed: 739 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -95,98 +95,45 @@ Time elapsed: 514 minutes, 16 seconds
 
 Spatial commit
 ```
-commit bf09fadd2f0dbee97fcfe23cfc98950eeff878c2
-Merge: a6d7638 67b2499
+commit 8b1390681a579a66c67fa92bd45a336635be2a7f
+Merge: bf09fad 3d002f5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 13:51:55 2017 -0700
+Date:   Tue May 30 15:20:41 2017 -0700
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 67b24990e6228240bbeefd05182b686fe5dc421e
+commit 3d002f5274e6073c94ca2809092663de3f219249
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 13:41:08 2017 -0700
+Date:   Tue May 30 15:16:57 2017 -0700
 
-    hopefully fixed SMV, and more generally issue with retimed fifo deq
+    revert fifo par wirter port
 
-M	apps/src/SMV.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
 
-commit 3a02a80f315352eb6ca76930237d2c38fbed13da
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 12:22:17 2017 -0700
-
-    remerge machsuite
-
-M	apps/src/MachSuite.scala
-
-commit b78d12262afd43acaab479cc28177ffdb6cbcc22
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 12:12:26 2017 -0700
-
-    make fifopushpop harder
-
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-
-commit 0d3b5b077048ed1fdef65512ce4fda88906d9524
-Merge: 099dc1f edbbbac
+commit e8011899f67a11d2f62865c132ffa88c8e8e625a
+Merge: 67b2499 34d0e62
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue May 30 00:16:56 2017 -0700
+Date:   Tue May 30 14:35:53 2017 -0700
 
     Merge remote-tracking branch 'origin/compile' into develop
 
-commit edbbbacec87d9a60ac35b89fefa6cdf3548c2bb6
+commit 34d0e62a071df2ac4e6b9404a1d66ba859b33696
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue May 30 00:16:34 2017 -0700
+Date:   Tue May 30 14:35:26 2017 -0700
 
-    Fix for issue #94
+    Fixed bugs in retiming
 
-D	apps/src/DocTests.scala
-M	argon
-M	spatial/core/src/spatial/analysis/DimensionAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
+
+commit 741f4046ec565637d27dcc3f393bb99359120551
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue May 30 00:29:42 2017 -0700
+
+    Fix memory analyzer warning on LUTs with no writers
+
+M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
 M	spatial/core/src/spatial/analysis/NodeClasses.scala
-M	spatial/core/src/spatial/analysis/UnrolledControlAnalyzer.scala
-M	spatial/core/src/spatial/api/Controllers.scala
-M	spatial/core/src/spatial/api/DRAMs.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenDRAM.scala
-M	spatial/core/src/spatial/codegen/dotgen/DotGenDRAM.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenDRAM.scala
-M	spatial/core/src/spatial/codegen/simgen/SimGenDRAM.scala
-
-commit 4c079737877285b32396c431acd91fbe7f14c02e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon May 29 23:39:48 2017 -0700
-
-    Move DocTests -why was it in the top directory??
-
-A	apps/src/DocTests.scala
-
-commit b0307c1ec9d1f8c041afb7340eed28389b3c0432
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon May 29 23:39:28 2017 -0700
-
-    Move DocTests - why was it in the top directory??
-
-D	DocTests.scala
-M	apps/src/UnitTests.scala
-
-commit 56a6579cd39b94a765a335437804712c7374065e
-Merge: ede83fb 6896c11
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Mon May 29 23:31:43 2017 -0700
-
-    merge
-
-commit ede83fbc80d7849f4e08f5722da513f599f1a6d1
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu May 25 20:16:37 2017 -0700
-
-    minor fixes with switch
-
-M	apps/src/VideoStabilization.scala
-M	spatial/core/src/spatial/api/Switches.scala
-M	spatial/core/src/spatial/transform/SwitchTransformer.scala
 ```
 
 Argon commit
@@ -222,4 +169,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_13-52-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- bf09f | Argon- e9740 | Virtualized- 3cee8
+Creation Time- 2017-05-30_15-20-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 8b139 | Argon- e9740 | Virtualized- 3cee8
