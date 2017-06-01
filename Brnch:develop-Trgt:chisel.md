@@ -1,5 +1,5 @@
 
-Time elapsed: 439 minutes, 51 seconds
+Time elapsed: 90 minutes, 54 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,6 +12,7 @@ Time elapsed: 439 minutes, 51 seconds
 **pass.7_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SGD.csv)  
 **pass.6_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Kmeans.csv)  
 **pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Viterbi.csv)  
+**pass.4_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_AES.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TPCHQ6.csv)  
@@ -22,7 +23,6 @@ Time elapsed: 439 minutes, 51 seconds
 **pass.11_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MatMult_outer.csv)  
 **pass.10_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TRSM.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.4_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_AES.csv)  
 
 
 # UNIT:
@@ -30,7 +30,7 @@ Time elapsed: 439 minutes, 51 seconds
 
 
 **pass.9_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Niter.csv)  
-**pass.8_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FileSplitter.csv)  
+**pass.8_ArbitraryLambda**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_ArbitraryLambda.csv)  
 **pass.7_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BubbledWriteTest.csv)  
 **pass.6_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MultiplexedWriteTest.csv)  
 **pass.5_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MixedIOTest.csv)  
@@ -95,14 +95,24 @@ Time elapsed: 439 minutes, 51 seconds
 
 Spatial commit
 ```
-commit 0c9fce25a25e8a2bda8d7ffda6fccd75b7b87508
+commit 03ed299bb3615bc8bc0a2fda9a812884d7011e6d
+Merge: 2753574 4ac33af
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 17:34:10 2017 -0700
+Date:   Wed May 31 15:19:38 2017 -0700
 
-    add stencil2d for debugging
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 4ac33affab61ad5c02f4e64d1c1f4b74348a41f1
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed May 31 15:19:22 2017 -0700
+
+    fix reduction loops in retiming when nod doing fixptsum
 
 M	apps/src/MachSuite.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
 ```
 
 Argon commit
@@ -131,4 +141,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_17-35-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 0c9fc | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-31_15-19-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 03ed2 | Argon- 74078 | Virtualized- 3cee8
