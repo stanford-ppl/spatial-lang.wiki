@@ -1,5 +1,5 @@
 
-Time elapsed: 60 minutes, 29 seconds
+Time elapsed: 60 minutes, 13 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -22,7 +22,7 @@ Time elapsed: 60 minutes, 29 seconds
 **pass.10_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProduct.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
 <----failed_execution_validation.6_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Viterbi.csv)  
-<----failed_execution_validation.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_AES.csv)  
+<--------------------failed_app_spatial_compile.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_AES.csv)  
 
 
 # UNIT:
@@ -95,35 +95,41 @@ Time elapsed: 60 minutes, 29 seconds
 
 Spatial commit
 ```
-commit 03ed299bb3615bc8bc0a2fda9a812884d7011e6d
-Merge: 2753574 4ac33af
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 15:19:38 2017 -0700
+commit e9b60bd91d5d0ab6fdd96348c40dfac2942b1051
+Merge: 03ed299 b333f9c
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed May 31 15:55:47 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    Merge remote-tracking branch 'origin/compile' into develop
 
-commit 4ac33affab61ad5c02f4e64d1c1f4b74348a41f1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 15:19:22 2017 -0700
+commit b333f9ca24429085162b0ddd94890b9f5526fd8b
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed May 31 15:55:20 2017 -0700
 
-    fix reduction loops in retiming when nod doing fixptsum
+    Fix issue #92 - switches now remain in the IR through code generation, replace (or are in addition to) functionality of one-hot mux
 
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
+M	argon
+M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
+M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
+M	spatial/core/src/spatial/analysis/NodeClasses.scala
+M	spatial/core/src/spatial/api/Switches.scala
+A	spatial/core/src/spatial/codegen/scalagen/ScalaGenSwitch.scala
+M	spatial/core/src/spatial/transform/SwitchFlattener.scala
+M	spatial/core/src/spatial/transform/SwitchTransformer.scala
+M	spatial/core/src/spatial/transform/UnitPipeTransformer.scala
 ```
 
 Argon commit
 ```
-commit 74078d777de63f7e5f77ba3033d7c4c1142888bf
+commit 2a9c16274cc92d14592a0dea3f195cae98654ca0
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue May 30 00:16:13 2017 -0700
+Date:   Wed May 31 15:54:37 2017 -0700
 
-    Added stageIsolatedBlock
+    Added mt to ifThenElse
 
-M	core/src/argon/core/Blocks.scala
+M	core/src/argon/ops/IfThenElse.scala
 ```
 
 Virtualized commit
@@ -141,4 +147,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-31_15-19-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 03ed2 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-31_22-26-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- e9b60 | Argon- 2a9c1 | Virtualized- 3cee8
