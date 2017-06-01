@@ -1,5 +1,5 @@
 
-Time elapsed: 91 minutes, 43 seconds
+Time elapsed: 88 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,7 +12,6 @@ Time elapsed: 91 minutes, 43 seconds
 **pass.7_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
 **pass.6_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
 **pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Viterbi.csv)  
-**pass.4_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_AES.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
@@ -23,6 +22,7 @@ Time elapsed: 91 minutes, 43 seconds
 **pass.11_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 **pass.10_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
+<--------------------failed_app_spatial_compile.4_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_AES.csv)  
 
 
 # UNIT:
@@ -40,11 +40,8 @@ Time elapsed: 91 minutes, 43 seconds
 **pass.38_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DiagBanking.csv)  
 **pass.37_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SpecialMath.csv)  
 **pass.36_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtMem.csv)  
-**pass.35_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MaskedWrite.csv)  
 **pass.34_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtInOutArg.csv)  
-**pass.33_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoStackFSM.csv)  
 **pass.32_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProductFSM.csv)  
-**pass.31_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
 **pass.30_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
 **pass.29_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
@@ -69,6 +66,9 @@ Time elapsed: 91 minutes, 43 seconds
 **pass.11_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest2D.csv)  
 **pass.10_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SSV1D.csv)  
+<----------------failed_compile_backend_crash.35_MaskedWrite[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MaskedWrite.csv)  
+<----------------failed_compile_backend_crash.33_FifoStackFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoStackFSM.csv)  
+<----------------failed_compile_backend_crash.31_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
 
 
 # SPARSE:
@@ -95,28 +95,31 @@ Time elapsed: 91 minutes, 43 seconds
 
 Spatial commit
 ```
-commit 4ac33affab61ad5c02f4e64d1c1f4b74348a41f1
+commit 81893729555661a76397f793d613011039d70c45
+Merge: 9ba8ee0 c276fe4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 15:19:22 2017 -0700
+Date:   Wed May 31 18:05:20 2017 -0700
 
-    fix reduction loops in retiming when nod doing fixptsum
+    Merge branch 'fpga' of github.com:stanford-ppl/spatial-lang into fpga
 
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
+commit c276fe451bb92f62eb5d797307e9a1b49a9c174d
+Author: Matthew <mattfel@stanford.edu>
+Date:   Wed May 31 16:28:05 2017 -0700
+
+    change regfile to take doubles, not floats
+
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 ```
 
 Argon commit
 ```
-commit 74078d777de63f7e5f77ba3033d7c4c1142888bf
+commit 2a9c16274cc92d14592a0dea3f195cae98654ca0
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue May 30 00:16:13 2017 -0700
+Date:   Wed May 31 15:54:37 2017 -0700
 
-    Added stageIsolatedBlock
+    Added mt to ifThenElse
 
-M	core/src/argon/core/Blocks.scala
+M	core/src/argon/ops/IfThenElse.scala
 ```
 
 Virtualized commit
@@ -134,4 +137,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-31_15-19-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 4ac33 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-31_18-05-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 81893 | Argon- 2a9c1 | Virtualized- 3cee8
