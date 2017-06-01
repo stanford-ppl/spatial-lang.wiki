@@ -1,5 +1,5 @@
 
-Time elapsed: 286 minutes, 15 seconds
+Time elapsed: 91 minutes, 48 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -30,7 +30,7 @@ Time elapsed: 286 minutes, 15 seconds
 
 
 **pass.9_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Niter.csv)  
-**pass.8_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_FileSplitter.csv)  
+**pass.8_ArbitraryLambda**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_ArbitraryLambda.csv)  
 **pass.7_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_BubbledWriteTest.csv)  
 **pass.6_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MultiplexedWriteTest.csv)  
 **pass.5_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MixedIOTest.csv)  
@@ -95,13 +95,24 @@ Time elapsed: 286 minutes, 15 seconds
 
 Spatial commit
 ```
-commit 3d002f5274e6073c94ca2809092663de3f219249
+commit 03ed299bb3615bc8bc0a2fda9a812884d7011e6d
+Merge: 2753574 4ac33af
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 15:16:57 2017 -0700
+Date:   Wed May 31 15:19:38 2017 -0700
 
-    revert fifo par wirter port
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+commit 4ac33affab61ad5c02f4e64d1c1f4b74348a41f1
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed May 31 15:19:22 2017 -0700
+
+    fix reduction loops in retiming when nod doing fixptsum
+
+M	apps/src/MachSuite.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
 ```
 
 Argon commit
@@ -130,4 +141,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_15-20-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 3d002 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-31_15-20-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 03ed2 | Argon- 74078 | Virtualized- 3cee8
