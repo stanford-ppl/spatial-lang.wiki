@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 53 seconds
+Time elapsed: 59 minutes, 30 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -30,7 +30,7 @@ Time elapsed: 59 minutes, 53 seconds
 
 
 **pass.9_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Niter.csv)  
-**pass.8_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FileSplitter.csv)  
+**pass.8_ArbitraryLambda**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ArbitraryLambda.csv)  
 **pass.7_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BubbledWriteTest.csv)  
 **pass.6_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MultiplexedWriteTest.csv)  
 **pass.5_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MixedIOTest.csv)  
@@ -95,33 +95,24 @@ Time elapsed: 59 minutes, 53 seconds
 
 Spatial commit
 ```
-commit 27535745fdd21e4c962a784f18977146044d0314
-Merge: 4999423 07ee64e
+commit 03ed299bb3615bc8bc0a2fda9a812884d7011e6d
+Merge: 2753574 4ac33af
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 12:39:07 2017 -0700
+Date:   Wed May 31 15:19:38 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 07ee64ee2172e34244d32aeb9ccd7c2e62b675b3
+commit 4ac33affab61ad5c02f4e64d1c1f4b74348a41f1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 12:26:55 2017 -0700
+Date:   Wed May 31 15:19:22 2017 -0700
 
-    fix some regression annoyances and work on reduction loops in retiming
+    fix reduction loops in retiming when nod doing fixptsum
 
 M	apps/src/MachSuite.scala
 M	apps/src/UnitTests.scala
-M	bin/receive.sh
-M	bin/regression_functions.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-
-commit 64f955bfee018b15e7a6a396df4ec54b3495a776
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 10:43:43 2017 -0700
-
-    refix the empty readers.............. again
-
-M	bin/ezgit.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
 ```
 
 Argon commit
@@ -150,4 +141,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-31_12-39-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 27535 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-31_15-19-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 03ed2 | Argon- 74078 | Virtualized- 3cee8
