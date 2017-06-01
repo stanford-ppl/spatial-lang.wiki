@@ -1,5 +1,5 @@
 
-Time elapsed: 94 minutes, 32 seconds
+Time elapsed: 90 minutes, 19 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -10,7 +10,6 @@ Time elapsed: 94 minutes, 32 seconds
 **pass.9_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
 **pass.7_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD.csv)  
 **pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Viterbi.csv)  
-**pass.4_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
 **pass.15_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
 **pass.13_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_OuterProduct.csv)  
 **pass.11_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_outer.csv)  
@@ -23,6 +22,7 @@ Time elapsed: 94 minutes, 32 seconds
 <----failed_execution_validation.1_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
 <----failed_execution_validation.14_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProduct.csv)  
 <----failed_execution_validation.12_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_inner.csv)  
+<--------------------failed_app_spatial_compile.4_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
 
 
 # UNIT:
@@ -38,10 +38,7 @@ Time elapsed: 94 minutes, 32 seconds
 **pass.39_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MultiWriteBuffer.csv)  
 **pass.37_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SpecialMath.csv)  
 **pass.36_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FixPtMem.csv)  
-**pass.35_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MaskedWrite.csv)  
 **pass.34_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FixPtInOutArg.csv)  
-**pass.33_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoStackFSM.csv)  
-**pass.31_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicCondFSM.csv)  
 **pass.30_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicFSM.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_InOutArg.csv)  
 **pass.27_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SequentialWrites.csv)  
@@ -69,6 +66,9 @@ Time elapsed: 94 minutes, 32 seconds
 <----failed_execution_validation.17_ParFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_ParFifoLoad.csv)  
 <----failed_execution_validation.16_SingleFifoLoad[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SingleFifoLoad.csv)  
 <----failed_execution_validation.0_SSV1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SSV1D.csv)  
+<--------------------failed_app_spatial_compile.35_MaskedWrite[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MaskedWrite.csv)  
+<--------------------failed_app_spatial_compile.33_FifoStackFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoStackFSM.csv)  
+<--------------------failed_app_spatial_compile.31_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicCondFSM.csv)  
 
 
 # SPARSE:
@@ -95,35 +95,41 @@ Time elapsed: 94 minutes, 32 seconds
 
 Spatial commit
 ```
-commit 03ed299bb3615bc8bc0a2fda9a812884d7011e6d
-Merge: 2753574 4ac33af
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 15:19:38 2017 -0700
+commit e9b60bd91d5d0ab6fdd96348c40dfac2942b1051
+Merge: 03ed299 b333f9c
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed May 31 15:55:47 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    Merge remote-tracking branch 'origin/compile' into develop
 
-commit 4ac33affab61ad5c02f4e64d1c1f4b74348a41f1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 15:19:22 2017 -0700
+commit b333f9ca24429085162b0ddd94890b9f5526fd8b
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed May 31 15:55:20 2017 -0700
 
-    fix reduction loops in retiming when nod doing fixptsum
+    Fix issue #92 - switches now remain in the IR through code generation, replace (or are in addition to) functionality of one-hot mux
 
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
+M	argon
+M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
+M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
+M	spatial/core/src/spatial/analysis/NodeClasses.scala
+M	spatial/core/src/spatial/api/Switches.scala
+A	spatial/core/src/spatial/codegen/scalagen/ScalaGenSwitch.scala
+M	spatial/core/src/spatial/transform/SwitchFlattener.scala
+M	spatial/core/src/spatial/transform/SwitchTransformer.scala
+M	spatial/core/src/spatial/transform/UnitPipeTransformer.scala
 ```
 
 Argon commit
 ```
-commit 74078d777de63f7e5f77ba3033d7c4c1142888bf
+commit 2a9c16274cc92d14592a0dea3f195cae98654ca0
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue May 30 00:16:13 2017 -0700
+Date:   Wed May 31 15:54:37 2017 -0700
 
-    Added stageIsolatedBlock
+    Added mt to ifThenElse
 
-M	core/src/argon/core/Blocks.scala
+M	core/src/argon/ops/IfThenElse.scala
 ```
 
 Virtualized commit
@@ -141,4 +147,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-31_15-19-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 03ed2 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-31_22-26-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- e9b60 | Argon- 2a9c1 | Virtualized- 3cee8
