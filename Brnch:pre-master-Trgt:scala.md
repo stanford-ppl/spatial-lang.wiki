@@ -1,5 +1,5 @@
 
-Time elapsed: 678 minutes, 15 seconds
+Time elapsed: 58 minutes, 50 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -21,8 +21,8 @@ Time elapsed: 678 minutes, 15 seconds
 **pass.11_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SGD.csv)  
 **pass.10_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_DotProduct.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.6_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Viterbi.csv)  
-<--------failed_execution_nonexistent_validation.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_AES.csv)  
+<----failed_execution_validation.6_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Viterbi.csv)  
+<----failed_execution_validation.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_AES.csv)  
 
 
 # UNIT:
@@ -30,7 +30,7 @@ Time elapsed: 678 minutes, 15 seconds
 
 
 **pass.9_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_Niter.csv)  
-**pass.8_FileSplitter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_FileSplitter.csv)  
+**pass.8_ArbitraryLambda**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_ArbitraryLambda.csv)  
 **pass.7_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_BubbledWriteTest.csv)  
 **pass.6_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MultiplexedWriteTest.csv)  
 **pass.5_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MixedIOTest.csv)  
@@ -68,7 +68,7 @@ Time elapsed: 678 minutes, 15 seconds
 **pass.11_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MemTest2D.csv)  
 **pass.10_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_MemTest1D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_SSV1D.csv)  
-<--------failed_execution_nonexistent_validation.29_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_FifoPushPop.csv)  
+<----failed_execution_validation.29_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_scala_FifoPushPop.csv)  
 
 
 # SPARSE:
@@ -95,13 +95,24 @@ Time elapsed: 678 minutes, 15 seconds
 
 Spatial commit
 ```
-commit 3d002f5274e6073c94ca2809092663de3f219249
+commit 03ed299bb3615bc8bc0a2fda9a812884d7011e6d
+Merge: 2753574 4ac33af
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 15:16:57 2017 -0700
+Date:   Wed May 31 15:19:38 2017 -0700
 
-    revert fifo par wirter port
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+commit 4ac33affab61ad5c02f4e64d1c1f4b74348a41f1
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed May 31 15:19:22 2017 -0700
+
+    fix reduction loops in retiming when nod doing fixptsum
+
+M	apps/src/MachSuite.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
 ```
 
 Argon commit
@@ -130,4 +141,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-30_15-20-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 3d002 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-31_15-20-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 03ed2 | Argon- 74078 | Virtualized- 3cee8
