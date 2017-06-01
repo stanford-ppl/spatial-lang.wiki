@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 57 seconds
+Time elapsed: 58 minutes, 34 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -22,7 +22,7 @@ Time elapsed: 58 minutes, 57 seconds
 **pass.10_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
 <----failed_execution_validation.6_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Viterbi.csv)  
-<----failed_execution_validation.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
+<--------------------failed_app_spatial_compile.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
 
 
 # UNIT:
@@ -95,28 +95,31 @@ Time elapsed: 58 minutes, 57 seconds
 
 Spatial commit
 ```
-commit 4ac33affab61ad5c02f4e64d1c1f4b74348a41f1
+commit 81893729555661a76397f793d613011039d70c45
+Merge: 9ba8ee0 c276fe4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 15:19:22 2017 -0700
+Date:   Wed May 31 18:05:20 2017 -0700
 
-    fix reduction loops in retiming when nod doing fixptsum
+    Merge branch 'fpga' of github.com:stanford-ppl/spatial-lang into fpga
 
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
+commit c276fe451bb92f62eb5d797307e9a1b49a9c174d
+Author: Matthew <mattfel@stanford.edu>
+Date:   Wed May 31 16:28:05 2017 -0700
+
+    change regfile to take doubles, not floats
+
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 ```
 
 Argon commit
 ```
-commit 74078d777de63f7e5f77ba3033d7c4c1142888bf
+commit 2a9c16274cc92d14592a0dea3f195cae98654ca0
 Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue May 30 00:16:13 2017 -0700
+Date:   Wed May 31 15:54:37 2017 -0700
 
-    Added stageIsolatedBlock
+    Added mt to ifThenElse
 
-M	core/src/argon/core/Blocks.scala
+M	core/src/argon/ops/IfThenElse.scala
 ```
 
 Virtualized commit
@@ -134,4 +137,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-05-31_15-19-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 4ac33 | Argon- 74078 | Virtualized- 3cee8
+Creation Time- 2017-05-31_18-05-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 81893 | Argon- 2a9c1 | Virtualized- 3cee8
