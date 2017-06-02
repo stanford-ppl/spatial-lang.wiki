@@ -1,5 +1,5 @@
 
-Time elapsed: 92 minutes, 24 seconds
+Time elapsed: 94 minutes, 33 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,6 +12,7 @@ Time elapsed: 92 minutes, 24 seconds
 **pass.7_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
 **pass.6_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Stencil2D.csv)  
 **pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Viterbi.csv)  
+**pass.4_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Differentiator.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_EdgeDetector.csv)  
 **pass.1_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
@@ -23,7 +24,6 @@ Time elapsed: 92 minutes, 24 seconds
 **pass.11_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TRSM.csv)  
 **pass.10_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolution_FPGA.csv)  
-<--------------------failed_app_spatial_compile.4_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
 
 
 # UNIT:
@@ -96,17 +96,14 @@ Time elapsed: 92 minutes, 24 seconds
 
 Spatial commit
 ```
-commit 176bd4178fad4b5ac2ef98f376cf5a0ceafc2ae8
+commit 5956317dbdda4d286e9863fc9e6765ec2ae311fd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 22:25:27 2017 -0700
+Date:   Thu Jun 1 21:25:24 2017 -0700
 
-    fixes for new switch stuff and fixed stencil2d
+    fix cond
 
 M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -135,4 +132,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-01_09-52-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 176bd | Argon- 2a9c1 | Virtualized- 3cee8
+Creation Time- 2017-06-01_22-24-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 59563 | Argon- 2a9c1 | Virtualized- 3cee8
