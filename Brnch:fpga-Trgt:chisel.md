@@ -1,5 +1,5 @@
 
-Time elapsed: 92 minutes, 19 seconds
+Time elapsed: 92 minutes, 0 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -10,7 +10,6 @@ Time elapsed: 92 minutes, 19 seconds
 **pass.9_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
 **pass.8_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
 **pass.7_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
-**pass.6_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Stencil2D.csv)  
 **pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Viterbi.csv)  
 **pass.4_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_AES.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Differentiator.csv)  
@@ -24,6 +23,7 @@ Time elapsed: 92 minutes, 19 seconds
 **pass.11_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.10_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
+<--------------------failed_app_spatial_compile.6_Stencil2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Stencil2D.csv)  
 
 
 # UNIT:
@@ -45,7 +45,6 @@ Time elapsed: 92 minutes, 19 seconds
 **pass.34_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FixPtInOutArg.csv)  
 **pass.33_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoStackFSM.csv)  
 **pass.32_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProductFSM.csv)  
-**pass.31_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
 **pass.30_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
 **pass.29_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
@@ -70,6 +69,7 @@ Time elapsed: 92 minutes, 19 seconds
 **pass.11_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest2D.csv)  
 **pass.10_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SSV1D.csv)  
+<----------------failed_compile_backend_crash.31_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
 
 
 # SPARSE:
@@ -96,14 +96,20 @@ Time elapsed: 92 minutes, 19 seconds
 
 Spatial commit
 ```
-commit 5956317dbdda4d286e9863fc9e6765ec2ae311fd
+commit dcaf41617bd7a312229767dd4d8956b9a9a2ba05
+Merge: 80d4c64 e017386
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 1 21:25:24 2017 -0700
+Date:   Fri Jun 2 14:35:27 2017 -0700
 
-    fix cond
+    Merge remote-tracking branch 'origin/develop' into fpga
 
-M	apps/src/MachSuite.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+commit e017386a27bb86a0c7a951416ff719ccfd8cf047
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Fri Jun 2 14:19:05 2017 -0700
+
+    Fix issue with effects ordering when transforming Switch
+
+M	spatial/core/src/spatial/api/Switches.scala
 ```
 
 Argon commit
@@ -132,4 +138,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-01_21-26-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 59563 | Argon- 2a9c1 | Virtualized- 3cee8
+Creation Time- 2017-06-02_14-35-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- dcaf4 | Argon- 2a9c1 | Virtualized- 3cee8
