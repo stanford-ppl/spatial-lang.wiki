@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 58 seconds
+Time elapsed: 60 minutes, 49 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -9,7 +9,6 @@ Time elapsed: 61 minutes, 58 seconds
 
 **pass.9_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
 **pass.8_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
-**pass.7_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil2D.csv)  
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
@@ -24,6 +23,7 @@ Time elapsed: 61 minutes, 58 seconds
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
 <----failed_execution_validation.6_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Viterbi.csv)  
 <----failed_execution_validation.5_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_AES.csv)  
+<--------------------failed_app_spatial_compile.7_Stencil2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil2D.csv)  
 
 
 # UNIT:
@@ -45,7 +45,6 @@ Time elapsed: 61 minutes, 58 seconds
 **pass.34_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FixPtInOutArg.csv)  
 **pass.33_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FifoStackFSM.csv)  
 **pass.32_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProductFSM.csv)  
-**pass.31_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BasicCondFSM.csv)  
 **pass.30_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BasicFSM.csv)  
 **pass.2_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_InOutArg.csv)  
 **pass.28_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_ChangingCtrMax.csv)  
@@ -70,6 +69,7 @@ Time elapsed: 61 minutes, 58 seconds
 **pass.10_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MemTest1D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SSV1D.csv)  
 <----failed_execution_validation.29_FifoPushPop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FifoPushPop.csv)  
+<--------------------failed_app_spatial_compile.31_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BasicCondFSM.csv)  
 
 
 # SPARSE:
@@ -96,14 +96,20 @@ Time elapsed: 61 minutes, 58 seconds
 
 Spatial commit
 ```
-commit 5956317dbdda4d286e9863fc9e6765ec2ae311fd
+commit dcaf41617bd7a312229767dd4d8956b9a9a2ba05
+Merge: 80d4c64 e017386
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 1 21:25:24 2017 -0700
+Date:   Fri Jun 2 14:35:27 2017 -0700
 
-    fix cond
+    Merge remote-tracking branch 'origin/develop' into fpga
 
-M	apps/src/MachSuite.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+commit e017386a27bb86a0c7a951416ff719ccfd8cf047
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Fri Jun 2 14:19:05 2017 -0700
+
+    Fix issue with effects ordering when transforming Switch
+
+M	spatial/core/src/spatial/api/Switches.scala
 ```
 
 Argon commit
@@ -132,4 +138,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-01_22-24-53 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 59563 | Argon- 2a9c1 | Virtualized- 3cee8
+Creation Time- 2017-06-02_14-36-29 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- dcaf4 | Argon- 2a9c1 | Virtualized- 3cee8
