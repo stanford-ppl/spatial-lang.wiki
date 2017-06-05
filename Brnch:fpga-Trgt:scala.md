@@ -1,5 +1,5 @@
 
-Time elapsed: 65 minutes, 10 seconds
+Time elapsed: 63 minutes, 51 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -98,15 +98,17 @@ Time elapsed: 65 minutes, 10 seconds
 
 Spatial commit
 ```
-commit a52f3dad1ff40d0b0e026a46b53d9f450a33b41a
+commit ca33de9b1ffe726979fe3f4dbdca8d1e70df2d80
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 4 12:30:02 2017 -0700
+Date:   Sun Jun 4 21:40:22 2017 -0700
 
-    fix the scalagen bugs
+    fix FSMs of outercontrol with fsm as one of the children
 
 M	apps/src/MachSuite.scala
-M	spatial/core/resources/scalagen/Counter.scala
-M	spatial/core/resources/scalagen/Data.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -135,4 +137,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-04_12-30-13 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- a52f3 | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-04_21-40-28 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ca33d | Argon- 14fc4 | Virtualized- 3cee8
