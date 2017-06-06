@@ -1,5 +1,5 @@
 
-Time elapsed: 66 minutes, 38 seconds
+Time elapsed: 66 minutes, 46 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -101,13 +101,14 @@ Time elapsed: 66 minutes, 38 seconds
 
 Spatial commit
 ```
-commit 8862e21c9fc9d77344734353f8363169f5d0fbb1
+commit 4760bbd61bfb46edb77710bde850a33607f1f818
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jun 6 09:47:12 2017 -0700
+Date:   Tue Jun 6 12:51:08 2017 -0700
 
-    add kmp to regression
+    fix multiple writers to same streamout
 
-M	apps/src/MachSuite.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -136,4 +137,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-06_09-47-17 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 8862e | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-06_12-51-15 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 4760b | Argon- 14fc4 | Virtualized- 3cee8
