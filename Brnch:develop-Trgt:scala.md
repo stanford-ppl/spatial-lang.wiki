@@ -1,5 +1,5 @@
 
-Time elapsed: 70 minutes, 45 seconds
+Time elapsed: 68 minutes, 30 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -101,20 +101,13 @@ Time elapsed: 70 minutes, 45 seconds
 
 Spatial commit
 ```
-commit f3b8945f43343cdb40cd19eebbfea2fbeedd9961
-Merge: 6334931 8862e21
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jun 6 09:47:26 2017 -0700
+commit 990205de90e79e91d1aeadd8c7cbdd54d6fe5928
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Jun 6 12:50:37 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    Tags for consecutive sparse requests need not be the same
 
-commit 8862e21c9fc9d77344734353f8363169f5d0fbb1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jun 6 09:47:12 2017 -0700
-
-    add kmp to regression
-
-M	apps/src/MachSuite.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
 ```
 
 Argon commit
@@ -143,4 +136,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-06_11-52-57 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop | Spatial- f3b89 | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-06_12-51-04 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop | Spatial- 99020 | Argon- 14fc4 | Virtualized- 3cee8
