@@ -1,5 +1,5 @@
 
-Time elapsed: 65 minutes, 11 seconds
+Time elapsed: 65 minutes, 5 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,17 +14,18 @@ Time elapsed: 65 minutes, 11 seconds
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
+**pass.20_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
-**pass.19_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
-**pass.18_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
-**pass.17_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
-**pass.16_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
-**pass.15_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
-**pass.14_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
-**pass.13_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
-**pass.12_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
-**pass.11_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
+**pass.19_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
+**pass.18_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+**pass.17_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
+**pass.16_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
+**pass.15_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
+**pass.14_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
+**pass.13_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
+**pass.12_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
+<----failed_execution_validation.11_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_Grid.csv)  
 <----failed_execution_validation.10_MD_KNN[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_KNN.csv)  
 <--------------------failed_app_spatial_compile.9_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_NW.csv)  
 
@@ -99,11 +100,29 @@ Time elapsed: 65 minutes, 11 seconds
 
 Spatial commit
 ```
-commit 97371e226e1325964386744de1c7b30544bf6fdd
+commit 63349313659fcb03cd89591abdfed60eebf1da76
+Merge: 97371e2 eae376b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jun 5 15:03:02 2017 -0700
+Date:   Mon Jun 5 21:09:19 2017 -0700
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit eae376b42e84d7abb6279d39936bd7b642d7e047
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jun 5 21:09:02 2017 -0700
+
+    add MD grid to regression, fix small bug in Magcore and in metapipe and not sure why this bug has not crashed anything else before
+
+M	apps/src/MachSuite.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+
+commit 34ff36805432400477489367954ebdad76f05d29
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jun 5 15:03:59 2017 -0700
+
+    what is happening with argon....
 
 M	argon
 ```
@@ -134,4 +153,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-05_15-03-07 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- 97371 | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-05_21-09-23 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- 63349 | Argon- 14fc4 | Virtualized- 3cee8
