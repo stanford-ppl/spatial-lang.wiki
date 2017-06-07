@@ -1,5 +1,5 @@
 
-Time elapsed: 66 minutes, 46 seconds
+Time elapsed: 68 minutes, 25 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,16 +14,17 @@ Time elapsed: 66 minutes, 46 seconds
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
-**pass.21_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
-**pass.20_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
+**pass.22_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
+**pass.21_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
+**pass.20_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
-**pass.19_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
-**pass.18_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
-**pass.17_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
-**pass.16_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
-**pass.15_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
-**pass.14_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
-**pass.13_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
+**pass.19_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
+**pass.18_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
+**pass.17_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
+**pass.16_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
+**pass.15_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
+**pass.14_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
+**pass.13_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_NCubed.csv)  
 **pass.12_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_KMP.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
 <----failed_execution_validation.11_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_Grid.csv)  
@@ -39,7 +40,6 @@ Time elapsed: 66 minutes, 46 seconds
 **pass.8_ArbitraryLambda**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ArbitraryLambda.csv)  
 **pass.7_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BubbledWriteTest.csv)  
 **pass.6_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiplexedWriteTest.csv)  
-**pass.5_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MixedIOTest.csv)  
 **pass.4_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_LUTTest.csv)  
 **pass.3_TensorLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TensorLoadStore.csv)  
 **pass.39_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiWriteBuffer.csv)  
@@ -75,6 +75,7 @@ Time elapsed: 66 minutes, 46 seconds
 **pass.11_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest2D.csv)  
 **pass.10_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest1D.csv)  
 **pass.0_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
+<----failed_execution_validation.5_MixedIOTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MixedIOTest.csv)  
 
 
 # SPARSE:
@@ -101,12 +102,18 @@ Time elapsed: 66 minutes, 46 seconds
 
 Spatial commit
 ```
-commit 4760bbd61bfb46edb77710bde850a33607f1f818
+commit 1c27a86124ad37cb865151bef674af2518dcd51f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jun 6 12:51:08 2017 -0700
+Date:   Tue Jun 6 19:32:33 2017 -0700
 
-    fix multiple writers to same streamout
+    fix multiple writers to nbuf ff
 
+M	apps/src/MachSuite.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
@@ -137,4 +144,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-06_12-51-15 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 4760b | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-06_19-54-27 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 1c27a | Argon- 14fc4 | Virtualized- 3cee8
