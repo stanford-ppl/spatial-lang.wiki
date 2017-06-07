@@ -1,5 +1,5 @@
 
-Time elapsed: 106 minutes, 11 seconds
+Time elapsed: 106 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -103,14 +103,16 @@ Time elapsed: 106 minutes, 11 seconds
 
 Spatial commit
 ```
-commit c600fa7a188638beda1900d93a5d576a725548a2
+commit 8c66d2d004737c3fedab01b6c2040b191fe2fd3f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jun 6 23:39:44 2017 -0700
+Date:   Wed Jun 7 12:14:52 2017 -0700
 
-    add blocked gemm
+    fix neg quote bug, relax constraints on reg tests pass criteria for scala
 
 M	apps/src/MachSuite.scala
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
 ```
 
 Argon commit
@@ -139,4 +141,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-06_23-40-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- c600f | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-07_12-14-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8c66d | Argon- 14fc4 | Virtualized- 3cee8
