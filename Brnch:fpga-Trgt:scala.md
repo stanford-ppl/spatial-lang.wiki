@@ -1,5 +1,5 @@
 
-Time elapsed: 68 minutes, 25 seconds
+Time elapsed: 69 minutes, 7 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -102,20 +102,16 @@ Time elapsed: 68 minutes, 25 seconds
 
 Spatial commit
 ```
-commit 1c27a86124ad37cb865151bef674af2518dcd51f
+commit 24895157af3891cd2b1a800d3404506d92e3606c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jun 6 19:32:33 2017 -0700
+Date:   Tue Jun 6 20:43:06 2017 -0700
 
-    fix multiple writers to nbuf ff
+    fix scala bug, fix some ff issues
 
 M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
 M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenVarReg.scala
 ```
 
 Argon commit
@@ -144,4 +140,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-06_19-54-27 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 1c27a | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-06_20-43-12 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 24895 | Argon- 14fc4 | Virtualized- 3cee8
