@@ -1,5 +1,5 @@
 
-Time elapsed: 65 minutes, 15 seconds
+Time elapsed: 64 minutes, 50 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -134,4 +134,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-05_15-03-31 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 97371 | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-07_12-15-29 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 97371 | Argon- 14fc4 | Virtualized- 3cee8
