@@ -1,5 +1,5 @@
 
-Time elapsed: 64 minutes, 58 seconds
+Time elapsed: 72 minutes, 50 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,16 +14,23 @@ Time elapsed: 64 minutes, 58 seconds
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Differentiator.csv)  
+**pass.25_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TRSM.csv)  
+**pass.24_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TPCHQ6.csv)  
+**pass.23_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SYRK_col.csv)  
+**pass.22_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SGD_minibatch.csv)  
+**pass.21_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SGD.csv)  
+**pass.20_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DotProduct.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_EdgeDetector.csv)  
-**pass.18_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TRSM.csv)  
-**pass.17_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TPCHQ6.csv)  
-**pass.16_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SYRK_col.csv)  
-**pass.15_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SGD_minibatch.csv)  
-**pass.14_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SGD.csv)  
-**pass.13_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DotProduct.csv)  
-**pass.12_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_OuterProduct.csv)  
-**pass.11_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MatMult_inner.csv)  
-**pass.10_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MatMult_outer.csv)  
+**pass.19_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_OuterProduct.csv)  
+**pass.18_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MatMult_inner.csv)  
+**pass.17_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MatMult_outer.csv)  
+**pass.16_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Sort_Radix.csv)  
+**pass.15_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Sort_Merge.csv)  
+**pass.14_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_GEMM_Blocked.csv)  
+**pass.13_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_GEMM_NCubed.csv)  
+**pass.12_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_KMP.csv)  
+**pass.11_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MD_Grid.csv)  
+**pass.10_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MD_KNN.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Convolution_FPGA.csv)  
 <--------------------failed_app_spatial_compile.9_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_NW.csv)  
 
@@ -78,9 +85,11 @@ Time elapsed: 64 minutes, 58 seconds
 
 
 
-**pass.2_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_ScatterGather.csv)  
-**pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_GatherStore.csv)  
-**pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SMV.csv)  
+**pass.4_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_ScatterGather.csv)  
+**pass.3_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_GatherStore.csv)  
+**pass.2_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SMV.csv)  
+**pass.1_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SPMV_ELL.csv)  
+**pass.0_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SPMV_CRS.csv)  
 
 
 ***
@@ -98,516 +107,209 @@ Time elapsed: 64 minutes, 58 seconds
 
 Spatial commit
 ```
-commit d6be91007dff905271e8f95761a72da2ced985b2
-Merge: 214939c ca33de9
+commit 77e3a56de6889b0e3dba1b4ab50d5c5d79122d16
+Merge: 21c32e8 cf58191
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 4 23:30:40 2017 -0700
+Date:   Sat Jun 10 08:34:34 2017 -0700
 
-    merge
+    Merge remote-tracking branch 'origin/pre-master'
 
-commit ca33de9b1ffe726979fe3f4dbdca8d1e70df2d80
+commit cf581914ec321bbf98d38053777aa56ffce7366a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 4 21:40:22 2017 -0700
+Date:   Fri Jun 9 14:06:13 2017 -0700
 
-    fix FSMs of outercontrol with fsm as one of the children
+    change SPMV apps to sparse reg category
 
 M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 
-commit a52f3dad1ff40d0b0e026a46b53d9f450a33b41a
+commit ba5099de60f5e72330b7a3a07d1b36a97f23cb6f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 4 12:30:02 2017 -0700
+Date:   Fri Jun 9 14:05:41 2017 -0700
 
-    fix the scalagen bugs
+    fix SPMV ellpack and crs from the app side
 
 M	apps/src/MachSuite.scala
-M	spatial/core/resources/scalagen/Counter.scala
-M	spatial/core/resources/scalagen/Data.scala
+M	spatial/core/src/spatial/api/Math.scala
+M	spatial/core/src/spatial/api/SRAMs.scala
 
-commit 128803e383a757c649e87a993c04df81ef845f50
+commit 013342449dee4ced496a70da82b318a13b6fe15d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 4 11:53:43 2017 -0700
+Date:   Thu Jun 8 19:36:20 2017 -0700
 
-    needleman wunsch working
+    add spmv crs for debugging
 
 M	apps/src/MachSuite.scala
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 
-commit 97ba3f1b12122e653809cfedd1e5487cf51b7257
-Merge: 792d174 86b006d
+commit 23f081725ad0593f353d3593f559be3b6065185c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 2 19:24:57 2017 -0700
+Date:   Thu Jun 8 18:21:12 2017 -0700
 
-    merge fix
-
-commit 792d174959e535f8b7e317c1df24e975088e7a9f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 2 19:24:29 2017 -0700
-
-    nw work
+    allow multiple broadcasters to sram, add flatten for matrices and tensors. Fix sort_radix
 
 M	apps/src/MachSuite.scala
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit 86b006d6254d1412258ba64f65a7ee1637472a08
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Jun 2 19:13:47 2017 -0700
-
-    fix bug with pipe retiming causing logic to spill into switch body
-
-M	argon
-M	spatial/core/src/spatial/analysis/ScopeCheck.scala
-M	spatial/core/src/spatial/api/Switches.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
-
-commit 7371e7cc1f7edbe43806a060015301246bf7f3df
-Merge: a7eefc2 c0018b6
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 2 17:22:08 2017 -0700
-
-    merge
-
-commit a7eefc287f29c62b44027905e463fd4ac1f326fb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 2 17:21:22 2017 -0700
-
-    starting with nw
-
-M	apps/src/MachSuite.scala
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit c0018b652ae32a90d42125d541bfdf26b4b31b7e
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Jun 2 17:10:01 2017 -0700
-
-    Changed a couple of the primitives, including reg read, to use 'unique' effect to disable CSE
-
-M	argon
-M	spatial/core/src/spatial/api/Counters.scala
-M	spatial/core/src/spatial/api/DRAMTransfers.scala
-M	spatial/core/src/spatial/api/FIFOs.scala
-M	spatial/core/src/spatial/api/LUTs.scala
-M	spatial/core/src/spatial/api/LineBuffers.scala
-M	spatial/core/src/spatial/api/RegisterFile.scala
-M	spatial/core/src/spatial/api/Registers.scala
-M	spatial/core/src/spatial/api/ShiftRegisters.scala
-M	spatial/core/src/spatial/api/Switches.scala
-M	spatial/core/src/spatial/api/UnrolledOps.scala
-M	spatial/core/src/spatial/api/VarReg.scala
-
-commit 43dec265d66813896699ab5577a3cb1abd7c1227
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Jun 2 16:08:37 2017 -0700
-
-    Changed controllers in Spatial to use sealed blocks
-
-M	argon
-M	spatial/core/src/spatial/api/Controllers.scala
-M	spatial/core/src/spatial/api/StateMachines.scala
-M	spatial/core/src/spatial/api/Switches.scala
-M	spatial/core/src/spatial/api/UnrolledOps.scala
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
-
-commit e61ae6ccc116b20d9c024ab0609f2affcd49817b
-Merge: 3ed4c79 dcaf416
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Jun 2 15:18:32 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into compile
-
-commit dcaf41617bd7a312229767dd4d8956b9a9a2ba05
-Merge: 80d4c64 e017386
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 2 14:35:27 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
-
-commit 3ed4c793bd4f5f55117173463142869022c5d539
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Jun 2 14:29:07 2017 -0700
-
-    switch comment
-
-M	spatial/core/src/spatial/transform/SwitchTransformer.scala
-
-commit e017386a27bb86a0c7a951416ff719ccfd8cf047
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Jun 2 14:19:05 2017 -0700
-
-    Fix issue with effects ordering when transforming Switch
-
-M	spatial/core/src/spatial/api/Switches.scala
-
-commit 80d4c64befa294bf01274276b9a8457dfc7ee839
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 2 14:10:48 2017 -0700
-
-    fix minor bug
-
-M	apps/src/UnitTests.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 79dc0b4ffacdae341205a7be3288ea8267592c40
-Merge: 6e69caa 01fabe9
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 2 13:56:50 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
-
-commit 6e69caa69bd6ae7f547718bf0c225e4d4f13195e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 2 13:56:36 2017 -0700
-
-    fix switch cases and mux1h and nesting
-
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/src/spatial/api/RegisterFile.scala
-M	spatial/core/src/spatial/api/Switches.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 01fabe910810db05c5c1be134ef423c2013e6d51
-Merge: 6387b1e 5956317
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Jun 2 00:30:58 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into compile
-
-commit 6387b1e57621d5728ebdd718962dbd54fdbc4279
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Fri Jun 2 00:30:50 2017 -0700
-
-    Fixed issues with switch transformation in nested if-then-else cases
-
-M	spatial/core/src/spatial/api/Switches.scala
-M	spatial/core/src/spatial/transform/SwitchTransformer.scala
-
-commit 5956317dbdda4d286e9863fc9e6765ec2ae311fd
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 1 21:25:24 2017 -0700
-
-    fix cond
-
-M	apps/src/MachSuite.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit f5d2d1767bf31ca51214b26d000039e82c8294bb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 1 14:56:02 2017 -0700
-
-    typo<
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 8b8903c8c867cac4630fff0d1adb83321ed59824
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 1 14:55:25 2017 -0700
-
-    fix else with no body hopefully
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 8c58d16677ec19733882b1ebfe7bbf3f78678778
-Merge: 502f0b8 b0297f5
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 1 14:20:59 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
-
-commit b0297f5866d2d13dbc5791b0c4aebb558cff43e8
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Jun 1 14:10:33 2017 -0700
-
-    Fix scalagen issues with Switch. Modify regression run script with hacks for David
-
-M	apps/src/VideoStabilization.scala
-M	bin/run_regression.sh
-M	spatial/core/src/spatial/api/Switches.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSwitch.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-
-commit 502f0b8e5148df411d21301a890c0592b8c68984
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 1 13:46:35 2017 -0700
-
-    merged develop changes
-
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-
-commit 0e930b72b7df36be69f60ca5a57a1a41e5466d00
-Merge: 143939c 2447921
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 1 13:42:44 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
-
-commit 244792189858564eaea6b9dfc7281ea0884239c1
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Jun 1 13:30:11 2017 -0700
-
-    Fixed null pointer exception in RegCleanup
-
-M	spatial/core/src/spatial/analysis/NodeClasses.scala
-
-commit 143939c3b0e43501e4d00fc2b2336c20dbb7d4f9
-Merge: 176bd41 ce22ef4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 1 09:53:01 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
-
-commit ce22ef45ff578e2e03792f2d84ca2a5a560009e1
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed May 31 22:26:36 2017 -0700
-
-    Fix issue #97
-
-M	apps/src/VideoStabilization.scala
-
-commit 176bd4178fad4b5ac2ef98f376cf5a0ceafc2ae8
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 22:25:27 2017 -0700
-
-    fixes for new switch stuff and fixed stencil2d
-
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-
-commit d19ac9720cd09953a210d9e368bff38278e78740
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed May 31 22:19:30 2017 -0700
-
-    Fix issue #97
-
-M	spatial/core/src/spatial/transform/RegisterCleanup.scala
-
-commit 81893729555661a76397f793d613011039d70c45
-Merge: 9ba8ee0 c276fe4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 18:05:20 2017 -0700
-
-    Merge branch 'fpga' of github.com:stanford-ppl/spatial-lang into fpga
-
-commit 9ba8ee03fb684bab5ab606c45f05d9031feeedf3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 18:05:15 2017 -0700
-
-    implement switch and switchcase probably?
-
-M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSwitch.scala
-
-commit c276fe451bb92f62eb5d797307e9a1b49a9c174d
-Author: Matthew <mattfel@stanford.edu>
-Date:   Wed May 31 16:28:05 2017 -0700
-
-    change regfile to take doubles, not floats
-
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-
-commit f2d6a1fe3e7d11752b6817af4dfdb9b21ccf009d
-Merge: eb57bbb e9b60bd
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 16:07:15 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
-
-commit eb57bbb1c2fe987c221a44436dd64a25d7cc9669
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 15:57:23 2017 -0700
-
-    fix casting from types with no frac bits to types with frac bits
-
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-
-commit e9b60bd91d5d0ab6fdd96348c40dfac2942b1051
-Merge: 03ed299 b333f9c
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed May 31 15:55:47 2017 -0700
-
-    Merge remote-tracking branch 'origin/compile' into develop
-
-commit b333f9ca24429085162b0ddd94890b9f5526fd8b
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed May 31 15:55:20 2017 -0700
-
-    Fix issue #92 - switches now remain in the IR through code generation, replace (or are in addition to) functionality of one-hot mux
-
-M	argon
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
-M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
-M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
-M	spatial/core/src/spatial/analysis/NodeClasses.scala
-M	spatial/core/src/spatial/api/Switches.scala
-A	spatial/core/src/spatial/codegen/scalagen/ScalaGenSwitch.scala
-M	spatial/core/src/spatial/transform/SwitchFlattener.scala
-M	spatial/core/src/spatial/transform/SwitchTransformer.scala
-M	spatial/core/src/spatial/transform/UnitPipeTransformer.scala
-
-commit 03ed299bb3615bc8bc0a2fda9a812884d7011e6d
-Merge: 2753574 4ac33af
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 15:19:38 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 4ac33affab61ad5c02f4e64d1c1f4b74348a41f1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 15:19:22 2017 -0700
-
-    fix reduction loops in retiming when nod doing fixptsum
-
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
-
-commit 27535745fdd21e4c962a784f18977146044d0314
-Merge: 4999423 07ee64e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 12:39:07 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 07ee64ee2172e34244d32aeb9ccd7c2e62b675b3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 12:26:55 2017 -0700
-
-    fix some regression annoyances and work on reduction loops in retiming
-
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	bin/receive.sh
-M	bin/regression_functions.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-
-commit 64f955bfee018b15e7a6a396df4ec54b3495a776
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed May 31 10:43:43 2017 -0700
-
-    refix the empty readers.............. again
-
-M	bin/ezgit.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit 49994239fc69c3e8860131e4c04ac7da9b0b8fd3
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue May 30 18:57:18 2017 -0700
-
-    Fixed assert message in reshaping
-
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/SRAM.scala
 M	spatial/core/src/spatial/api/Matrix.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 
-commit 6abc7823fedb3f5eb35e44147430e8f3da90f1d9
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue May 30 18:41:50 2017 -0700
-
-    Added VarRegs for insertion of unit pipes around logic which includes printlns
-
-M	apps/src/VideoStabilization.scala
-M	spatial/core/src/spatial/Spatial.scala
-A	spatial/core/src/spatial/api/VarReg.scala
-A	spatial/core/src/spatial/codegen/scalagen/ScalaGenVarReg.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/transform/UnitPipeTransformer.scala
-
-commit ed80e11f42fb59d3e940df5636842af138a2b49f
-Merge: 0c9fce2 2d8a642
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue May 30 18:08:18 2017 -0700
-
-    Merge remote-tracking branch 'origin/compile' into develop
-
-commit 2d8a6421c2c0390b7ddf694e134616d23720c830
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue May 30 18:08:00 2017 -0700
-
-    Fixed BOStreamingSobel. Added scalagen rules for simulating bufferedout
-
-M	apps/src/BOStreamingSobel.scala
-M	bin/datify
-M	bin/imagify
-M	spatial/core/resources/scalagen/Data.scala
-M	spatial/core/src/spatial/analysis/BufferAnalyzer.scala
-M	spatial/core/src/spatial/analysis/NodeClasses.scala
-M	spatial/core/src/spatial/analysis/NodeUtils.scala
-M	spatial/core/src/spatial/api/SpatialExceptions.scala
-M	spatial/core/src/spatial/api/Streams.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenController.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenStream.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
-
-commit 0c9fce25a25e8a2bda8d7ffda6fccd75b7b87508
+commit 472cea79b914a567b47123db5be8f3065ef2266a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 17:34:10 2017 -0700
+Date:   Wed Jun 7 14:55:04 2017 -0700
 
-    add stencil2d for debugging
+    add merge sort to suite
 
 M	apps/src/MachSuite.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 
-commit 2c9a24dd55572a058a98bfec7711c28e511e5103
+commit 5068214cdba6b0b5ddc50989a3fb75b52d0f2c36
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 17:33:27 2017 -0700
+Date:   Wed Jun 7 14:53:31 2017 -0700
 
-    git needs to stop wiping my changes
+    fix bug with swich case underneath inner pipe, fix bug with fsm state reset
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 
-commit f32d03e47048807513ab1671d410ba4a05a04502
+commit 8c66d2d004737c3fedab01b6c2040b191fe2fd3f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 17:21:54 2017 -0700
+Date:   Wed Jun 7 12:14:52 2017 -0700
 
-    fix typo in reg
+    fix neg quote bug, relax constraints on reg tests pass criteria for scala
 
 M	apps/src/MachSuite.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+
+commit c600fa7a188638beda1900d93a5d576a725548a2
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jun 6 23:39:44 2017 -0700
+
+    add blocked gemm
+
+M	apps/src/MachSuite.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+
+commit 24895157af3891cd2b1a800d3404506d92e3606c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jun 6 20:43:06 2017 -0700
+
+    fix scala bug, fix some ff issues
+
+M	apps/src/MachSuite.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenVarReg.scala
+
+commit e00be861d461a2c9fb8061ecc7e1459201c27a7b
+Merge: 1c27a86 d542c46
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jun 6 20:03:00 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
+
+commit 1c27a86124ad37cb865151bef674af2518dcd51f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jun 6 19:32:33 2017 -0700
+
+    fix multiple writers to nbuf ff
+
+M	apps/src/MachSuite.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-
-commit c4312dd07a4ccdf42ea864ba7cd383a9ab5be1f1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 16:58:56 2017 -0700
-
-    fix aes temporarily for retime
-
-M	apps/src/MachSuite.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-
-commit 1cea812ffb406194bb14f9cbfb34f835fcb5a8ae
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 15:45:48 2017 -0700
-
-    refix the stupid counter types for streams and regfile multiple defs
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+
+commit d542c4626b8732731a235fc22d8859293def8e25
+Merge: 990205d 6064b05
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Jun 6 15:33:07 2017 -0700
+
+    Merge branch 'matthewvilim-scattergather' into develop
+
+commit 6064b05fffeb4b2eb907c13ee29bd317581c5105
+Merge: 990205d 17505b3
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Jun 6 15:32:29 2017 -0700
+
+    Merge branch 'scattergather' of https://github.com/matthewvilim/spatial-lang into matthewvilim-scattergather
+
+commit 8d809bacb90d8dbcda5d7f61cdb34f7f7cb919ca
+Merge: 4760bbd 990205d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jun 6 12:56:04 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
+
+commit 4760bbd61bfb46edb77710bde850a33607f1f818
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jun 6 12:51:08 2017 -0700
+
+    fix multiple writers to same streamout
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+
+commit 990205de90e79e91d1aeadd8c7cbdd54d6fe5928
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Jun 6 12:50:37 2017 -0700
+
+    Tags for consecutive sparse requests need not be the same
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+
+commit f3b8945f43343cdb40cd19eebbfea2fbeedd9961
+Merge: 6334931 8862e21
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jun 6 09:47:26 2017 -0700
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 8862e21c9fc9d77344734353f8363169f5d0fbb1
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jun 6 09:47:12 2017 -0700
+
+    add kmp to regression
+
+M	apps/src/MachSuite.scala
+
+commit 63349313659fcb03cd89591abdfed60eebf1da76
+Merge: 97371e2 eae376b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jun 5 21:09:19 2017 -0700
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit eae376b42e84d7abb6279d39936bd7b642d7e047
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jun 5 21:09:02 2017 -0700
+
+    add MD grid to regression, fix small bug in Magcore and in metapipe and not sure why this bug has not crashed anything else before
+
+M	apps/src/MachSuite.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+
+commit 34ff36805432400477489367954ebdad76f05d29
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jun 5 15:03:59 2017 -0700
+
+    what is happening with argon....
+
+M	argon
+
+commit 17505b316831cbd7e62b1683bc3deecf3bbc33be
+Author: Matthew Vilim <mvilim@stanford.edu>
+Date:   Fri May 19 16:57:00 2017 -0700
+
+    add sparse cache sets
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
 ```
 
 Argon commit
@@ -718,4 +420,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-04_23-30-46 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- master | Spatial- d6be9 | Argon- ae830 | Virtualized- 3cee8
+Creation Time- 2017-06-10_08-34-40 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- master | Spatial- 77e3a | Argon- ae830 | Virtualized- 3cee8
