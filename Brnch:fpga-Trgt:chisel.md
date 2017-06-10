@@ -1,5 +1,5 @@
 
-Time elapsed: 109 minutes, 53 seconds
+Time elapsed: 112 minutes, 55 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -85,8 +85,10 @@ Time elapsed: 109 minutes, 53 seconds
 
 
 
-**pass.2_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
-**pass.1_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GatherStore.csv)  
+**pass.4_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
+**pass.3_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GatherStore.csv)  
+**pass.2_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SPMV_ELL.csv)  
+**pass.1_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SPMV_CRS.csv)  
 **pass.0_SMV**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SMV.csv)  
 
 
@@ -105,19 +107,13 @@ Time elapsed: 109 minutes, 53 seconds
 
 Spatial commit
 ```
-commit 23f081725ad0593f353d3593f559be3b6065185c
+commit cf581914ec321bbf98d38053777aa56ffce7366a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 8 18:21:12 2017 -0700
+Date:   Fri Jun 9 14:06:13 2017 -0700
 
-    allow multiple broadcasters to sram, add flatten for matrices and tensors. Fix sort_radix
+    change SPMV apps to sparse reg category
 
 M	apps/src/MachSuite.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/SRAM.scala
-M	spatial/core/src/spatial/api/Matrix.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -146,4 +142,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-08_18-21-18 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 23f08 | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-09_18-04-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- cf581 | Argon- 14fc4 | Virtualized- 3cee8
