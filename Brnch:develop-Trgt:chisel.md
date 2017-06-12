@@ -1,5 +1,5 @@
 
-Time elapsed: 117 minutes, 34 seconds
+Time elapsed: 114 minutes, 42 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -26,6 +26,7 @@ Time elapsed: 117 minutes, 34 seconds
 **pass.19_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SGD_minibatch.csv)  
 **pass.18_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SGD.csv)  
 **pass.17_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Kmeans.csv)  
+**pass.16_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FFT_Strided.csv)  
 **pass.15_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Sort_Radix.csv)  
 **pass.14_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Sort_Merge.csv)  
 **pass.13_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_GEMM_Blocked.csv)  
@@ -33,7 +34,6 @@ Time elapsed: 117 minutes, 34 seconds
 **pass.11_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_KMP.csv)  
 **pass.10_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MD_Grid.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
-<--------------------failed_app_spatial_compile.16_FFT_Strided[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FFT_Strided.csv)  
 
 
 # UNIT:
@@ -108,19 +108,14 @@ Time elapsed: 117 minutes, 34 seconds
 
 Spatial commit
 ```
-commit c1946e59506ac70fe1deb618ef627b60a42a4bd4
+commit 87ef3dc91af093e4d89dd93dabd5eae145cb7f34
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 11 12:57:52 2017 -0700
+Date:   Sun Jun 11 20:17:05 2017 -0700
 
-    add more fixpt approximation fcns and fix bug #130
+    add a broken fft_transpose and add cos and sin estiamiotns
 
 M	apps/src/MachSuite.scala
-M	apps/src/SMV.scala
-M	apps/src/UnitTests.scala
 M	spatial/core/src/spatial/api/Math.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
@@ -150,4 +145,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-11_12-58-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- c1946 | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-11_20-17-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 87ef3 | Argon- 14fc4 | Virtualized- 3cee8
