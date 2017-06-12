@@ -1,5 +1,5 @@
 
-Time elapsed: 74 minutes, 58 seconds
+Time elapsed: 74 minutes, 25 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -108,19 +108,14 @@ Time elapsed: 74 minutes, 58 seconds
 
 Spatial commit
 ```
-commit c1946e59506ac70fe1deb618ef627b60a42a4bd4
+commit 87ef3dc91af093e4d89dd93dabd5eae145cb7f34
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 11 12:57:52 2017 -0700
+Date:   Sun Jun 11 20:17:05 2017 -0700
 
-    add more fixpt approximation fcns and fix bug #130
+    add a broken fft_transpose and add cos and sin estiamiotns
 
 M	apps/src/MachSuite.scala
-M	apps/src/SMV.scala
-M	apps/src/UnitTests.scala
 M	spatial/core/src/spatial/api/Math.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
@@ -150,4 +145,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-11_12-58-32 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- c1946 | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-11_20-18-03 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 87ef3 | Argon- 14fc4 | Virtualized- 3cee8
