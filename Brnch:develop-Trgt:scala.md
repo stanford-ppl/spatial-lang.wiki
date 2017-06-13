@@ -1,5 +1,5 @@
 
-Time elapsed: 79 minutes, 2 seconds
+Time elapsed: 79 minutes, 6 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -87,12 +87,13 @@ Time elapsed: 79 minutes, 2 seconds
 
 
 
-**pass.5_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
-**pass.4_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
-**pass.3_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_DumbPack.csv)  
+**pass.6_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
+**pass.5_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
+**pass.4_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_DumbPack.csv)  
+**pass.3_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Queue.csv)  
+**pass.2_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Bulk.csv)  
 **pass.1_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_ELL.csv)  
 **pass.0_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_CRS.csv)  
-<--------failed_execution_nonexistent_validation.2_BFS_Bulk[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Bulk.csv)  
 
 
 ***
@@ -110,11 +111,11 @@ Time elapsed: 79 minutes, 2 seconds
 
 Spatial commit
 ```
-commit 2cab7133f3d2d698db89e8613d04d68c5a377b27
+commit 3b86c341510d2346b7821752718039ed21968a03
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jun 12 22:34:49 2017 -0700
+Date:   Mon Jun 12 22:42:08 2017 -0700
 
-    fix typo
+    add bfs queue
 
 M	apps/src/MachSuite.scala
 ```
@@ -145,4 +146,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-12_22-35-22 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- 2cab7 | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-12_22-42-38 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- 3b86c | Argon- 14fc4 | Virtualized- 3cee8
