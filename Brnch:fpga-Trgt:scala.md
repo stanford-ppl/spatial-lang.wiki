@@ -1,5 +1,5 @@
 
-Time elapsed: 78 minutes, 29 seconds
+Time elapsed: 77 minutes, 29 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -111,11 +111,11 @@ Time elapsed: 78 minutes, 29 seconds
 
 Spatial commit
 ```
-commit 3b86c341510d2346b7821752718039ed21968a03
+commit 487694d11b78f752301168de2b4e41a2aaab2787
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jun 12 22:42:08 2017 -0700
+Date:   Tue Jun 13 13:30:22 2017 -0700
 
-    add bfs queue
+    little change
 
 M	apps/src/MachSuite.scala
 ```
@@ -146,4 +146,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-12_22-42-20 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3b86c | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-13_14-09-55 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 48769 | Argon- 14fc4 | Virtualized- 3cee8
