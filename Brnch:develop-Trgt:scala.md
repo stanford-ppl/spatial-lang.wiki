@@ -1,5 +1,5 @@
 
-Time elapsed: 79 minutes, 6 seconds
+Time elapsed: 80 minutes, 17 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,18 +14,18 @@ Time elapsed: 79 minutes, 6 seconds
 **pass.4_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
 **pass.3_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
 **pass.2_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
-**pass.27_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
-**pass.26_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
-**pass.25_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
-**pass.24_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
-**pass.23_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
-**pass.22_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
-**pass.21_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
-**pass.20_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
+**pass.28_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
+**pass.27_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
+**pass.26_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+**pass.25_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
+**pass.24_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
+**pass.23_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
+**pass.22_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
+**pass.21_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
+**pass.20_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
 **pass.1_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
-**pass.19_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
-**pass.18_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Transpose.csv)  
-**pass.17_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Strided.csv)  
+**pass.19_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Transpose.csv)  
+**pass.18_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Strided.csv)  
 **pass.16_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Radix.csv)  
 **pass.15_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Merge.csv)  
 **pass.14_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_Blocked.csv)  
@@ -34,6 +34,7 @@ Time elapsed: 79 minutes, 6 seconds
 **pass.11_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_Grid.csv)  
 **pass.10_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_KNN.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
+<--------failed_execution_nonexistent_validation.17_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Backprop.csv)  
 <--------------------failed_app_spatial_compile.9_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_NW.csv)  
 
 
@@ -111,24 +112,25 @@ Time elapsed: 79 minutes, 6 seconds
 
 Spatial commit
 ```
-commit 3b86c341510d2346b7821752718039ed21968a03
+commit d8d02b7a2cd0213d45aeb75fbc7fde83bffc2570
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jun 12 22:42:08 2017 -0700
+Date:   Wed Jun 14 23:52:34 2017 -0700
 
-    add bfs queue
+    fix backprop, kindof
 
 M	apps/src/MachSuite.scala
 ```
 
 Argon commit
 ```
-commit 14fc4466cb9e2c1ee0faa16e83b51cee9909266f
+commit 88d2541954b03dc2ee069ac9f0d3dda1e968e8e6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 4 11:52:57 2017 -0700
+Date:   Wed Jun 14 19:29:38 2017 -0700
 
-    filegen change
+    better precision > 64 bt
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
+M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
 ```
 
 Virtualized commit
@@ -146,4 +148,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-12_22-42-38 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- 3b86c | Argon- 14fc4 | Virtualized- 3cee8
+Creation Time- 2017-06-14_23-53-03 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- d8d02 | Argon- 88d25 | Virtualized- 3cee8
