@@ -1,5 +1,5 @@
 
-Time elapsed: 80 minutes, 44 seconds
+Time elapsed: 88 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -112,11 +112,11 @@ Time elapsed: 80 minutes, 44 seconds
 
 Spatial commit
 ```
-commit d8d02b7a2cd0213d45aeb75fbc7fde83bffc2570
+commit b8f9e8a28a73b2363df84130681c9e79e2d88654
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jun 14 23:52:34 2017 -0700
+Date:   Thu Jun 15 09:36:18 2017 -0700
 
-    fix backprop, kindof
+    removed input arg from backprop
 
 M	apps/src/MachSuite.scala
 ```
@@ -148,4 +148,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-14_23-52-45 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- d8d02 | Argon- 88d25 | Virtualized- 3cee8
+Creation Time- 2017-06-15_09-36-23 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- b8f9e | Argon- 88d25 | Virtualized- 3cee8
