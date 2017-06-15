@@ -1,5 +1,5 @@
 
-Time elapsed: 79 minutes, 30 seconds
+Time elapsed: 80 minutes, 44 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -112,20 +112,13 @@ Time elapsed: 79 minutes, 30 seconds
 
 Spatial commit
 ```
-commit 5baccdb3fb37d3b7e3cf9a979e39f055a229be44
+commit d8d02b7a2cd0213d45aeb75fbc7fde83bffc2570
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jun 14 19:30:01 2017 -0700
+Date:   Wed Jun 14 23:52:34 2017 -0700
 
-    bugs related to backprop are fixed
+    fix backprop, kindof
 
 M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	argon
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-M	spatial/core/src/spatial/api/DRAMTransfers.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenSRAM.scala
 ```
 
 Argon commit
@@ -155,4 +148,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-14_19-30-06 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 5bacc | Argon- 88d25 | Virtualized- 3cee8
+Creation Time- 2017-06-14_23-52-45 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- d8d02 | Argon- 88d25 | Virtualized- 3cee8
