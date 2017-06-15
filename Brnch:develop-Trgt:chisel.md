@@ -1,5 +1,5 @@
 
-Time elapsed: 124 minutes, 30 seconds
+Time elapsed: 128 minutes, 14 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -28,6 +28,7 @@ Time elapsed: 124 minutes, 30 seconds
 **pass.19_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Kmeans.csv)  
 **pass.18_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FFT_Transpose.csv)  
 **pass.17_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FFT_Strided.csv)  
+**pass.16_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Backprop.csv)  
 **pass.15_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Sort_Radix.csv)  
 **pass.14_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Sort_Merge.csv)  
 **pass.13_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_GEMM_Blocked.csv)  
@@ -35,7 +36,6 @@ Time elapsed: 124 minutes, 30 seconds
 **pass.11_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_KMP.csv)  
 **pass.10_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MD_Grid.csv)  
 **pass.0_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
-<--------failed_execution_nonexistent_validation.16_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Backprop.csv)  
 
 
 # UNIT:
@@ -112,11 +112,11 @@ Time elapsed: 124 minutes, 30 seconds
 
 Spatial commit
 ```
-commit d8d02b7a2cd0213d45aeb75fbc7fde83bffc2570
+commit b8f9e8a28a73b2363df84130681c9e79e2d88654
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jun 14 23:52:34 2017 -0700
+Date:   Thu Jun 15 09:36:18 2017 -0700
 
-    fix backprop, kindof
+    removed input arg from backprop
 
 M	apps/src/MachSuite.scala
 ```
@@ -148,4 +148,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-14_23-53-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- d8d02 | Argon- 88d25 | Virtualized- 3cee8
+Creation Time- 2017-06-15_09-37-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- b8f9e | Argon- 88d25 | Virtualized- 3cee8
