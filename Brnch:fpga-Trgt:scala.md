@@ -1,5 +1,5 @@
 
-Time elapsed: 87 minutes, 40 seconds
+Time elapsed: 89 minutes, 21 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -19,6 +19,7 @@ Time elapsed: 87 minutes, 40 seconds
 **pass.24_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
 **pass.23_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.22_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
+**pass.21_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 **pass.20_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
 **pass.1_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
 **pass.19_GEMM_MemoryHierarchy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_MemoryHierarchy.csv)  
@@ -31,7 +32,6 @@ Time elapsed: 87 minutes, 40 seconds
 **pass.11_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_Blocked.csv)  
 **pass.10_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_NCubed.csv)  
 **pass.0_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
-<----failed_execution_validation.21_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 <--------failed_execution_nonexistent_validation.14_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Backprop.csv)  
 <--------------------failed_app_spatial_compile.6_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_NW.csv)  
 
@@ -110,13 +110,14 @@ Time elapsed: 87 minutes, 40 seconds
 
 Spatial commit
 ```
-commit 360771fc398435cabf5f9c5e952488395bf78f46
+commit 967756f972febe02137fd9a5cba4c8a71a7f79b4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 16 18:08:45 2017 -0700
+Date:   Sat Jun 17 00:39:38 2017 -0700
 
-    fix gemm
+    fix bug with parallel read dispatched to different duplicates
 
 M	apps/src/MatMults.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -146,4 +147,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-16_18-08-51 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 36077 | Argon- 88d25 | Virtualized- 3cee8
+Creation Time- 2017-06-17_00-39-51 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 96775 | Argon- 88d25 | Virtualized- 3cee8
