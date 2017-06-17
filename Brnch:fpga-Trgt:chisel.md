@@ -1,5 +1,5 @@
 
-Time elapsed: 124 minutes, 36 seconds
+Time elapsed: 127 minutes, 35 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -110,13 +110,14 @@ Time elapsed: 124 minutes, 36 seconds
 
 Spatial commit
 ```
-commit 360771fc398435cabf5f9c5e952488395bf78f46
+commit 967756f972febe02137fd9a5cba4c8a71a7f79b4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 16 18:08:45 2017 -0700
+Date:   Sat Jun 17 00:39:38 2017 -0700
 
-    fix gemm
+    fix bug with parallel read dispatched to different duplicates
 
 M	apps/src/MatMults.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -146,4 +147,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-16_18-08-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 36077 | Argon- 88d25 | Virtualized- 3cee8
+Creation Time- 2017-06-17_00-39-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 96775 | Argon- 88d25 | Virtualized- 3cee8
