@@ -1,5 +1,5 @@
 
-Time elapsed: 91 minutes, 45 seconds
+Time elapsed: 92 minutes, 34 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -113,13 +113,15 @@ Time elapsed: 91 minutes, 45 seconds
 
 Spatial commit
 ```
-commit 1df7c6163ab8366fa7f839c2a6a17e46c39a2af1
+commit f718efabb2b5bade96fbd277bd6455ec45d75a4f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jun 19 14:39:37 2017 -0700
+Date:   Mon Jun 19 16:41:04 2017 -0700
 
-    fix apps that use .as[T]
+    first steps towards float pt
 
-M	apps/src/MachSuite.scala
+M	apps/src/UnitTests.scala
+M	bin/run_regression.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -155,4 +157,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-19_15-54-43 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 1df7c | Argon- 9a56e | Virtualized- 3cee8
+Creation Time- 2017-06-19_16-41-15 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- f718e | Argon- 9a56e | Virtualized- 3cee8
