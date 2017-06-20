@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 6 seconds
+Time elapsed: 85 minutes, 12 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -113,30 +113,29 @@ Time elapsed: 85 minutes, 6 seconds
 
 Spatial commit
 ```
-commit 2121affaeb5bbc5bd66bdf1a352646508bc02304
+commit 0743fdc5766010faea9e82ec4bca22c1178cdf4f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jun 20 12:55:28 2017 -0700
+Date:   Tue Jun 20 13:54:49 2017 -0700
 
-    merge unbreaking
+    fix more merge issues
 
 M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
 ```
-commit cea9500ecebb4e8c958052af9677560e6320af8b
+commit f26205b453e9441fa3b975940768592c6638cd8b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jun 20 12:54:54 2017 -0700
+Date:   Tue Jun 20 13:54:36 2017 -0700
 
-    merge fixing
+    fix more merge issues
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenFltPt.scala
+M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/codegen/cppgen/CppGenString.scala
 ```
 
 Virtualized commit
@@ -154,4 +153,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-20_12-55-34 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 2121a | Argon- cea95 | Virtualized- 8f02d
+Creation Time- 2017-06-20_13-54-56 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 0743f | Argon- f2620 | Virtualized- 8f02d
