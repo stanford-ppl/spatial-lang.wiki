@@ -1,5 +1,5 @@
 
-Time elapsed: 92 minutes, 11 seconds
+Time elapsed: 91 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -113,6 +113,13 @@ Time elapsed: 92 minutes, 11 seconds
 
 Spatial commit
 ```
+commit 30bafd4f2ad2104c1245efe88e8c145d03aa6aea
+Merge: 410d5ad 87a02b2
+Author: Raghu Prabhakar <raghup17@gmail.com>
+Date:   Tue Jun 20 00:11:05 2017 -0700
+
+    Merge branch 'develop' of https://github.com/stanford-ppl/spatial-lang into develop
+
 commit 87a02b2b9ae1f1ec887eee35a69aec1b34335bf8
 Merge: 511d8c5 f718efa
 Author: Matthew Feldman <mattfel@stanford.edu>
@@ -155,19 +162,13 @@ Date:   Sun Jun 18 19:12:52 2017 -0700
 
 Argon commit
 ```
-commit 8a85dc244c3f17b6ae26829a67ffa63aed6f5e17
-Merge: 7f2d973 9a56e21
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jun 19 16:41:19 2017 -0700
+commit 53bcdd7ae376cfdffcadc3091688e12b88d8e275
+Author: Raghu Prabhakar <raghup17@gmail.com>
+Date:   Tue Jun 20 00:00:34 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    Add fringeAWS dependency
 
-commit 9a56e21c078b4a5fc54b176db10b0cea1e16fe99
-Merge: 3a2f170 627f22b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 18 19:12:29 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -185,4 +186,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-19_16-41-46 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- 87a02 | Argon- 8a85d | Virtualized- 3cee8
+Creation Time- 2017-06-20_00-11-46 | Status- debug | Type- scala | tests- all | User-  | Origin- wallace | Destination- max-2 | Branch- develop | Spatial- 30baf | Argon- 53bcd | Virtualized- 3cee8
