@@ -1,5 +1,5 @@
 
-Time elapsed: 186 minutes, 27 seconds
+Time elapsed: 187 minutes, 57 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -27,6 +27,7 @@ Time elapsed: 186 minutes, 27 seconds
 **pass.20_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SGD.csv)  
 **pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolution_FPGA.csv)  
 **pass.19_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Kmeans.csv)  
+**pass.18_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FFT_Transpose.csv)  
 **pass.17_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FFT_Strided.csv)  
 **pass.15_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Sort_Radix.csv)  
 **pass.14_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Sort_Merge.csv)  
@@ -35,7 +36,6 @@ Time elapsed: 186 minutes, 27 seconds
 **pass.11_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_KMP.csv)  
 **pass.10_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MD_Grid.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TPCHQ6.csv)  
-<----failed_execution_validation.18_FFT_Transpose[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FFT_Transpose.csv)  
 <--------failed_execution_nonexistent_validation.16_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Backprop.csv)  
 
 
@@ -113,56 +113,61 @@ Time elapsed: 186 minutes, 27 seconds
 
 Spatial commit
 ```
-commit 511d8c58c7e050f164b9d655b30df39dea9abf7a
-Merge: 3fdedb0 c1e482e
+commit 87a02b2b9ae1f1ec887eee35a69aec1b34335bf8
+Merge: 511d8c5 f718efa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 18 19:39:06 2017 -0700
+Date:   Mon Jun 19 16:41:39 2017 -0700
 
-    merge
+    manual merge
 
-commit c1e482e6a54999c836ba42385859e5acf9efe3bc
+commit f718efabb2b5bade96fbd277bd6455ec45d75a4f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 18 19:10:27 2017 -0700
+Date:   Mon Jun 19 16:41:04 2017 -0700
 
-    fix bug when casting to fixpt with no dec bits.  Add gibbs to regression
+    first steps towards float pt
 
-A	apps/src/BLAS3.scala
-A	apps/src/Convolution.scala
-A	apps/src/Gibbs.scala
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenVector.scala
+M	apps/src/UnitTests.scala
+M	bin/run_regression.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 
-commit 967756f972febe02137fd9a5cba4c8a71a7f79b4
+commit 1df7c6163ab8366fa7f839c2a6a17e46c39a2af1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jun 17 00:39:38 2017 -0700
+Date:   Mon Jun 19 14:39:37 2017 -0700
 
-    fix bug with parallel read dispatched to different duplicates
+    fix apps that use .as[T]
 
-M	apps/src/MatMults.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	apps/src/MachSuite.scala
+
+commit a3e8d773f15dcb9f88e268c7f43603338560a345
+Merge: 35aa572 3fdedb0
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Jun 18 19:37:53 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
+
+commit 35aa572b653cf40fff4600cd88f242fb66291341
+Merge: c1e482e d0cc203
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Jun 18 19:12:52 2017 -0700
+
+    merge aws changes
 ```
 
 Argon commit
 ```
-commit 7f2d9736d9757c0ea123352633b281ab1955d379
-Merge: 627f22b 3a2f170
+commit 8a85dc244c3f17b6ae26829a67ffa63aed6f5e17
+Merge: 7f2d973 9a56e21
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 18 19:38:46 2017 -0700
+Date:   Mon Jun 19 16:41:19 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 3a2f170c91e9d36a4c3234193f1c135d99337ad4
+commit 9a56e21c078b4a5fc54b176db10b0cea1e16fe99
+Merge: 3a2f170 627f22b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 18 18:59:08 2017 -0700
+Date:   Sun Jun 18 19:12:29 2017 -0700
 
-    add unif api
-
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	core/src/argon/codegen/scalagen/ScalaGenFixPt.scala
-M	core/src/argon/ops/FixPt.scala
+    Merge remote-tracking branch 'origin/develop' into fpga
 ```
 
 Virtualized commit
@@ -180,4 +185,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-18_19-39-33 | Status- debug | Type- chisel | tests- all | User-  | Origin- london | Destination- portland | Branch- develop | Spatial- 511d8 | Argon- 7f2d9 | Virtualized- 3cee8
+Creation Time- 2017-06-19_16-41-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 87a02 | Argon- 8a85d | Virtualized- 3cee8
