@@ -1,5 +1,5 @@
 
-Time elapsed: 187 minutes, 6 seconds
+Time elapsed: 185 minutes, 34 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -27,7 +27,9 @@ Time elapsed: 187 minutes, 6 seconds
 **pass.20_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
 **pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
 **pass.19_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Kmeans.csv)  
+**pass.18_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FFT_Transpose.csv)  
 **pass.17_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FFT_Strided.csv)  
+**pass.16_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Backprop.csv)  
 **pass.15_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Sort_Radix.csv)  
 **pass.14_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Sort_Merge.csv)  
 **pass.13_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GEMM_Blocked.csv)  
@@ -35,8 +37,6 @@ Time elapsed: 187 minutes, 6 seconds
 **pass.11_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_KMP.csv)  
 **pass.10_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MD_Grid.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
-<----failed_execution_validation.18_FFT_Transpose[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FFT_Transpose.csv)  
-<--------failed_execution_nonexistent_validation.16_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Backprop.csv)  
 
 
 # SPARSE:
@@ -113,20 +113,13 @@ Time elapsed: 187 minutes, 6 seconds
 
 Spatial commit
 ```
-commit a3e8d773f15dcb9f88e268c7f43603338560a345
-Merge: 35aa572 3fdedb0
+commit 1df7c6163ab8366fa7f839c2a6a17e46c39a2af1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 18 19:37:53 2017 -0700
+Date:   Mon Jun 19 14:39:37 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into fpga
+    fix apps that use .as[T]
 
-commit 3fdedb0ff2d037aa8d7e28067258844c76c6c875
-Author: Raghu Prabhakar <raghup17@gmail.com>
-Date:   Sun Jun 18 19:36:31 2017 -0700
-
-    Comment out debug counters
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	apps/src/MachSuite.scala
 ```
 
 Argon commit
@@ -162,4 +155,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-18_19-40-47 | Status- debug | Type- chisel | tests- all | User-  | Origin- london | Destination- portland | Branch- fpga | Spatial- a3e8d | Argon- 9a56e | Virtualized- 3cee8
+Creation Time- 2017-06-19_14-39-57 | Status- debug | Type- chisel | tests- all | User-  | Origin- london | Destination- portland | Branch- fpga | Spatial- 1df7c | Argon- 9a56e | Virtualized- 3cee8
