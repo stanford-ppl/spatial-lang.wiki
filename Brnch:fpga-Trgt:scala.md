@@ -1,5 +1,5 @@
 
-Time elapsed: 84 minutes, 38 seconds
+Time elapsed: 85 minutes, 39 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -62,6 +62,7 @@ Time elapsed: 84 minutes, 38 seconds
 **pass.6_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BubbledWriteTest.csv)  
 **pass.5_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiplexedWriteTest.csv)  
 **pass.4_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MixedIOTest.csv)  
+**pass.40_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV2D.csv)  
 **pass.3_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_LUTTest.csv)  
 **pass.39_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
 **pass.38_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiWriteBuffer.csv)  
@@ -96,7 +97,6 @@ Time elapsed: 84 minutes, 38 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest2D.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
-<--------------------failed_app_spatial_compile.40_SSV2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV2D.csv)  
 
 
 ***
@@ -114,31 +114,75 @@ Time elapsed: 84 minutes, 38 seconds
 
 Spatial commit
 ```
-commit a0018b2bdfcfe9bca7d7ec85457816de2bd117a3
+commit 83fe0f546f242c46b88452c05eb0e44b5070eff0
+Merge: a0018b2 9f233d4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jun 20 19:55:39 2017 -0700
+Date:   Wed Jun 21 11:48:42 2017 -0700
 
-    initial support for float types
+    merge in a few fixes
 
-M	apps/src/UnitTests.scala
+commit 9f233d4b692cd31ff47fd7330f2a0047d749b97b
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Jun 20 23:48:14 2017 -0700
+
+    Sort of fixed issue #143
+
 M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/SpatialExceptions.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/metadata/BankingMetadata.scala
+M	spatial/core/src/spatial/transform/RegReadCSE.scala
+
+commit 0ee938802221978e7657831c0e84379c6ffdc9aa
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Jun 20 22:16:36 2017 -0700
+
+    Rewrote pipe retiming to factor in nested blocks within inner controllers (due to switches, etc.)
+
+M	argon
+M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/nodes/Switches.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	spatial/core/src/spatial/utils.scala
 ```
 
 Argon commit
 ```
-commit 80c7449de37ee34a784ac4211f606a8152fa6d11
+commit 1b50f38901770492f62038c423af32f595e53a78
+Merge: 80c7449 74abf0b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jun 20 19:54:55 2017 -0700
+Date:   Wed Jun 21 11:47:01 2017 -0700
 
-    add some scaal string gen stuff
+    Merge remote-tracking branch 'origin/compile' into fpga
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFltPt.scala
-M	core/src/argon/codegen/scalagen/ScalaGenString.scala
+commit 74abf0ba03dad7b7f1e28a355d6c3db789649007
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Jun 20 23:47:54 2017 -0700
+
+    Added super useful previous names property for symbols
+
+M	core/src/argon/ArgonApp.scala
+M	core/src/argon/core/Symbols.scala
+M	core/src/argon/transform/Transformer.scala
+M	core/src/argon/traversal/IRPrinter.scala
+
+commit dc4c16e87d2808abd39b5bca70c3f371c7d6674c
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Jun 20 22:27:27 2017 -0700
+
+    Fixed CSEing across sealed blocks (shouldn't happen ever)
+
+M	core/src/argon/core/cake/LayerBlocks.scala
+
+commit 0e8f9ba1886ef8244be71a38945ae153865f149a
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Tue Jun 20 22:16:00 2017 -0700
+
+    Added blockInputs and blockNestedContents to BlockTraversal
+
+M	core/src/argon/traversal/BlockTraversal.scala
 ```
 
 Virtualized commit
@@ -156,4 +200,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-20_19-55-50 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- a0018 | Argon- 80c74 | Virtualized- 8f02d
+Creation Time- 2017-06-21_11-50-09 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 83fe0 | Argon- 1b50f | Virtualized- 8f02d
