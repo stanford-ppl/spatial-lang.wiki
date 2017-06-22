@@ -1,5 +1,5 @@
 
-Time elapsed: 192 minutes, 37 seconds
+Time elapsed: 203 minutes, 3 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -21,6 +21,7 @@ Time elapsed: 192 minutes, 37 seconds
 **pass.12_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_NCubed.csv)  
 **pass.11_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_KMP.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
+<----failed_execution_validation.8_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_NW.csv)  
 <----failed_execution_validation.7_Stencil3D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Stencil3D.csv)  
 <----failed_execution_validation.5_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Viterbi.csv)  
 <----failed_execution_validation.4_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
@@ -34,7 +35,6 @@ Time elapsed: 192 minutes, 37 seconds
 <--------failed_execution_nonexistent_validation.17_FFT_Strided[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Strided.csv)  
 <--------failed_execution_nonexistent_validation.16_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
 <--------failed_execution_nonexistent_validation.10_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MD_Grid.csv)  
-<------------failed_execution_backend_crash.8_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_NW.csv)  
 <------------failed_execution_backend_crash.29_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
 <----------------failed_compile_backend_crash.14_Sort_Merge[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
 
@@ -93,11 +93,11 @@ Time elapsed: 192 minutes, 37 seconds
 <----failed_execution_validation.38_DiagBanking[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DiagBanking.csv)  
 <----failed_execution_validation.35_MaskedWrite[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MaskedWrite.csv)  
 <----failed_execution_validation.25_BlockReduce2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BlockReduce2D.csv)  
-<----failed_execution_validation.1_FloatBasics[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FloatBasics.csv)  
 <----failed_execution_validation.14_SimpleTileLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SimpleTileLoadStore.csv)  
 <----failed_execution_validation.10_MemTest2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MemTest2D.csv)  
 <------------failed_execution_backend_crash.6_BubbledWriteTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BubbledWriteTest.csv)  
 <----------------failed_compile_backend_crash.30_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicCondFSM.csv)  
+<----------------failed_compile_backend_crash.1_FloatBasics[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FloatBasics.csv)  
 
 
 ***
@@ -115,29 +115,18 @@ Time elapsed: 192 minutes, 37 seconds
 
 Spatial commit
 ```
-commit c4684151f1599a148c66e52764954c71f0c3d25a
+commit 23b8b654ec6c28488108b159d19276c6206d9974
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jun 21 17:11:19 2017 -0700
+Date:   Wed Jun 21 20:24:18 2017 -0700
 
-    more work on div and sqrt
+    some retime cleanup
 
+M	apps/src/MachSuite.scala
 M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-A	spatial/core/resources/chiselgen/template-level/templates/hardfloat/DivSqrtRecFN_small.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/MulAddRecFN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/RoundAnyRawFNToRecFN.scala
-A	spatial/core/resources/chiselgen/template-level/templates/hardfloat/ValExec_DivSqrtRecFN_small.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/ValExec_MulAddRecFN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/classifyRecFN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/fNFromRecFN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/primitives.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/rawFloatFromFN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/rawFloatFromIN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/resizeRawFloat.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/tests.scala
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
 ```
 
 Argon commit
@@ -192,4 +181,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-21_17-12-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- c4684 | Argon- 1b50f | Virtualized- 8f02d
+Creation Time- 2017-06-21_20-24-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 23b8b | Argon- 1b50f | Virtualized- 8f02d
