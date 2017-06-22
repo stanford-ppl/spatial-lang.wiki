@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 39 seconds
+Time elapsed: 85 minutes, 37 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -62,16 +62,17 @@ Time elapsed: 85 minutes, 39 seconds
 **pass.6_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BubbledWriteTest.csv)  
 **pass.5_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiplexedWriteTest.csv)  
 **pass.4_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MixedIOTest.csv)  
-**pass.40_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV2D.csv)  
+**pass.41_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV2D.csv)  
+**pass.40_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
 **pass.3_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_LUTTest.csv)  
-**pass.39_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
-**pass.38_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiWriteBuffer.csv)  
-**pass.37_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DiagBanking.csv)  
-**pass.36_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SpecialMath.csv)  
-**pass.35_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtMem.csv)  
-**pass.34_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MaskedWrite.csv)  
-**pass.33_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtInOutArg.csv)  
-**pass.32_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoStackFSM.csv)  
+**pass.39_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiWriteBuffer.csv)  
+**pass.38_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DiagBanking.csv)  
+**pass.37_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SpecialMath.csv)  
+**pass.36_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtMem.csv)  
+**pass.35_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MaskedWrite.csv)  
+**pass.34_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtInOutArg.csv)  
+**pass.33_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoStackFSM.csv)  
+**pass.32_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_CtrlEnable.csv)  
 **pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProductFSM.csv)  
 **pass.30_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BasicCondFSM.csv)  
 **pass.2_TensorLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TensorLoadStore.csv)  
@@ -85,7 +86,7 @@ Time elapsed: 85 minutes, 39 seconds
 **pass.22_UniqueParallelLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_UniqueParallelLoad.csv)  
 **pass.21_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Memcpy2D.csv)  
 **pass.20_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleFold.csv)  
-**pass.1_FloatInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FloatInOutArg.csv)  
+**pass.1_FloatBasics**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FloatBasics.csv)  
 **pass.19_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleReduce.csv)  
 **pass.18_StackLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_StackLoadStore.csv)  
 **pass.17_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoadStore.csv)  
@@ -114,38 +115,18 @@ Time elapsed: 85 minutes, 39 seconds
 
 Spatial commit
 ```
-commit 83fe0f546f242c46b88452c05eb0e44b5070eff0
-Merge: a0018b2 9f233d4
+commit 2dea58d48f29fe2ab5411fe43bc298e40ca24c14
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jun 21 11:48:42 2017 -0700
+Date:   Wed Jun 21 15:48:47 2017 -0700
 
-    merge in a few fixes
+    fix some minor things from merge
 
-commit 9f233d4b692cd31ff47fd7330f2a0047d749b97b
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Jun 20 23:48:14 2017 -0700
-
-    Sort of fixed issue #143
-
-M	argon
-M	spatial/core/src/spatial/SpatialExceptions.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	apps/src/UnitTests.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/metadata/BankingMetadata.scala
-M	spatial/core/src/spatial/transform/RegReadCSE.scala
-
-commit 0ee938802221978e7657831c0e84379c6ffdc9aa
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Jun 20 22:16:36 2017 -0700
-
-    Rewrote pipe retiming to factor in nested blocks within inner controllers (due to switches, etc.)
-
-M	argon
-M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/nodes/Switches.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
-M	spatial/core/src/spatial/utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
 ```
 
 Argon commit
@@ -200,4 +181,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-21_11-50-09 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 83fe0 | Argon- 1b50f | Virtualized- 8f02d
+Creation Time- 2017-06-21_15-48-52 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 2dea5 | Argon- 1b50f | Virtualized- 8f02d
