@@ -1,5 +1,5 @@
 
-Time elapsed: 87 minutes, 13 seconds
+Time elapsed: 87 minutes, 51 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -33,9 +33,9 @@ Time elapsed: 87 minutes, 13 seconds
 **pass.14_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_KMP.csv)  
 **pass.13_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MD_Grid.csv)  
 **pass.12_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MD_KNN.csv)  
+**pass.11_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_NW.csv)  
 **pass.10_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil3D.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
-<----failed_execution_validation.11_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_NW.csv)  
 <--------failed_execution_nonexistent_validation.19_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Backprop.csv)  
 
 
@@ -115,29 +115,18 @@ Time elapsed: 87 minutes, 13 seconds
 
 Spatial commit
 ```
-commit c4684151f1599a148c66e52764954c71f0c3d25a
+commit 23b8b654ec6c28488108b159d19276c6206d9974
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jun 21 17:11:19 2017 -0700
+Date:   Wed Jun 21 20:24:18 2017 -0700
 
-    more work on div and sqrt
+    some retime cleanup
 
+M	apps/src/MachSuite.scala
 M	apps/src/UnitTests.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-A	spatial/core/resources/chiselgen/template-level/templates/hardfloat/DivSqrtRecFN_small.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/MulAddRecFN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/RoundAnyRawFNToRecFN.scala
-A	spatial/core/resources/chiselgen/template-level/templates/hardfloat/ValExec_DivSqrtRecFN_small.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/ValExec_MulAddRecFN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/classifyRecFN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/fNFromRecFN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/primitives.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/rawFloatFromFN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/rawFloatFromIN.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/resizeRawFloat.scala
-M	spatial/core/resources/chiselgen/template-level/templates/hardfloat/tests.scala
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
 ```
 
 Argon commit
@@ -192,4 +181,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-21_17-12-13 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- c4684 | Argon- 1b50f | Virtualized- 8f02d
+Creation Time- 2017-06-21_20-24-39 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 23b8b | Argon- 1b50f | Virtualized- 8f02d
