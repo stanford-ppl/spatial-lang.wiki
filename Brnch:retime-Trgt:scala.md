@@ -1,5 +1,5 @@
 
-Time elapsed: 87 minutes, 51 seconds
+Time elapsed: 90 minutes, 32 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,55 +115,25 @@ Time elapsed: 87 minutes, 51 seconds
 
 Spatial commit
 ```
-commit 23b8b654ec6c28488108b159d19276c6206d9974
+commit 24828d6cda09e3f1b79d859dd6b81e756e081153
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jun 21 20:24:18 2017 -0700
+Date:   Thu Jun 22 11:51:15 2017 -0700
 
-    some retime cleanup
+    fix retime for switch and switchcases, still not 100% sure if done, en, and datapath_ens are routed correctly for inner and outer controllers and explicit vs implicit retimes but regression will reveal this
 
-M	apps/src/MachSuite.scala
-M	apps/src/UnitTests.scala
-M	bin/regression_functions.sh
+M	argon
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
 ```
 
 Argon commit
 ```
-commit 1b50f38901770492f62038c423af32f595e53a78
-Merge: 80c7449 74abf0b
+commit b7eed8cd9be7f8c89a59fd2f27fe78f589b89739
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jun 21 11:47:01 2017 -0700
+Date:   Thu Jun 22 10:59:27 2017 -0700
 
-    Merge remote-tracking branch 'origin/compile' into fpga
+    fix flt eq bug
 
-commit 74abf0ba03dad7b7f1e28a355d6c3db789649007
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Jun 20 23:47:54 2017 -0700
-
-    Added super useful previous names property for symbols
-
-M	core/src/argon/ArgonApp.scala
-M	core/src/argon/core/Symbols.scala
-M	core/src/argon/transform/Transformer.scala
-M	core/src/argon/traversal/IRPrinter.scala
-
-commit dc4c16e87d2808abd39b5bca70c3f371c7d6674c
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Jun 20 22:27:27 2017 -0700
-
-    Fixed CSEing across sealed blocks (shouldn't happen ever)
-
-M	core/src/argon/core/cake/LayerBlocks.scala
-
-commit 0e8f9ba1886ef8244be71a38945ae153865f149a
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Tue Jun 20 22:16:00 2017 -0700
-
-    Added blockInputs and blockNestedContents to BlockTraversal
-
-M	core/src/argon/traversal/BlockTraversal.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFltPt.scala
 ```
 
 Virtualized commit
@@ -181,4 +151,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-21_20-24-39 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 23b8b | Argon- 1b50f | Virtualized- 8f02d
+Creation Time- 2017-06-22_11-51-34 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 24828 | Argon- b7eed | Virtualized- 8f02d
