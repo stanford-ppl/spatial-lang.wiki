@@ -1,5 +1,5 @@
 
-Time elapsed: 89 minutes, 22 seconds
+Time elapsed: 89 minutes, 44 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,65 +115,13 @@ Time elapsed: 89 minutes, 22 seconds
 
 Spatial commit
 ```
-commit 9dcd334199e55f7615073e819faf5b620ddda4db
-Merge: 24828d6 5ab5bb6
+commit 3b5169a8c36525a0eea0df58ed31e9636ee28385
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 22 11:52:21 2017 -0700
+Date:   Thu Jun 22 12:11:36 2017 -0700
 
-    a merge
+    more retime fix
 
-commit 5ab5bb617dcf0bdf6c6d664e803bf32251426324
-Merge: d4e3b5b 9971414
-Author: raghu <raghup17@gmail.com>
-Date:   Wed Jun 21 18:41:52 2017 -0700
-
-    Merge branch 'develop' of https://github.com/stanford-ppl/spatial-lang into develop
-
-commit d4e3b5bf8269455ccee38629e2ab7f09b319b0f4
-Author: raghu <raghup17@gmail.com>
-Date:   Wed Jun 21 18:41:45 2017 -0700
-
-    Fix wdataFifo deqVld logic for sparse writes
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-
-commit 99714148e0f05da787055a53fc5525a8466d20e5
-Merge: 901adb1 c468415
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Jun 21 18:05:36 2017 -0700
-
-    merge with develop
-
-commit 901adb14c94a3884ed1993c30b25fb30c2d167ae
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Jun 21 18:04:08 2017 -0700
-
-    Added scatter/gather to/from fifo and filo. Added .dims to sram
-
-A	apps/src/ScatterGatherTests.scala
-M	argon
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/analysis/PipeLevelAnalyzer.scala
-M	spatial/core/src/spatial/analysis/SpatialAccessAnalyzer.scala
-M	spatial/core/src/spatial/lang/DRAMTransfers.scala
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-M	spatial/core/src/spatial/lang/DRAMs.scala
-M	spatial/core/src/spatial/lang/FIFO.scala
-M	spatial/core/src/spatial/lang/FILO.scala
-M	spatial/core/src/spatial/lang/Mem.scala
-M	spatial/core/src/spatial/lang/SRAMs.scala
-M	spatial/core/src/spatial/lang/static/MathApi.scala
-M	spatial/core/src/spatial/nodes/DRAMTransfers.scala
-M	spatial/core/src/spatial/nodes/FIFO.scala
-M	spatial/core/src/spatial/nodes/FILO.scala
-M	spatial/core/src/spatial/nodes/LineBuffer.scala
-M	spatial/core/src/spatial/nodes/Reg.scala
-M	spatial/core/src/spatial/nodes/RegFiles.scala
-M	spatial/core/src/spatial/nodes/SRAMs.scala
-M	spatial/core/src/spatial/transform/TransferSpecialization.scala
-M	spatial/core/src/spatial/utils.scala
-A	spatial/core/test/spatial/tests/ScatterGatherTests.scala
-M	spatial/core/test/spatial/tests/SpatialTests.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -218,4 +166,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-22_11-53-14 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 9dcd3 | Argon- cd9fc | Virtualized- 8f02d
+Creation Time- 2017-06-22_12-11-39 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3b516 | Argon- cd9fc | Virtualized- 8f02d
