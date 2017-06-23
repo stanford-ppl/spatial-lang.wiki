@@ -1,5 +1,5 @@
 
-Time elapsed: 89 minutes, 4 seconds
+Time elapsed: 88 minutes, 39 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,14 +115,13 @@ Time elapsed: 89 minutes, 4 seconds
 
 Spatial commit
 ```
-commit e02e369286139ae00886e12cfb97e8b6b7b4787d
+commit 7395c006ec413ad985421ed82ff9308f58ba2e5f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 22 18:48:56 2017 -0700
+Date:   Fri Jun 23 12:19:07 2017 -0700
 
-    some switch fixes
+    add machusithe changes again?
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	apps/src/MachSuite.scala
 ```
 
 Argon commit
@@ -167,4 +166,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-22_18-50-01 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- e02e3 | Argon- cd9fc | Virtualized- 8f02d
+Creation Time- 2017-06-23_12-19-47 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 7395c | Argon- cd9fc | Virtualized- 8f02d
