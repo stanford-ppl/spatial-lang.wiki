@@ -1,5 +1,5 @@
 
-Time elapsed: 90 minutes, 32 seconds
+Time elapsed: 89 minutes, 4 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,25 +115,41 @@ Time elapsed: 90 minutes, 32 seconds
 
 Spatial commit
 ```
-commit 24828d6cda09e3f1b79d859dd6b81e756e081153
+commit e02e369286139ae00886e12cfb97e8b6b7b4787d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 22 11:51:15 2017 -0700
+Date:   Thu Jun 22 18:48:56 2017 -0700
 
-    fix retime for switch and switchcases, still not 100% sure if done, en, and datapath_ens are routed correctly for inner and outer controllers and explicit vs implicit retimes but regression will reveal this
+    some switch fixes
 
-M	argon
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
 ```
-commit b7eed8cd9be7f8c89a59fd2f27fe78f589b89739
+commit cd9fca3bc4648acdb8923a07eb41aa9d525152b9
+Merge: b7eed8c 919980e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 22 10:59:27 2017 -0700
+Date:   Thu Jun 22 11:52:01 2017 -0700
 
-    fix flt eq bug
+    Merge remote-tracking branch 'origin/develop' into fpga
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFltPt.scala
+commit 919980e97e41c5e8299c8493afe43df6f57ac6bd
+Merge: ce7682f 1b50f38
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Jun 21 18:05:19 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into compile
+
+commit ce7682fb6d9787cc9792220a56f173dbd0cab0b2
+Author: dkoeplin <dkoeplinger@gmail.com>
+Date:   Wed Jun 21 18:03:31 2017 -0700
+
+    equals macros
+
+M	core/src/argon/lang/direct/ArgonApi.scala
+M	core/src/argon/lang/direct/EqualMacros.scala
+M	core/src/argon/lang/direct/IfThenElseExp.scala
 ```
 
 Virtualized commit
@@ -151,4 +167,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-22_11-51-34 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 24828 | Argon- b7eed | Virtualized- 8f02d
+Creation Time- 2017-06-22_18-50-01 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- e02e3 | Argon- cd9fc | Virtualized- 8f02d
