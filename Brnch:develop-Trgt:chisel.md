@@ -1,5 +1,5 @@
 
-Time elapsed: 133 minutes, 59 seconds
+Time elapsed: 134 minutes, 24 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,14 +115,14 @@ Time elapsed: 133 minutes, 59 seconds
 
 Spatial commit
 ```
-commit e02e369286139ae00886e12cfb97e8b6b7b4787d
+commit 68c605de5331207bd1eaf7eb8d4cb5424c33adf2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 22 18:48:56 2017 -0700
+Date:   Fri Jun 23 12:17:40 2017 -0700
 
-    some switch fixes
+    add script for fast synth runs of machsuite for aws, fix piperetimer bug, make all machsuite target aws
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+A	bin/aws.sh
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
@@ -167,4 +167,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-22_18-49-27 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- e02e3 | Argon- cd9fc | Virtualized- 8f02d
+Creation Time- 2017-06-23_12-17-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 68c60 | Argon- cd9fc | Virtualized- 8f02d
