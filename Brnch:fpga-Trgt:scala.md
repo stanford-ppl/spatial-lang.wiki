@@ -1,5 +1,5 @@
 
-Time elapsed: 89 minutes, 44 seconds
+Time elapsed: 81 minutes, 17 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -26,6 +26,7 @@ Time elapsed: 89 minutes, 44 seconds
 **pass.21_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Transpose.csv)  
 **pass.20_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Strided.csv)  
 **pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
+**pass.19_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Backprop.csv)  
 **pass.18_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Radix.csv)  
 **pass.17_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Merge.csv)  
 **pass.16_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_Blocked.csv)  
@@ -36,7 +37,6 @@ Time elapsed: 89 minutes, 44 seconds
 **pass.11_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_NW.csv)  
 **pass.10_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil3D.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
-<--------failed_execution_nonexistent_validation.19_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Backprop.csv)  
 
 
 # SPARSE:
@@ -115,13 +115,13 @@ Time elapsed: 89 minutes, 44 seconds
 
 Spatial commit
 ```
-commit 3b5169a8c36525a0eea0df58ed31e9636ee28385
+commit 839e22192cc5833cdf8152e4a96048df6c2206f9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 22 12:11:36 2017 -0700
+Date:   Fri Jun 23 17:30:47 2017 -0700
 
-    more retime fix
+    tried to give backprop more time
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -166,4 +166,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-22_12-11-39 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3b516 | Argon- cd9fc | Virtualized- 8f02d
+Creation Time- 2017-06-23_17-30-52 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 839e2 | Argon- cd9fc | Virtualized- 8f02d
