@@ -1,5 +1,5 @@
 
-Time elapsed: 136 minutes, 44 seconds
+Time elapsed: 134 minutes, 37 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,13 +14,13 @@ Time elapsed: 136 minutes, 44 seconds
 **pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Viterbi.csv)  
 **pass.4_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_AES.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_EdgeDetector.csv)  
-**pass.28_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
-**pass.27_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
-**pass.26_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
-**pass.25_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
-**pass.24_GEMM_MemoryHierarchy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GEMM_MemoryHierarchy.csv)  
-**pass.23_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
-**pass.22_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
+**pass.29_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
+**pass.28_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_OuterProduct.csv)  
+**pass.27_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
+**pass.26_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
+**pass.25_GEMM_MemoryHierarchy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GEMM_MemoryHierarchy.csv)  
+**pass.24_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
+**pass.23_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
 **pass.21_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
 **pass.20_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD.csv)  
 **pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Convolution_FPGA.csv)  
@@ -34,8 +34,9 @@ Time elapsed: 136 minutes, 44 seconds
 **pass.11_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_KMP.csv)  
 **pass.10_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MD_Grid.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
+<--------failed_execution_nonexistent_validation.22_SHA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SHA.csv)  
 <------------failed_execution_backend_crash.3_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Differentiator.csv)  
-<------------failed_execution_backend_crash.29_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
+<------------failed_execution_backend_crash.30_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GDA.csv)  
 <------------failed_execution_backend_crash.14_Sort_Merge[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Sort_Merge.csv)  
 
 
@@ -115,40 +116,25 @@ Time elapsed: 136 minutes, 44 seconds
 
 Spatial commit
 ```
-commit 839e22192cc5833cdf8152e4a96048df6c2206f9
+commit 6f3b28f1766248fbf144298a5e38d1a741326f28
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 23 17:30:47 2017 -0700
+Date:   Sun Jul 2 14:06:36 2017 -0700
 
-    tried to give backprop more time
+    make string for kmp better
 
-M	bin/regression_functions.sh
+M	apps/src/MachSuite.scala
+M	argon
 ```
 
 Argon commit
 ```
-commit cd9fca3bc4648acdb8923a07eb41aa9d525152b9
-Merge: b7eed8c 919980e
+commit 05fd20617efd438daaed6e244ad182a566c2beb3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 22 11:52:01 2017 -0700
+Date:   Sun Jul 2 14:06:13 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into fpga
+    string implicit for reading from file
 
-commit 919980e97e41c5e8299c8493afe43df6f57ac6bd
-Merge: ce7682f 1b50f38
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Jun 21 18:05:19 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into compile
-
-commit ce7682fb6d9787cc9792220a56f173dbd0cab0b2
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Jun 21 18:03:31 2017 -0700
-
-    equals macros
-
-M	core/src/argon/lang/direct/ArgonApi.scala
-M	core/src/argon/lang/direct/EqualMacros.scala
-M	core/src/argon/lang/direct/IfThenElseExp.scala
+M	core/src/argon/lang/direct/StringExp.scala
 ```
 
 Virtualized commit
@@ -166,4 +152,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-23_17-30-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 839e2 | Argon- cd9fc | Virtualized- 8f02d
+Creation Time- 2017-07-02_14-06-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6f3b2 | Argon- 05fd2 | Virtualized- 8f02d
