@@ -1,5 +1,5 @@
 
-Time elapsed: 87 minutes, 38 seconds
+Time elapsed: 81 minutes, 58 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -26,6 +26,7 @@ Time elapsed: 87 minutes, 38 seconds
 **pass.21_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Transpose.csv)  
 **pass.20_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Strided.csv)  
 **pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
+**pass.19_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Backprop.csv)  
 **pass.18_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Radix.csv)  
 **pass.17_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Merge.csv)  
 **pass.16_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_Blocked.csv)  
@@ -36,7 +37,6 @@ Time elapsed: 87 minutes, 38 seconds
 **pass.11_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_NW.csv)  
 **pass.10_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil3D.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
-<--------failed_execution_nonexistent_validation.19_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Backprop.csv)  
 
 
 # SPARSE:
@@ -115,41 +115,26 @@ Time elapsed: 87 minutes, 38 seconds
 
 Spatial commit
 ```
-commit 68c605de5331207bd1eaf7eb8d4cb5424c33adf2
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 23 12:17:40 2017 -0700
+commit 9899cfa625fadfc42ff742bdfdf7a935990032ab
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 4 23:45:26 2017 -0400
 
-    add script for fast synth runs of machsuite for aws, fix piperetimer bug, make all machsuite target aws
+    fix conversion and update sha
 
-A	bin/aws.sh
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	apps/src/CHStone.scala
+M	argon
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
 ```
 
 Argon commit
 ```
-commit cd9fca3bc4648acdb8923a07eb41aa9d525152b9
-Merge: b7eed8c 919980e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 22 11:52:01 2017 -0700
+commit 6438c8da3ee9c9d5cab6846a0572b3d3d19ddaa8
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 4 23:45:05 2017 -0400
 
-    Merge remote-tracking branch 'origin/develop' into fpga
+    fix casting
 
-commit 919980e97e41c5e8299c8493afe43df6f57ac6bd
-Merge: ce7682f 1b50f38
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Jun 21 18:05:19 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into compile
-
-commit ce7682fb6d9787cc9792220a56f173dbd0cab0b2
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Jun 21 18:03:31 2017 -0700
-
-    equals macros
-
-M	core/src/argon/lang/direct/ArgonApi.scala
-M	core/src/argon/lang/direct/EqualMacros.scala
-M	core/src/argon/lang/direct/IfThenElseExp.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -167,4 +152,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-23_12-17-58 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- 68c60 | Argon- cd9fc | Virtualized- 8f02d
+Creation Time- 2017-07-04_23-55-35 | Status- debug | Type- scala | tests- all | User-  | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- develop | Spatial- 9899c | Argon- 6438c | Virtualized- 8f02d
