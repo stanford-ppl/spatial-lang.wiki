@@ -1,5 +1,5 @@
 
-Time elapsed: 81 minutes, 58 seconds
+Time elapsed: 83 minutes, 8 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,15 +115,23 @@ Time elapsed: 81 minutes, 58 seconds
 
 Spatial commit
 ```
-commit 9899cfa625fadfc42ff742bdfdf7a935990032ab
-Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 4 23:45:26 2017 -0400
+commit 5ce5cbc158e675313581fe4b445fd2d282d17da3
+Author: raghu <raghup17@gmail.com>
+Date:   Sat Jul 8 00:42:40 2017 -0700
 
-    fix conversion and update sha
+    Initialize dram_ready to a 'known good' state (0) during simulation
+    initialization.
+    
+    During simulation, there exists a *tiny* window of one cycle immediately
+    after sim_init finishes where (i) reset has not been asserted from
+    software yet, and (ii) the next 'tick' method executes. This exposes
+    un-initialized values from the output signals, which was triggering
+    spurious DRAM requests which caused segfaults.
+    
+    This fix simulates the case where boards reset the design automatically
+    after reconfiguration.
 
-M	apps/src/CHStone.scala
-M	argon
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
 ```
 
 Argon commit
@@ -152,4 +160,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-07-04_23-55-35 | Status- debug | Type- scala | tests- all | User-  | Origin- mattfel-XPS-13-9360 | Destination- max-2 | Branch- develop | Spatial- 9899c | Argon- 6438c | Virtualized- 8f02d
+Creation Time- 2017-07-08_00-52-03 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop | Spatial- 5ce5c | Argon- 6438c | Virtualized- 8f02d
