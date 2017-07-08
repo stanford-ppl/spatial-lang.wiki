@@ -1,5 +1,5 @@
 
-Time elapsed: 88 minutes, 39 seconds
+Time elapsed: 83 minutes, 31 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -26,6 +26,7 @@ Time elapsed: 88 minutes, 39 seconds
 **pass.21_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Transpose.csv)  
 **pass.20_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Strided.csv)  
 **pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TRSM.csv)  
+**pass.19_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Backprop.csv)  
 **pass.18_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Sort_Radix.csv)  
 **pass.17_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Sort_Merge.csv)  
 **pass.16_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GEMM_Blocked.csv)  
@@ -36,7 +37,6 @@ Time elapsed: 88 minutes, 39 seconds
 **pass.11_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_NW.csv)  
 **pass.10_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil3D.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
-<--------failed_execution_nonexistent_validation.19_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Backprop.csv)  
 
 
 # SPARSE:
@@ -115,40 +115,34 @@ Time elapsed: 88 minutes, 39 seconds
 
 Spatial commit
 ```
-commit 7395c006ec413ad985421ed82ff9308f58ba2e5f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jun 23 12:19:07 2017 -0700
+commit 5ce5cbc158e675313581fe4b445fd2d282d17da3
+Author: raghu <raghup17@gmail.com>
+Date:   Sat Jul 8 00:42:40 2017 -0700
 
-    add machusithe changes again?
+    Initialize dram_ready to a 'known good' state (0) during simulation
+    initialization.
+    
+    During simulation, there exists a *tiny* window of one cycle immediately
+    after sim_init finishes where (i) reset has not been asserted from
+    software yet, and (ii) the next 'tick' method executes. This exposes
+    un-initialized values from the output signals, which was triggering
+    spurious DRAM requests which caused segfaults.
+    
+    This fix simulates the case where boards reset the design automatically
+    after reconfiguration.
 
-M	apps/src/MachSuite.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
 ```
 
 Argon commit
 ```
-commit cd9fca3bc4648acdb8923a07eb41aa9d525152b9
-Merge: b7eed8c 919980e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jun 22 11:52:01 2017 -0700
+commit 6438c8da3ee9c9d5cab6846a0572b3d3d19ddaa8
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 4 23:45:05 2017 -0400
 
-    Merge remote-tracking branch 'origin/develop' into fpga
+    fix casting
 
-commit 919980e97e41c5e8299c8493afe43df6f57ac6bd
-Merge: ce7682f 1b50f38
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Jun 21 18:05:19 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into compile
-
-commit ce7682fb6d9787cc9792220a56f173dbd0cab0b2
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Jun 21 18:03:31 2017 -0700
-
-    equals macros
-
-M	core/src/argon/lang/direct/ArgonApi.scala
-M	core/src/argon/lang/direct/EqualMacros.scala
-M	core/src/argon/lang/direct/IfThenElseExp.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -166,4 +160,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-06-23_12-19-47 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 7395c | Argon- cd9fc | Virtualized- 8f02d
+Creation Time- 2017-07-08_14-35-35 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 5ce5c | Argon- 6438c | Virtualized- 8f02d
