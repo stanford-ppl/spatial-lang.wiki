@@ -1,6 +1,7 @@
 Compile times (in seconds) by commit (0 = failure)
-times, 0, 2.5220, 2.3380, 2.2800, 2.2110
+times, 0, 2.5220, 2.3380, 2.2800, 2.2110, 2.6560
 Spatial d6be9 | Argon ae830 
 Spatial 21c32 | Argon ae830 
 Spatial 77e3a | Argon ae830 
 Spatial 42814 | Argon ae830 
+Spatial 52cfd | Argon 65082 
