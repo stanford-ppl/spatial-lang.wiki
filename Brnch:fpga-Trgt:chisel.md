@@ -1,5 +1,5 @@
 
-Time elapsed: 137 minutes, 0 seconds
+Time elapsed: 135 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -204,4 +204,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-07-10_01-12-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 1fd9e | Argon- 073c1 | Virtualized- 8f02d
+Creation Time- 2017-07-10_09-28-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 1fd9e | Argon- 073c1 | Virtualized- 8f02d
