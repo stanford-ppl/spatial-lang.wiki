@@ -1,5 +1,5 @@
 
-Time elapsed: 82 minutes, 9 seconds
+Time elapsed: 83 minutes, 20 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,12 +14,12 @@ Time elapsed: 82 minutes, 9 seconds
 **pass.5_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
 **pass.4_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
 **pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
-**pass.30_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
 **pass.2_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SHA.csv)  
-**pass.29_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
-**pass.28_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
-**pass.27_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
-**pass.26_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
+**pass.29_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
+**pass.28_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
+**pass.27_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
+**pass.26_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
+**pass.25_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
 **pass.24_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
 **pass.23_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
 **pass.22_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Transpose.csv)  
@@ -37,7 +37,6 @@ Time elapsed: 82 minutes, 9 seconds
 **pass.11_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil3D.csv)  
 **pass.10_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil2D.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
-<--------------------failed_app_spatial_compile.25_GEMM_MemoryHierarchy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_MemoryHierarchy.csv)  
 
 
 # SPARSE:
@@ -116,46 +115,33 @@ Time elapsed: 82 minutes, 9 seconds
 
 Spatial commit
 ```
-commit ca5a597308a1d3b1b6c83b99efa5ec533026c047
-Merge: ce9b9c0 58f79e7
+commit 4755fb3938b5f9b1f04ee64b53ca20841494bfa2
+Merge: cd80b0e ab75039
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 10 17:09:40 2017 -0700
+Date:   Tue Jul 11 11:11:07 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 58f79e70e6f3a93dea66cb5243dac405cd1da9a7
+commit ab750393bb7f84882f7a1008a5445b1c5e19cc5e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 10 17:09:19 2017 -0700
+Date:   Tue Jul 11 11:10:46 2017 -0700
 
-    jpeg updates and new bug.
+    fix fileio bugs per #161
 
-M	apps/src/CHStone.scala
-M	apps/src/MatMults.scala
-
-commit 1fd9eaf758c34c4eb2bf2a9519ab69f68e542296
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 10 01:12:12 2017 -0700
-
-    more retime work
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	argon
+M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFileIO.scala
 ```
 
 Argon commit
 ```
-commit b6277adf7f81bb1c63ca6c703c58a21e8417852d
+commit a48a236d2bb79edd561ec13a31fcc0afc2faff04
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Jul 9 22:18:35 2017 -0700
+Date:   Mon Jul 10 18:45:06 2017 -0700
 
-    from_text => from_string
+    Removed weird check for decimal in FixPt lifting
 
 M	core/src/argon/lang/FixPt.scala
-M	core/src/argon/lang/direct/FixPtExp.scala
-M	core/src/argon/nodes/FixPt.scala
 ```
 
 Virtualized commit
@@ -173,4 +159,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-07-10_17-09-46 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- ca5a5 | Argon- b6277 | Virtualized- 8f02d
+Creation Time- 2017-07-11_11-33-28 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- 4755f | Argon- a48a2 | Virtualized- 8f02d
