@@ -1,5 +1,5 @@
 
-Time elapsed: 82 minutes, 39 seconds
+Time elapsed: 82 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -20,7 +20,6 @@ Time elapsed: 82 minutes, 39 seconds
 **pass.28_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
 **pass.27_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
 **pass.26_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
-**pass.25_GEMM_MemoryHierarchy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_MemoryHierarchy.csv)  
 **pass.24_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
 **pass.23_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
 **pass.22_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Transpose.csv)  
@@ -38,6 +37,7 @@ Time elapsed: 82 minutes, 39 seconds
 **pass.11_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil3D.csv)  
 **pass.10_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil2D.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+<--------------------failed_app_spatial_compile.25_GEMM_MemoryHierarchy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_MemoryHierarchy.csv)  
 
 
 # SPARSE:
@@ -116,73 +116,46 @@ Time elapsed: 82 minutes, 39 seconds
 
 Spatial commit
 ```
-commit b36a1a7aee5ac42bb514abd186d5f743a927ea0d
+commit ca5a597308a1d3b1b6c83b99efa5ec533026c047
+Merge: ce9b9c0 58f79e7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 9 20:31:44 2017 -0700
+Date:   Mon Jul 10 17:09:40 2017 -0700
 
-    fix sha
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 58f79e70e6f3a93dea66cb5243dac405cd1da9a7
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jul 10 17:09:19 2017 -0700
+
+    jpeg updates and new bug.
 
 M	apps/src/CHStone.scala
+M	apps/src/MatMults.scala
+
+commit 1fd9eaf758c34c4eb2bf2a9519ab69f68e542296
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jul 10 01:12:12 2017 -0700
+
+    more retime work
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 073c16b9f17b1745109e46dc911cabe17553ad3d
-Merge: 63e13ce 23609c4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 9 09:23:21 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
-
-commit 23609c447f413a40f40edfe3e836f179cdae124a
-Merge: 6438c8d 602d4ae
+commit b6277adf7f81bb1c63ca6c703c58a21e8417852d
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sat Jul 8 21:19:57 2017 -0700
+Date:   Sun Jul 9 22:18:35 2017 -0700
 
-    Merge remote-tracking branch 'origin/compile' into develop
+    from_text => from_string
 
-commit 602d4ae4888ac8a0c15065883bcc1e4fd92930a1
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sat Jul 8 21:16:42 2017 -0700
-
-    Added alias for Byte
-
-M	core/src/argon/lang/cake/Aliases.scala
-
-commit f938ea40ff79b78bef518d8da4d5a807e848e023
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 6 18:30:09 2017 -0700
-
-    Added copy method for State
-
-M	core/src/argon/core/State.scala
-M	core/src/argon/graphs/Graph.scala
-M	core/src/argon/graphs/GraphMetadata.scala
-
-commit 0b726d938e685311d785ed3a000c4b2a2de3ca8d
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 5 09:07:39 2017 -0400
-
-    Added copy option to denote whether transformer should keep substituions when leaving block scope
-
-M	core/src/argon/transform/ForwardTransformer.scala
-M	core/src/argon/transform/SubstTransformer.scala
-M	core/src/argon/transform/Transformer.scala
-
-commit c569a1734e1f392dce6b0a5da51e42bb6bdd9e3f
-Merge: d495066 cd9fca3
-Author: dkoeplin <dkoeplin@stanford.edu>
-Date:   Sat Jun 24 12:41:38 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into compile
-
-commit d495066dfbeebe11f00f3ae8e41437b4e7e5aded
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Jun 22 11:48:57 2017 -0700
-
-    Added support for +=. -=. *=, and /= on Vars
-
-M	core/src/argon/lang/direct/VarExp.scala
+M	core/src/argon/lang/FixPt.scala
+M	core/src/argon/lang/direct/FixPtExp.scala
+M	core/src/argon/nodes/FixPt.scala
 ```
 
 Virtualized commit
@@ -200,4 +173,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-07-09_20-32-02 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- b36a1 | Argon- 073c1 | Virtualized- 8f02d
+Creation Time- 2017-07-10_17-09-46 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- ca5a5 | Argon- b6277 | Virtualized- 8f02d
