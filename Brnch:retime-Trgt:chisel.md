@@ -1,5 +1,5 @@
 
-Time elapsed: 257 minutes, 21 seconds
+Time elapsed: 224 minutes, 45 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -24,6 +24,7 @@ Time elapsed: 257 minutes, 21 seconds
 **pass.21_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD_minibatch.csv)  
 **pass.20_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD.csv)  
 **pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolution_FPGA.csv)  
+**pass.19_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
 **pass.18_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Transpose.csv)  
 **pass.13_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_Blocked.csv)  
 **pass.12_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_NCubed.csv)  
@@ -34,7 +35,6 @@ Time elapsed: 257 minutes, 21 seconds
 <--------failed_execution_nonexistent_validation.16_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
 <--------failed_execution_nonexistent_validation.11_KMP[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_KMP.csv)  
 <--------failed_execution_nonexistent_validation.10_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MD_Grid.csv)  
-<----------------failed_compile_backend_crash.19_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
 <----------------failed_compile_backend_crash.14_Sort_Merge[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
 <--------------------failed_app_spatial_compile.25_GEMM_MemoryHierarchy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_MemoryHierarchy.csv)  
 <--------------------failed_app_spatial_compile.22_SHA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SHA.csv)  
@@ -204,4 +204,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-07-10_01-12-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 1fd9e | Argon- 073c1 | Virtualized- 8f02d
+Creation Time- 2017-07-10_11-03-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 1fd9e | Argon- 073c1 | Virtualized- 8f02d
