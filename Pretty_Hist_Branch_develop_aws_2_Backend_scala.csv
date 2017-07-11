@@ -1,0 +1,19 @@
+000 ▁ = failed_app_initialized
+000 ▂ = failed_app_not_written 
+000 ▃ = failed_app_spatial_compile 
+000 ▄ = failed_compile_backend_crash or failed_compile_cpp_crash  
+000 ▅ = failed_execution_backend_crash  
+000 ▆ = failed_execution_nonexistent_validation  
+000 ▇ = failed_execution_validation  
+000 █ = Success
+000 □ = unknown
+00  KEY:
+1
+1
+1
+1 
+Dense:
+Sparse:
+Unit:
+Z Latest Update: 2017-07-11_11-02-15
+ZZ 2017-07-11_12-28-31 - Spatial 9273f | Argon 073c1
