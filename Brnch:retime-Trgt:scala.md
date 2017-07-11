@@ -1,5 +1,5 @@
 
-Time elapsed: 83 minutes, 3 seconds
+Time elapsed: 85 minutes, 1 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,6 +14,7 @@ Time elapsed: 83 minutes, 3 seconds
 **pass.5_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
 **pass.4_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
 **pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
+**pass.2_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SHA.csv)  
 **pass.29_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
 **pass.28_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
 **pass.27_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD.csv)  
@@ -36,7 +37,6 @@ Time elapsed: 83 minutes, 3 seconds
 **pass.10_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil2D.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
 <----failed_execution_validation.14_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MD_Grid.csv)  
-<--------------------failed_app_spatial_compile.2_SHA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SHA.csv)  
 
 
 # SPARSE:
@@ -115,13 +115,45 @@ Time elapsed: 83 minutes, 3 seconds
 
 Spatial commit
 ```
-commit 18ee91f506c9abd138aaa3fed09ce8e0b72506c5
+commit e3fcc23d9cb39885b1a5e2cbf30d0bbcfe4dbcec
+Merge: 18ee91f 4755fb3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 09:21:40 2017 -0700
+Date:   Tue Jul 11 11:33:39 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into retime
+
+commit 4755fb3938b5f9b1f04ee64b53ca20841494bfa2
+Merge: cd80b0e ab75039
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 11 11:11:07 2017 -0700
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit ab750393bb7f84882f7a1008a5445b1c5e19cc5e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 11 11:10:46 2017 -0700
+
+    fix fileio bugs per #161
+
+M	argon
+M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFileIO.scala
+
+commit cd80b0e6f3383ffb4be0a75206828edcdfc56f91
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 11 10:15:02 2017 -0700
 
     auto merge
 
 M	argon
+
+commit 0d7279f318de44dc95854053e78b13eeade51023
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 11 10:12:05 2017 -0700
+
+    new bug uncovered in jpeg
+
+M	apps/src/CHStone.scala
 ```
 
 Argon commit
@@ -150,4 +182,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-07-11_09-21-43 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 18ee9 | Argon- a48a2 | Virtualized- 8f02d
+Creation Time- 2017-07-11_11-33-45 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- e3fcc | Argon- a48a2 | Virtualized- 8f02d
