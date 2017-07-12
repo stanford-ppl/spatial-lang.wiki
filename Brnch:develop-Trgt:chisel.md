@@ -1,5 +1,5 @@
 
-Time elapsed: 136 minutes, 31 seconds
+Time elapsed: 135 minutes, 57 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,22 +115,147 @@ Time elapsed: 136 minutes, 31 seconds
 
 Spatial commit
 ```
-commit 4755fb3938b5f9b1f04ee64b53ca20841494bfa2
-Merge: cd80b0e ab75039
+commit 3282f07343c3475c94dd05eda7fb69832609a1c2
+Merge: 517afe7 9969447
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 11:11:07 2017 -0700
+Date:   Wed Jul 12 12:48:51 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit ab750393bb7f84882f7a1008a5445b1c5e19cc5e
+commit 996944783ce3330988e667c7276fa93c3cfc8e0c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 11:10:46 2017 -0700
+Date:   Wed Jul 12 12:17:21 2017 -0700
 
-    fix fileio bugs per #161
+    fix regression stuff'
 
-M	argon
-M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFileIO.scala
+M	bin/receive.sh
+M	bin/regression_functions.sh
+M	bin/run_regression.sh
+
+commit 99c8883d41a033d2db27b3bc664e594722ddd9bb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:58:25 2017 -0700
+
+    make regression app branch
+
+M	apps
+
+commit d48f70ade2ab82df83650dee301cc79be7d15d43
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:46:55 2017 -0700
+
+    re-add apps module
+
+A	apps
+
+commit ec486815e24f2a0ba029056d1caeeedd05e3eb1b
+Merge: 1f83c40 e47718f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:44:41 2017 -0700
+
+    merge
+
+commit e47718f47e6dbb0d7480aabbbc2f02d652d41d70
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:39:21 2017 -0700
+
+    make apps submoudle
+
+M	.gitmodules
+A	apps
+
+commit 6986b689aeda9bee3cdc62eb5166f43f8c912f8f
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:38:00 2017 -0700
+
+    remove apps submodule
+
+D	spatial-apps
+
+commit 57835e4bb74f84e7cb7a49cbff678dabd9322587
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:36:01 2017 -0700
+
+    remove apps
+
+M	.gitmodules
+
+commit edff05e02a1c36a46c07fc9d6ac2d584c53d9c07
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:30:47 2017 -0700
+
+    change submods
+
+M	.gitmodules
+
+commit 289a4c3a3f94c30ba7a6db7b69d48a6ae78a52c4
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:27:14 2017 -0700
+
+    make apps submodule
+
+M	.gitmodules
+D	apps/build.sbt
+D	apps/resources/application.conf
+D	apps/src/ArgInOut.scala
+D	apps/src/BFS.scala
+D	apps/src/BLAS3.scala
+D	apps/src/BlackScholes.scala
+D	apps/src/CHStone.scala
+D	apps/src/Convolution.scala
+D	apps/src/EdgeDetector.scala
+D	apps/src/FIRFilter.scala
+D	apps/src/GDA.scala
+D	apps/src/Gibbs.scala
+D	apps/src/Kmeans.scala
+D	apps/src/LogReg.scala
+D	apps/src/MachSuite.scala
+D	apps/src/MatMults.scala
+D	apps/src/PageRank.scala
+D	apps/src/Products.scala
+D	apps/src/Rasters.scala
+D	apps/src/SGD.scala
+D	apps/src/SILIComm.scala
+D	apps/src/SMV.scala
+D	apps/src/TPCH.scala
+D	apps/src/UnitTests.scala
+D	apps/src/Videos.scala
+D	apps/src/__data.csv
+A	spatial-apps
+
+commit 1f83c407b01977161e4a1c0ee75d5bb93f752e15
+Merge: 8340808 048b19a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 10:29:38 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
+
+commit 8340808c744ca1e957ef2ef885abedc1bb037a78
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 11 17:39:38 2017 -0700
+
+    fix reductions with retime equal to 1 because it made FFT_Strided work
+
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/lang/DRAMs.scala
+
+commit 219cb97e736a76b764d1e7698e111c12cf15e6d4
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 11 14:37:22 2017 -0700
+
+    fix retime nonsense for SPMV
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+
+commit 226bd2c9e12a4cc9ce1087c879ffb67f8fa4cd3b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 11 13:12:35 2017 -0700
+
+    fix retiming nonsense for KMP
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -155,8 +280,84 @@ Date:   Wed Jun 14 19:38:05 2017 -0700
 M	src/org/virtualized/Structs.scala
 ```
 
+Spatial-Apps commit
+```
+commit 6cbf7357c0a66d381e9d7ba58627158f4af349ab
+Merge: 87ce6ba 99fe9f5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:55:17 2017 -0700
+
+    merge to fpga
+
+commit 99fe9f51c84b5dfee451544ed3148dca87bed5a9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:49:39 2017 -0700
+
+    small changes
+
+M	src/CHStone.scala
+M	src/MachSuite.scala
+
+commit dead7e0fa9e9c908442a20e5294c7eabe72ad763
+Merge: 97736f0 fc0309c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jul 10 09:25:48 2017 -0700
+
+    auto merge
+
+commit 97736f015249785a617ca97a979858c221fbceea
+Merge: b6cdd71 60ec9c3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jun 12 11:03:34 2017 -0700
+
+    Merge remote-tracking branch 'origin/pre-master'
+
+commit b6cdd719a816288674cb8414d43dd71d48136f8e
+Merge: e65ecb8 aead38b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Jun 10 08:34:34 2017 -0700
+
+    Merge remote-tracking branch 'origin/pre-master'
+
+commit e65ecb840d9eaade0b71349ed9f7e1a626092dbe
+Merge: 259b61b 97d8657
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jun 5 17:24:45 2017 -0700
+
+    Merge remote-tracking branch 'origin/pre-master'
+
+commit 259b61b6c85bff5d2351e342c734633874bc8e07
+Merge: d193fce 554f705
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Jun 4 23:30:40 2017 -0700
+
+    merge
+
+commit d193fce11de95cdb67a0b2b2ac206b96bd10d9f5
+Merge: 0a5cca8 2861a63
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue May 30 13:51:55 2017 -0700
+
+    Merge remote-tracking branch 'origin/pre-master'
+
+commit 0a5cca8368337444d6c1772be3138e0622220b46
+Merge: 392ecb7 c84cc6b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon May 29 23:43:47 2017 -0700
+
+    Manual merge fix
+
+commit 392ecb72ace8f540fff8047fd946c15d44c91494
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun May 28 13:33:53 2017 -0700
+
+    fix multiwrite fifo
+
+M	src/UnitTests.scala
+```
+
 # Test summary
 
 
 
-Creation Time- 2017-07-11_11-33-28 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 4755f | Argon- a48a2 | Virtualized- 8f02d
+Creation Time- 2017-07-12_12-49-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 3282f | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 6cbf7
