@@ -1,5 +1,5 @@
 
-Time elapsed: 137 minutes, 59 seconds
+Time elapsed: 136 minutes, 44 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,26 +115,26 @@ Time elapsed: 137 minutes, 59 seconds
 
 Spatial commit
 ```
-commit c76eb9ba8c35811f882e5592fb07c43a4fb2b9f5
+commit 996944783ce3330988e667c7276fa93c3cfc8e0c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 10 21:45:06 2017 -0700
+Date:   Wed Jul 12 12:17:21 2017 -0700
 
-    disable memhierarchy test
+    fix regression stuff'
 
-M	apps/src/MatMults.scala
+M	bin/receive.sh
+M	bin/regression_functions.sh
+M	bin/run_regression.sh
 ```
 
 Argon commit
 ```
-commit b6277adf7f81bb1c63ca6c703c58a21e8417852d
+commit a48a236d2bb79edd561ec13a31fcc0afc2faff04
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Jul 9 22:18:35 2017 -0700
+Date:   Mon Jul 10 18:45:06 2017 -0700
 
-    from_text => from_string
+    Removed weird check for decimal in FixPt lifting
 
 M	core/src/argon/lang/FixPt.scala
-M	core/src/argon/lang/direct/FixPtExp.scala
-M	core/src/argon/nodes/FixPt.scala
 ```
 
 Virtualized commit
@@ -148,8 +148,84 @@ Date:   Wed Jun 14 19:38:05 2017 -0700
 M	src/org/virtualized/Structs.scala
 ```
 
+Spatial-Apps commit
+```
+commit 6cbf7357c0a66d381e9d7ba58627158f4af349ab
+Merge: 87ce6ba 99fe9f5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:55:17 2017 -0700
+
+    merge to fpga
+
+commit 99fe9f51c84b5dfee451544ed3148dca87bed5a9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 12 11:49:39 2017 -0700
+
+    small changes
+
+M	src/CHStone.scala
+M	src/MachSuite.scala
+
+commit dead7e0fa9e9c908442a20e5294c7eabe72ad763
+Merge: 97736f0 fc0309c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jul 10 09:25:48 2017 -0700
+
+    auto merge
+
+commit 97736f015249785a617ca97a979858c221fbceea
+Merge: b6cdd71 60ec9c3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jun 12 11:03:34 2017 -0700
+
+    Merge remote-tracking branch 'origin/pre-master'
+
+commit b6cdd719a816288674cb8414d43dd71d48136f8e
+Merge: e65ecb8 aead38b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Jun 10 08:34:34 2017 -0700
+
+    Merge remote-tracking branch 'origin/pre-master'
+
+commit e65ecb840d9eaade0b71349ed9f7e1a626092dbe
+Merge: 259b61b 97d8657
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jun 5 17:24:45 2017 -0700
+
+    Merge remote-tracking branch 'origin/pre-master'
+
+commit 259b61b6c85bff5d2351e342c734633874bc8e07
+Merge: d193fce 554f705
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Jun 4 23:30:40 2017 -0700
+
+    merge
+
+commit d193fce11de95cdb67a0b2b2ac206b96bd10d9f5
+Merge: 0a5cca8 2861a63
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue May 30 13:51:55 2017 -0700
+
+    Merge remote-tracking branch 'origin/pre-master'
+
+commit 0a5cca8368337444d6c1772be3138e0622220b46
+Merge: 392ecb7 c84cc6b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon May 29 23:43:47 2017 -0700
+
+    Manual merge fix
+
+commit 392ecb72ace8f540fff8047fd946c15d44c91494
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun May 28 13:33:53 2017 -0700
+
+    fix multiwrite fifo
+
+M	src/UnitTests.scala
+```
+
 # Test summary
 
 
 
-Creation Time- 2017-07-10_21-45-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- c76eb | Argon- b6277 | Virtualized- 8f02d
+Creation Time- 2017-07-12_12-30-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 99694 | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 6cbf7
