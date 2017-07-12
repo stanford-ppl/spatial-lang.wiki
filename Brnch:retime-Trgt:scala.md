@@ -1,5 +1,5 @@
 
-Time elapsed: 84 minutes, 15 seconds
+Time elapsed: 84 minutes, 1 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,21 +115,20 @@ Time elapsed: 84 minutes, 15 seconds
 
 Spatial commit
 ```
-commit 3b9627cc0cc8b962fec80a97c7ea478e429c6d0a
-Merge: e3fcc23 226bd2c
+commit c6db703a19b612b9c5dcd368402057252835ad9e
+Merge: 3b9627c 219cb97
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 13:13:13 2017 -0700
+Date:   Tue Jul 11 14:37:38 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into retime
 
-commit 226bd2c9e12a4cc9ce1087c879ffb67f8fa4cd3b
+commit 219cb97e736a76b764d1e7698e111c12cf15e6d4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 13:12:35 2017 -0700
+Date:   Tue Jul 11 14:37:22 2017 -0700
 
-    fix retiming nonsense for KMP
+    fix retime nonsense for SPMV
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -158,4 +157,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-07-11_13-13-19 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 3b962 | Argon- a48a2 | Virtualized- 8f02d
+Creation Time- 2017-07-11_14-37-43 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- c6db7 | Argon- a48a2 | Virtualized- 8f02d
