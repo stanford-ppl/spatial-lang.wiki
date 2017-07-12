@@ -1,5 +1,5 @@
 
-Time elapsed: 84 minutes, 1 seconds
+Time elapsed: 83 minutes, 22 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,20 +115,22 @@ Time elapsed: 84 minutes, 1 seconds
 
 Spatial commit
 ```
-commit c6db703a19b612b9c5dcd368402057252835ad9e
-Merge: 3b9627c 219cb97
+commit 256dc4c0e9c48a7da30f805dce1dc991949a8fc5
+Merge: c6db703 8340808
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 14:37:38 2017 -0700
+Date:   Tue Jul 11 17:39:47 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into retime
 
-commit 219cb97e736a76b764d1e7698e111c12cf15e6d4
+commit 8340808c744ca1e957ef2ef885abedc1bb037a78
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 14:37:22 2017 -0700
+Date:   Tue Jul 11 17:39:38 2017 -0700
 
-    fix retime nonsense for SPMV
+    fix reductions with retime equal to 1 because it made FFT_Strided work
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/lang/DRAMs.scala
 ```
 
 Argon commit
@@ -157,4 +159,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-07-11_14-37-43 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- c6db7 | Argon- a48a2 | Virtualized- 8f02d
+Creation Time- 2017-07-11_17-39-53 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 256dc | Argon- a48a2 | Virtualized- 8f02d
