@@ -1,5 +1,5 @@
 
-Time elapsed: 169 minutes, 40 seconds
+Time elapsed: 156 minutes, 17 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -26,13 +26,13 @@ Time elapsed: 169 minutes, 40 seconds
 **pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolution_FPGA.csv)  
 **pass.19_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
 **pass.18_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Transpose.csv)  
+**pass.17_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Strided.csv)  
 **pass.13_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_Blocked.csv)  
 **pass.12_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_NCubed.csv)  
 **pass.11_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_KMP.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
 <----failed_execution_validation.8_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_NW.csv)  
 <----failed_execution_validation.15_Sort_Radix[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Radix.csv)  
-<--------failed_execution_nonexistent_validation.17_FFT_Strided[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Strided.csv)  
 <--------failed_execution_nonexistent_validation.16_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
 <----------------failed_compile_backend_crash.14_Sort_Merge[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
 <--------------------failed_app_spatial_compile.22_SHA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SHA.csv)  
@@ -115,20 +115,22 @@ Time elapsed: 169 minutes, 40 seconds
 
 Spatial commit
 ```
-commit c6db703a19b612b9c5dcd368402057252835ad9e
-Merge: 3b9627c 219cb97
+commit 256dc4c0e9c48a7da30f805dce1dc991949a8fc5
+Merge: c6db703 8340808
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 14:37:38 2017 -0700
+Date:   Tue Jul 11 17:39:47 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into retime
 
-commit 219cb97e736a76b764d1e7698e111c12cf15e6d4
+commit 8340808c744ca1e957ef2ef885abedc1bb037a78
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 14:37:22 2017 -0700
+Date:   Tue Jul 11 17:39:38 2017 -0700
 
-    fix retime nonsense for SPMV
+    fix reductions with retime equal to 1 because it made FFT_Strided work
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/lang/DRAMs.scala
 ```
 
 Argon commit
@@ -157,4 +159,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-07-11_14-37-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- c6db7 | Argon- a48a2 | Virtualized- 8f02d
+Creation Time- 2017-07-11_17-39-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 256dc | Argon- a48a2 | Virtualized- 8f02d
