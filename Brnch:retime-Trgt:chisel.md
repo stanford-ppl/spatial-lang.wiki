@@ -1,5 +1,5 @@
 
-Time elapsed: 224 minutes, 45 seconds
+Time elapsed: 169 minutes, 40 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -13,12 +13,12 @@ Time elapsed: 224 minutes, 45 seconds
 **pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Viterbi.csv)  
 **pass.4_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Differentiator.csv)  
-**pass.30_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_EdgeDetector.csv)  
-**pass.29_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProduct.csv)  
-**pass.28_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_OuterProduct.csv)  
-**pass.27_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TRSM.csv)  
-**pass.26_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
+**pass.29_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
+**pass.28_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProduct.csv)  
+**pass.27_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_OuterProduct.csv)  
+**pass.26_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TRSM.csv)  
+**pass.25_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
 **pass.24_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_inner.csv)  
 **pass.23_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_outer.csv)  
 **pass.21_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD_minibatch.csv)  
@@ -28,16 +28,15 @@ Time elapsed: 224 minutes, 45 seconds
 **pass.18_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Transpose.csv)  
 **pass.13_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_Blocked.csv)  
 **pass.12_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_NCubed.csv)  
+**pass.11_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_KMP.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
+<----failed_execution_validation.8_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_NW.csv)  
 <----failed_execution_validation.15_Sort_Radix[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Radix.csv)  
-<--------failed_execution_nonexistent_validation.8_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_NW.csv)  
 <--------failed_execution_nonexistent_validation.17_FFT_Strided[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Strided.csv)  
 <--------failed_execution_nonexistent_validation.16_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
-<--------failed_execution_nonexistent_validation.11_KMP[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_KMP.csv)  
-<--------failed_execution_nonexistent_validation.10_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MD_Grid.csv)  
 <----------------failed_compile_backend_crash.14_Sort_Merge[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
-<--------------------failed_app_spatial_compile.25_GEMM_MemoryHierarchy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_MemoryHierarchy.csv)  
 <--------------------failed_app_spatial_compile.22_SHA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SHA.csv)  
+<--------------------failed_app_spatial_compile.10_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MD_Grid.csv)  
 
 
 # SPARSE:
@@ -46,9 +45,9 @@ Time elapsed: 224 minutes, 45 seconds
 
 **pass.6_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_ScatterGather.csv)  
 **pass.5_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GatherStore.csv)  
+**pass.2_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_ELL.csv)  
+**pass.1_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_CRS.csv)  
 **pass.0_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_DumbPack.csv)  
-<--------failed_execution_nonexistent_validation.2_SPMV_ELL[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_ELL.csv)  
-<--------failed_execution_nonexistent_validation.1_SPMV_CRS[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_CRS.csv)  
 <----------------failed_compile_backend_crash.4_BFS_Queue[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BFS_Queue.csv)  
 <----------------failed_compile_backend_crash.3_BFS_Bulk[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BFS_Bulk.csv)  
 
@@ -89,7 +88,6 @@ Time elapsed: 224 minutes, 45 seconds
 **pass.1_FloatBasics**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FloatBasics.csv)  
 **pass.19_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SimpleReduce.csv)  
 **pass.18_StackLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_StackLoadStore.csv)  
-**pass.17_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoLoadStore.csv)  
 **pass.16_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_ParFifoLoad.csv)  
 **pass.15_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SingleFifoLoad.csv)  
 **pass.14_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SimpleTileLoadStore.csv)  
@@ -98,6 +96,7 @@ Time elapsed: 224 minutes, 45 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MemTest2D.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_InOutArg.csv)  
+<--------failed_execution_nonexistent_validation.17_FifoLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoLoadStore.csv)  
 <----------------failed_compile_backend_crash.30_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicCondFSM.csv)  
 
 
@@ -116,77 +115,31 @@ Time elapsed: 224 minutes, 45 seconds
 
 Spatial commit
 ```
-commit 1fd9eaf758c34c4eb2bf2a9519ab69f68e542296
+commit c6db703a19b612b9c5dcd368402057252835ad9e
+Merge: 3b9627c 219cb97
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 10 01:12:12 2017 -0700
+Date:   Tue Jul 11 14:37:38 2017 -0700
 
-    more retime work
+    Merge remote-tracking branch 'origin/fpga' into retime
+
+commit 219cb97e736a76b764d1e7698e111c12cf15e6d4
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 11 14:37:22 2017 -0700
+
+    fix retime nonsense for SPMV
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 073c16b9f17b1745109e46dc911cabe17553ad3d
-Merge: 63e13ce 23609c4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 9 09:23:21 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
-
-commit 23609c447f413a40f40edfe3e836f179cdae124a
-Merge: 6438c8d 602d4ae
+commit a48a236d2bb79edd561ec13a31fcc0afc2faff04
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sat Jul 8 21:19:57 2017 -0700
+Date:   Mon Jul 10 18:45:06 2017 -0700
 
-    Merge remote-tracking branch 'origin/compile' into develop
+    Removed weird check for decimal in FixPt lifting
 
-commit 602d4ae4888ac8a0c15065883bcc1e4fd92930a1
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sat Jul 8 21:16:42 2017 -0700
-
-    Added alias for Byte
-
-M	core/src/argon/lang/cake/Aliases.scala
-
-commit f938ea40ff79b78bef518d8da4d5a807e848e023
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 6 18:30:09 2017 -0700
-
-    Added copy method for State
-
-M	core/src/argon/core/State.scala
-M	core/src/argon/graphs/Graph.scala
-M	core/src/argon/graphs/GraphMetadata.scala
-
-commit 0b726d938e685311d785ed3a000c4b2a2de3ca8d
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 5 09:07:39 2017 -0400
-
-    Added copy option to denote whether transformer should keep substituions when leaving block scope
-
-M	core/src/argon/transform/ForwardTransformer.scala
-M	core/src/argon/transform/SubstTransformer.scala
-M	core/src/argon/transform/Transformer.scala
-
-commit c569a1734e1f392dce6b0a5da51e42bb6bdd9e3f
-Merge: d495066 cd9fca3
-Author: dkoeplin <dkoeplin@stanford.edu>
-Date:   Sat Jun 24 12:41:38 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into compile
-
-commit d495066dfbeebe11f00f3ae8e41437b4e7e5aded
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Jun 22 11:48:57 2017 -0700
-
-    Added support for +=. -=. *=, and /= on Vars
-
-M	core/src/argon/lang/direct/VarExp.scala
+M	core/src/argon/lang/FixPt.scala
 ```
 
 Virtualized commit
@@ -204,4 +157,4 @@ M	src/org/virtualized/Structs.scala
 
 
 
-Creation Time- 2017-07-10_11-03-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 1fd9e | Argon- 073c1 | Virtualized- 8f02d
+Creation Time- 2017-07-11_14-37-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- c6db7 | Argon- a48a2 | Virtualized- 8f02d
