@@ -1,5 +1,5 @@
 
-Time elapsed: 137 minutes, 56 seconds
+Time elapsed: 137 minutes, 16 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,33 +115,46 @@ Time elapsed: 137 minutes, 56 seconds
 
 Spatial commit
 ```
-commit 28484e1d591833d8309415fb235f25541d2a474d
+commit ba49e0e887f5d9a9ec99b48bf79f6a3e12d9cc67
+Merge: 28484e1 c32f3c3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jul 12 18:30:58 2017 -0700
+Date:   Thu Jul 13 09:43:40 2017 -0700
 
-    auto merge
+    Merge remote-tracking branch 'origin/compile' into fpga
 
-A	apps/.gitignore
-A	apps/build.sbt
-A	apps/src/BLAS3.scala
-A	apps/src/Classics.scala
-A	apps/src/MatMults.scala
-A	apps/src/Products.scala
-A	apps/src/Rasters.scala
-A	apps/src/UnitTests.scala
-A	apps/src/Videos.scala
+commit c32f3c353bbd48a8105c8e9ea785812b6eb7de6b
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Thu Jul 13 01:31:38 2017 -0700
+
+    Bug fixes in PipeRetimer
+
+M	argon
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit 2ef9b2f2b7165ba6aa5c1d56b60c6bc4088d49bf
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 12 22:44:02 2017 -0700
+
+    More porting of area model, fix for retiming bug with delay lines not being created in outer scope properly
+
+A	spatial/core/src/spatial/analysis/AreaAnalyzer.scala
+M	spatial/core/src/spatial/models/AreaMetric.scala
+M	spatial/core/src/spatial/models/AreaModel.scala
+M	spatial/core/src/spatial/models/altera/AlteraArea.scala
+M	spatial/core/src/spatial/models/altera/AlteraAreaModel.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	spatial/core/src/spatial/utils.scala
 ```
 
 Argon commit
 ```
-commit ae7a67acbbbcd6f57cd058b93c39f7aa75438980
+commit 97783c999e601ad7ea1f3b511225a6a6353e02cb
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jul 11 22:42:57 2017 -0700
+Date:   Thu Jul 13 01:31:19 2017 -0700
 
-    Changed effects ordering to an error (not an exception)
+    minor edit to innerStms method in BlockTraversal
 
-M	core/src/argon/ArgonExceptions.scala
-M	core/src/argon/core/cake/LayerScheduling.scala
+M	core/src/argon/traversal/BlockTraversal.scala
 ```
 
 Virtualized commit
@@ -157,25 +170,39 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 28484e1d591833d8309415fb235f25541d2a474d
+commit ba49e0e887f5d9a9ec99b48bf79f6a3e12d9cc67
+Merge: 28484e1 c32f3c3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jul 12 18:30:58 2017 -0700
+Date:   Thu Jul 13 09:43:40 2017 -0700
 
-    auto merge
+    Merge remote-tracking branch 'origin/compile' into fpga
 
-A	apps/.gitignore
-A	apps/build.sbt
-A	apps/src/BLAS3.scala
-A	apps/src/Classics.scala
-A	apps/src/MatMults.scala
-A	apps/src/Products.scala
-A	apps/src/Rasters.scala
-A	apps/src/UnitTests.scala
-A	apps/src/Videos.scala
+commit c32f3c353bbd48a8105c8e9ea785812b6eb7de6b
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Thu Jul 13 01:31:38 2017 -0700
+
+    Bug fixes in PipeRetimer
+
+M	argon
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit 2ef9b2f2b7165ba6aa5c1d56b60c6bc4088d49bf
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 12 22:44:02 2017 -0700
+
+    More porting of area model, fix for retiming bug with delay lines not being created in outer scope properly
+
+A	spatial/core/src/spatial/analysis/AreaAnalyzer.scala
+M	spatial/core/src/spatial/models/AreaMetric.scala
+M	spatial/core/src/spatial/models/AreaModel.scala
+M	spatial/core/src/spatial/models/altera/AlteraArea.scala
+M	spatial/core/src/spatial/models/altera/AlteraAreaModel.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	spatial/core/src/spatial/utils.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-12_18-33-27 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 28484 | Argon- ae7a6 | Virtualized- 8f02d | Spatial-apps- b1a37
+Creation Time- 2017-07-13_09-54-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ba49e | Argon- 97783 | Virtualized- 8f02d | Spatial-apps- b1a37
