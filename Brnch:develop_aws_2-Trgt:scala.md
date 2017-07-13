@@ -1,5 +1,5 @@
 
-Time elapsed: 82 minutes, 31 seconds
+Time elapsed: 84 minutes, 2 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -116,29 +116,13 @@ Time elapsed: 82 minutes, 31 seconds
 
 Spatial commit
 ```
-commit 276e1995b4a2f23bfc16333b7a6c9ffbad1554e7
-Merge: 8a7a4b3 a1493bb
+commit 0550ceb11600abf591d3869820d3ce6aa303782f
 Author: raghu <raghup17@gmail.com>
-Date:   Wed Jul 12 17:08:38 2017 -0700
+Date:   Thu Jul 13 00:04:52 2017 -0700
 
-    Merge branch 'develop' into develop_aws_2
+    Fix store data handling when multiple requests from same command are retired at once
 
-commit a1493bb8a6ccc108a308cd302f23704b67aceb9c
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 12 14:34:09 2017 -0700
-
-    Added dimensions methods for DRAMs and SRAMs
-
-M	spatial/core/src/spatial/lang/DRAMs.scala
-M	spatial/core/src/spatial/lang/SRAMs.scala
-
-commit 99d06028f27a392b31ccf82951838bdad7695257
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 12 14:26:41 2017 -0700
-
-    update apps .gitignore
-
-M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
 ```
 
 Argon commit
@@ -178,4 +162,4 @@ M	.gitignore
 
 
 
-Creation Time- 2017-07-12_17-09-09 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop_aws_2 | Spatial- 276e1 | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 0938c
+Creation Time- 2017-07-13_00-05-14 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop_aws_2 | Spatial- 0550c | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 0938c
