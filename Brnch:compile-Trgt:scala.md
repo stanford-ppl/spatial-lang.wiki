@@ -1,5 +1,5 @@
 
-Time elapsed: 84 minutes, 15 seconds
+Time elapsed: 82 minutes, 47 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,12 +14,12 @@ Time elapsed: 84 minutes, 15 seconds
 **pass.5_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_Differentiator.csv)  
 **pass.4_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_EdgeDetector.csv)  
 **pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_Convolution_FPGA.csv)  
+**pass.30_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_TPCHQ6.csv)  
 **pass.2_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_SHA.csv)  
-**pass.29_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_TPCHQ6.csv)  
-**pass.28_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_SGD_minibatch.csv)  
-**pass.27_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_SGD.csv)  
-**pass.26_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_DotProduct.csv)  
-**pass.25_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_OuterProduct.csv)  
+**pass.29_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_SGD_minibatch.csv)  
+**pass.28_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_SGD.csv)  
+**pass.27_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_DotProduct.csv)  
+**pass.26_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_OuterProduct.csv)  
 **pass.24_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_MatMult_inner.csv)  
 **pass.23_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_MatMult_outer.csv)  
 **pass.22_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_FFT_Transpose.csv)  
@@ -37,6 +37,7 @@ Time elapsed: 84 minutes, 15 seconds
 **pass.11_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_Stencil3D.csv)  
 **pass.10_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_Stencil2D.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_SYRK_col.csv)  
+<--------------------failed_app_spatial_compile.25_GEMM_MemoryHierarchy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_compile_scala_GEMM_MemoryHierarchy.csv)  
 
 
 # SPARSE:
@@ -115,28 +116,25 @@ Time elapsed: 84 minutes, 15 seconds
 
 Spatial commit
 ```
-commit 32493b2c7ee1083001d241f1505ca3933892059e
+commit c32f3c353bbd48a8105c8e9ea785812b6eb7de6b
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jul 11 23:18:41 2017 -0700
+Date:   Thu Jul 13 01:31:38 2017 -0700
 
-    Changed unit pipes to be SeqPipe rather than MetaPipe/InnerPipe (needed to make JPEG decoding work, planned anyway)
+    Bug fixes in PipeRetimer
 
-M	spatial/core/src/spatial/analysis/PipeLevelAnalyzer.scala
-M	spatial/core/src/spatial/transform/UnitPipeTransformer.scala
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
-M	spatial/core/src/spatial/utils.scala
+M	argon
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
 ```
-commit ae7a67acbbbcd6f57cd058b93c39f7aa75438980
+commit 97783c999e601ad7ea1f3b511225a6a6353e02cb
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jul 11 22:42:57 2017 -0700
+Date:   Thu Jul 13 01:31:19 2017 -0700
 
-    Changed effects ordering to an error (not an exception)
+    minor edit to innerStms method in BlockTraversal
 
-M	core/src/argon/ArgonExceptions.scala
-M	core/src/argon/core/cake/LayerScheduling.scala
+M	core/src/argon/traversal/BlockTraversal.scala
 ```
 
 Virtualized commit
@@ -150,8 +148,19 @@ Date:   Wed Jun 14 19:38:05 2017 -0700
 M	src/org/virtualized/Structs.scala
 ```
 
+Spatial-Apps commit
+```
+commit 0938c35e4dd936b73bd6dd8b8a2e9afb95554667
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 12 14:18:49 2017 -0700
+
+    update .gitignore
+
+M	.gitignore
+```
+
 # Test summary
 
 
 
-Creation Time- 2017-07-11_23-46-30 | Status- debug | Type- scala | tests- all | User-  | Origin- Wheatley | Destination- max-2 | Branch- compile | Spatial- 32493 | Argon- ae7a6 | Virtualized- 8f02d
+Creation Time- 2017-07-13_01-31-48 | Status- debug | Type- scala | tests- all | User-  | Origin- Wheatley | Destination- max-2 | Branch- compile | Spatial- c32f3 | Argon- 97783 | Virtualized- 8f02d | Spatial-apps- 0938c
