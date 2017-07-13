@@ -1,5 +1,5 @@
 
-Time elapsed: 84 minutes, 2 seconds
+Time elapsed: 82 minutes, 26 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -116,13 +116,13 @@ Time elapsed: 84 minutes, 2 seconds
 
 Spatial commit
 ```
-commit 0550ceb11600abf591d3869820d3ce6aa303782f
+commit ede1db9c2f173149fd6717257b53643a7c0fa84e
 Author: raghu <raghup17@gmail.com>
-Date:   Thu Jul 13 00:04:52 2017 -0700
+Date:   Thu Jul 13 14:04:32 2017 -0700
 
-    Fix store data handling when multiple requests from same command are retired at once
+    Enable DRAMReadySeen only after write commands are issued
 
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 ```
 
 Argon commit
@@ -162,4 +162,4 @@ M	.gitignore
 
 
 
-Creation Time- 2017-07-13_00-05-14 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop_aws_2 | Spatial- 0550c | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 0938c
+Creation Time- 2017-07-13_14-04-46 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop_aws_2 | Spatial- ede1d | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 0938c
