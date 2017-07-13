@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 0 seconds
+Time elapsed: 82 minutes, 31 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -20,7 +20,6 @@ Time elapsed: 85 minutes, 0 seconds
 **pass.28_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SGD.csv)  
 **pass.27_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_DotProduct.csv)  
 **pass.26_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_OuterProduct.csv)  
-**pass.25_GEMM_MemoryHierarchy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_GEMM_MemoryHierarchy.csv)  
 **pass.24_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_MatMult_inner.csv)  
 **pass.23_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_MatMult_outer.csv)  
 **pass.22_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_FFT_Transpose.csv)  
@@ -38,6 +37,7 @@ Time elapsed: 85 minutes, 0 seconds
 **pass.11_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Stencil3D.csv)  
 **pass.10_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Stencil2D.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SYRK_col.csv)  
+<--------------------failed_app_spatial_compile.25_GEMM_MemoryHierarchy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_GEMM_MemoryHierarchy.csv)  
 
 
 # SPARSE:
@@ -116,73 +116,40 @@ Time elapsed: 85 minutes, 0 seconds
 
 Spatial commit
 ```
-commit 9273fcd22ee007d4e1d05052e19c38ce868c0250
+commit 276e1995b4a2f23bfc16333b7a6c9ffbad1554e7
+Merge: 8a7a4b3 a1493bb
 Author: raghu <raghup17@gmail.com>
-Date:   Tue Jul 11 11:01:26 2017 -0700
+Date:   Wed Jul 12 17:08:38 2017 -0700
 
-    Use sparseTag to schedule sparse requests to DRAMSim2
+    Merge branch 'develop' into develop_aws_2
 
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+commit a1493bb8a6ccc108a308cd302f23704b67aceb9c
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 12 14:34:09 2017 -0700
+
+    Added dimensions methods for DRAMs and SRAMs
+
+M	spatial/core/src/spatial/lang/DRAMs.scala
+M	spatial/core/src/spatial/lang/SRAMs.scala
+
+commit 99d06028f27a392b31ccf82951838bdad7695257
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 12 14:26:41 2017 -0700
+
+    update apps .gitignore
+
+M	apps
 ```
 
 Argon commit
 ```
-commit 073c16b9f17b1745109e46dc911cabe17553ad3d
-Merge: 63e13ce 23609c4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 9 09:23:21 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
-
-commit 23609c447f413a40f40edfe3e836f179cdae124a
-Merge: 6438c8d 602d4ae
+commit a48a236d2bb79edd561ec13a31fcc0afc2faff04
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sat Jul 8 21:19:57 2017 -0700
+Date:   Mon Jul 10 18:45:06 2017 -0700
 
-    Merge remote-tracking branch 'origin/compile' into develop
+    Removed weird check for decimal in FixPt lifting
 
-commit 602d4ae4888ac8a0c15065883bcc1e4fd92930a1
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sat Jul 8 21:16:42 2017 -0700
-
-    Added alias for Byte
-
-M	core/src/argon/lang/cake/Aliases.scala
-
-commit f938ea40ff79b78bef518d8da4d5a807e848e023
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 6 18:30:09 2017 -0700
-
-    Added copy method for State
-
-M	core/src/argon/core/State.scala
-M	core/src/argon/graphs/Graph.scala
-M	core/src/argon/graphs/GraphMetadata.scala
-
-commit 0b726d938e685311d785ed3a000c4b2a2de3ca8d
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 5 09:07:39 2017 -0400
-
-    Added copy option to denote whether transformer should keep substituions when leaving block scope
-
-M	core/src/argon/transform/ForwardTransformer.scala
-M	core/src/argon/transform/SubstTransformer.scala
-M	core/src/argon/transform/Transformer.scala
-
-commit c569a1734e1f392dce6b0a5da51e42bb6bdd9e3f
-Merge: d495066 cd9fca3
-Author: dkoeplin <dkoeplin@stanford.edu>
-Date:   Sat Jun 24 12:41:38 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into compile
-
-commit d495066dfbeebe11f00f3ae8e41437b4e7e5aded
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Thu Jun 22 11:48:57 2017 -0700
-
-    Added support for +=. -=. *=, and /= on Vars
-
-M	core/src/argon/lang/direct/VarExp.scala
+M	core/src/argon/lang/FixPt.scala
 ```
 
 Virtualized commit
@@ -196,8 +163,19 @@ Date:   Wed Jun 14 19:38:05 2017 -0700
 M	src/org/virtualized/Structs.scala
 ```
 
+Spatial-Apps commit
+```
+commit 0938c35e4dd936b73bd6dd8b8a2e9afb95554667
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 12 14:18:49 2017 -0700
+
+    update .gitignore
+
+M	.gitignore
+```
+
 # Test summary
 
 
 
-Creation Time- 2017-07-11_11-02-15 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop_aws_2 | Spatial- 9273f | Argon- 073c1 | Virtualized- 8f02d
+Creation Time- 2017-07-12_17-09-09 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop_aws_2 | Spatial- 276e1 | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 0938c
