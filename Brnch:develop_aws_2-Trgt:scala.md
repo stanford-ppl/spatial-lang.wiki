@@ -1,5 +1,5 @@
 
-Time elapsed: 81 minutes, 57 seconds
+Time elapsed: 83 minutes, 38 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -116,16 +116,25 @@ Time elapsed: 81 minutes, 57 seconds
 
 Spatial commit
 ```
-commit b1b350285c2209c46454a3d56173391b22f4a1f6
+commit 09adb77d2faca4d27e7b45c1c7434282591ad714
 Author: raghu <raghup17@gmail.com>
-Date:   Thu Jul 13 20:16:43 2017 -0700
+Date:   Fri Jul 14 14:00:07 2017 -0700
 
-    Fix write response deq (ready signal) generation logic to handle the
-    case where DRAM responses come back in consecutive cycles.
+    Lower wdata_ready signal for one cycle after wlast goes high in
+    simulation.
+    
+    REASON: When consecutive multi-burst write commands are issued, wdata
+    is seen by simulator without a cycle delay, but the command requires a
+    cycle for ready to go high. While this is not a problem on boards, this
+    violates the simulator's view of which command is seen first. This
+    change forces the simulator to deassert wdata_ready after wlast, thereby
+    enforcing a cycle cycle separation between wdatas of two consecutive
+    bursts.
 
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
 ```
 
 Argon commit
@@ -165,4 +174,4 @@ M	.gitignore
 
 
 
-Creation Time- 2017-07-13_20-18-44 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop_aws_2 | Spatial- b1b35 | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 0938c
+Creation Time- 2017-07-14_14-13-50 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop_aws_2 | Spatial- 09adb | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 0938c
