@@ -1,5 +1,5 @@
 
-Time elapsed: 82 minutes, 32 seconds
+Time elapsed: 81 minutes, 1 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -114,57 +114,27 @@ Time elapsed: 82 minutes, 32 seconds
 
 Spatial commit
 ```
-commit ac4de04d59cab2fc1d1196305e1c34f8be3d0af0
-Merge: 55c5b5b 342002e
+commit 254565ee2dab793ce54dad3d88b4b2aeb9983593
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 09:39:46 2017 -0700
+Date:   Fri Jul 14 14:01:12 2017 -0700
 
-    started adding lsh rsh stuff and erge compile
+    refresh gitignore
 
-commit 342002eb449b1d13e492fba86f5d6225a7e1ccf4
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 20:10:01 2017 -0700
-
-    Remove stack trace dump on unknown latency
-
-M	spatial/core/src/spatial/models/LatencyModel.scala
-
-commit 95340ce7d26a07055744b9cf8da9ad9c5463cf3a
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 20:09:15 2017 -0700
-
-    Even more bug fixes to retiming
-
-M	argon
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
-M	spatial/core/src/spatial/utils.scala
-
-commit d68644175972aba2a67110b02741c2d1b0e4fd3f
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 15:14:23 2017 -0700
-
-    Fix mistake with ctrl in propagating stateless reads in control signal analyzer
-
-M	apps
-M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
+M	.gitignore
 ```
 
 Argon commit
 ```
-commit 17e0145c48a3cec55613e72c476442ae5e075587
+commit 89f52323c1e2336e52825c14a08ede645f5cba53
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 20:08:47 2017 -0700
+Date:   Fri Jul 14 13:54:57 2017 -0700
 
-    Adding fixpoint / floatpoint emulation
+    More emulation stuff
 
-A	core/src/argon/util/Bool.scala
-A	core/src/argon/util/Emulation.sc
-A	core/src/argon/util/FixedPoint.scala
-A	core/src/argon/util/FloatPoint.scala
-D	core/src/argon/util/Number.scala
+M	core/build.sbt
+M	core/src/argon/util/Emulation.sc
+M	core/src/argon/util/FixedPoint.scala
+M	core/src/argon/util/FloatPoint.scala
 ```
 
 Virtualized commit
@@ -180,46 +150,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ac4de04d59cab2fc1d1196305e1c34f8be3d0af0
-Merge: 55c5b5b 342002e
+commit 254565ee2dab793ce54dad3d88b4b2aeb9983593
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 09:39:46 2017 -0700
+Date:   Fri Jul 14 14:01:12 2017 -0700
 
-    started adding lsh rsh stuff and erge compile
+    refresh gitignore
 
-commit 342002eb449b1d13e492fba86f5d6225a7e1ccf4
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 20:10:01 2017 -0700
-
-    Remove stack trace dump on unknown latency
-
-M	spatial/core/src/spatial/models/LatencyModel.scala
-
-commit 95340ce7d26a07055744b9cf8da9ad9c5463cf3a
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 20:09:15 2017 -0700
-
-    Even more bug fixes to retiming
-
-M	argon
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
-M	spatial/core/src/spatial/utils.scala
-
-commit d68644175972aba2a67110b02741c2d1b0e4fd3f
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 15:14:23 2017 -0700
-
-    Fix mistake with ctrl in propagating stateless reads in control signal analyzer
-
-M	apps
-M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
+M	.gitignore
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-14_09-48-16 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ac4de | Argon- 97783 | Virtualized- 8f02d | Spatial-apps- 22d71
+Creation Time- 2017-07-14_14-02-41 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 25456 | Argon- 89f52 | Virtualized- 8f02d | Spatial-apps- 9fabf
