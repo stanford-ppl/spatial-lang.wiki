@@ -1,5 +1,5 @@
 
-Time elapsed: 83 minutes, 51 seconds
+Time elapsed: 84 minutes, 19 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,34 +7,35 @@ Time elapsed: 83 minutes, 51 seconds
 
 
 
-**pass.9_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
-**pass.8_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
-**pass.7_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD.csv)  
-**pass.6_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GDA.csv)  
-**pass.5_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
-**pass.4_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
-**pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
-**pass.2_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
-**pass.28_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProduct.csv)  
-**pass.27_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_OuterProduct.csv)  
-**pass.26_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
-**pass.25_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
-**pass.24_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Transpose.csv)  
-**pass.23_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Strided.csv)  
-**pass.22_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Backprop.csv)  
-**pass.21_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Sort_Radix.csv)  
-**pass.20_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Sort_Merge.csv)  
+**pass.9_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
+**pass.8_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD.csv)  
+**pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GDA.csv)  
+**pass.6_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
+**pass.5_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
+**pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
+**pass.3_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
+**pass.2_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SHA.csv)  
+**pass.29_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProduct.csv)  
+**pass.28_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_OuterProduct.csv)  
+**pass.27_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
+**pass.26_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
+**pass.25_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Transpose.csv)  
+**pass.24_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Strided.csv)  
+**pass.23_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Backprop.csv)  
+**pass.22_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Sort_Radix.csv)  
+**pass.21_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Sort_Merge.csv)  
+**pass.20_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GEMM_Blocked.csv)  
 **pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TRSM.csv)  
-**pass.19_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GEMM_Blocked.csv)  
-**pass.18_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GEMM_NCubed.csv)  
-**pass.17_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_KMP.csv)  
-**pass.16_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MD_Grid.csv)  
-**pass.15_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MD_KNN.csv)  
-**pass.14_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_NW.csv)  
-**pass.13_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil3D.csv)  
-**pass.12_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil2D.csv)  
-**pass.11_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Viterbi.csv)  
-**pass.10_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_AES.csv)  
+**pass.19_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GEMM_NCubed.csv)  
+**pass.18_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_KMP.csv)  
+**pass.17_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MD_Grid.csv)  
+**pass.16_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MD_KNN.csv)  
+**pass.15_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_NW.csv)  
+**pass.14_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil3D.csv)  
+**pass.13_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil2D.csv)  
+**pass.12_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Viterbi.csv)  
+**pass.11_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_AES.csv)  
+**pass.10_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
 
 
@@ -114,110 +115,28 @@ Time elapsed: 83 minutes, 51 seconds
 
 Spatial commit
 ```
-commit 55c5b5b125ab32481a23e29d5373cb5dad39fc21
-Merge: 4041cac dbccc8a
+commit ce33813f466dcb31b3518d9dc11d4fd3f59b5d4a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 19:35:37 2017 -0700
-
-    Merge remote-tracking branch 'origin/retime' into fpga
-
-commit dbccc8af15308092df767a596654c921c3835343
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 19:35:27 2017 -0700
-
-    get rid of stupid file
-
-D	apps/src/CHStone.scala
-
-commit 35b21169b98cc130195d01e44e8071b98a42eff1
-Merge: db7472b 13d6c52
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 19:34:02 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit db7472b929a4ca6405b83e4d269bb2769fe1bd76
-Merge: c161863 c97b488
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 19:06:53 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit c1618636f2adbb797be0e64ab0e391bd8a4d6774
-Merge: 67d1838 ba49e0e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 09:56:34 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit 67d1838fdb5f3c0743add5338ad847bdf1ca29c5
-Merge: 256dc4c 28484e1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jul 12 18:32:41 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit 256dc4c0e9c48a7da30f805dce1dc991949a8fc5
-Merge: c6db703 8340808
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 17:39:47 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit c6db703a19b612b9c5dcd368402057252835ad9e
-Merge: 3b9627c 219cb97
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 14:37:38 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit 3b9627cc0cc8b962fec80a97c7ea478e429c6d0a
-Merge: e3fcc23 226bd2c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 13:13:13 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit e3fcc23d9cb39885b1a5e2cbf30d0bbcfe4dbcec
-Merge: 18ee91f 4755fb3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 11:33:39 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 18ee91f506c9abd138aaa3fed09ce8e0b72506c5
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 09:21:40 2017 -0700
+Date:   Fri Jul 14 09:48:00 2017 -0700
 
     auto merge
 
-M	argon
-
-commit ba450e9e12a39a04cec644ad1ffcd53d548dbb40
-Merge: 669216f c76eb9b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 09:17:05 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit 669216f22508776f3bc30b3056080ab9cf5ff258
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 10 19:06:45 2017 -0700
-
-    auto merge
-
-M	argon
+A	apps/src/CHStone.scala
 ```
 
 Argon commit
 ```
-commit 97783c999e601ad7ea1f3b511225a6a6353e02cb
+commit 17e0145c48a3cec55613e72c476442ae5e075587
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 01:31:19 2017 -0700
+Date:   Thu Jul 13 20:08:47 2017 -0700
 
-    minor edit to innerStms method in BlockTraversal
+    Adding fixpoint / floatpoint emulation
 
-M	core/src/argon/traversal/BlockTraversal.scala
+A	core/src/argon/util/Bool.scala
+A	core/src/argon/util/Emulation.sc
+A	core/src/argon/util/FixedPoint.scala
+A	core/src/argon/util/FloatPoint.scala
+D	core/src/argon/util/Number.scala
 ```
 
 Virtualized commit
@@ -233,103 +152,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 55c5b5b125ab32481a23e29d5373cb5dad39fc21
-Merge: 4041cac dbccc8a
+commit ce33813f466dcb31b3518d9dc11d4fd3f59b5d4a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 19:35:37 2017 -0700
-
-    Merge remote-tracking branch 'origin/retime' into fpga
-
-commit dbccc8af15308092df767a596654c921c3835343
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 19:35:27 2017 -0700
-
-    get rid of stupid file
-
-D	apps/src/CHStone.scala
-
-commit 35b21169b98cc130195d01e44e8071b98a42eff1
-Merge: db7472b 13d6c52
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 19:34:02 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit db7472b929a4ca6405b83e4d269bb2769fe1bd76
-Merge: c161863 c97b488
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 19:06:53 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit c1618636f2adbb797be0e64ab0e391bd8a4d6774
-Merge: 67d1838 ba49e0e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 09:56:34 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit 67d1838fdb5f3c0743add5338ad847bdf1ca29c5
-Merge: 256dc4c 28484e1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jul 12 18:32:41 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit 256dc4c0e9c48a7da30f805dce1dc991949a8fc5
-Merge: c6db703 8340808
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 17:39:47 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit c6db703a19b612b9c5dcd368402057252835ad9e
-Merge: 3b9627c 219cb97
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 14:37:38 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit 3b9627cc0cc8b962fec80a97c7ea478e429c6d0a
-Merge: e3fcc23 226bd2c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 13:13:13 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit e3fcc23d9cb39885b1a5e2cbf30d0bbcfe4dbcec
-Merge: 18ee91f 4755fb3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 11:33:39 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 18ee91f506c9abd138aaa3fed09ce8e0b72506c5
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 09:21:40 2017 -0700
+Date:   Fri Jul 14 09:48:00 2017 -0700
 
     auto merge
 
-M	argon
-
-commit ba450e9e12a39a04cec644ad1ffcd53d548dbb40
-Merge: 669216f c76eb9b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 11 09:17:05 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into retime
-
-commit 669216f22508776f3bc30b3056080ab9cf5ff258
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 10 19:06:45 2017 -0700
-
-    auto merge
-
-M	argon
+A	apps/src/CHStone.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-13_19-36-58 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 55c5b | Argon- 97783 | Virtualized- 8f02d | Spatial-apps- 22d71
+Creation Time- 2017-07-14_09-48-04 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- ce338 | Argon- 17e01 | Virtualized- 8f02d | Spatial-apps- 22d71
