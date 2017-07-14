@@ -1,5 +1,5 @@
 
-Time elapsed: 82 minutes, 26 seconds
+Time elapsed: 81 minutes, 57 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -116,13 +116,16 @@ Time elapsed: 82 minutes, 26 seconds
 
 Spatial commit
 ```
-commit ede1db9c2f173149fd6717257b53643a7c0fa84e
+commit b1b350285c2209c46454a3d56173391b22f4a1f6
 Author: raghu <raghup17@gmail.com>
-Date:   Thu Jul 13 14:04:32 2017 -0700
+Date:   Thu Jul 13 20:16:43 2017 -0700
 
-    Enable DRAMReadySeen only after write commands are issued
+    Fix write response deq (ready signal) generation logic to handle the
+    case where DRAM responses come back in consecutive cycles.
 
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -162,4 +165,4 @@ M	.gitignore
 
 
 
-Creation Time- 2017-07-13_14-04-46 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop_aws_2 | Spatial- ede1d | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 0938c
+Creation Time- 2017-07-13_20-18-44 | Status- debug | Type- scala | tests- all | User-  | Origin- holodeck | Destination- max-2 | Branch- develop_aws_2 | Spatial- b1b35 | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 0938c
