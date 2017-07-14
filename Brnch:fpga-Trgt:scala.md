@@ -1,5 +1,5 @@
 
-Time elapsed: 81 minutes, 30 seconds
+Time elapsed: 82 minutes, 32 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,35 +7,34 @@ Time elapsed: 81 minutes, 30 seconds
 
 
 
-**pass.9_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
-**pass.8_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
-**pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
-**pass.6_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
-**pass.5_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
-**pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
-**pass.3_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
-**pass.2_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SHA.csv)  
-**pass.29_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
-**pass.28_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
-**pass.27_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
-**pass.26_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
-**pass.25_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Transpose.csv)  
-**pass.24_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Strided.csv)  
-**pass.23_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Backprop.csv)  
-**pass.22_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Radix.csv)  
-**pass.21_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Merge.csv)  
-**pass.20_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_Blocked.csv)  
+**pass.9_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
+**pass.8_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
+**pass.7_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
+**pass.6_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
+**pass.5_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
+**pass.4_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
+**pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
+**pass.2_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
+**pass.28_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
+**pass.27_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
+**pass.26_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
+**pass.25_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
+**pass.24_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Transpose.csv)  
+**pass.23_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Strided.csv)  
+**pass.22_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Backprop.csv)  
+**pass.21_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Radix.csv)  
+**pass.20_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Merge.csv)  
 **pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
-**pass.19_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_NCubed.csv)  
-**pass.18_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_KMP.csv)  
-**pass.17_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_Grid.csv)  
-**pass.16_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_KNN.csv)  
-**pass.15_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_NW.csv)  
-**pass.14_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil3D.csv)  
-**pass.13_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil2D.csv)  
-**pass.12_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Viterbi.csv)  
-**pass.11_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
-**pass.10_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
+**pass.19_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_Blocked.csv)  
+**pass.18_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_NCubed.csv)  
+**pass.17_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_KMP.csv)  
+**pass.16_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_Grid.csv)  
+**pass.15_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_KNN.csv)  
+**pass.14_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_NW.csv)  
+**pass.13_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil3D.csv)  
+**pass.12_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil2D.csv)  
+**pass.11_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Viterbi.csv)  
+**pass.10_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
 
 
@@ -115,46 +114,57 @@ Time elapsed: 81 minutes, 30 seconds
 
 Spatial commit
 ```
-commit ba49e0e887f5d9a9ec99b48bf79f6a3e12d9cc67
-Merge: 28484e1 c32f3c3
+commit ac4de04d59cab2fc1d1196305e1c34f8be3d0af0
+Merge: 55c5b5b 342002e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 09:43:40 2017 -0700
+Date:   Fri Jul 14 09:39:46 2017 -0700
 
-    Merge remote-tracking branch 'origin/compile' into fpga
+    started adding lsh rsh stuff and erge compile
 
-commit c32f3c353bbd48a8105c8e9ea785812b6eb7de6b
+commit 342002eb449b1d13e492fba86f5d6225a7e1ccf4
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 01:31:38 2017 -0700
+Date:   Thu Jul 13 20:10:01 2017 -0700
 
-    Bug fixes in PipeRetimer
+    Remove stack trace dump on unknown latency
+
+M	spatial/core/src/spatial/models/LatencyModel.scala
+
+commit 95340ce7d26a07055744b9cf8da9ad9c5463cf3a
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Thu Jul 13 20:09:15 2017 -0700
+
+    Even more bug fixes to retiming
 
 M	argon
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
-
-commit 2ef9b2f2b7165ba6aa5c1d56b60c6bc4088d49bf
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 12 22:44:02 2017 -0700
-
-    More porting of area model, fix for retiming bug with delay lines not being created in outer scope properly
-
-A	spatial/core/src/spatial/analysis/AreaAnalyzer.scala
-M	spatial/core/src/spatial/models/AreaMetric.scala
-M	spatial/core/src/spatial/models/AreaModel.scala
-M	spatial/core/src/spatial/models/altera/AlteraArea.scala
-M	spatial/core/src/spatial/models/altera/AlteraAreaModel.scala
+M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 M	spatial/core/src/spatial/transform/PipeRetimer.scala
 M	spatial/core/src/spatial/utils.scala
+
+commit d68644175972aba2a67110b02741c2d1b0e4fd3f
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Thu Jul 13 15:14:23 2017 -0700
+
+    Fix mistake with ctrl in propagating stateless reads in control signal analyzer
+
+M	apps
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
 ```
 
 Argon commit
 ```
-commit 97783c999e601ad7ea1f3b511225a6a6353e02cb
+commit 17e0145c48a3cec55613e72c476442ae5e075587
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 01:31:19 2017 -0700
+Date:   Thu Jul 13 20:08:47 2017 -0700
 
-    minor edit to innerStms method in BlockTraversal
+    Adding fixpoint / floatpoint emulation
 
-M	core/src/argon/traversal/BlockTraversal.scala
+A	core/src/argon/util/Bool.scala
+A	core/src/argon/util/Emulation.sc
+A	core/src/argon/util/FixedPoint.scala
+A	core/src/argon/util/FloatPoint.scala
+D	core/src/argon/util/Number.scala
 ```
 
 Virtualized commit
@@ -170,39 +180,46 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ba49e0e887f5d9a9ec99b48bf79f6a3e12d9cc67
-Merge: 28484e1 c32f3c3
+commit ac4de04d59cab2fc1d1196305e1c34f8be3d0af0
+Merge: 55c5b5b 342002e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 13 09:43:40 2017 -0700
+Date:   Fri Jul 14 09:39:46 2017 -0700
 
-    Merge remote-tracking branch 'origin/compile' into fpga
+    started adding lsh rsh stuff and erge compile
 
-commit c32f3c353bbd48a8105c8e9ea785812b6eb7de6b
+commit 342002eb449b1d13e492fba86f5d6225a7e1ccf4
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 01:31:38 2017 -0700
+Date:   Thu Jul 13 20:10:01 2017 -0700
 
-    Bug fixes in PipeRetimer
+    Remove stack trace dump on unknown latency
+
+M	spatial/core/src/spatial/models/LatencyModel.scala
+
+commit 95340ce7d26a07055744b9cf8da9ad9c5463cf3a
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Thu Jul 13 20:09:15 2017 -0700
+
+    Even more bug fixes to retiming
 
 M	argon
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
-
-commit 2ef9b2f2b7165ba6aa5c1d56b60c6bc4088d49bf
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 12 22:44:02 2017 -0700
-
-    More porting of area model, fix for retiming bug with delay lines not being created in outer scope properly
-
-A	spatial/core/src/spatial/analysis/AreaAnalyzer.scala
-M	spatial/core/src/spatial/models/AreaMetric.scala
-M	spatial/core/src/spatial/models/AreaModel.scala
-M	spatial/core/src/spatial/models/altera/AlteraArea.scala
-M	spatial/core/src/spatial/models/altera/AlteraAreaModel.scala
+M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 M	spatial/core/src/spatial/transform/PipeRetimer.scala
 M	spatial/core/src/spatial/utils.scala
+
+commit d68644175972aba2a67110b02741c2d1b0e4fd3f
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Thu Jul 13 15:14:23 2017 -0700
+
+    Fix mistake with ctrl in propagating stateless reads in control signal analyzer
+
+M	apps
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-13_09-54-16 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ba49e | Argon- 97783 | Virtualized- 8f02d | Spatial-apps- b1a37
+Creation Time- 2017-07-14_09-48-16 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ac4de | Argon- 97783 | Virtualized- 8f02d | Spatial-apps- 22d71
