@@ -1,5 +1,5 @@
 
-Time elapsed: 81 minutes, 1 seconds
+Time elapsed: 80 minutes, 38 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -114,13 +114,14 @@ Time elapsed: 81 minutes, 1 seconds
 
 Spatial commit
 ```
-commit 254565ee2dab793ce54dad3d88b4b2aeb9983593
+commit ee904b5551f60e49bc757171c9136e33bac478a2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 14:01:12 2017 -0700
+Date:   Fri Jul 14 16:07:19 2017 -0700
 
-    refresh gitignore
+    fix unaligned store and load issue with innerpipe template
 
-M	.gitignore
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -150,17 +151,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 254565ee2dab793ce54dad3d88b4b2aeb9983593
+commit ee904b5551f60e49bc757171c9136e33bac478a2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 14:01:12 2017 -0700
+Date:   Fri Jul 14 16:07:19 2017 -0700
 
-    refresh gitignore
+    fix unaligned store and load issue with innerpipe template
 
-M	.gitignore
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-14_14-02-41 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 25456 | Argon- 89f52 | Virtualized- 8f02d | Spatial-apps- 9fabf
+Creation Time- 2017-07-14_16-07-33 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ee904 | Argon- 89f52 | Virtualized- 8f02d | Spatial-apps- 9fabf
