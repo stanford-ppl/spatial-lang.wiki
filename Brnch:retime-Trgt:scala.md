@@ -1,5 +1,5 @@
 
-Time elapsed: 84 minutes, 22 seconds
+Time elapsed: 86 minutes, 47 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,148 +115,20 @@ Time elapsed: 84 minutes, 22 seconds
 
 Spatial commit
 ```
-commit 7e4cf5c86760d7a45ff99ed0f5e1551509cbf69b
-Merge: 5422ba4 b4f2d68
+commit 983d836bcb379d672ee96fca691abe1dae87a148
+Merge: 82c5042 ee3c29b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 17:36:22 2017 -0700
+Date:   Fri Jul 14 22:57:00 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into retime
 
-commit b4f2d686a84657af180f1020f2dcbee53cb3ef38
+commit ee3c29bcedef732932d06cf0ddb09ee2ed21633f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 17:35:48 2017 -0700
+Date:   Fri Jul 14 22:56:26 2017 -0700
 
-    fix so much crap
+    fix II_done for switchcase
 
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit ab177d4b787dc2ebab54d402bc5caea1e5a124c2
-Merge: e83270a 269da36
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:52:44 2017 -0700
-
-    merge success
-
-commit e83270a938c97dd5e1018dd893f0b4a7f923ed25
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:50:15 2017 -0700
-
-    please stop being annoying
-
-M	apps
-
-commit 1815117088a4bf7fc405fa423c35c7c75041e595
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:49:03 2017 -0700
-
-    I hope this is theu last time I need to add apps submodule
-
-M	.gitmodules
-A	apps
-
-commit 0189070cb6bfb5876a36a972b7489214f97a2bbf
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:47:32 2017 -0700
-
-    .....
-
-M	.gitignore
-M	.gitmodules
-
-commit 269da366e01535829a02e011139c87689e2d9d41
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:37:54 2017 -0700
-
-    track app sand not sure why but uargon too
-
-M	apps
-M	argon
-
-commit 80fccd0b3539c9fff96b26e9d802d3569d1872c2
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 14 16:25:17 2017 -0700
-
-    Bug fix to control signal analyzer and retiming
-
-M	argon
-M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
-
-commit 7236ac54d07f5be3ca68e0c611665235e26bd66e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:23:04 2017 -0700
-
-    remove apps from this tarkcing
-
-D	apps/.gitignore
-D	apps/build.sbt
-D	apps/src/BLAS3.scala
-D	apps/src/Classics.scala
-D	apps/src/MachSuite.scala
-D	apps/src/MatMults.scala
-D	apps/src/Products.scala
-D	apps/src/Rasters.scala
-D	apps/src/UnitTests.scala
-D	apps/src/Videos.scala
-
-commit bbc405086cca62423dfca741ed8b0858cd1d073d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:20:38 2017 -0700
-
-    ..
-
-M	.gitmodules
-
-commit d1fcd4f22c6f35d458d39c948975c395de872a01
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:20:06 2017 -0700
-
-    update gitignore
-
-M	.gitignore
-
-commit 908c5db638830bc04c37677a61b2cdd2007c5b07
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:15:34 2017 -0700
-
-    fix buffering of mems bug
-
-M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
-
-commit ee904b5551f60e49bc757171c9136e33bac478a2
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:07:19 2017 -0700
-
-    fix unaligned store and load issue with innerpipe template
-
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit 254565ee2dab793ce54dad3d88b4b2aeb9983593
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 14:01:12 2017 -0700
-
-    refresh gitignore
-
-M	.gitignore
-
-commit 9ad92f894d5e1d355ffd6028a6bfcacc31af1187
-Merge: ac4de04 60f4c9c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 13:59:09 2017 -0700
-
-    Merge remote-tracking branch 'origin/compile' into fpga
-
-commit 60f4c9c226f302953f6671b36d4628849a33ad03
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 14 13:55:10 2017 -0700
-
-    Fix to pipe retimer
-
-M	argon
-M	spatial/core/build.sbt
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -296,4 +168,4 @@ M	src/CHStone.scala
 
 
 
-Creation Time- 2017-07-14_17-36-25 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 7e4cf | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- 6c9cc
+Creation Time- 2017-07-14_22-57-05 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 983d8 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- 6c9cc
