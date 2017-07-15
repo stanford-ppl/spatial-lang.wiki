@@ -1,5 +1,5 @@
 
-Time elapsed: 80 minutes, 38 seconds
+Time elapsed: 80 minutes, 43 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -114,14 +114,13 @@ Time elapsed: 80 minutes, 38 seconds
 
 Spatial commit
 ```
-commit ee904b5551f60e49bc757171c9136e33bac478a2
+commit 908c5db638830bc04c37677a61b2cdd2007c5b07
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:07:19 2017 -0700
+Date:   Fri Jul 14 16:15:34 2017 -0700
 
-    fix unaligned store and load issue with innerpipe template
+    fix buffering of mems bug
 
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
 ```
 
 Argon commit
@@ -151,18 +150,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ee904b5551f60e49bc757171c9136e33bac478a2
+commit 908c5db638830bc04c37677a61b2cdd2007c5b07
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:07:19 2017 -0700
+Date:   Fri Jul 14 16:15:34 2017 -0700
 
-    fix unaligned store and load issue with innerpipe template
+    fix buffering of mems bug
 
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-14_16-07-33 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ee904 | Argon- 89f52 | Virtualized- 8f02d | Spatial-apps- 9fabf
+Creation Time- 2017-07-14_16-15-37 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 908c5 | Argon- 89f52 | Virtualized- 8f02d | Spatial-apps- 9fabf
