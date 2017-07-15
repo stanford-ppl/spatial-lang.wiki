@@ -1,5 +1,5 @@
 
-Time elapsed: 83 minutes, 29 seconds
+Time elapsed: 83 minutes, 26 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,31 +115,13 @@ Time elapsed: 83 minutes, 29 seconds
 
 Spatial commit
 ```
-commit ab177d4b787dc2ebab54d402bc5caea1e5a124c2
-Merge: e83270a 269da36
+commit ee3c29bcedef732932d06cf0ddb09ee2ed21633f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:52:44 2017 -0700
+Date:   Fri Jul 14 22:56:26 2017 -0700
 
-    merge success
+    fix II_done for switchcase
 
-commit 269da366e01535829a02e011139c87689e2d9d41
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:37:54 2017 -0700
-
-    track app sand not sure why but uargon too
-
-M	apps
-M	argon
-
-commit 80fccd0b3539c9fff96b26e9d802d3569d1872c2
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 14 16:25:17 2017 -0700
-
-    Bug fix to control signal analyzer and retiming
-
-M	argon
-M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -179,4 +161,4 @@ M	src/CHStone.scala
 
 
 
-Creation Time- 2017-07-14_16-53-19 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ab177 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- 6c9cc
+Creation Time- 2017-07-14_22-56-48 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ee3c2 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- 6c9cc
