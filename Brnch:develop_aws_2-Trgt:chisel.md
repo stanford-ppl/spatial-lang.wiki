@@ -1,5 +1,5 @@
 
-Time elapsed: 126 minutes, 9 seconds
+Time elapsed: 138 minutes, 44 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -8,6 +8,7 @@ Time elapsed: 126 minutes, 9 seconds
 
 
 **pass.9_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_MD_KNN.csv)  
+**pass.8_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_NW.csv)  
 **pass.7_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_Stencil3D.csv)  
 **pass.6_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_Stencil2D.csv)  
 **pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_Viterbi.csv)  
@@ -19,6 +20,8 @@ Time elapsed: 126 minutes, 9 seconds
 **pass.28_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_OuterProduct.csv)  
 **pass.27_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_TRSM.csv)  
 **pass.26_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_SYRK_col.csv)  
+**pass.24_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_MatMult_inner.csv)  
+**pass.23_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_MatMult_outer.csv)  
 **pass.22_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_SHA.csv)  
 **pass.21_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_SGD_minibatch.csv)  
 **pass.20_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_SGD.csv)  
@@ -34,9 +37,6 @@ Time elapsed: 126 minutes, 9 seconds
 **pass.11_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_KMP.csv)  
 **pass.10_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_MD_Grid.csv)  
 **pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_TPCHQ6.csv)  
-<--------failed_execution_nonexistent_validation.8_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_NW.csv)  
-<--------failed_execution_nonexistent_validation.24_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_MatMult_inner.csv)  
-<--------failed_execution_nonexistent_validation.23_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_MatMult_outer.csv)  
 <--------------------failed_app_spatial_compile.25_GEMM_MemoryHierarchy[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_GEMM_MemoryHierarchy.csv)  
 
 
@@ -44,13 +44,13 @@ Time elapsed: 126 minutes, 9 seconds
 
 
 
-**pass.6_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_ScatterGather.csv)  
 **pass.5_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_GatherStore.csv)  
 **pass.4_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_BFS_Queue.csv)  
 **pass.3_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_BFS_Bulk.csv)  
 **pass.2_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_SPMV_ELL.csv)  
 **pass.1_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_SPMV_CRS.csv)  
-<--------failed_execution_nonexistent_validation.0_SPMV_DumbPack[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_SPMV_DumbPack.csv)  
+**pass.0_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_SPMV_DumbPack.csv)  
+<--------failed_execution_nonexistent_validation.6_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_chisel_ScatterGather.csv)  
 
 
 # UNIT:
@@ -116,16 +116,25 @@ Time elapsed: 126 minutes, 9 seconds
 
 Spatial commit
 ```
-commit b1b350285c2209c46454a3d56173391b22f4a1f6
+commit 09adb77d2faca4d27e7b45c1c7434282591ad714
 Author: raghu <raghup17@gmail.com>
-Date:   Thu Jul 13 20:16:43 2017 -0700
+Date:   Fri Jul 14 14:00:07 2017 -0700
 
-    Fix write response deq (ready signal) generation logic to handle the
-    case where DRAM responses come back in consecutive cycles.
+    Lower wdata_ready signal for one cycle after wlast goes high in
+    simulation.
+    
+    REASON: When consecutive multi-burst write commands are issued, wdata
+    is seen by simulator without a cycle delay, but the command requires a
+    cycle for ready to go high. While this is not a problem on boards, this
+    violates the simulator's view of which command is seen first. This
+    change forces the simulator to deassert wdata_ready after wlast, thereby
+    enforcing a cycle cycle separation between wdatas of two consecutive
+    bursts.
 
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
 ```
 
 Argon commit
@@ -165,4 +174,4 @@ M	.gitignore
 
 
 
-Creation Time- 2017-07-13_20-18-44 | Status- debug | Type- chisel | tests- all | User- raghup17 | Origin- holodeck | Destination- portland | Branch- develop_aws_2 | Spatial- b1b35 | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 0938c
+Creation Time- 2017-07-14_14-13-50 | Status- debug | Type- chisel | tests- all | User- raghu | Origin- holodeck | Destination- portland | Branch- develop_aws_2 | Spatial- 09adb | Argon- a48a2 | Virtualized- 8f02d | Spatial-apps- 0938c
