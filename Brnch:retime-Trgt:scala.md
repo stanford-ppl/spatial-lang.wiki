@@ -1,5 +1,5 @@
 
-Time elapsed: 86 minutes, 47 seconds
+Time elapsed: 85 minutes, 50 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,20 +115,21 @@ Time elapsed: 86 minutes, 47 seconds
 
 Spatial commit
 ```
-commit 983d836bcb379d672ee96fca691abe1dae87a148
-Merge: 82c5042 ee3c29b
+commit cfa86b280509079b44f3f3061289797f2fb115f3
+Merge: 983d836 7a3646f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 22:57:00 2017 -0700
+Date:   Sun Jul 16 10:10:12 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into retime
 
-commit ee3c29bcedef732932d06cf0ddb09ee2ed21633f
+commit 7a3646feb16905cc321980f30d4402e876a6e342
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 22:56:26 2017 -0700
+Date:   Sun Jul 16 10:09:50 2017 -0700
 
-    fix II_done for switchcase
+    fix chisel compile bug
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -168,4 +169,4 @@ M	src/CHStone.scala
 
 
 
-Creation Time- 2017-07-14_22-57-05 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 983d8 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- 6c9cc
+Creation Time- 2017-07-16_10-10-18 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- cfa86 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- 6c9cc
