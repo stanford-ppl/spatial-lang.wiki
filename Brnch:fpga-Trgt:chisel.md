@@ -1,5 +1,5 @@
 
-Time elapsed: 137 minutes, 48 seconds
+Time elapsed: 136 minutes, 49 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -76,6 +76,7 @@ Time elapsed: 137 minutes, 48 seconds
 **pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProductFSM.csv)  
 **pass.30_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
 **pass.2_TensorLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TensorLoadStore.csv)  
+**pass.29_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
 **pass.28_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
 **pass.27_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ChangingCtrMax.csv)  
 **pass.26_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SequentialWrites.csv)  
@@ -97,7 +98,6 @@ Time elapsed: 137 minutes, 48 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest2D.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
-<----------------failed_compile_backend_crash.29_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
 
 
 ***
@@ -115,13 +115,14 @@ Time elapsed: 137 minutes, 48 seconds
 
 Spatial commit
 ```
-commit ee3c29bcedef732932d06cf0ddb09ee2ed21633f
+commit 7a3646feb16905cc321980f30d4402e876a6e342
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 22:56:26 2017 -0700
+Date:   Sun Jul 16 10:09:50 2017 -0700
 
-    fix II_done for switchcase
+    fix chisel compile bug
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -161,4 +162,4 @@ M	src/CHStone.scala
 
 
 
-Creation Time- 2017-07-14_22-56-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ee3c2 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- 6c9cc
+Creation Time- 2017-07-16_10-09-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 7a364 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- 6c9cc
