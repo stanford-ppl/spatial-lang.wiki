@@ -1,5 +1,5 @@
 
-Time elapsed: 161 minutes, 26 seconds
+Time elapsed: 162 minutes, 33 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -75,6 +75,7 @@ Time elapsed: 161 minutes, 26 seconds
 **pass.32_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_CtrlEnable.csv)  
 **pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProductFSM.csv)  
 **pass.2_TensorLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TensorLoadStore.csv)  
+**pass.29_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicFSM.csv)  
 **pass.28_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoPushPop.csv)  
 **pass.27_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_ChangingCtrMax.csv)  
 **pass.26_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SequentialWrites.csv)  
@@ -97,7 +98,6 @@ Time elapsed: 161 minutes, 26 seconds
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MemTest2D.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_InOutArg.csv)  
 <----------------failed_compile_backend_crash.30_BasicCondFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicCondFSM.csv)  
-<----------------failed_compile_backend_crash.29_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicFSM.csv)  
 
 
 ***
@@ -115,20 +115,21 @@ Time elapsed: 161 minutes, 26 seconds
 
 Spatial commit
 ```
-commit 983d836bcb379d672ee96fca691abe1dae87a148
-Merge: 82c5042 ee3c29b
+commit 8fb96db58b612c9781f2e96f0fd89ff59effa365
+Merge: cfa86b2 3298d11
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 22:57:00 2017 -0700
+Date:   Sun Jul 16 11:59:42 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into retime
 
-commit ee3c29bcedef732932d06cf0ddb09ee2ed21633f
+commit 3298d1164719a1289d052019829ddbe35c6c4170
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 22:56:26 2017 -0700
+Date:   Sun Jul 16 11:59:24 2017 -0700
 
-    fix II_done for switchcase
+    fix fsm for retime ( per sort_merge
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
 ```
 
 Argon commit
@@ -155,17 +156,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6c9cccee114e287bc5005364db2e4009f61f468b
+commit b518ed8dc9ef6c23feb30b680e31b2717da9c2ad
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:49:36 2017 -0700
+Date:   Sun Jul 16 11:35:23 2017 -0700
 
-    update
+    add variable step to MultiplexedWrTest
 
-M	src/CHStone.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-14_22-57-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 983d8 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- 6c9cc
+Creation Time- 2017-07-16_11-59-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 8fb96 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- b518e
