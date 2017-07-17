@@ -1,5 +1,5 @@
 
-Time elapsed: 83 minutes, 53 seconds
+Time elapsed: 81 minutes, 29 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,38 +115,21 @@ Time elapsed: 83 minutes, 53 seconds
 
 Spatial commit
 ```
-commit a323093f4e40ec8894023ac61298637e41968d44
-Merge: 8fb96db 0deadf6
+commit eabd529655f028379cc18c7dde04b4cc9610995e
+Merge: 0674e8f 61fdd08
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 14:01:06 2017 -0700
+Date:   Sun Jul 16 23:47:35 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into retime
+    Merge remote-tracking branch 'origin/develop' into retime
 
-commit 0deadf6d287b08f9dc934f9643b6def8da3db14c
+commit 61fdd082ccd232acf427ef3bfe5e2d30cb74658a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 13:59:45 2017 -0700
+Date:   Sun Jul 16 23:45:40 2017 -0700
 
-    fix some retime stuff I hope
+    promote retime to pre-pre-master
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit bb8d328d43fbd2ebd8e74e26ac9a1dc9221ce316
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 13:26:16 2017 -0700
-
-    fix typo
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
-
-commit 8a246c9e4995ddb56305b4d4806e3caa9daaee37
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 13:23:00 2017 -0700
-
-    fix quoting issue with naming off on retmie
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
+M	README.md
+M	bin/ezgit.sh
 ```
 
 Argon commit
@@ -173,17 +156,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit b518ed8dc9ef6c23feb30b680e31b2717da9c2ad
+commit d43ea4c3c8799f4022a4d9567e2deeb982caa45f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 11:35:23 2017 -0700
+Date:   Sun Jul 16 23:42:35 2017 -0700
 
-    add variable step to MultiplexedWrTest
+    fix NW with tiny temporary hack
 
-M	src/UnitTests.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-16_17-46-00 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- a3230 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- b518e
+Creation Time- 2017-07-16_23-47-40 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- eabd5 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
