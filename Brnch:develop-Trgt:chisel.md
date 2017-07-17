@@ -1,5 +1,5 @@
 
-Time elapsed: 135 minutes, 52 seconds
+Time elapsed: 132 minutes, 16 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -34,9 +34,9 @@ Time elapsed: 135 minutes, 52 seconds
 **pass.14_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FFT_Transpose.csv)  
 **pass.13_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FFT_Strided.csv)  
 **pass.12_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Backprop.csv)  
-**pass.11_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Sort_Radix.csv)  
 **pass.10_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Sort_Merge.csv)  
 **pass.0_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_AES.csv)  
+<----------------failed_compile_backend_crash.11_Sort_Radix[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Sort_Radix.csv)  
 
 
 # SPARSE:
@@ -72,7 +72,6 @@ Time elapsed: 135 minutes, 52 seconds
 **pass.35_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MaskedWrite.csv)  
 **pass.34_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FixPtInOutArg.csv)  
 **pass.33_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoStackFSM.csv)  
-**pass.32_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_CtrlEnable.csv)  
 **pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProductFSM.csv)  
 **pass.30_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicCondFSM.csv)  
 **pass.2_TensorLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TensorLoadStore.csv)  
@@ -98,6 +97,7 @@ Time elapsed: 135 minutes, 52 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MemTest2D.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_InOutArg.csv)  
+<----------------failed_compile_backend_crash.32_CtrlEnable[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_CtrlEnable.csv)  
 
 
 ***
@@ -115,14 +115,14 @@ Time elapsed: 135 minutes, 52 seconds
 
 Spatial commit
 ```
-commit 3298d1164719a1289d052019829ddbe35c6c4170
+commit 61fdd082ccd232acf427ef3bfe5e2d30cb74658a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 11:59:24 2017 -0700
+Date:   Sun Jul 16 23:45:40 2017 -0700
 
-    fix fsm for retime ( per sort_merge
+    promote retime to pre-pre-master
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	README.md
+M	bin/ezgit.sh
 ```
 
 Argon commit
@@ -149,17 +149,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit b518ed8dc9ef6c23feb30b680e31b2717da9c2ad
+commit d43ea4c3c8799f4022a4d9567e2deeb982caa45f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 11:35:23 2017 -0700
+Date:   Sun Jul 16 23:42:35 2017 -0700
 
-    add variable step to MultiplexedWrTest
+    fix NW with tiny temporary hack
 
-M	src/UnitTests.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-16_12-00-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 3298d | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- b518e
+Creation Time- 2017-07-16_23-47-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- develop | Spatial- 61fdd | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
