@@ -1,5 +1,5 @@
 
-Time elapsed: 77 minutes, 4 seconds
+Time elapsed: 76 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,14 +115,13 @@ Time elapsed: 77 minutes, 4 seconds
 
 Spatial commit
 ```
-commit 61fdd082ccd232acf427ef3bfe5e2d30cb74658a
+commit b4901206518ae83f7bbd29b70803755569af6fce
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 23:45:40 2017 -0700
+Date:   Mon Jul 17 09:42:47 2017 -0700
 
-    promote retime to pre-pre-master
+    fix II ctr for RootCtrl
 
-M	README.md
-M	bin/ezgit.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -162,4 +161,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-07-16_23-47-24 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- 61fdd | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
+Creation Time- 2017-07-17_09-43-08 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- b4901 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
