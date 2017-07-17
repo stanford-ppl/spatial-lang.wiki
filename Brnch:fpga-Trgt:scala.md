@@ -1,5 +1,5 @@
 
-Time elapsed: 81 minutes, 9 seconds
+Time elapsed: 77 minutes, 44 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,14 +115,14 @@ Time elapsed: 81 minutes, 9 seconds
 
 Spatial commit
 ```
-commit 7a3646feb16905cc321980f30d4402e876a6e342
+commit 61fdd082ccd232acf427ef3bfe5e2d30cb74658a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 10:09:50 2017 -0700
+Date:   Sun Jul 16 23:45:40 2017 -0700
 
-    fix chisel compile bug
+    promote retime to pre-pre-master
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	README.md
+M	bin/ezgit.sh
 ```
 
 Argon commit
@@ -149,17 +149,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6c9cccee114e287bc5005364db2e4009f61f468b
+commit d43ea4c3c8799f4022a4d9567e2deeb982caa45f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 14 16:49:36 2017 -0700
+Date:   Sun Jul 16 23:42:35 2017 -0700
 
-    update
+    fix NW with tiny temporary hack
 
-M	src/CHStone.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-16_10-09-58 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 7a364 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- 6c9cc
+Creation Time- 2017-07-16_23-47-12 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 61fdd | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
