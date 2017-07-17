@@ -1,5 +1,5 @@
 
-Time elapsed: 154 minutes, 27 seconds
+Time elapsed: 140 minutes, 22 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,6 +12,7 @@ Time elapsed: 154 minutes, 27 seconds
 **pass.7_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_KMP.csv)  
 **pass.6_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MD_Grid.csv)  
 **pass.5_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MD_KNN.csv)  
+**pass.4_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_NW.csv)  
 **pass.3_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Stencil3D.csv)  
 **pass.2_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Stencil2D.csv)  
 **pass.29_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProduct.csv)  
@@ -32,11 +33,10 @@ Time elapsed: 154 minutes, 27 seconds
 **pass.15_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
 **pass.14_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Transpose.csv)  
 **pass.13_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Strided.csv)  
-**pass.11_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Radix.csv)  
+**pass.12_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
 **pass.10_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
 **pass.0_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
-<----failed_execution_validation.4_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_NW.csv)  
-<--------failed_execution_nonexistent_validation.12_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
+<----------------failed_compile_backend_crash.11_Sort_Radix[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Radix.csv)  
 
 
 # SPARSE:
@@ -72,7 +72,6 @@ Time elapsed: 154 minutes, 27 seconds
 **pass.35_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MaskedWrite.csv)  
 **pass.34_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FixPtInOutArg.csv)  
 **pass.33_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoStackFSM.csv)  
-**pass.32_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_CtrlEnable.csv)  
 **pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProductFSM.csv)  
 **pass.30_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicCondFSM.csv)  
 **pass.2_TensorLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TensorLoadStore.csv)  
@@ -98,6 +97,7 @@ Time elapsed: 154 minutes, 27 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MemTest2D.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_InOutArg.csv)  
+<----------------failed_compile_backend_crash.32_CtrlEnable[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_CtrlEnable.csv)  
 
 
 ***
@@ -115,30 +115,21 @@ Time elapsed: 154 minutes, 27 seconds
 
 Spatial commit
 ```
-commit 8859f6a778f6aab8abb93d20a4cab59c7086c7ec
-Merge: a323093 12fa924
+commit eabd529655f028379cc18c7dde04b4cc9610995e
+Merge: 0674e8f 61fdd08
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 22:37:08 2017 -0700
+Date:   Sun Jul 16 23:47:35 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 12fa9240e41aa37f3b4ebd5cb2f1b36b90e1f45a
+commit 61fdd082ccd232acf427ef3bfe5e2d30cb74658a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 22:36:06 2017 -0700
+Date:   Sun Jul 16 23:45:40 2017 -0700
 
-    update mpeg
+    promote retime to pre-pre-master
 
-M	apps
-
-commit 8fadf5cfcf8c5e2431781c6e18a88baf2a7b6a99
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 22:34:08 2017 -0700
-
-    fix retime issue for innerpipe fsm for KMP
-
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	README.md
+M	bin/ezgit.sh
 ```
 
 Argon commit
@@ -165,17 +156,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 4c2962aef924808ddeea33bd9d7562341ae46136
+commit d43ea4c3c8799f4022a4d9567e2deeb982caa45f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 22:35:31 2017 -0700
+Date:   Sun Jul 16 23:42:35 2017 -0700
 
-    finish mpeg maybe
+    fix NW with tiny temporary hack
 
-M	src/CHStone.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-16_22-37-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 8859f | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- 4c296
+Creation Time- 2017-07-16_23-47-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- eabd5 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
