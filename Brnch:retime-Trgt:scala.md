@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 36 seconds
+Time elapsed: 83 minutes, 53 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -186,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-16_14-01-11 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- a3230 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- b518e
+Creation Time- 2017-07-16_17-46-00 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- a3230 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- b518e
