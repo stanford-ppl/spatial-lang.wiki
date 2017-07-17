@@ -1,5 +1,5 @@
 
-Time elapsed: 81 minutes, 8 seconds
+Time elapsed: 77 minutes, 4 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,14 +115,14 @@ Time elapsed: 81 minutes, 8 seconds
 
 Spatial commit
 ```
-commit 3298d1164719a1289d052019829ddbe35c6c4170
+commit 61fdd082ccd232acf427ef3bfe5e2d30cb74658a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 11:59:24 2017 -0700
+Date:   Sun Jul 16 23:45:40 2017 -0700
 
-    fix fsm for retime ( per sort_merge
+    promote retime to pre-pre-master
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	README.md
+M	bin/ezgit.sh
 ```
 
 Argon commit
@@ -149,17 +149,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit b518ed8dc9ef6c23feb30b680e31b2717da9c2ad
+commit d43ea4c3c8799f4022a4d9567e2deeb982caa45f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 11:35:23 2017 -0700
+Date:   Sun Jul 16 23:42:35 2017 -0700
 
-    add variable step to MultiplexedWrTest
+    fix NW with tiny temporary hack
 
-M	src/UnitTests.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-16_12-00-19 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- 3298d | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- b518e
+Creation Time- 2017-07-16_23-47-24 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- 61fdd | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
