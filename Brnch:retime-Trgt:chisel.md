@@ -1,5 +1,5 @@
 
-Time elapsed: 140 minutes, 22 seconds
+Time elapsed: 141 minutes, 28 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -34,9 +34,9 @@ Time elapsed: 140 minutes, 22 seconds
 **pass.14_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Transpose.csv)  
 **pass.13_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Strided.csv)  
 **pass.12_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
+**pass.11_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Radix.csv)  
 **pass.10_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
 **pass.0_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
-<----------------failed_compile_backend_crash.11_Sort_Radix[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Radix.csv)  
 
 
 # SPARSE:
@@ -72,6 +72,7 @@ Time elapsed: 140 minutes, 22 seconds
 **pass.35_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MaskedWrite.csv)  
 **pass.34_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FixPtInOutArg.csv)  
 **pass.33_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoStackFSM.csv)  
+**pass.32_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_CtrlEnable.csv)  
 **pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProductFSM.csv)  
 **pass.30_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicCondFSM.csv)  
 **pass.2_TensorLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TensorLoadStore.csv)  
@@ -97,7 +98,6 @@ Time elapsed: 140 minutes, 22 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MemTest2D.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_InOutArg.csv)  
-<----------------failed_compile_backend_crash.32_CtrlEnable[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_CtrlEnable.csv)  
 
 
 ***
@@ -115,21 +115,20 @@ Time elapsed: 140 minutes, 22 seconds
 
 Spatial commit
 ```
-commit eabd529655f028379cc18c7dde04b4cc9610995e
-Merge: 0674e8f 61fdd08
+commit 8d7b568d8d2ae6e79aa98415ea9ec670aa540d66
+Merge: eabd529 b490120
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 23:47:35 2017 -0700
+Date:   Mon Jul 17 09:43:17 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 61fdd082ccd232acf427ef3bfe5e2d30cb74658a
+commit b4901206518ae83f7bbd29b70803755569af6fce
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 23:45:40 2017 -0700
+Date:   Mon Jul 17 09:42:47 2017 -0700
 
-    promote retime to pre-pre-master
+    fix II ctr for RootCtrl
 
-M	README.md
-M	bin/ezgit.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -169,4 +168,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-07-16_23-47-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- eabd5 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
+Creation Time- 2017-07-17_09-43-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 8d7b5 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
