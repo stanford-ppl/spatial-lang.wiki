@@ -1,5 +1,5 @@
 
-Time elapsed: 81 minutes, 29 seconds
+Time elapsed: 80 minutes, 17 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,21 +115,20 @@ Time elapsed: 81 minutes, 29 seconds
 
 Spatial commit
 ```
-commit eabd529655f028379cc18c7dde04b4cc9610995e
-Merge: 0674e8f 61fdd08
+commit 8d7b568d8d2ae6e79aa98415ea9ec670aa540d66
+Merge: eabd529 b490120
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 23:47:35 2017 -0700
+Date:   Mon Jul 17 09:43:17 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 61fdd082ccd232acf427ef3bfe5e2d30cb74658a
+commit b4901206518ae83f7bbd29b70803755569af6fce
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 23:45:40 2017 -0700
+Date:   Mon Jul 17 09:42:47 2017 -0700
 
-    promote retime to pre-pre-master
+    fix II ctr for RootCtrl
 
-M	README.md
-M	bin/ezgit.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -169,4 +168,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-07-16_23-47-40 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- eabd5 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
+Creation Time- 2017-07-17_09-43-21 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 8d7b5 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
