@@ -1,5 +1,5 @@
 
-Time elapsed: 87 minutes, 8 seconds
+Time elapsed: 85 minutes, 36 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,21 +115,38 @@ Time elapsed: 87 minutes, 8 seconds
 
 Spatial commit
 ```
-commit 8fb96db58b612c9781f2e96f0fd89ff59effa365
-Merge: cfa86b2 3298d11
+commit a323093f4e40ec8894023ac61298637e41968d44
+Merge: 8fb96db 0deadf6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 11:59:42 2017 -0700
+Date:   Sun Jul 16 14:01:06 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into retime
 
-commit 3298d1164719a1289d052019829ddbe35c6c4170
+commit 0deadf6d287b08f9dc934f9643b6def8da3db14c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 11:59:24 2017 -0700
+Date:   Sun Jul 16 13:59:45 2017 -0700
 
-    fix fsm for retime ( per sort_merge
+    fix some retime stuff I hope
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+
+commit bb8d328d43fbd2ebd8e74e26ac9a1dc9221ce316
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Jul 16 13:26:16 2017 -0700
+
+    fix typo
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
+
+commit 8a246c9e4995ddb56305b4d4806e3caa9daaee37
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Jul 16 13:23:00 2017 -0700
+
+    fix quoting issue with naming off on retmie
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
 ```
 
 Argon commit
@@ -169,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-16_11-59-48 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- 8fb96 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- b518e
+Creation Time- 2017-07-16_14-01-11 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- retime | Spatial- a3230 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- b518e
