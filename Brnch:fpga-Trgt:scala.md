@@ -1,5 +1,5 @@
 
-Time elapsed: 52 minutes, 18 seconds
+Time elapsed: 52 minutes, 12 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,13 +115,14 @@ Time elapsed: 52 minutes, 18 seconds
 
 Spatial commit
 ```
-commit ed36562dbe2d310291dabaab6e80d7887ecff512
+commit ae6b7792d47ddb7f51e475de434f25b6794a6038
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 18 12:33:55 2017 -0700
+Date:   Tue Jul 18 13:52:57 2017 -0700
 
-    update
+    just get rid of tflop1 from regression...
 
-M	apps
+M	bin/regression_functions.sh
+M	bin/run_regression.sh
 ```
 
 Argon commit
@@ -161,4 +162,4 @@ M	src/CHStone.scala
 
 
 
-Creation Time- 2017-07-18_12-34-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ed365 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d4a89
+Creation Time- 2017-07-18_13-53-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ae6b7 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d4a89
