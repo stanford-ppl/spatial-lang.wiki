@@ -1,5 +1,5 @@
 
-Time elapsed: 76 minutes, 59 seconds
+Time elapsed: 80 minutes, 18 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,13 +115,13 @@ Time elapsed: 76 minutes, 59 seconds
 
 Spatial commit
 ```
-commit b4901206518ae83f7bbd29b70803755569af6fce
+commit 6eebe5a382202c2b8125c73581ca8c0a64653195
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 09:42:47 2017 -0700
+Date:   Tue Jul 18 12:47:03 2017 -0700
 
-    fix II ctr for RootCtrl
+    blacklist tflop1 for chisel
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	bin/run_regression.sh
 ```
 
 Argon commit
@@ -148,17 +148,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit d43ea4c3c8799f4022a4d9567e2deeb982caa45f
+commit d4a8928bd0a051704c56d15b06cc8a3e9d88929e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 16 23:42:35 2017 -0700
+Date:   Tue Jul 18 12:33:41 2017 -0700
 
-    fix NW with tiny temporary hack
+    remove sha print
 
-M	src/MachSuite.scala
+M	src/CHStone.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-17_09-43-08 | Status- debug | Type- scala | tests- all | User-  | Origin- london | Destination- max-2 | Branch- develop | Spatial- b4901 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d43ea
+Creation Time- 2017-07-18_12-47-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 6eebe | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d4a89
