@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 51 seconds
+Time elapsed: 52 minutes, 18 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,13 +115,13 @@ Time elapsed: 51 minutes, 51 seconds
 
 Spatial commit
 ```
-commit f4538b01c304fd448a7f7d813d0b55e0f4f4a426
+commit ed36562dbe2d310291dabaab6e80d7887ecff512
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:27:16 2017 -0700
+Date:   Tue Jul 18 12:33:55 2017 -0700
 
-    make runreg easier to read
+    update
 
-M	bin/run_regression.sh
+M	apps
 ```
 
 Argon commit
@@ -148,11 +148,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ece12c469be7f1ec5bf14d9800e8248f9fd427bf
+commit d4a8928bd0a051704c56d15b06cc8a3e9d88929e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:00:47 2017 -0700
+Date:   Tue Jul 18 12:33:41 2017 -0700
 
-    first attempt at staged fcns
+    remove sha print
 
 M	src/CHStone.scala
 ```
@@ -161,4 +161,4 @@ M	src/CHStone.scala
 
 
 
-Creation Time- 2017-07-17_17-36-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- f4538 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- ece12
+Creation Time- 2017-07-18_12-34-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ed365 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d4a89
