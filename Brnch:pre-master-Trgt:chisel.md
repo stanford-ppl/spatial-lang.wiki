@@ -1,5 +1,5 @@
 
-Time elapsed: 132 minutes, 49 seconds
+Time elapsed: 134 minutes, 43 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,33 +115,34 @@ Time elapsed: 132 minutes, 49 seconds
 
 Spatial commit
 ```
-commit abe14e8a165a66a4e3027a702f94df6074c0df96
-Merge: 6734aca f810041
+commit 779e6762dff9d1193322a2438e31aab46cbb1c00
+Merge: 4f75f60 6eebe5a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:46:57 2017 -0700
+Date:   Tue Jul 18 12:47:41 2017 -0700
 
-    Merge remote-tracking branch 'origin/retime' into pre-master
+    Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit f810041d914f6c19413fc8407d35566f34e83022
-Merge: bb1abc8 f66c5bb
+commit 6eebe5a382202c2b8125c73581ca8c0a64653195
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:46:32 2017 -0700
+Date:   Tue Jul 18 12:47:03 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit f66c5bb8eb68e91226404639265e75ec5db3fae8
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:45:52 2017 -0700
-
-    nice
+    blacklist tflop1 for chisel
 
 M	bin/run_regression.sh
 
-commit 33fe5ebcdc9889c932b95be4043c4efb147624ac
+commit ed36562dbe2d310291dabaab6e80d7887ecff512
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:44:04 2017 -0700
+Date:   Tue Jul 18 12:33:55 2017 -0700
 
-    add userfriendly warning
+    update
+
+M	apps
+
+commit 3306a71693612af79fbccfc1415bbed7a83206b0
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 18 12:33:30 2017 -0700
+
+    run reg update
 
 M	bin/run_regression.sh
 ```
@@ -170,11 +171,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ece12c469be7f1ec5bf14d9800e8248f9fd427bf
+commit d4a8928bd0a051704c56d15b06cc8a3e9d88929e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:00:47 2017 -0700
+Date:   Tue Jul 18 12:33:41 2017 -0700
 
-    first attempt at staged fcns
+    remove sha print
 
 M	src/CHStone.scala
 ```
@@ -183,4 +184,4 @@ M	src/CHStone.scala
 
 
 
-Creation Time- 2017-07-17_17-47-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- abe14 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- ece12
+Creation Time- 2017-07-18_12-47-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 779e6 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d4a89
