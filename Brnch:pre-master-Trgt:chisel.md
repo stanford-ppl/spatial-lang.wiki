@@ -1,5 +1,5 @@
 
-Time elapsed: 134 minutes, 43 seconds
+Time elapsed: 134 minutes, 33 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,35 +115,20 @@ Time elapsed: 134 minutes, 43 seconds
 
 Spatial commit
 ```
-commit 779e6762dff9d1193322a2438e31aab46cbb1c00
-Merge: 4f75f60 6eebe5a
+commit 0a26c4f6aa1ea26b04da2ae9250c706722d33380
+Merge: 779e676 ae6b779
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 18 12:47:41 2017 -0700
+Date:   Tue Jul 18 14:21:34 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into pre-master
 
-commit 6eebe5a382202c2b8125c73581ca8c0a64653195
+commit ae6b7792d47ddb7f51e475de434f25b6794a6038
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 18 12:47:03 2017 -0700
+Date:   Tue Jul 18 13:52:57 2017 -0700
 
-    blacklist tflop1 for chisel
+    just get rid of tflop1 from regression...
 
-M	bin/run_regression.sh
-
-commit ed36562dbe2d310291dabaab6e80d7887ecff512
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 18 12:33:55 2017 -0700
-
-    update
-
-M	apps
-
-commit 3306a71693612af79fbccfc1415bbed7a83206b0
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 18 12:33:30 2017 -0700
-
-    run reg update
-
+M	bin/regression_functions.sh
 M	bin/run_regression.sh
 ```
 
@@ -184,4 +169,4 @@ M	src/CHStone.scala
 
 
 
-Creation Time- 2017-07-18_12-47-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 779e6 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d4a89
+Creation Time- 2017-07-18_14-21-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 0a26c | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d4a89
