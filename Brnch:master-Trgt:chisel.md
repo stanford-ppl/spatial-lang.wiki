@@ -1,5 +1,5 @@
 
-Time elapsed: 176 minutes, 16 seconds
+Time elapsed: 151 minutes, 25 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,18 +7,18 @@ Time elapsed: 176 minutes, 16 seconds
 
 
 
-<----------------failed_compile_backend_crash.9_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD_minibatch.csv)  
-<----------------failed_compile_backend_crash.8_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD.csv)  
-<----------------failed_compile_backend_crash.7_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GDA.csv)  
-<----------------failed_compile_backend_crash.6_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Differentiator.csv)  
-<----------------failed_compile_backend_crash.5_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_EdgeDetector.csv)  
-<----------------failed_compile_backend_crash.4_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Convolution_FPGA.csv)  
-<----------------failed_compile_backend_crash.3_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Kmeans.csv)  
-<----------------failed_compile_backend_crash.2_SHA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SHA.csv)  
-<----------------failed_compile_backend_crash.29_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DotProduct.csv)  
-<----------------failed_compile_backend_crash.28_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_OuterProduct.csv)  
-<----------------failed_compile_backend_crash.27_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_inner.csv)  
-<----------------failed_compile_backend_crash.26_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_outer.csv)  
+<----------------failed_compile_backend_crash.9_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TPCHQ6.csv)  
+<----------------failed_compile_backend_crash.8_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD_minibatch.csv)  
+<----------------failed_compile_backend_crash.7_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SGD.csv)  
+<----------------failed_compile_backend_crash.6_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_GDA.csv)  
+<----------------failed_compile_backend_crash.5_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Differentiator.csv)  
+<----------------failed_compile_backend_crash.4_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_EdgeDetector.csv)  
+<----------------failed_compile_backend_crash.3_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Convolution_FPGA.csv)  
+<----------------failed_compile_backend_crash.2_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Kmeans.csv)  
+<----------------failed_compile_backend_crash.29_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_inner.csv)  
+<----------------failed_compile_backend_crash.28_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_MatMult_outer.csv)  
+<----------------failed_compile_backend_crash.27_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_DotProduct.csv)  
+<----------------failed_compile_backend_crash.26_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_OuterProduct.csv)  
 <----------------failed_compile_backend_crash.25_FFT_Transpose[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FFT_Transpose.csv)  
 <----------------failed_compile_backend_crash.24_FFT_Strided[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_FFT_Strided.csv)  
 <----------------failed_compile_backend_crash.23_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Backprop.csv)  
@@ -35,7 +35,7 @@ Time elapsed: 176 minutes, 16 seconds
 <----------------failed_compile_backend_crash.13_Stencil2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Stencil2D.csv)  
 <----------------failed_compile_backend_crash.12_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_Viterbi.csv)  
 <----------------failed_compile_backend_crash.11_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_AES.csv)  
-<----------------failed_compile_backend_crash.10_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_TPCHQ6.csv)  
+<----------------failed_compile_backend_crash.10_SHA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SHA.csv)  
 <----------------failed_compile_backend_crash.0_SYRK_col[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_chisel_SYRK_col.csv)  
 
 
@@ -115,49 +115,96 @@ Time elapsed: 176 minutes, 16 seconds
 
 Spatial commit
 ```
-commit af131659eac1b8c64c097e979592d13c647d7db8
-Merge: 80bf592 82a2e23
+commit e195b96e2b3e1cacff814093ae9c4cca588d7f79
+Merge: 8ccc04b 779e676
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:03:08 2017 -0700
+Date:   Tue Jul 18 12:50:32 2017 -0700
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 82a2e23a6fdf0294910c0ee46b2d252d4658eccc
-Merge: 764b24d a88f53b
+commit 779e6762dff9d1193322a2438e31aab46cbb1c00
+Merge: 4f75f60 6eebe5a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:02:39 2017 -0700
+Date:   Tue Jul 18 12:47:41 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into pre-master
+
+commit 6eebe5a382202c2b8125c73581ca8c0a64653195
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 18 12:47:03 2017 -0700
+
+    blacklist tflop1 for chisel
+
+M	bin/run_regression.sh
+
+commit ed36562dbe2d310291dabaab6e80d7887ecff512
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 18 12:33:55 2017 -0700
+
+    update
+
+M	apps
+
+commit 3306a71693612af79fbccfc1415bbed7a83206b0
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 18 12:33:30 2017 -0700
+
+    run reg update
+
+M	bin/run_regression.sh
+
+commit 4f75f60e6ce9bb141b1bff0eab68ee8bc3e5e494
+Merge: abe14e8 95bca7b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jul 17 18:01:32 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into pre-master
+
+commit 95bca7b0195f58519d7379ab596fe6f57c4f70dc
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jul 17 17:59:13 2017 -0700
+
+    fix reg
+
+M	bin/run_regression.sh
+
+commit 11fc8ea3b5d497f81380218e5cb19267fedd162d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jul 17 17:58:10 2017 -0700
+
+    disallow chisel on max2
+
+M	bin/run_regression.sh
+
+commit abe14e8a165a66a4e3027a702f94df6074c0df96
+Merge: 6734aca f810041
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jul 17 17:46:57 2017 -0700
 
     Merge remote-tracking branch 'origin/retime' into pre-master
 
-commit a88f53b83a05a6c4a449a4eaea5c0717b4d656f9
-Merge: 8d7b568 30a5e64
+commit f810041d914f6c19413fc8407d35566f34e83022
+Merge: bb1abc8 f66c5bb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:02:22 2017 -0700
+Date:   Mon Jul 17 17:46:32 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 30a5e64904f710a85d51d86b288c0f4e7e5b8c81
+commit f66c5bb8eb68e91226404639265e75ec5db3fae8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:01:16 2017 -0700
+Date:   Mon Jul 17 17:45:52 2017 -0700
 
-    update regression to use all servers now
+    nice
 
-M	apps
-M	bin/aws.sh
-M	bin/receive.sh
-M	bin/regression_functions.sh
 M	bin/run_regression.sh
 
-commit 292128b966ef1615edcd16d4106453b1ad19cb32
+commit 33fe5ebcdc9889c932b95be4043c4efb147624ac
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 12:39:36 2017 -0700
+Date:   Mon Jul 17 17:44:04 2017 -0700
 
-    fix bug #169
+    add userfriendly warning
 
-M	apps
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenController.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenStream.scala
-M	spatial/core/src/spatial/utils.scala
+M	bin/run_regression.sh
 ```
 
 Argon commit
@@ -260,11 +307,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ece12c469be7f1ec5bf14d9800e8248f9fd427bf
+commit d4a8928bd0a051704c56d15b06cc8a3e9d88929e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:00:47 2017 -0700
+Date:   Tue Jul 18 12:33:41 2017 -0700
 
-    first attempt at staged fcns
+    remove sha print
 
 M	src/CHStone.scala
 ```
@@ -273,4 +320,4 @@ M	src/CHStone.scala
 
 
 
-Creation Time- 2017-07-17_17-03-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- af131 | Argon- 9874e | Virtualized- 8f02d | Spatial-apps- ece12
+Creation Time- 2017-07-18_12-50-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- e195b | Argon- 9874e | Virtualized- 8f02d | Spatial-apps- d4a89
