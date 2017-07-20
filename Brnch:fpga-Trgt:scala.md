@@ -1,5 +1,5 @@
 
-Time elapsed: 54 minutes, 40 seconds
+Time elapsed: 54 minutes, 29 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -116,13 +116,13 @@ Time elapsed: 54 minutes, 40 seconds
 
 Spatial commit
 ```
-commit 3277482bb9f57b54bb33c69e4f4f7d96026790f1
+commit 908084509944c69bd3b78e988f2593450e3683a1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 20 00:33:25 2017 -0700
+Date:   Thu Jul 20 14:08:35 2017 -0700
 
-    upd8
+    add II_done to fix parallelization retime
 
-M	apps
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -162,4 +162,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-20_00-33-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 32774 | Argon- 30587 | Virtualized- 8f02d | Spatial-apps- c4333
+Creation Time- 2017-07-20_14-08-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 90808 | Argon- 30587 | Virtualized- 8f02d | Spatial-apps- c4333
