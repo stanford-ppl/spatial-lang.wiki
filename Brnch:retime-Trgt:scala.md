@@ -1,5 +1,5 @@
 
-Time elapsed: 81 minutes, 8 seconds
+Time elapsed: 73 minutes, 2 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,36 +7,37 @@ Time elapsed: 81 minutes, 8 seconds
 
 
 
-**pass.9_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
-**pass.8_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD.csv)  
-**pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GDA.csv)  
-**pass.6_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
-**pass.5_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
-**pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
-**pass.3_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
-**pass.2_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SHA.csv)  
-**pass.29_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProduct.csv)  
-**pass.28_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_OuterProduct.csv)  
-**pass.27_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
-**pass.26_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
-**pass.25_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Transpose.csv)  
-**pass.24_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Strided.csv)  
-**pass.23_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Backprop.csv)  
-**pass.22_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Sort_Radix.csv)  
-**pass.21_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Sort_Merge.csv)  
-**pass.20_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GEMM_Blocked.csv)  
-**pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TRSM.csv)  
-**pass.19_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GEMM_NCubed.csv)  
-**pass.18_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_KMP.csv)  
-**pass.17_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MD_Grid.csv)  
-**pass.16_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MD_KNN.csv)  
-**pass.15_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_NW.csv)  
-**pass.14_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil3D.csv)  
-**pass.13_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil2D.csv)  
-**pass.12_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Viterbi.csv)  
-**pass.11_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_AES.csv)  
-**pass.10_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
-**pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
+**pass.9_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_AES.csv)  
+**pass.8_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
+**pass.7_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
+**pass.6_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD.csv)  
+**pass.4_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GDA.csv)  
+**pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
+**pass.30_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TRSM.csv)  
+**pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
+**pass.29_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
+**pass.28_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
+**pass.27_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
+**pass.26_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SHA.csv)  
+**pass.25_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProduct.csv)  
+**pass.24_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_OuterProduct.csv)  
+**pass.23_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Transpose.csv)  
+**pass.22_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Strided.csv)  
+**pass.21_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Backprop.csv)  
+**pass.20_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Sort_Radix.csv)  
+**pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
+**pass.19_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Sort_Merge.csv)  
+**pass.18_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GEMM_Blocked.csv)  
+**pass.17_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GEMM_NCubed.csv)  
+**pass.16_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_KMP.csv)  
+**pass.15_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MD_Grid.csv)  
+**pass.14_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MD_KNN.csv)  
+**pass.13_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_NW.csv)  
+**pass.12_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil3D.csv)  
+**pass.11_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil2D.csv)  
+**pass.10_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Viterbi.csv)  
+**pass.0_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
+<--------------------failed_app_spatial_compile.5_Gibbs_Ising2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Gibbs_Ising2D.csv)  
 
 
 # SPARSE:
@@ -115,56 +116,280 @@ Time elapsed: 81 minutes, 8 seconds
 
 Spatial commit
 ```
-commit c9379a5a912cb1f9e3b530a350b12af0672f5297
-Merge: f810041 6eebe5a
+commit cff8df8ea6dfe05d089fd2f10e22bc2196851c7b
+Merge: 4e41ad6 df98e34
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 18 12:50:07 2017 -0700
+Date:   Wed Jul 19 15:56:07 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 6eebe5a382202c2b8125c73581ca8c0a64653195
+commit df98e342f4302ab9c151c9777f75f07fd31c1d86
+Merge: 19d624d 732d15e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 18 12:47:03 2017 -0700
+Date:   Wed Jul 19 15:55:41 2017 -0700
 
-    blacklist tflop1 for chisel
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	bin/run_regression.sh
-
-commit ed36562dbe2d310291dabaab6e80d7887ecff512
+commit 732d15e34c5feff23c6819be8520b21754f4507b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 18 12:33:55 2017 -0700
+Date:   Wed Jul 19 15:55:29 2017 -0700
 
-    update
+    ez
+
+M	bin/ezgit.sh
+
+commit 7ad991c1d319e0789f5d37828839303cbfd9c48d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 19 15:53:51 2017 -0700
+
+    argon
+
+M	argon
+
+commit 19d624ddd188294a3eb665463694a69391bec881
+Merge: d2894c6 df58e8f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 19 15:53:06 2017 -0700
+
+    merge
+
+commit df58e8fee006e88f01caa58de7f2f3a801ca9501
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 19 15:51:47 2017 -0700
+
+    fix new chisel crap
+
+M	bin/ezgit.sh
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+
+commit d2894c6780dcf45ca8c20dcc5e2ceb3b032b2491
+Merge: a93e9e6 266e62a
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 19 15:19:35 2017 -0700
+
+    merge develop
+
+commit a93e9e69ad134bbe3b5e07e2c7621ac255af9c9e
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 19 15:16:53 2017 -0700
+
+    Update area models and latency analyzer
+
+M	apps
+M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
+M	spatial/core/src/spatial/models/AreaModel.scala
+M	spatial/core/src/spatial/models/altera/AlteraArea.scala
+M	spatial/core/src/spatial/models/altera/AlteraAreaModel.scala
+
+commit 374bb8c259617bd6c9e131a8794e51bb0d2a9d91
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 19 15:01:39 2017 -0700
+
+    fix and add ising
+
+M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+
+commit 266e62a7effc75343a59c4c924adf37d82158eee
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 19 14:47:09 2017 -0700
+
+    auto merge
 
 M	apps
 
-commit 3306a71693612af79fbccfc1415bbed7a83206b0
+commit d4b88ecfedeb9e89b4825119b432cbed2f5dca1e
+Merge: 5cc2772 b847dec
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 18 12:33:30 2017 -0700
+Date:   Wed Jul 19 14:46:23 2017 -0700
 
-    run reg update
+    Merge remote-tracking branch 'origin/develop' into fpga
 
-M	bin/run_regression.sh
+commit b847decaf7d1adb1b93f988c9c062a4393734ad3
+Author: raghu <raghup17@gmail.com>
+Date:   Wed Jul 19 14:43:31 2017 -0700
 
-commit 95bca7b0195f58519d7379ab596fe6f57c4f70dc
+    Update argon pointer
+
+M	argon
+
+commit 5822fb0a9fdd55f7f32dabaaec6ceb500aedaeb1
+Author: raghu <raghup17@gmail.com>
+Date:   Wed Jul 19 14:42:18 2017 -0700
+
+    Remove genericStreams* interface. Ensure that at least 1 argIn, 1
+    argOut, 1 load Stream, and 1 store Stream exists.
+
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
+
+commit 5cc2772e515d91e1338ecc7ada58e6152aca1523
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:59:13 2017 -0700
+Date:   Wed Jul 19 13:53:00 2017 -0700
 
-    fix reg
+    keep up with chisel...
 
-M	bin/run_regression.sh
+M	bin/aws.sh
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 
-commit 11fc8ea3b5d497f81380218e5cb19267fedd162d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 17 17:58:10 2017 -0700
+commit 6b2bd845d984806aa583275fbbaf4982db41d617
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 19 00:25:17 2017 -0700
 
-    disallow chisel on max2
+    Added data files for area models on StratixV
 
-M	bin/run_regression.sh
+A	data/FanoutRegisters.eg
+A	data/RoutingLUTs.eg
+A	data/StratixV-Routing.csv
+A	data/TileLoadData.csv
+A	data/TileLoadModel.eg
+A	data/UnavailableALMs.eg
+
+commit f878843556728c65cc7e1cc2b2be5dfb03621d3f
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 19 00:25:00 2017 -0700
+
+    Reincarnation of DSE - just brute force for now. Old Stratix V model is a little wobbly still
+
+M	.gitignore
+M	apps
+M	argon
+M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/dse/DSE.scala
+M	spatial/core/src/spatial/dse/DSEThread.scala
+A	spatial/core/src/spatial/dse/DSEWriterThread.scala
+M	spatial/core/src/spatial/dse/SpaceGenerator.scala
+M	spatial/core/src/spatial/metadata/ParameterRestrictions.scala
+M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
+M	spatial/core/src/spatial/models/AreaMetric.scala
+M	spatial/core/src/spatial/models/AreaModel.scala
+M	spatial/core/src/spatial/models/altera/AlteraAreaModel.scala
+M	spatial/core/src/spatial/models/altera/AreaNeuralModel.scala
+M	spatial/core/src/spatial/models/altera/StratixVAreaModel.scala
+M	spatial/core/src/spatial/models/altera/TileLoadModel.scala
+M	spatial/core/src/spatial/models/xilinx/XilinxAreaModel.scala
+M	spatial/core/src/spatial/targets/AWS_F1.scala
+M	spatial/core/src/spatial/targets/DE1.scala
+M	spatial/core/src/spatial/targets/DefaultTarget.scala
+M	spatial/core/src/spatial/targets/FPGATarget.scala
+
+commit fdb679fc72d6d9036d8ebcb5b4cba621368d3e29
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Tue Jul 18 13:56:09 2017 -0700
+
+    sync
+
+M	apps
+M	argon
+
+commit e1f7cc7b89792eaf48499a8be91b399d091eb475
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Tue Jul 18 13:55:05 2017 -0700
+
+    DSE progress
+
+M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/SpatialConfig.scala
+M	spatial/core/src/spatial/analysis/AreaAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ContentionAnalyzer.scala
+M	spatial/core/src/spatial/analysis/InitiationAnalyzer.scala
+M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
+M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/analysis/SpatialTraversal.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRHackyLatencyAnalyzer.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRHackyModelingTraversal.scala
+M	spatial/core/src/spatial/dse/DSE.scala
+A	spatial/core/src/spatial/dse/DSEThread.scala
+M	spatial/core/src/spatial/dse/ParameterAnalyzer.scala
+A	spatial/core/src/spatial/dse/SpaceGenerator.scala
+M	spatial/core/src/spatial/metadata/ParameterRestrictions.scala
+M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
+M	spatial/core/src/spatial/models/AreaMetric.scala
+M	spatial/core/src/spatial/models/AreaModel.scala
+M	spatial/core/src/spatial/models/altera/AlteraArea.scala
+M	spatial/core/src/spatial/models/altera/AlteraAreaModel.scala
+M	spatial/core/src/spatial/models/altera/AreaNeuralModel.scala
+M	spatial/core/src/spatial/models/altera/StratixVAreaModel.scala
+M	spatial/core/src/spatial/models/altera/TileLoadModel.scala
+A	spatial/core/src/spatial/models/xilinx/VirtexUSPAreaModel.scala
+A	spatial/core/src/spatial/models/xilinx/VirtexUSPLatencyModel.scala
+A	spatial/core/src/spatial/models/xilinx/XilinxArea.scala
+A	spatial/core/src/spatial/models/xilinx/XilinxAreaModel.scala
+M	spatial/core/src/spatial/targets/AWS_F1.scala
+M	spatial/core/src/spatial/targets/DE1.scala
+M	spatial/core/src/spatial/targets/DefaultTarget.scala
+M	spatial/core/src/spatial/targets/FPGATarget.scala
+D	spatial/core/src/spatial/targets/FakeTarget.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit d52b27830d4151ac2fd63d1935036d65779ea4d1
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Jul 17 20:11:56 2017 -0700
+
+    Updates to area and latency analyses, area and latency models
+
+M	spatial/core/build.sbt
+A	spatial/core/src/spatial/analysis/ContentionAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/codegen/pirgen/PlasticineLatencyModel.scala
+M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
+M	spatial/core/src/spatial/models/AreaMetric.scala
+M	spatial/core/src/spatial/models/AreaModel.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/models/altera/AlteraArea.scala
+M	spatial/core/src/spatial/models/altera/AlteraAreaModel.scala
+A	spatial/core/src/spatial/models/altera/AreaNeuralModel.scala
+A	spatial/core/src/spatial/models/altera/StratixVAreaModel.scala
+A	spatial/core/src/spatial/models/altera/StratixVLatencyModel.scala
+A	spatial/core/src/spatial/models/altera/TileLoadModel.scala
+M	spatial/core/src/spatial/utils.scala
+
+commit 7fb13c0e4d437b92642db54f9f58009e96860bf4
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sun Jul 16 15:30:59 2017 -0700
+
+    sync
+
+M	argon
+
+commit 9358ff853022fef2439476d05453c080716e335c
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sun Jul 16 15:02:31 2017 -0700
+
+    sync
+
+M	argon
 ```
 
 Argon commit
 ```
+commit b966652498bd75374445c9895d5f61b5f3fa3962
+Merge: 131ca34 23003b6
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 19 15:17:21 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into compile
+
+commit 23003b6fdeac9f59f0e6167bd5b81cd406324e6a
+Author: raghu <raghup17@gmail.com>
+Date:   Wed Jul 19 14:40:24 2017 -0700
+
+    [Quick fix] Ensure a minimim of 1 argin, 1 argout, 1 load stream, 1 store stream
+
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+
+commit 463f802e3e75a80a46b2aece23b03a20e2719683
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 18 14:55:20 2017 -0700
+
+    throw new exception for hipster flt pt
+
+M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
+
 commit b7252c1edbf9bf4abd10aba871b3f496b8a09bac
 Author: raghu <raghup17@gmail.com>
 Date:   Fri Jul 14 16:31:39 2017 -0700
@@ -187,17 +412,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit d4a8928bd0a051704c56d15b06cc8a3e9d88929e
+commit 468c9445f76968d58fb8022f86f1c132caaeabf9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 18 12:33:41 2017 -0700
+Date:   Wed Jul 19 15:01:14 2017 -0700
 
-    remove sha print
+    add ising back in...
 
-M	src/CHStone.scala
+M	src/Classics.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-18_12-50-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- c9379 | Argon- b7252 | Virtualized- 8f02d | Spatial-apps- d4a89
+Creation Time- 2017-07-19_15-56-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- cff8d | Argon- b9666 | Virtualized- 8f02d | Spatial-apps- 468c9
