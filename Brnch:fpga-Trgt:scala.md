@@ -1,5 +1,5 @@
 
-Time elapsed: 56 minutes, 15 seconds
+Time elapsed: 81 minutes, 33 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,36 +7,37 @@ Time elapsed: 56 minutes, 15 seconds
 
 
 
-**pass.9_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_KNN.csv)  
-**pass.8_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_NW.csv)  
-**pass.7_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil3D.csv)  
-**pass.6_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil2D.csv)  
-**pass.5_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Viterbi.csv)  
-**pass.4_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
-**pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
-**pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
-**pass.29_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
-**pass.28_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
-**pass.27_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
-**pass.26_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
-**pass.25_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
-**pass.24_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
-**pass.23_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
-**pass.22_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SHA.csv)  
-**pass.21_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
-**pass.20_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
-**pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
-**pass.19_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
-**pass.18_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Transpose.csv)  
-**pass.17_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Strided.csv)  
-**pass.16_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Backprop.csv)  
-**pass.15_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Radix.csv)  
-**pass.14_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Merge.csv)  
-**pass.13_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_Blocked.csv)  
-**pass.12_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_NCubed.csv)  
-**pass.11_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_KMP.csv)  
-**pass.10_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_Grid.csv)  
-**pass.0_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
+**pass.9_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
+**pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GDA.csv)  
+**pass.6_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
+**pass.5_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
+**pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
+**pass.3_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
+**pass.30_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
+**pass.2_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SHA.csv)  
+**pass.29_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
+**pass.28_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
+**pass.27_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
+**pass.26_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Transpose.csv)  
+**pass.25_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Strided.csv)  
+**pass.24_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Backprop.csv)  
+**pass.23_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Radix.csv)  
+**pass.22_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Merge.csv)  
+**pass.21_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_Blocked.csv)  
+**pass.20_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_NCubed.csv)  
+**pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
+**pass.19_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_KMP.csv)  
+**pass.18_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_Grid.csv)  
+**pass.17_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_KNN.csv)  
+**pass.16_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_NW.csv)  
+**pass.15_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil3D.csv)  
+**pass.14_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil2D.csv)  
+**pass.13_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Viterbi.csv)  
+**pass.12_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
+**pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
+**pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
+**pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
+<----failed_execution_validation.8_Gibbs_Ising2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Gibbs_Ising2D.csv)  
 
 
 # SPARSE:
@@ -115,13 +116,14 @@ Time elapsed: 56 minutes, 15 seconds
 
 Spatial commit
 ```
-commit 310f7d5953d84d0a869e00215961fcad1596aeae
+commit 162bc7f3b5bd59e508bde049363912509d483a62
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 20 17:29:32 2017 -0700
+Date:   Thu Jul 20 17:35:03 2017 -0700
 
-    add window script
+    point to correct apps
 
-A	bin/window.sh
+M	apps
+M	bin/run_regression.sh
 ```
 
 Argon commit
@@ -359,376 +361,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 89c940436ace0fae81945672726c696bb3a82407
-Merge: dc89ca6 99f4ed7
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 14:12:03 2017 -0700
-
-    merge
-
-commit 99f4ed7612342acd9bacd01e53ffac5aa63e84f7
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 11:42:36 2017 -0700
-
-    StreamInOut fix
-
-M	src/StreamInOutAdd.scala
-
-commit 5b7010bbda1b148b0a5d17103af5685019764dc7
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 11:01:24 2017 -0700
-
-    clean up
-
-M	build.sbt
-M	src/CHStone.scala
-M	src/FIRFilter.scala
-M	src/MachSuite.scala
-
-commit 36bb2a3db5ac78863fc7c48d43a6fbb296a1c14a
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:58:41 2017 -0700
-
-    cleanup
-
-M	src/StreamInOutAdd.scala
-
-commit 211dd816c42ebb9c5ba48225f6a171bbbfdd8344
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:51:28 2017 -0700
-
-    clean up
-
-D	gen/StreamInOutMult/controller_tree.html
-M	resources/application.conf
-D	src/Interpreter.scala
-A	src/StreamInOutAdd.scala
-D	src/StreamInOutMult.scala
-
-commit 3efc4eac7ade5f890d421670e1bc4d1d511167ca
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:34:45 2017 -0700
-
-    rm SpatialDebug
-
-M	.gitignore
-D	src/SpatialDebug.scala
-
-commit 645a5bbd7ff2e947e31328f6393bf9af3f68ca0c
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:25:12 2017 -0700
-
-    SpatialDebug
-
-M	src/ParticleFilter.scala
-A	src/SpatialDebug.scala
-
-commit a298283eae83fa4c10955e06131717db18632350
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Wed Jul 19 16:14:08 2017 -0700
-
-    scala-flow
-
-M	src/CHStone.scala
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit 5452a7751e1d422df6421f424247229c91cbd13d
-Merge: 5cf8922 57cf75e
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 20:05:25 2017 -0700
-
-    merge:
-
-commit 5cf8922b92608ad7f8585126a0c94b287614115d
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 20:03:48 2017 -0700
-
-    before scheduling focus
-
-M	src/ParticleFilter.scala
-
-commit 9ce56aea898431294f8b0068b6ec82bb5fc20495
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 19:43:41 2017 -0700
-
-    fixed logLike
-
-M	src/ParticleFilter.scala
-
-commit 5b5a23a5da6af5e1e95081909c52c0f3b4a81c19
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 16:47:42 2017 -0700
-
-    Interpreter done ?
-
-M	src/ParticleFilter.scala
-
-commit 67d34321c9bc8da3f93cc2b51212b85fa0ad112d
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 02:06:25 2017 -0700
-
-    In2
-
-M	src/ParticleFilter.scala
-
-commit 54605873d4fe85c00144618870311805581fbc3b
-Merge: b967aba 7653ac3
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 15:01:32 2017 -0700
-
-    Merge branch 'interpreter' of https://github.com/stanford-ppl/spatial-apps into interpreter
-
-commit b967abaf84c33fbf62df12dbf5b09a009e1e5c22
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 15:01:30 2017 -0700
-
-    exp fix
-
-M	src/ParticleFilter.scala
-
-commit 7653ac38291cdf5c7626185cce38d8c6b2b6c90e
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Jul 16 14:57:06 2017 -0700
-
-    Workaround for parallel writes to RegFile not working yet
-
-M	src/ParticleFilter.scala
-
-commit f4d9f761c5582f71b51e70bdca35b9f5bfe47caf
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 14:31:17 2017 -0700
-
-    Pipe waiting for concurrent analyzer fixed
-
-M	src/ParticleFilter.scala
-
-commit d0071a4964155430d7862b9dd1f24ea618f01ce2
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 14:25:11 2017 -0700
-
-    RegFile version
-
-M	src/ParticleFilter.scala
-
-commit 0a6459d2b3275faa8496bb9bb8ea5be71453c7b2
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 18:34:06 2017 -0700
-
-    done
-
-M	src/ParticleFilter.scala
-
-commit 66aac8161c450f38ccb0199fd3ec5ab61de873cd
-Merge: f1566f9 87ce6ba
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 16:53:57 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into interpreter
-
-commit f1566f9e54087b0ef53e050ad1dec767514f16bc
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 16:45:20 2017 -0700
-
-    all except normW, normPDF and resampling
-
-M	src/ParticleFilter.scala
-
-commit 202c20ba81fd4b931614f7c2773b0964d0cb3844
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 15:13:37 2017 -0700
-
-    app done
-
-M	src/ParticleFilter.scala
-
-commit 6572adb662238ae23637f3e10698e6ec5a3f0ff6
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Fri Jul 14 12:56:12 2017 -0700
-
-    verbosity and pf
-
-M	src/ParticleFilter.scala
-
-commit 133d98edcce98f2bcb2160b9cb6850d7c20e32d0
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 13 23:38:33 2017 -0700
-
-    before peek node
-
-M	src/ParticleFilter.scala
-
-commit 57cf75eb99464dff5dd0831dc40828cbb7a9955d
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 15:13:47 2017 -0700
-
-    Uncommented code in Bug162
-
-M	src/CHStone.scala
-
-commit d9bda08118f57f3e9790e7cdf8616d0e61ddb948
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 13 11:52:29 2017 -0700
-
-    PF progress
-
-M	src/ParticleFilter.scala
-
-commit 0516ad4395103fdbf6d6f6a3fc2cfa8ca54db020
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 13 00:44:36 2017 -0700
-
-    FSM
-
-A	.gitignore
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit dd814599ebbd4270eb37d9ea51c8f82e9f96f2dc
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Wed Jul 12 21:36:31 2017 -0700
-
-    ParticleFilter
-
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit 0938c35e4dd936b73bd6dd8b8a2e9afb95554667
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 12 14:18:49 2017 -0700
-
-    update .gitignore
-
-M	.gitignore
-
-commit 4d0455f57eecf15b4ac491f1d6bd19e8934513e3
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 12 14:06:55 2017 -0700
-
-    Added .gitignore
-
-A	.gitignore
-
-commit 99fe9f51c84b5dfee451544ed3148dca87bed5a9
+commit c433349cc524db9d20166f719eea33fef6520ac5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jul 12 11:49:39 2017 -0700
+Date:   Wed Jul 19 17:22:56 2017 -0700
 
-    small changes
-
-M	src/CHStone.scala
-M	src/MachSuite.scala
-
-commit 7e1452064b280eae557b7083e746447913471a6e
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Tue Jul 11 22:01:00 2017 -0700
-
-    breakpoint
-
-M	src/ParticleFilter.scala
-
-commit 690884fc5c65678c2909f105d6e515b32665311e
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Tue Jul 11 19:44:44 2017 -0700
-
-    colors
-
-M	resources/application.conf
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-M	src/StreamInOutMult.scala
-
-commit 2951e01a3842f1244c4d4d1697a608239c0d7f20
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 10 17:42:59 2017 -0700
-
-    const struct
-
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit dead7e0fa9e9c908442a20e5294c7eabe72ad763
-Merge: 97736f0 fc0309c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 10 09:25:48 2017 -0700
-
-    auto merge
-
-commit ac17c427794656ba3639df7c3ebe8c5075ed853c
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 8 17:37:37 2017 -0700
-
-    apps interpreter
-
-A	src/Interpreter.scala
-A	src/ParticleFilter.scala
-M	src/StreamInOutMult.scala
-
-commit 84d07bf416d73322647fdf1906fcefef31b21b22
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 8 12:31:22 2017 -0700
-
-    call interpreter from outisde
-
-M	src/StreamInOutMult.scala
-
-commit 1f371fac881417cb034961e4811b3962c1bc6c14
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 8 10:38:42 2017 -0700
-
-    Stream
-
-M	build.sbt
-A	gen/StreamInOutMult/controller_tree.html
-M	src/FIRFilter.scala
-A	src/StreamInOutMult.scala
-
-commit 97736f015249785a617ca97a979858c221fbceea
-Merge: b6cdd71 60ec9c3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jun 12 11:03:34 2017 -0700
-
-    Merge remote-tracking branch 'origin/pre-master'
-
-commit b6cdd719a816288674cb8414d43dd71d48136f8e
-Merge: e65ecb8 aead38b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jun 10 08:34:34 2017 -0700
-
-    Merge remote-tracking branch 'origin/pre-master'
-
-commit e65ecb840d9eaade0b71349ed9f7e1a626092dbe
-Merge: 259b61b 97d8657
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jun 5 17:24:45 2017 -0700
-
-    Merge remote-tracking branch 'origin/pre-master'
-
-commit 259b61b6c85bff5d2351e342c734633874bc8e07
-Merge: d193fce 554f705
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jun 4 23:30:40 2017 -0700
-
-    merge
-
-commit d193fce11de95cdb67a0b2b2ac206b96bd10d9f5
-Merge: 0a5cca8 2861a63
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 30 13:51:55 2017 -0700
-
-    Merge remote-tracking branch 'origin/pre-master'
-
-commit 0a5cca8368337444d6c1772be3138e0622220b46
-Merge: 392ecb7 c84cc6b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon May 29 23:43:47 2017 -0700
-
-    Manual merge fix
-
-commit 392ecb72ace8f540fff8047fd946c15d44c91494
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun May 28 13:33:53 2017 -0700
-
-    fix multiwrite fifo
+    add some peeks
 
 M	src/UnitTests.scala
 ```
@@ -737,4 +374,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-20_17-32-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 310f7 | Argon- 6312d | Virtualized- 8f02d | Spatial-apps- c4333
+Creation Time- 2017-07-20_17-35-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 162bc | Argon- 6312d | Virtualized- 8f02d | Spatial-apps- c4333
