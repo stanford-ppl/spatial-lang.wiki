@@ -1,5 +1,5 @@
 
-Time elapsed: 69 minutes, 44 seconds
+Time elapsed: 71 minutes, 12 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -28,6 +28,7 @@ Time elapsed: 69 minutes, 44 seconds
 **pass.20_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_NCubed.csv)  
 **pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 **pass.19_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_KMP.csv)  
+**pass.18_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_Grid.csv)  
 **pass.17_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_KNN.csv)  
 **pass.16_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_NW.csv)  
 **pass.15_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil3D.csv)  
@@ -37,7 +38,6 @@ Time elapsed: 69 minutes, 44 seconds
 **pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
-<--------------------failed_app_spatial_compile.18_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_Grid.csv)  
 
 
 # SPARSE:
@@ -62,9 +62,11 @@ Time elapsed: 69 minutes, 44 seconds
 **pass.7_ArbitraryLambda**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ArbitraryLambda.csv)  
 **pass.6_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BubbledWriteTest.csv)  
 **pass.5_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MultiplexedWriteTest.csv)  
+**pass.4_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MixedIOTest.csv)  
 **pass.41_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SSV2D.csv)  
 **pass.40_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SSV1D.csv)  
 **pass.3_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_LUTTest.csv)  
+**pass.39_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MultiWriteBuffer.csv)  
 **pass.38_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DiagBanking.csv)  
 **pass.37_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SpecialMath.csv)  
 **pass.36_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FixPtMem.csv)  
@@ -97,8 +99,6 @@ Time elapsed: 69 minutes, 44 seconds
 **pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoLoad.csv)  
 **pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MemTest2D.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_InOutArg.csv)  
-<--------------------failed_app_spatial_compile.4_MixedIOTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MixedIOTest.csv)  
-<--------------------failed_app_spatial_compile.39_MultiWriteBuffer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MultiWriteBuffer.csv)  
 
 
 ***
@@ -116,125 +116,20 @@ Time elapsed: 69 minutes, 44 seconds
 
 Spatial commit
 ```
-commit 6129cca347673db4bd1dfdf1c30aeea03f899c04
-Merge: 817d932 2608144
+commit f7d4f5111cebb158c77e7aa3c0f4af31bac01eaa
+Merge: 6129cca 930818a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 11:49:46 2017 -0700
+Date:   Fri Jul 21 13:29:15 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 26081441bcf140ee4def722d84e6241a15898f9f
+commit 930818ab20d2fa5a4a476cf47131e00b4b8c7264
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 11:48:55 2017 -0700
+Date:   Fri Jul 21 13:28:41 2017 -0700
 
-    fix regfiles
-
-M	spatial/core/src/spatial/lang/RegFiles.scala
-
-commit 3baca6ea201a42c7269387f757c5cae90d73d0ea
-Merge: fa44202 8c885bc
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 11:35:30 2017 -0700
-
-    merge
-
-commit 8c885bc64f04299d9add1660de4fb2e71010a0e7
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 02:37:28 2017 -0700
-
-    update FixedPoint
-
-M	argon
-M	spatial/core/resources/scalagen/FixedPoint.scala
-
-commit 4d2ba20328d6d341bc3dcd06672d9efddc9bcd6f
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 00:30:15 2017 -0700
-
-    Allow time multiplexed writes again on n-buffered memories
+    update apps to agree with new buffer error
 
 M	apps
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/lang/Reg.scala
-M	spatial/core/src/spatial/lang/RegFiles.scala
-
-commit 97566d3082333a71c35973c3c71ed47ca70304ac
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 00:14:21 2017 -0700
-
-    Fix FixedPoint hashCode
-
-M	apps
-M	argon
-M	spatial/core/resources/scalagen/FixedPoint.scala
-
-commit 6dbe77cb90f6d7195811c8a73beb622a51baaf83
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 21:05:54 2017 -0700
-
-    sync
-
-M	apps
-M	argon
-M	spatial/core/resources/scalagen/FixedPoint.scala
-
-commit ce3bf8d12d86d176b304f219df47f901adb19b6f
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 18:33:45 2017 -0700
-
-    Update memory analyzer to disallow metapipelined writes unless explicitly enabled by user
-
-M	spatial/core/src/spatial/analysis/InitiationAnalyzer.scala
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/analysis/ScopeCheck.scala
-M	spatial/core/src/spatial/lang/SRAMs.scala
-M	spatial/core/src/spatial/metadata/BankingMetadata.scala
-A	spatial/core/src/spatial/metadata/Permissives.scala
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
-M	spatial/core/src/spatial/utils.scala
-
-commit b33cbdc7602975819d475cdff510a0b56d0a1d76
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 14:45:27 2017 -0700
-
-    update regression with hacks for david
-
-M	bin/run_regression.sh
-
-commit 379166aca2162215affe35a1afd271b599ae2506
-Merge: 305dec3 028e8c5
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 14:15:27 2017 -0700
-
-    merge develop
-
-commit 305dec30d3bde0b428b46a8fcddb8589618a31b1
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 14:06:06 2017 -0700
-
-    Add FixedPoint and FloatPoint emulation to scala backend (still needs to run regression)
-
-M	apps
-M	argon
-M	spatial/core/resources/files_list
-A	spatial/core/resources/scalagen/Bool.scala
-M	spatial/core/resources/scalagen/Counter.scala
-D	spatial/core/resources/scalagen/Data.scala
-A	spatial/core/resources/scalagen/DataImplicits.scala
-A	spatial/core/resources/scalagen/FixedPoint.scala
-A	spatial/core/resources/scalagen/FixedPointRange.scala
-A	spatial/core/resources/scalagen/FloatPoint.scala
-A	spatial/core/resources/scalagen/Number.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenBinaryFileIO.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenBits.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenMath.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialArrayExt.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialBool.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFltPt.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenStream.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenVector.scala
 ```
 
 Argon commit
@@ -265,17 +160,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 57c179a3e4369b10adde2abd9ccc1c6aa4da0dc6
+commit 6177a76cbe72ba8ac538af2141ee9ebb9a77862a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 11:23:34 2017 -0700
+Date:   Fri Jul 21 13:27:46 2017 -0700
 
-    sha clean
+    update apps to agree with buffer stuff
 
-M	src/CHStone.scala
+M	src/Classics.scala
+M	src/MachSuite.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-21_11-49-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 6129c | Argon- bfb4c | Virtualized- 8f02d | Spatial-apps- 57c17
+Creation Time- 2017-07-21_13-29-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- f7d4f | Argon- bfb4c | Virtualized- 8f02d | Spatial-apps- 6177a
