@@ -1,5 +1,5 @@
 
-Time elapsed: 70 minutes, 50 seconds
+Time elapsed: 71 minutes, 40 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -27,7 +27,6 @@ Time elapsed: 70 minutes, 50 seconds
 **pass.21_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_Blocked.csv)  
 **pass.20_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_NCubed.csv)  
 **pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
-**pass.19_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_KMP.csv)  
 **pass.18_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_Grid.csv)  
 **pass.17_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_KNN.csv)  
 **pass.16_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_NW.csv)  
@@ -38,6 +37,7 @@ Time elapsed: 70 minutes, 50 seconds
 **pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+<--------failed_execution_nonexistent_validation.19_KMP[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_KMP.csv)  
 
 
 # SPARSE:
@@ -116,43 +116,28 @@ Time elapsed: 70 minutes, 50 seconds
 
 Spatial commit
 ```
-commit fbf0c4332af950d8fae27af83eedb236f7a6e79f
-Merge: d43f58e b75c886
+commit eee8d90bbf921cbbc46eb727abc9c5dc90581c61
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 19:15:15 2017 -0700
+Date:   Sat Jul 22 12:00:04 2017 -0700
 
-    auto
-
-commit b75c886837a38c2bd19c9277c1d7d0d58cd94a56
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 19:14:32 2017 -0700
-
-    fixes
+    alphaconv added to state machine state wire
 
 M	apps
 M	bin/regression_functions.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit 9fb4a37905d4d2a3934e3b0c854f5b25d2fd4696
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 13:59:33 2017 -0700
-
-    add tftlop1 back to the mix
-
-M	bin/receive.sh
-M	bin/run_regression.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
 ```
 
 Argon commit
 ```
-commit 173db72b961da1fd8e4cecc0ee4763da2b04b9dd
+commit 5db27c00cd84ee64ab61a567feff4a1a16d90085
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 14:53:16 2017 -0700
+Date:   Fri Jul 21 19:15:28 2017 -0700
 
-    update gitignore
+    add bug
 
-M	.gitignore
+M	core/src/argon/core/cake/LayerReporting.scala
+M	core/src/argon/transform/ForwardTransformer.scala
+M	core/src/argon/util/Report.scala
 ```
 
 Virtualized commit
@@ -168,17 +153,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 2189289a09258c107cf7be594986ac4176baa452
+commit 3939b3b6464ea903ff7d21b98287409fa1c9afe1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 15:05:10 2017 -0700
+Date:   Sat Jul 22 11:59:33 2017 -0700
 
-    call sha by what it really is.. sha1
+    include asplos versions
 
-M	src/CHStone.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-21_19-15-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- fbf0c | Argon- 173db | Virtualized- 1a5ad | Spatial-apps- 21892
+Creation Time- 2017-07-22_12-02-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- eee8d | Argon- 5db27 | Virtualized- 1a5ad | Spatial-apps- 3939b
