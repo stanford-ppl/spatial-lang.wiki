@@ -1,5 +1,5 @@
 
-Time elapsed: 71 minutes, 40 seconds
+Time elapsed: 75 minutes, 25 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -116,15 +116,15 @@ Time elapsed: 71 minutes, 40 seconds
 
 Spatial commit
 ```
-commit eee8d90bbf921cbbc46eb727abc9c5dc90581c61
+commit 6841698e79e8233bac822725a52004055c4b509b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jul 22 12:00:04 2017 -0700
+Date:   Sat Jul 22 13:22:34 2017 -0700
 
-    alphaconv added to state machine state wire
+    fix peek at empty fifos in scala
 
 M	apps
-M	bin/regression_functions.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFIFO.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFILO.scala
 ```
 
 Argon commit
@@ -153,11 +153,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 3939b3b6464ea903ff7d21b98287409fa1c9afe1
+commit b8eb620ac6e34eaa9f3cfd3b6ee7d4cfd29e36fd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jul 22 11:59:33 2017 -0700
+Date:   Sat Jul 22 13:22:20 2017 -0700
 
-    include asplos versions
+    Update apps
 
 M	src/MachSuite.scala
 ```
@@ -166,4 +166,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-07-22_12-02-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- eee8d | Argon- 5db27 | Virtualized- 1a5ad | Spatial-apps- 3939b
+Creation Time- 2017-07-22_13-23-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 68416 | Argon- 5db27 | Virtualized- 1a5ad | Spatial-apps- b8eb6
