@@ -1,5 +1,5 @@
 
-Time elapsed: 46 minutes, 36 seconds
+Time elapsed: 46 minutes, 42 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -169,4 +169,4 @@ M	src/CHStone.scala
 
 
 
-Creation Time- 2017-07-21_19-14-38 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- b75c8 | Argon- bfb4c | Virtualized- 8f02d | Spatial-apps- 21892
+Creation Time- 2017-07-21_23-04-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- b75c8 | Argon- bfb4c | Virtualized- 8f02d | Spatial-apps- 21892
