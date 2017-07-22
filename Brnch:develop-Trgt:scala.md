@@ -1,5 +1,5 @@
 
-Time elapsed: 71 minutes, 12 seconds
+Time elapsed: 70 minutes, 50 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -15,7 +15,7 @@ Time elapsed: 71 minutes, 12 seconds
 **pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
 **pass.3_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
 **pass.30_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
-**pass.2_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SHA.csv)  
+**pass.2_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SHA1.csv)  
 **pass.29_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
 **pass.28_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
 **pass.27_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
@@ -116,63 +116,69 @@ Time elapsed: 71 minutes, 12 seconds
 
 Spatial commit
 ```
-commit f7d4f5111cebb158c77e7aa3c0f4af31bac01eaa
-Merge: 6129cca 930818a
+commit fbf0c4332af950d8fae27af83eedb236f7a6e79f
+Merge: d43f58e b75c886
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 13:29:15 2017 -0700
+Date:   Fri Jul 21 19:15:15 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    auto
 
-commit 930818ab20d2fa5a4a476cf47131e00b4b8c7264
+commit b75c886837a38c2bd19c9277c1d7d0d58cd94a56
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 13:28:41 2017 -0700
+Date:   Fri Jul 21 19:14:32 2017 -0700
 
-    update apps to agree with new buffer error
+    fixes
 
 M	apps
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+
+commit 9fb4a37905d4d2a3934e3b0c854f5b25d2fd4696
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Jul 21 13:59:33 2017 -0700
+
+    add tftlop1 back to the mix
+
+M	bin/receive.sh
+M	bin/run_regression.sh
 ```
 
 Argon commit
 ```
-commit bfb4ce68a995fd632a2a27315656d47c16270a80
+commit 173db72b961da1fd8e4cecc0ee4763da2b04b9dd
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 02:37:03 2017 -0700
+Date:   Fri Jul 21 14:53:16 2017 -0700
 
-    More fixes
+    update gitignore
 
-D	core/src/argon/emul/Emul.sc
-M	core/src/argon/emul/FixedPoint.scala
-A	core/src/argon/emul/SpecialMath.sc
-M	core/src/argon/traversal/CompilerPass.scala
-M	core/src/argon/util/Report.scala
+M	.gitignore
 ```
 
 Virtualized commit
 ```
-commit 8f02db5fc5af63ace7f35000d0222672e5d0d2fb
-Author: dkoeplin <dkoeplinger@gmail.com>
-Date:   Wed Jun 14 19:38:05 2017 -0700
+commit 1a5adc8e9cd171f1a8c3f1f66dddbc04d89aa51f
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Fri Jul 21 17:15:08 2017 -0700
 
-    no more debug printing
+    fix mistake in Structs
 
 M	src/org/virtualized/Structs.scala
 ```
 
 Spatial-Apps commit
 ```
-commit 6177a76cbe72ba8ac538af2141ee9ebb9a77862a
+commit 2189289a09258c107cf7be594986ac4176baa452
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 13:27:46 2017 -0700
+Date:   Fri Jul 21 15:05:10 2017 -0700
 
-    update apps to agree with buffer stuff
+    call sha by what it really is.. sha1
 
-M	src/Classics.scala
-M	src/MachSuite.scala
-M	src/UnitTests.scala
+M	src/CHStone.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-21_13-29-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- f7d4f | Argon- bfb4c | Virtualized- 8f02d | Spatial-apps- 6177a
+Creation Time- 2017-07-21_19-15-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- fbf0c | Argon- 173db | Virtualized- 1a5ad | Spatial-apps- 21892
