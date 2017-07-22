@@ -1,5 +1,5 @@
 
-Time elapsed: 46 minutes, 46 seconds
+Time elapsed: 46 minutes, 36 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -21,7 +21,7 @@ Time elapsed: 46 minutes, 46 seconds
 **pass.27_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
 **pass.26_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 **pass.25_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
-**pass.24_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SHA.csv)  
+**pass.24_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SHA1.csv)  
 **pass.23_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 **pass.22_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 **pass.21_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
@@ -116,13 +116,16 @@ Time elapsed: 46 minutes, 46 seconds
 
 Spatial commit
 ```
-commit 930818ab20d2fa5a4a476cf47131e00b4b8c7264
+commit b75c886837a38c2bd19c9277c1d7d0d58cd94a56
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 13:28:41 2017 -0700
+Date:   Fri Jul 21 19:14:32 2017 -0700
 
-    update apps to agree with new buffer error
+    fixes
 
 M	apps
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -153,19 +156,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6177a76cbe72ba8ac538af2141ee9ebb9a77862a
+commit 2189289a09258c107cf7be594986ac4176baa452
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 21 13:27:46 2017 -0700
+Date:   Fri Jul 21 15:05:10 2017 -0700
 
-    update apps to agree with buffer stuff
+    call sha by what it really is.. sha1
 
-M	src/Classics.scala
-M	src/MachSuite.scala
-M	src/UnitTests.scala
+M	src/CHStone.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-21_13-28-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 93081 | Argon- bfb4c | Virtualized- 8f02d | Spatial-apps- 6177a
+Creation Time- 2017-07-21_19-14-38 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- b75c8 | Argon- bfb4c | Virtualized- 8f02d | Spatial-apps- 21892
