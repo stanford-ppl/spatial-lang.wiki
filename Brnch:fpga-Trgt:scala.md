@@ -1,5 +1,5 @@
 
-Time elapsed: 47 minutes, 23 seconds
+Time elapsed: 47 minutes, 10 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -117,14 +117,14 @@ Time elapsed: 47 minutes, 23 seconds
 
 Spatial commit
 ```
-commit 110fd8288a0c0f4e468e55d3d9702164b8f59357
+commit b650869940c9564703b6f84d7fd28b68677f9bea
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 23 11:36:05 2017 -0700
+Date:   Sun Jul 23 14:18:06 2017 -0700
 
-    wanna run regression again
+    fix parallel template to target bug #186
 
-M	bin/window.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
 ```
 
 Argon commit
@@ -153,13 +153,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit cf84e706bc6e1cc6e1197101be4cb6c044115785
+commit c6b6f66c114c7317db6db15cc4cd9320d1fef36e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 23 09:29:11 2017 -0700
+Date:   Sun Jul 23 14:17:43 2017 -0700
 
-    fix minor app bugs
+    unit test to target bug #186
 
-M	src/MachSuite.scala
 M	src/UnitTests.scala
 ```
 
@@ -167,4 +166,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-23_11-36-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 110fd | Argon- 5db27 | Virtualized- 1a5ad | Spatial-apps- cf84e
+Creation Time- 2017-07-23_14-18-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- b6508 | Argon- 5db27 | Virtualized- 1a5ad | Spatial-apps- c6b6f
