@@ -1,5 +1,5 @@
 
-Time elapsed: 3 minutes, 52 seconds
+Time elapsed: 5 minutes, 49 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -117,13 +117,13 @@ Time elapsed: 3 minutes, 52 seconds
 
 Spatial commit
 ```
-commit 0c0465b77e8b22b0a0c93ade0fa751e42b03dd9b
+commit b650869940c9564703b6f84d7fd28b68677f9bea
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 23 10:15:40 2017 -0700
+Date:   Sun Jul 23 14:18:06 2017 -0700
 
-    fix parallel template respecting stageMask even when disabled
+    fix parallel template to target bug #186
 
-M	bin/regression_functions.sh
+M	apps
 M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
 ```
 
@@ -153,13 +153,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit cf84e706bc6e1cc6e1197101be4cb6c044115785
+commit c6b6f66c114c7317db6db15cc4cd9320d1fef36e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 23 09:29:11 2017 -0700
+Date:   Sun Jul 23 14:17:43 2017 -0700
 
-    fix minor app bugs
+    unit test to target bug #186
 
-M	src/MachSuite.scala
 M	src/UnitTests.scala
 ```
 
@@ -167,4 +166,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-23_10-16-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- fpga | Spatial- 0c046 | Argon- 5db27 | Virtualized- 1a5ad | Spatial-apps- cf84e
+Creation Time- 2017-07-23_14-18-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- fpga | Spatial- b6508 | Argon- 5db27 | Virtualized- 1a5ad | Spatial-apps- c6b6f
