@@ -1,5 +1,5 @@
 
-Time elapsed: 47 minutes, 15 seconds
+Time elapsed: 98 minutes, 57 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -117,27 +117,34 @@ Time elapsed: 47 minutes, 15 seconds
 
 Spatial commit
 ```
-commit b650869940c9564703b6f84d7fd28b68677f9bea
+commit 9b2ac9de693b7fd4878df35339f119cf4c79aea2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 23 14:18:06 2017 -0700
+Date:   Mon Jul 24 14:00:05 2017 -0700
 
-    fix parallel template to target bug #186
+    fix linebuf apps hopefully'
 
 M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 5db27c00cd84ee64ab61a567feff4a1a16d90085
+commit 706b27a72594a6715091beb38b1b43a8c33fb1bb
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 19:15:28 2017 -0700
+Date:   Sun Jul 23 22:16:08 2017 -0700
 
-    add bug
+    Add minValue, maxValue, and minPositiveValue methods for Num
 
-M	core/src/argon/core/cake/LayerReporting.scala
-M	core/src/argon/transform/ForwardTransformer.scala
-M	core/src/argon/util/Report.scala
+M	core/src/argon/emul/FixedPoint.scala
+M	core/src/argon/emul/FloatPoint.scala
+M	core/src/argon/lang/direct/typeclasses/Nums.scala
+M	core/src/argon/lang/typeclasses/Num.scala
+M	core/src/argon/nodes/FixPt.scala
+M	core/src/argon/nodes/FltPt.scala
 ```
 
 Virtualized commit
@@ -153,17 +160,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c6b6f66c114c7317db6db15cc4cd9320d1fef36e
+commit 318339de2068f4348843f1b300dfdd9c910653ea
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 23 14:17:43 2017 -0700
+Date:   Mon Jul 24 13:59:45 2017 -0700
 
-    unit test to target bug #186
+    add comments
 
-M	src/UnitTests.scala
+M	src/Classics.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-23_20-17-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- b6508 | Argon- 5db27 | Virtualized- 1a5ad | Spatial-apps- c6b6f
+Creation Time- 2017-07-24_14-00-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 9b2ac | Argon- 706b2 | Virtualized- 1a5ad | Spatial-apps- 31833
