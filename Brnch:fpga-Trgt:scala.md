@@ -1,5 +1,5 @@
 
-Time elapsed: 125 minutes, 23 seconds
+Time elapsed: 125 minutes, 12 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -119,16 +119,15 @@ Time elapsed: 125 minutes, 23 seconds
 
 Spatial commit
 ```
-commit ef499ac680475474a537ce7771bf21dc223d1d77
+commit ec70303d664b6b819395f0db95691e20299a6026
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 24 19:38:55 2017 -0700
+Date:   Tue Jul 25 00:20:55 2017 -0700
 
-    lots of updates and fixes
+    fix bug with hanging apps with fully parallelized reads
 
 M	apps
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/lang/static/MathApi.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -184,53 +183,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 97a01fa2bdf3569ebc0c5b899f6b30de4ce66398
-Merge: 8f06856 6c300f4
+commit 4e4a591a1ba2b52d604a72a9a3993c346594ab74
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 24 19:38:00 2017 -0700
+Date:   Tue Jul 25 00:19:50 2017 -0700
 
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+    update to btc
 
-commit 6c300f40166afb19855ad068813d64b111e65a97
-Merge: bd64823 ccc5324
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Jul 24 19:06:42 2017 -0700
-
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
-
-commit bd64823aa8c7143bfb757b5ff1c68aa533890c34
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Jul 24 19:06:36 2017 -0700
-
-    ignore scala files starting with __
-
-M	.gitignore
-
-commit ccc5324fa368cc1e48cbb6961a32027367560b46
-Merge: e6de73b 318339d
-Author: raghu <raghup17@gmail.com>
-Date:   Mon Jul 24 18:22:44 2017 -0700
-
-    Merge branch 'regression' of https://github.com/stanford-ppl/spatial-apps into regression
-
-commit e6de73b75d797f68c3180765eafbd245e51fb600
-Merge: ecbb808 40cdad0
-Author: raghu <raghup17@gmail.com>
-Date:   Sat Jul 22 23:55:31 2017 -0700
-
-    Merge branch 'regression' of https://github.com/stanford-ppl/spatial-apps into regression
-
-commit ecbb808c1a2ffaa4e72a8178f2ac6fec3d8b85af
-Author: raghu <raghup17@gmail.com>
-Date:   Sat Jul 22 23:55:24 2017 -0700
-
-    Split TensorLoadStore into 3 smaller unit tests for 3D, 4D, 5D
-
-M	src/UnitTests.scala
+M	src/Classics.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-24_19-39-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ef499 | Argon- dae2b | Virtualized- 1a5ad | Spatial-apps- 97a01
+Creation Time- 2017-07-25_00-21-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ec703 | Argon- dae2b | Virtualized- 1a5ad | Spatial-apps- 4e4a5
