@@ -1,5 +1,5 @@
 
-Time elapsed: 125 minutes, 12 seconds
+Time elapsed: 125 minutes, 7 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -119,15 +119,13 @@ Time elapsed: 125 minutes, 12 seconds
 
 Spatial commit
 ```
-commit ec70303d664b6b819395f0db95691e20299a6026
+commit 4d15ee6444daee6757d8b27e504eb53569fea655
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 25 00:20:55 2017 -0700
+Date:   Tue Jul 25 09:53:37 2017 -0700
 
-    fix bug with hanging apps with fully parallelized reads
+    udoot,
 
 M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -183,11 +181,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 4e4a591a1ba2b52d604a72a9a3993c346594ab74
+commit 87b69dee758f4badfb31db43cdf84784aaf6634f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 25 00:19:50 2017 -0700
+Date:   Tue Jul 25 00:59:18 2017 -0700
 
-    update to btc
+    updoot
 
 M	src/Classics.scala
 ```
@@ -196,4 +194,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2017-07-25_00-21-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ec703 | Argon- dae2b | Virtualized- 1a5ad | Spatial-apps- 4e4a5
+Creation Time- 2017-07-25_09-54-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 4d15e | Argon- dae2b | Virtualized- 1a5ad | Spatial-apps- 87b69
