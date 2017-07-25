@@ -1,5 +1,5 @@
 
-Time elapsed: 98 minutes, 57 seconds
+Time elapsed: 122 minutes, 23 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -117,18 +117,14 @@ Time elapsed: 98 minutes, 57 seconds
 
 Spatial commit
 ```
-commit 9b2ac9de693b7fd4878df35339f119cf4c79aea2
+commit 911752c33d120566a8ebaaf3d881886acc26f534
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 24 14:00:05 2017 -0700
+Date:   Mon Jul 24 15:48:58 2017 -0700
 
-    fix linebuf apps hopefully'
+    fix accumulators that were part of fully unrolled loops using dependsOn check, and fixed strange new bug with metapipes where niters < num stages
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -173,4 +169,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2017-07-24_14-00-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 9b2ac | Argon- 706b2 | Virtualized- 1a5ad | Spatial-apps- 31833
+Creation Time- 2017-07-24_16-15-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 91175 | Argon- 706b2 | Virtualized- 1a5ad | Spatial-apps- 31833
