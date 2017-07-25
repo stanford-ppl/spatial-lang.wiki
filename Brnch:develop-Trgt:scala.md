@@ -1,5 +1,5 @@
 
-Time elapsed: 69 minutes, 39 seconds
+Time elapsed: 73 minutes, 57 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,36 +7,37 @@ Time elapsed: 69 minutes, 39 seconds
 
 
 
-**pass.9_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Viterbi.csv)  
-**pass.8_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_AES.csv)  
-**pass.7_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
-**pass.6_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
-**pass.5_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
-**pass.4_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
-**pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
-**pass.2_SHA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SHA.csv)  
-**pass.29_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
-**pass.28_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
-**pass.27_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
-**pass.26_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
-**pass.25_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
-**pass.24_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
-**pass.23_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
-**pass.22_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Transpose.csv)  
-**pass.21_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Strided.csv)  
-**pass.20_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Backprop.csv)  
+**pass.9_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
+**pass.8_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Gibbs_Ising2D.csv)  
+**pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
+**pass.6_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
+**pass.5_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
+**pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
+**pass.3_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
+**pass.30_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
+**pass.2_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SHA1.csv)  
+**pass.29_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
+**pass.28_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
+**pass.27_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
+**pass.26_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Transpose.csv)  
+**pass.25_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Strided.csv)  
+**pass.24_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Backprop.csv)  
+**pass.23_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Radix.csv)  
+**pass.22_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Merge.csv)  
+**pass.21_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_Blocked.csv)  
+**pass.20_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_NCubed.csv)  
 **pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
-**pass.19_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Radix.csv)  
-**pass.18_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Merge.csv)  
-**pass.17_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_Blocked.csv)  
-**pass.16_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_NCubed.csv)  
-**pass.15_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_KMP.csv)  
-**pass.13_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_KNN.csv)  
-**pass.12_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_NW.csv)  
-**pass.11_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil3D.csv)  
-**pass.10_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil2D.csv)  
+**pass.19_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_KMP.csv)  
+**pass.18_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_Grid.csv)  
+**pass.17_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_KNN.csv)  
+**pass.16_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_NW.csv)  
+**pass.15_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil3D.csv)  
+**pass.14_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil2D.csv)  
+**pass.13_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Viterbi.csv)  
+**pass.12_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_AES.csv)  
+**pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
+**pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
-<--------------------failed_app_spatial_compile.14_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_Grid.csv)  
 
 
 # SPARSE:
@@ -45,58 +46,61 @@ Time elapsed: 69 minutes, 39 seconds
 
 **pass.6_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
 **pass.5_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
-**pass.4_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_DumbPack.csv)  
-**pass.3_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Queue.csv)  
-**pass.2_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Bulk.csv)  
-**pass.1_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_ELL.csv)  
-**pass.0_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_CRS.csv)  
+**pass.4_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Queue.csv)  
+**pass.3_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Bulk.csv)  
+**pass.2_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_ELL.csv)  
+**pass.1_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_CRS.csv)  
+**pass.0_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_DumbPack.csv)  
 
 
 # UNIT:
 
 
 
-**pass.9_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MemTest1D.csv)  
-**pass.8_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Niter.csv)  
-**pass.7_ArbitraryLambda**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ArbitraryLambda.csv)  
-**pass.6_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BubbledWriteTest.csv)  
-**pass.5_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MultiplexedWriteTest.csv)  
-**pass.4_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MixedIOTest.csv)  
-**pass.41_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SSV2D.csv)  
-**pass.40_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SSV1D.csv)  
-**pass.3_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_LUTTest.csv)  
-**pass.39_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MultiWriteBuffer.csv)  
-**pass.38_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DiagBanking.csv)  
-**pass.37_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SpecialMath.csv)  
-**pass.36_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FixPtMem.csv)  
-**pass.35_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MaskedWrite.csv)  
-**pass.34_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FixPtInOutArg.csv)  
-**pass.33_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoStackFSM.csv)  
-**pass.32_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_CtrlEnable.csv)  
-**pass.31_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProductFSM.csv)  
-**pass.30_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BasicCondFSM.csv)  
-**pass.2_TensorLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TensorLoadStore.csv)  
-**pass.29_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BasicFSM.csv)  
-**pass.28_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoPushPop.csv)  
-**pass.27_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ChangingCtrMax.csv)  
-**pass.26_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SequentialWrites.csv)  
-**pass.25_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BlockReduce2D.csv)  
-**pass.24_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_UnalignedLd.csv)  
-**pass.23_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BlockReduce1D.csv)  
-**pass.22_UniqueParallelLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_UniqueParallelLoad.csv)  
-**pass.21_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Memcpy2D.csv)  
-**pass.20_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleFold.csv)  
+**pass.9_ArbitraryLambda**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ArbitraryLambda.csv)  
+**pass.8_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BubbledWriteTest.csv)  
+**pass.7_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MultiplexedWriteTest.csv)  
+**pass.6_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MixedIOTest.csv)  
+**pass.5_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_LUTTest.csv)  
+**pass.4_Tensor5D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Tensor5D.csv)  
+**pass.44_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SSV2D.csv)  
+**pass.43_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SSV1D.csv)  
+**pass.42_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MultiWriteBuffer.csv)  
+**pass.41_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DiagBanking.csv)  
+**pass.40_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SpecialMath.csv)  
+**pass.3_Tensor4D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Tensor4D.csv)  
+**pass.39_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FixPtMem.csv)  
+**pass.38_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MaskedWrite.csv)  
+**pass.37_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FixPtInOutArg.csv)  
+**pass.36_LaneMaskPar**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_LaneMaskPar.csv)  
+**pass.35_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoStackFSM.csv)  
+**pass.34_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_CtrlEnable.csv)  
+**pass.33_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProductFSM.csv)  
+**pass.32_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BasicCondFSM.csv)  
+**pass.31_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BasicFSM.csv)  
+**pass.30_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoPushPop.csv)  
+**pass.2_Tensor3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Tensor3D.csv)  
+**pass.29_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ChangingCtrMax.csv)  
+**pass.28_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SequentialWrites.csv)  
+**pass.27_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BlockReduce2D.csv)  
+**pass.26_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_UnalignedLd.csv)  
+**pass.25_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BlockReduce1D.csv)  
+**pass.24_UniqueParallelLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_UniqueParallelLoad.csv)  
+**pass.23_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Memcpy2D.csv)  
+**pass.22_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleFold.csv)  
+**pass.21_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleReduce.csv)  
+**pass.20_StackLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_StackLoadStore.csv)  
 **pass.1_FloatBasics**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FloatBasics.csv)  
-**pass.19_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleReduce.csv)  
-**pass.18_StackLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_StackLoadStore.csv)  
-**pass.17_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoLoadStore.csv)  
-**pass.16_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ParFifoLoad.csv)  
-**pass.15_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SingleFifoLoad.csv)  
-**pass.14_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleTileLoadStore.csv)  
-**pass.13_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DeviceMemcpy.csv)  
-**pass.12_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleSequential.csv)  
-**pass.11_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoLoad.csv)  
-**pass.10_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MemTest2D.csv)  
+**pass.19_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoLoadStore.csv)  
+**pass.18_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ParFifoLoad.csv)  
+**pass.17_SingleFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SingleFifoLoad.csv)  
+**pass.16_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleTileLoadStore.csv)  
+**pass.15_DeviceMemcpy**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DeviceMemcpy.csv)  
+**pass.14_SimpleSequential**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleSequential.csv)  
+**pass.13_FifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoLoad.csv)  
+**pass.12_MemTest2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MemTest2D.csv)  
+**pass.11_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MemTest1D.csv)  
+**pass.10_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_InOutArg.csv)  
 
 
@@ -115,6 +119,27 @@ Time elapsed: 69 minutes, 39 seconds
 
 Spatial commit
 ```
+commit 161da32c692f6fc2d89326946067ba135d644289
+Merge: dd34124 09b2dd8
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 25 00:36:04 2017 -0700
+
+    merge
+
+commit 09b2dd8af6e56ec0013eb420f6e1957df71527b0
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Jul 24 19:07:16 2017 -0700
+
+    Add isOuter flag to StridedBanking to disable Diagonal memories if outer loop is being parallelized
+
+M	bin/run_regression.sh
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
+M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
+M	spatial/core/src/spatial/codegen/pirgen/package.scala
+M	spatial/core/src/spatial/metadata/BankingMetadata.scala
+M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
+M	spatial/core/src/spatial/models/altera/AlteraAreaModel.scala
+
 commit 7a233d79bd82a22dff1be619af8cec9509a30f86
 Author: David Koeplinger <dkoeplinger@gmail.com>
 Date:   Mon Jul 24 17:41:15 2017 -0700
@@ -123,6 +148,445 @@ Date:   Mon Jul 24 17:41:15 2017 -0700
 
 M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
 M	spatial/core/src/spatial/utils.scala
+
+commit 2acc21426bc21e59c9725b377a2238a14b7c00be
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Jul 24 16:34:17 2017 -0700
+
+    No unrolling for PIR
+
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
+
+commit 56ab0d7abb3f9f1308fcbf070f0c0320e0ac1f2a
+Merge: 96314d7 adbe1b7
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Jul 24 16:31:17 2017 -0700
+
+    merge
+
+commit adbe1b78d1df05d8c0b9de3c52980e1b04841a93
+Merge: 794510e d36133c
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Jul 24 16:30:01 2017 -0700
+
+    sync
+
+commit 794510e48852741c08d3d759693f31d2dc981dc7
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Jul 24 16:24:21 2017 -0700
+
+    sync
+
+M	apps
+
+commit d36133ca50c6d06a6d30e96285aa77461dc58d39
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Mon Jul 24 16:23:01 2017 -0700
+
+    merge with develop
+
+M	apps
+
+commit d1712f1d3f2efb9e140655ff60b6642e4442da64
+Merge: c80a01a fdbf1d9
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Mon Jul 24 16:22:02 2017 -0700
+
+    merge with develop
+
+commit 20da7fccafb73f26c7dbc42c9af73771e2992405
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Jul 24 15:51:48 2017 -0700
+
+    DSE bug fixes
+
+M	argon
+M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/dse/DSE.scala
+M	spatial/core/src/spatial/dse/DSEThread.scala
+M	spatial/core/src/spatial/lang/Counter.scala
+M	spatial/core/src/spatial/models/altera/AlteraArea.scala
+M	spatial/core/src/spatial/models/altera/StratixVLatencyModel.scala
+M	spatial/core/src/spatial/utils.scala
+
+commit 96314d7ce8e7c95f43c59dc3ecdbb5a2be717dc2
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Mon Jul 24 15:34:03 2017 -0700
+
+    change apps check point
+
+M	apps
+
+commit 733670788ff6b78611f3bc428c95736ff8583f9a
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Mon Jul 24 15:12:58 2017 -0700
+
+    merge fixes with develop
+
+M	apps
+M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRGenController.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRScheduler.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRTraversal.scala
+M	spatial/core/src/spatial/codegen/pirgen/package.scala
+
+commit 0d70525094961f3357999c5fa341bc79a5eabb57
+Merge: b7fa225 fdbf1d9
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Mon Jul 24 11:57:02 2017 -0700
+
+    merge with develop
+
+commit b7fa225afa0a3b4fc1683b8d5b625c962bb1571e
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Mon Jul 24 11:15:58 2017 -0700
+
+    pir checkpoint before merge
+
+M	argon
+
+commit d0936c3a63158a4cdd458f8eac70c2d011701921
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Mon Jul 24 11:11:43 2017 -0700
+
+    add sbt alias
+
+M	build.sbt
+
+commit c80a01ad9c32c4b45cce38dcc53b28c043a64126
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Mon Jul 24 02:59:31 2017 -0700
+
+    interpreter version seem ok
+
+M	apps
+M	argon
+M	spatial/core/src/spatial/stdlib/Matrix.scala
+
+commit fdbf1d96d6d078e5428af4c43fc9ff17c22dbd5e
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sun Jul 23 22:54:20 2017 -0700
+
+    sync
+
+M	apps
+
+commit a9545a13ef342ef32bd396e29030654d16732df7
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sun Jul 23 22:53:22 2017 -0700
+
+    Fixed enable being removed from Foreach,Reduce,MemReduce
+
+M	argon
+M	spatial/core/src/spatial/nodes/Controllers.scala
+
+commit d131a8456152d411e153bbbeb4f7d7593dda1e7b
+Merge: 1a3fc44 a04e35b
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sun Jul 23 22:23:47 2017 -0700
+
+    merge
+
+commit 1a3fc44db7f86ef215df5a9f1c7bcea49edf2be7
+Merge: ae3ee59 5d08417
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sun Jul 23 22:22:39 2017 -0700
+
+    Merge branch 'ruben' of https://github.com/stanford-ppl/spatial-lang into ruben
+
+commit ae3ee59ee7a342e2c835290ef00e0f1ab33ff9f1
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sun Jul 23 22:22:25 2017 -0700
+
+    30% ALM
+
+M	apps
+
+commit 294029c63f635e8b8160f564ee1b8768ae53397c
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sun Jul 23 22:21:53 2017 -0700
+
+    30% ALM
+
+M	apps
+M	spatial/core/src/spatial/interpreter/Interpreter.scala
+A	spatial/core/src/spatial/interpreter/LUTs.scala
+M	spatial/core/src/spatial/stdlib/Matrix.scala
+
+commit a04e35bbcf7822ffe5f2567db142f5bbe39f1418
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sun Jul 23 22:16:21 2017 -0700
+
+    sync
+
+M	argon
+M	spatial/core/resources/scalagen/FixedPoint.scala
+M	spatial/core/resources/scalagen/FloatPoint.scala
+
+commit be33ccb31c141f0443b978fd5019ceb751949e85
+Merge: 3261c7c 5d08417
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sun Jul 23 16:49:45 2017 -0700
+
+    merge error/bug reporting updats
+
+commit 5d084175095bd1c163cdd120b5bd3bf46fbc9eb6
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sun Jul 23 16:47:32 2017 -0700
+
+    Some error/bug reporting updates
+
+M	apps
+M	argon
+M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/analysis/BufferAnalyzer.scala
+M	spatial/core/src/spatial/nodes/LUTs.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit 59cf9ca840521fb4b5edc39d5853873a35e62cef
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sun Jul 23 15:46:11 2017 -0700
+
+    FixPt
+
+M	spatial/build.sbt
+M	spatial/core/src/spatial/interpreter/FixPts.scala
+A	spatial/core/src/spatial/interpreter/REPL.scala
+M	spatial/core/src/spatial/stdlib/Matrix.scala
+M	spatial/core/src/spatial/transform/UnrollingBase.scala
+
+commit 9e397e2ab09cb0e0d7eea377abc5f8f72baa9a2a
+Merge: 2b1a1b8 7947c41
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sun Jul 23 07:13:03 2017 -0700
+
+    merge
+
+commit 2b1a1b8dec2fc352031d84411df30305d8545f11
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 17:08:53 2017 -0700
+
+    Before FixPt conversion
+
+M	apps
+
+commit 14ee1d9a22b4093d0ecbfd336b31ea0a48619bee
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 16:28:10 2017 -0700
+
+    fixed offset issues
+
+M	apps
+
+commit dd9f09829b1fb71c67b64de305a7768e61002a0d
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 16:18:30 2017 -0700
+
+    Mini Particle Filter
+
+M	apps
+
+commit 3e9da51d8de8c69476eb41b8bc085e88ab5857f3
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 16:11:54 2017 -0700
+
+    mini Particle Filter
+
+M	argon
+
+commit 864286bdd50aba41675c32f2c28886f37bafe25d
+Merge: 5ed7255 6841698
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 16:11:12 2017 -0700
+
+    mini Particle Filter
+
+commit 5ed72555af8e448836f0d6159d0e2e61706250f6
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 03:49:04 2017 -0700
+
+    mux
+
+M	spatial/core/src/spatial/stdlib/Matrix.scala
+
+commit 8bb6470693143fb69465364aefe7e45dcee5bc4f
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 03:45:07 2017 -0700
+
+    RBPF
+
+M	apps
+
+commit b275c7112cd7ac269b717af6c962e9f5d2c55f71
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 03:44:48 2017 -0700
+
+    RBPF
+
+M	spatial/core/src/spatial/interpreter/FixPts.scala
+A	spatial/core/src/spatial/stdlib/Matrix.scala
+
+commit ce4a4ab90281f820da424523dfda67eb7a522400
+Merge: 1dcdfb0 c920ed8
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Fri Jul 21 15:11:57 2017 -0700
+
+    merge
+
+commit 1dcdfb007ecf62e17133467dabfa22c37aa82844
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Fri Jul 21 13:34:44 2017 -0700
+
+    pointers
+
+M	argon
+
+commit e97946f87e715755476a30788434f47ebf783e49
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Fri Jul 21 13:33:00 2017 -0700
+
+    issue 180
+
+M	apps
+M	argon
+M	spatial/core/src/spatial/SpatialArgParser.scala
+M	spatial/core/src/spatial/interpreter/RegFiles.scala
+M	spatial/core/src/spatial/interpreter/SRAMs.scala
+
+commit 092c4e2f37a32c24f57d703a4aa908a56b34078d
+Merge: 597dffc f7d4f51
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Fri Jul 21 13:28:26 2017 -0700
+
+    Merge branch 'develop' of https://github.com/stanford-ppl/spatial-lang into develop
+
+commit 597dffcb1798bffd5ce560055f00ecb2cbf7c32d
+Merge: e624a8c 6129cca
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Fri Jul 21 13:20:50 2017 -0700
+
+    Merge branch 'develop' of https://github.com/stanford-ppl/spatial-lang into develop
+
+commit e624a8c65ef803e08933e952bcff1d4ce582304f
+Merge: 778ea43 028e8c5
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Thu Jul 20 15:30:42 2017 -0700
+
+    merge
+
+commit 778ea43fa81b053c2db1536b51cfceee3cf1a16e
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Thu Jul 20 10:36:26 2017 -0700
+
+    apps sync
+
+M	apps
+
+commit 5451248b17cb64614b07ec2da7d54f0ace005469
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Tue Jul 11 13:15:23 2017 -0700
+
+    add DRAMAddr and use name in argIn
+
+M	spatial/core/src/spatial/codegen/pirgen/PIR.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRGenController.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRTraversal.scala
+
+commit 74daf37ee44db9d454c99b83e7a0d6a89e867d43
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Sun Jul 2 16:33:25 2017 -0700
+
+    allow read and write to PMU to use scalar network in pir
+
+M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRCommonExp.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRGenController.scala
+
+commit 87d62c837150bd96d41c11a970af7b061f44492e
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Sun Jun 18 20:25:51 2017 -0700
+
+    add accumParent for ReduceStage
+
+M	spatial/core/src/spatial/codegen/pirgen/PIR.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRAreaModelHack.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRGenController.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRScheduler.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRSplitting.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRTraversal.scala
+M	spatial/core/src/spatial/codegen/pirgen/Partitions.scala
+
+commit a1ac47770c1b7f0d1874b5e892619a43963f229e
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Sun Jun 18 19:18:37 2017 -0700
+
+    add bounds to inputArgs
+
+M	spatial/core/src/spatial/codegen/pirgen/PIR.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRFileGen.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRGenController.scala
+
+commit 00e15e03d32d1a1fdf358cadeb8e2917ab6119e3
+Merge: 53193ed 4348524
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Tue May 23 11:54:42 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into pir
+
+commit 53193ed22b78f2b778289df95c41d0bd3ab03550
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Tue May 23 11:54:24 2017 -0700
+
+    fix conflict. Fix niter bug. add spatial alias
+
+M	apps/src/BlackScholes.scala
+M	apps/src/LogReg.scala
+M	apps/src/MatMults.scala
+M	apps/src/Products.scala
+M	apps/src/SGD.scala
+M	apps/src/SMV.scala
+M	apps/src/TPCH.scala
+M	build.sbt
+M	spatial/core/src/spatial/codegen/pirgen/PIRTraversal.scala
+
+commit a1348eeb7bb0c20b61f999bdb3cd01ef20519127
+Merge: 161a85b a3e4826
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Mon May 22 17:16:36 2017 -0700
+
+    fix conflict
+
+commit 161a85b0635bf7e52d0220f438b3e0a670463663
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Mon May 22 17:12:47 2017 -0700
+
+    update gitignore
+
+M	.gitignore
+
+commit 7f62c744218216adbb94f9a919ace6b1c9056a78
+Merge: 538d2e6 a458f55
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Mon May 22 17:10:24 2017 -0700
+
+    Merge branch 'pir' of github.com:stanford-ppl/spatial-lang into pir
+
+commit 538d2e6534f4ab73ca6acf1725dfbd8d1bb04032
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Mon May 22 17:09:54 2017 -0700
+
+    results of plasticine exps
+
+M	apps/resources/application.conf
+M	sim_results/GDA.csv
+A	sim_results/Kmeans.csv
+M	sim_results/LogReg.csv
+M	sim_results/MatMult_inner.csv
+M	sim_results/SGD.csv
+M	sim_results/SMV.csv
+M	sim_results/TPCHQ.csv
 ```
 
 Argon commit
@@ -178,94 +642,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 943e898b1f4ab24085251e3100e74c95c1599360
-Merge: 35d41ca 7282ecd
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Jul 24 16:28:25 2017 -0700
+commit 4e4a591a1ba2b52d604a72a9a3993c346594ab74
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jul 25 00:19:50 2017 -0700
 
-    Merge remote-tracking branch 'origin/ruben' into compile
+    update to btc
 
-commit 7282ecd8bb106ada724b3c910f9dfe037ab65024
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 24 16:22:52 2017 -0700
-
-    merge with develop
-
-M	src/RaoBlackParticleFilter.scala
-
-commit d7c6277eb9cc632289b4d3e9c302826801f6b615
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 24 16:21:17 2017 -0700
-
-    merge with develop
-
-D	src/ParticleFilter.scala
-
-commit 52e31ffa36dd01dd8ed514d8346985c7f79b1442
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 24 02:59:17 2017 -0700
-
-    interpreter version seem ok
-
-M	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit cb72d41a7b74de7304327b7c90af1de97e74a3aa
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 23 22:22:04 2017 -0700
-
-    30% ALM
-
-M	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit 60e6536c935332bcbff32b6e70f2f3c5913597da
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 23 15:46:21 2017 -0700
-
-    FixPt
-
-M	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit bb4cbf328587353b07e168dd7175443d77a9b2b8
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 17:08:41 2017 -0700
-
-    Before FixPt conversion
-
-M	src/MiniParticleFilter.scala
-
-commit 15ece22805ebaf227025c3fefa24252eff414fac
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 16:28:00 2017 -0700
-
-    fixed offset issues
-
-M	src/MiniParticleFilter.scala
-
-commit e98c3cfec7b4407f670a5f3c25ab3530b5a3fd86
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 16:18:13 2017 -0700
-
-    Mini Particle Filter
-
-A	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit 192d70ec545bc6025200cc5d6cecc375627b74b8
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 03:44:06 2017 -0700
-
-    RBPF
-
-M	src/ParticleFilter.scala
-A	src/RaoBlackParticleFilter.scala
-M	src/StreamInOutAdd.scala
+M	src/Classics.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-24_17-57-43 | Status- debug | Type- scala | tests- all | User- david | Origin- Wheatley | Destination- max-2 | Branch- develop | Spatial- 7a233 | Argon- dae2b | Virtualized- 1a5ad | Spatial-apps- 943e8
+Creation Time- 2017-07-25_00-36-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 161da | Argon- dae2b | Virtualized- 1a5ad | Spatial-apps- 4e4a5
