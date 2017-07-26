@@ -1,5 +1,5 @@
 
-Time elapsed: 74 minutes, 32 seconds
+Time elapsed: 75 minutes, 58 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -120,24 +120,32 @@ Time elapsed: 74 minutes, 32 seconds
 
 Spatial commit
 ```
-commit a0820a2199612675b4f5e1ab67286b14231f3e22
+commit fd49bb48442c0fcbc6b3ed5ba88ba313144bc05b
+Merge: 8aa169f 8ef8407
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jul 26 09:28:02 2017 -0700
+Date:   Wed Jul 26 11:38:39 2017 -0700
 
-    auto merge
+    merge
+
+commit 8ef840701b48b31c84017e1ae50bca05df777870
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 26 11:37:06 2017 -0700
+
+    upd8te to apps and argon
 
 M	apps
+M	argon
 ```
 
 Argon commit
 ```
-commit f35960365a74af185fbcb96aa627033a1188af5d
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jul 25 19:20:07 2017 -0700
+commit bc85ce6b0a29850b695c81dc314fabef65b8c152
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jul 26 09:28:46 2017 -0700
 
-    update param
+    cpp float random fix
 
-M	core/src/argon/core/Symbols.scala
+M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
 ```
 
 Virtualized commit
@@ -153,17 +161,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 63abec92422814e38c96b9dbedcf5120f04a20da
+commit d46ad1dbc5d37c6e746138404d240ff6ed516ac7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 25 13:30:18 2017 -0700
+Date:   Wed Jul 26 11:36:40 2017 -0700
 
-    fix metapiping
+    fix MD_Grid again
 
-M	src/Classics.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-26_09-28-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- a0820 | Argon- f3596 | Virtualized- 1a5ad | Spatial-apps- 63abe
+Creation Time- 2017-07-26_11-38-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- fd49b | Argon- bc85c | Virtualized- 1a5ad | Spatial-apps- d46ad
