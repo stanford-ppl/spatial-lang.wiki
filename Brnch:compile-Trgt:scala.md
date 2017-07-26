@@ -1,5 +1,5 @@
 
-Time elapsed: 45 minutes, 49 seconds
+Time elapsed: 118 minutes, 30 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -115,28 +115,24 @@ Time elapsed: 45 minutes, 49 seconds
 
 Spatial commit
 ```
-commit de8c4b7703ec65a27212eeff062b37b2530e168b
+commit 54de85bb016fab073f7b660ace67f2935189a0c2
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Jul 23 15:10:18 2017 -0700
+Date:   Tue Jul 25 20:03:36 2017 -0700
 
-    Fixes
+    Added dead dispatch removal in UnrolledControlAnalyzer
 
-M	spatial/core/src/spatial/SpatialExceptions.scala
-M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
-M	spatial/core/src/spatial/utils.scala
+M	spatial/core/src/spatial/analysis/UnrolledControlAnalyzer.scala
 ```
 
 Argon commit
 ```
-commit 4a2c4ffec2096bce899b8d0ed5446d8059f9837c
+commit f35960365a74af185fbcb96aa627033a1188af5d
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sat Jul 22 20:30:26 2017 -0700
+Date:   Tue Jul 25 19:20:07 2017 -0700
 
-    Fix bug method, add blockInputs and nonBlockInputs to Def
+    update param
 
-M	core/src/argon/core/Defs.scala
-M	core/src/argon/util/Report.scala
+M	core/src/argon/core/Symbols.scala
 ```
 
 Virtualized commit
@@ -152,17 +148,94 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 5346c02c445e826ae1d22acf405837f00da05055
+commit 943e898b1f4ab24085251e3100e74c95c1599360
+Merge: 35d41ca 7282ecd
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 00:29:54 2017 -0700
+Date:   Mon Jul 24 16:28:25 2017 -0700
 
-    Add .buffer annotation to memories that are n-buffered writes
+    Merge remote-tracking branch 'origin/ruben' into compile
 
-M	src/UnitTests.scala
+commit 7282ecd8bb106ada724b3c910f9dfe037ab65024
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Mon Jul 24 16:22:52 2017 -0700
+
+    merge with develop
+
+M	src/RaoBlackParticleFilter.scala
+
+commit d7c6277eb9cc632289b4d3e9c302826801f6b615
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Mon Jul 24 16:21:17 2017 -0700
+
+    merge with develop
+
+D	src/ParticleFilter.scala
+
+commit 52e31ffa36dd01dd8ed514d8346985c7f79b1442
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Mon Jul 24 02:59:17 2017 -0700
+
+    interpreter version seem ok
+
+M	src/MiniParticleFilter.scala
+M	src/RaoBlackParticleFilter.scala
+
+commit cb72d41a7b74de7304327b7c90af1de97e74a3aa
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sun Jul 23 22:22:04 2017 -0700
+
+    30% ALM
+
+M	src/MiniParticleFilter.scala
+M	src/RaoBlackParticleFilter.scala
+
+commit 60e6536c935332bcbff32b6e70f2f3c5913597da
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sun Jul 23 15:46:21 2017 -0700
+
+    FixPt
+
+M	src/MiniParticleFilter.scala
+M	src/RaoBlackParticleFilter.scala
+
+commit bb4cbf328587353b07e168dd7175443d77a9b2b8
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 17:08:41 2017 -0700
+
+    Before FixPt conversion
+
+M	src/MiniParticleFilter.scala
+
+commit 15ece22805ebaf227025c3fefa24252eff414fac
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 16:28:00 2017 -0700
+
+    fixed offset issues
+
+M	src/MiniParticleFilter.scala
+
+commit e98c3cfec7b4407f670a5f3c25ab3530b5a3fd86
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 16:18:13 2017 -0700
+
+    Mini Particle Filter
+
+A	src/MiniParticleFilter.scala
+M	src/RaoBlackParticleFilter.scala
+
+commit 192d70ec545bc6025200cc5d6cecc375627b74b8
+Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
+Date:   Sat Jul 22 03:44:06 2017 -0700
+
+    RBPF
+
+M	src/ParticleFilter.scala
+A	src/RaoBlackParticleFilter.scala
+M	src/StreamInOutAdd.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-23_15-10-31 | Status- debug | Type- scala | tests- all | User- dkoeplin | Origin- Wheatley | Destination- portland | Branch- compile | Spatial- de8c4 | Argon- 4a2c4 | Virtualized- 1a5ad | Spatial-apps- 5346c
+Creation Time- 2017-07-25_20-04-42 | Status- debug | Type- scala | tests- all | User- dkoeplin | Origin- Wheatley | Destination- portland | Branch- compile | Spatial- 54de8 | Argon- f3596 | Virtualized- 1a5ad | Spatial-apps- 943e8
