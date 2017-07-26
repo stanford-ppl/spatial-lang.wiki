@@ -1,5 +1,5 @@
 
-Time elapsed: 75 minutes, 52 seconds
+Time elapsed: 74 minutes, 32 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -120,56 +120,24 @@ Time elapsed: 75 minutes, 52 seconds
 
 Spatial commit
 ```
-commit aeb6780251794d52edbd1f9bb6ab2fa1a075dfc0
+commit a0820a2199612675b4f5e1ab67286b14231f3e22
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 25 13:30:47 2017 -0700
+Date:   Wed Jul 26 09:28:02 2017 -0700
 
-    fix regfile reset value bugs and unroller bug #190
+    auto merge
 
 M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenRegFile.scala
-M	spatial/core/src/spatial/utils.scala
 ```
 
 Argon commit
 ```
-commit dae2b286b2f7364e08d13057f63c9e62309a5116
-Merge: d12d4c2 37f2728
+commit f35960365a74af185fbcb96aa627033a1188af5d
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Jul 24 16:28:31 2017 -0700
+Date:   Tue Jul 25 19:20:07 2017 -0700
 
-    Merge remote-tracking branch 'origin/ruben' into compile
+    update param
 
-commit 37f2728da2dc4d2d99a2c3c82bab5d1bd0aba13f
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 24 16:21:51 2017 -0700
-
-    merge with develop
-
-M	core/src/argon/interpreter/Interpreter.scala
-
-commit 720e23396d2224f06f54ecae718245b89c79ef8d
-Merge: 7769387 706b27a
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 23 22:23:29 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into ruben
-
-commit 7769387c2ee4fb4b0ecb7feb7c5ff9df8b027b20
-Merge: 283a80e fc2f35b
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 23 22:23:15 2017 -0700
-
-    Merge branch 'ruben' of https://github.com/stanford-ppl/argon into ruben
-
-commit 283a80ee4b5e8896308ee6ddce0838fee5639500
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 23 22:23:10 2017 -0700
-
-    30% ALM
-
-M	core/src/argon/interpreter/Interpreter.scala
+M	core/src/argon/core/Symbols.scala
 ```
 
 Virtualized commit
@@ -198,4 +166,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2017-07-25_13-35-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- aeb67 | Argon- dae2b | Virtualized- 1a5ad | Spatial-apps- 63abe
+Creation Time- 2017-07-26_09-28-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- a0820 | Argon- f3596 | Virtualized- 1a5ad | Spatial-apps- 63abe
