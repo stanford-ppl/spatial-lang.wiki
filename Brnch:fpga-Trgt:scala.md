@@ -1,5 +1,5 @@
 
-Time elapsed: 77 minutes, 39 seconds
+Time elapsed: 77 minutes, 55 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -121,26 +121,27 @@ Time elapsed: 77 minutes, 39 seconds
 
 Spatial commit
 ```
-commit d64d6bfc1aadae8b8064454937eaec0fa4368a4f
+commit b7a0ec88b2b0c515b1f846c59bc282fc212ef66b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jul 26 15:47:58 2017 -0700
+Date:   Wed Jul 26 23:13:46 2017 -0700
 
-    add ottawa to regression
+    udpate
 
 M	apps
-M	bin/receive.sh
+M	argon
 M	bin/run_regression.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
 ```
-commit bc85ce6b0a29850b695c81dc314fabef65b8c152
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jul 26 09:28:46 2017 -0700
+commit 56126583e0e16912051b0b2f132a2cd2a9c4675a
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jul 26 22:09:16 2017 -0700
 
-    cpp float random fix
+    update
 
-M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
+M	core/src/argon/ArgonApp.scala
 ```
 
 Virtualized commit
@@ -156,17 +157,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit d7e87e4e99cf7d0ce8b030acc73ec1a3e47e780e
+commit c2846c39bf0cd06689200cefd65d9bc9e6a94033
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jul 26 15:13:18 2017 -0700
+Date:   Wed Jul 26 23:10:54 2017 -0700
 
-    add pagerank to suite
+    WHY DOES ONE APP IMPORT IR SUDDENLY?!
 
-M	src/Classics.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-26_15-48-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- d64d6 | Argon- bc85c | Virtualized- 1a5ad | Spatial-apps- d7e87
+Creation Time- 2017-07-26_23-13-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- b7a0e | Argon- 56126 | Virtualized- 1a5ad | Spatial-apps- c2846
