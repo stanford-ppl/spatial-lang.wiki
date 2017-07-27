@@ -1,5 +1,5 @@
 
-Time elapsed: 127 minutes, 54 seconds
+Time elapsed: 77 minutes, 45 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,51 +7,52 @@ Time elapsed: 127 minutes, 54 seconds
 
 
 
-**pass.9_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_GEMM_Blocked.csv)  
-**pass.8_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_GEMM_NCubed.csv)  
-**pass.7_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_KMP.csv)  
-**pass.6_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_MD_Grid.csv)  
-**pass.5_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_MD_KNN.csv)  
-**pass.4_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_NW.csv)  
-**pass.3_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Stencil3D.csv)  
+**pass.9_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SGD.csv)  
+**pass.8_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Gibbs_Ising2D.csv)  
+**pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_GDA.csv)  
+**pass.6_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Differentiator.csv)  
+**pass.5_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_EdgeDetector.csv)  
+**pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Convolution_FPGA.csv)  
+**pass.3_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Kmeans.csv)  
 **pass.31_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_DotProduct.csv)  
 **pass.30_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_OuterProduct.csv)  
-**pass.2_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Stencil2D.csv)  
-**pass.29_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_TRSM.csv)  
-**pass.28_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SYRK_col.csv)  
-**pass.27_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_MatMult_inner.csv)  
-**pass.26_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_MatMult_outer.csv)  
-**pass.25_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SHA1.csv)  
-**pass.24_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_BTC.csv)  
-**pass.23_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_TPCHQ6.csv)  
-**pass.22_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SGD_minibatch.csv)  
-**pass.21_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SGD.csv)  
-**pass.20_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Gibbs_Ising2D.csv)  
-**pass.1_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Viterbi.csv)  
-**pass.19_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_GDA.csv)  
-**pass.18_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Differentiator.csv)  
-**pass.17_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_EdgeDetector.csv)  
-**pass.16_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Convolution_FPGA.csv)  
-**pass.14_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_FFT_Transpose.csv)  
-**pass.13_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_FFT_Strided.csv)  
-**pass.12_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Backprop.csv)  
-**pass.11_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Sort_Radix.csv)  
-**pass.10_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Sort_Merge.csv)  
-**pass.0_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_AES.csv)  
-<----failed_execution_validation.15_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Kmeans.csv)  
+**pass.2_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SHA1.csv)  
+**pass.29_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_MatMult_inner.csv)  
+**pass.28_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_MatMult_outer.csv)  
+**pass.27_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_FFT_Transpose.csv)  
+**pass.26_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_FFT_Strided.csv)  
+**pass.25_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Backprop.csv)  
+**pass.24_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Sort_Radix.csv)  
+**pass.23_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Sort_Merge.csv)  
+**pass.22_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_GEMM_Blocked.csv)  
+**pass.21_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_GEMM_NCubed.csv)  
+**pass.20_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_KMP.csv)  
+**pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_TRSM.csv)  
+**pass.19_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_MD_Grid.csv)  
+**pass.18_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_MD_KNN.csv)  
+**pass.17_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_NW.csv)  
+**pass.16_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Stencil3D.csv)  
+**pass.15_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Stencil2D.csv)  
+**pass.14_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_Viterbi.csv)  
+**pass.13_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_AES.csv)  
+**pass.12_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_BTC.csv)  
+**pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_TPCHQ6.csv)  
+**pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SGD_minibatch.csv)  
+**pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SYRK_col.csv)  
 
 
 # SPARSE:
 
 
 
-**pass.6_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_ScatterGather.csv)  
-**pass.5_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_GatherStore.csv)  
-**pass.4_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SPMV_DumbPack.csv)  
-**pass.3_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_BFS_Queue.csv)  
-**pass.2_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_BFS_Bulk.csv)  
-**pass.1_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SPMV_ELL.csv)  
-**pass.0_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SPMV_CRS.csv)  
+**pass.7_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_ScatterGather.csv)  
+**pass.6_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_GatherStore.csv)  
+**pass.5_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_BFS_Queue.csv)  
+**pass.4_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_BFS_Bulk.csv)  
+**pass.3_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SPMV_ELL.csv)  
+**pass.2_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SPMV_CRS.csv)  
+**pass.1_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_SPMV_DumbPack.csv)  
+**pass.0_PageRank**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_aws_2_scala_PageRank.csv)  
 
 
 # UNIT:
@@ -120,28 +121,28 @@ Time elapsed: 127 minutes, 54 seconds
 
 Spatial commit
 ```
-commit e59e74fce670609206096aa7210a744f9f38c277
+commit c674e09fbd3b9f0269c92d0fbd9ecc22a3d2de98
 Author: raghu <raghup17@gmail.com>
-Date:   Wed Jul 26 01:30:23 2017 -0700
+Date:   Thu Jul 27 10:56:31 2017 -0700
 
-    Provide separate response channels for reads and writes
+    Update apps pointer
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
+M	apps
 ```
 
 Argon commit
 ```
-commit f35960365a74af185fbcb96aa627033a1188af5d
+commit bce050276f338efb1bb7e3ecf6644cb3c8d7a627
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jul 25 19:20:07 2017 -0700
+Date:   Wed Jul 26 23:47:26 2017 -0700
 
-    update param
+    updates
 
-M	core/src/argon/core/Symbols.scala
+M	core/src/argon/ArgonApp.scala
+M	core/src/argon/core/cake/LayerDefs.scala
+M	core/src/argon/core/cake/LayerScheduling.scala
+M	core/src/argon/traversal/CompilerPass.scala
+M	core/src/argon/util/Report.scala
 ```
 
 Virtualized commit
@@ -157,17 +158,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 63abec92422814e38c96b9dbedcf5120f04a20da
+commit c2846c39bf0cd06689200cefd65d9bc9e6a94033
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jul 25 13:30:18 2017 -0700
+Date:   Wed Jul 26 23:10:54 2017 -0700
 
-    fix metapiping
+    WHY DOES ONE APP IMPORT IR SUDDENLY?!
 
-M	src/Classics.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-26_01-41-15 | Status- debug | Type- scala | tests- all | User- raghup17 | Origin- holodeck | Destination- portland | Branch- develop_aws_2 | Spatial- e59e7 | Argon- f3596 | Virtualized- 1a5ad | Spatial-apps- 63abe
+Creation Time- 2017-07-27_10-56-43 | Status- debug | Type- scala | tests- all | User- raghup17 | Origin- holodeck | Destination- max-2 | Branch- develop_aws_2 | Spatial- c674e | Argon- bce05 | Virtualized- 1a5ad | Spatial-apps- c2846
