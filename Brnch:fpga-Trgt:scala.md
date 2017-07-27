@@ -1,5 +1,5 @@
 
-Time elapsed: 130 minutes, 41 seconds
+Time elapsed: 128 minutes, 27 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -121,24 +121,35 @@ Time elapsed: 130 minutes, 41 seconds
 
 Spatial commit
 ```
-commit 8197857204ea09414e81da327ff99c1072b95715
+commit 0e677764109c15679169ee3ca2879e7666630845
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 27 11:30:18 2017 -0700
+Date:   Thu Jul 27 14:50:04 2017 -0700
 
-    got ottawa going fo real this time
+    implement VectorConcat and mv old packets to a graveyard
 
-M	bin/run_regression.sh
+M	apps
+M	bin/receive.sh
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
 ```
 
 Argon commit
 ```
-commit 56126583e0e16912051b0b2f132a2cd2a9c4675a
+commit 1e7fc914eb899a095ba7ad55ae091885fb3df055
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 26 22:09:16 2017 -0700
+Date:   Thu Jul 27 05:03:51 2017 -0700
 
-    update
+    Added Instrumentation class. Added option to use basic blocks instead of sea of nodes - not fully tested, but speeds up computation at expense of no more code motion
 
 M	core/src/argon/ArgonApp.scala
+M	core/src/argon/core/State.scala
+M	core/src/argon/core/cake/LayerBlocks.scala
+M	core/src/argon/core/cake/LayerReporting.scala
+M	core/src/argon/core/cake/LayerScheduling.scala
+M	core/src/argon/core/cake/LayerStaging.scala
+M	core/src/argon/traversal/BlockTraversal.scala
+A	core/src/argon/util/Instrument.scala
+M	core/src/argon/util/Report.scala
 ```
 
 Virtualized commit
@@ -167,4 +178,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-27_11-30-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 81978 | Argon- 56126 | Virtualized- 1a5ad | Spatial-apps- c2846
+Creation Time- 2017-07-27_14-50-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0e677 | Argon- 1e7fc | Virtualized- 1a5ad | Spatial-apps- c2846
