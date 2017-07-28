@@ -1,5 +1,5 @@
 
-Time elapsed: 128 minutes, 27 seconds
+Time elapsed: 128 minutes, 44 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -121,16 +121,14 @@ Time elapsed: 128 minutes, 27 seconds
 
 Spatial commit
 ```
-commit 0e677764109c15679169ee3ca2879e7666630845
+commit 0744ee36cfd81e987e9862439ebf3323c08c7d58
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 27 14:50:04 2017 -0700
+Date:   Thu Jul 27 17:57:36 2017 -0700
 
-    implement VectorConcat and mv old packets to a graveyard
+    fix sgd, issue was a fully unrolled accumulator
 
-M	apps
-M	bin/receive.sh
-M	bin/regression_functions.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -178,4 +176,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-27_14-50-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0e677 | Argon- 1e7fc | Virtualized- 1a5ad | Spatial-apps- c2846
+Creation Time- 2017-07-27_17-57-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0744e | Argon- 1e7fc | Virtualized- 1a5ad | Spatial-apps- c2846
