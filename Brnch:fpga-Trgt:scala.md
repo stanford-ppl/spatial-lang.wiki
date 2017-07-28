@@ -1,5 +1,5 @@
 
-Time elapsed: 127 minutes, 9 seconds
+Time elapsed: 129 minutes, 11 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -121,14 +121,21 @@ Time elapsed: 127 minutes, 9 seconds
 
 Spatial commit
 ```
-commit cf641bc68964efb89dd7cf01d76246894f52c1aa
+commit 02b042f2bb889d1395fe35046742ae461e6edbff
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 28 11:48:38 2017 -0700
+Date:   Fri Jul 28 14:33:46 2017 -0700
 
-    increase timeout
+    slim down addr buses
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/cppgen/fringeSW/DUTTester.h
+M	apps
+M	bin/receive.sh
+M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/SRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -156,11 +163,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c869517697117fb50fd446c48f69cd91c338183d
+commit 09c7279122ff04a578edbf02e2c97ec49037b729
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 28 09:31:49 2017 -0700
+Date:   Fri Jul 28 12:22:31 2017 -0700
 
-    fix stencil
+    update
 
 M	src/MachSuite.scala
 ```
@@ -169,4 +176,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-07-28_11-49-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- cf641 | Argon- 2b5ff | Virtualized- 1a5ad | Spatial-apps- c8695
+Creation Time- 2017-07-28_14-33-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 02b04 | Argon- 2b5ff | Virtualized- 1a5ad | Spatial-apps- 09c72
