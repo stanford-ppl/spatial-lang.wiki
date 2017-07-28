@@ -1,5 +1,5 @@
 
-Time elapsed: 76 minutes, 6 seconds
+Time elapsed: 75 minutes, 42 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -121,32 +121,33 @@ Time elapsed: 76 minutes, 6 seconds
 
 Spatial commit
 ```
-commit 99d1ebe3115d504733e9fd0a860abdfba1befb89
+commit 02b042f2bb889d1395fe35046742ae461e6edbff
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 27 15:23:06 2017 -0700
+Date:   Fri Jul 28 14:33:46 2017 -0700
 
-    ponit to correct apps
+    slim down addr buses
 
 M	apps
+M	bin/receive.sh
+M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/SRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 1e7fc914eb899a095ba7ad55ae091885fb3df055
+commit 2b5ffa7d44260c75aaa0fb5754f5f9f18b529265
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 27 05:03:51 2017 -0700
+Date:   Thu Jul 27 18:42:52 2017 -0700
 
-    Added Instrumentation class. Added option to use basic blocks instead of sea of nodes - not fully tested, but speeds up computation at expense of no more code motion
+    Fix mod on fixpt
 
-M	core/src/argon/ArgonApp.scala
-M	core/src/argon/core/State.scala
-M	core/src/argon/core/cake/LayerBlocks.scala
-M	core/src/argon/core/cake/LayerReporting.scala
-M	core/src/argon/core/cake/LayerScheduling.scala
-M	core/src/argon/core/cake/LayerStaging.scala
-M	core/src/argon/traversal/BlockTraversal.scala
-A	core/src/argon/util/Instrument.scala
-M	core/src/argon/util/Report.scala
+M	core/src/argon/lang/FixPt.scala
+M	core/src/argon/nodes/FixPt.scala
 ```
 
 Virtualized commit
@@ -162,17 +163,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c2846c39bf0cd06689200cefd65d9bc9e6a94033
+commit 09c7279122ff04a578edbf02e2c97ec49037b729
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jul 26 23:10:54 2017 -0700
+Date:   Fri Jul 28 12:22:31 2017 -0700
 
-    WHY DOES ONE APP IMPORT IR SUDDENLY?!
+    update
 
-M	src/UnitTests.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-27_15-23-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 99d1e | Argon- 1e7fc | Virtualized- 1a5ad | Spatial-apps- c2846
+Creation Time- 2017-07-28_14-34-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 02b04 | Argon- 2b5ff | Virtualized- 1a5ad | Spatial-apps- 09c72
