@@ -1,5 +1,5 @@
 
-Time elapsed: 128 minutes, 44 seconds
+Time elapsed: 127 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -121,33 +121,26 @@ Time elapsed: 128 minutes, 44 seconds
 
 Spatial commit
 ```
-commit 0744ee36cfd81e987e9862439ebf3323c08c7d58
+commit cf641bc68964efb89dd7cf01d76246894f52c1aa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jul 27 17:57:36 2017 -0700
+Date:   Fri Jul 28 11:48:38 2017 -0700
 
-    fix sgd, issue was a fully unrolled accumulator
+    increase timeout
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/cppgen/fringeSW/DUTTester.h
 ```
 
 Argon commit
 ```
-commit 1e7fc914eb899a095ba7ad55ae091885fb3df055
+commit 2b5ffa7d44260c75aaa0fb5754f5f9f18b529265
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 27 05:03:51 2017 -0700
+Date:   Thu Jul 27 18:42:52 2017 -0700
 
-    Added Instrumentation class. Added option to use basic blocks instead of sea of nodes - not fully tested, but speeds up computation at expense of no more code motion
+    Fix mod on fixpt
 
-M	core/src/argon/ArgonApp.scala
-M	core/src/argon/core/State.scala
-M	core/src/argon/core/cake/LayerBlocks.scala
-M	core/src/argon/core/cake/LayerReporting.scala
-M	core/src/argon/core/cake/LayerScheduling.scala
-M	core/src/argon/core/cake/LayerStaging.scala
-M	core/src/argon/traversal/BlockTraversal.scala
-A	core/src/argon/util/Instrument.scala
-M	core/src/argon/util/Report.scala
+M	core/src/argon/lang/FixPt.scala
+M	core/src/argon/nodes/FixPt.scala
 ```
 
 Virtualized commit
@@ -163,17 +156,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c2846c39bf0cd06689200cefd65d9bc9e6a94033
+commit c869517697117fb50fd446c48f69cd91c338183d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jul 26 23:10:54 2017 -0700
+Date:   Fri Jul 28 09:31:49 2017 -0700
 
-    WHY DOES ONE APP IMPORT IR SUDDENLY?!
+    fix stencil
 
-M	src/UnitTests.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-27_17-57-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0744e | Argon- 1e7fc | Virtualized- 1a5ad | Spatial-apps- c2846
+Creation Time- 2017-07-28_11-49-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- cf641 | Argon- 2b5ff | Virtualized- 1a5ad | Spatial-apps- c8695
