@@ -1,5 +1,5 @@
 
-Time elapsed: 75 minutes, 42 seconds
+Time elapsed: 76 minutes, 5 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -121,33 +121,25 @@ Time elapsed: 75 minutes, 42 seconds
 
 Spatial commit
 ```
-commit 02b042f2bb889d1395fe35046742ae461e6edbff
+commit 0563feae8cf39d6be44d9cacf54319d3c47eca06
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 28 14:33:46 2017 -0700
+Date:   Sat Jul 29 13:25:44 2017 -0700
 
-    slim down addr buses
+    fix invalid slice
 
-M	apps
-M	bin/receive.sh
-M	bin/regression_functions.sh
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/SRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 ```
 
 Argon commit
 ```
-commit 2b5ffa7d44260c75aaa0fb5754f5f9f18b529265
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 27 18:42:52 2017 -0700
+commit 4d4f0d4a3c7671c601a6ebfb0baffac903930142
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Jul 29 12:40:20 2017 -0700
 
-    Fix mod on fixpt
+    fix #198
 
-M	core/src/argon/lang/FixPt.scala
-M	core/src/argon/nodes/FixPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -163,11 +155,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 09c7279122ff04a578edbf02e2c97ec49037b729
+commit b25643886a434c6b57294f3f515eefa7f4cf297e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jul 28 12:22:31 2017 -0700
+Date:   Sat Jul 29 13:18:50 2017 -0700
 
-    update
+    help debug
 
 M	src/MachSuite.scala
 ```
@@ -176,4 +168,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-07-28_14-34-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 02b04 | Argon- 2b5ff | Virtualized- 1a5ad | Spatial-apps- 09c72
+Creation Time- 2017-07-29_13-26-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 0563f | Argon- 4d4f0 | Virtualized- 1a5ad | Spatial-apps- b2564
