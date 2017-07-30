@@ -1,5 +1,5 @@
 
-Time elapsed: 129 minutes, 26 seconds
+Time elapsed: 129 minutes, 49 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -121,25 +121,28 @@ Time elapsed: 129 minutes, 26 seconds
 
 Spatial commit
 ```
-commit 0563feae8cf39d6be44d9cacf54319d3c47eca06
+commit f7b4a4d9c6d32777e2f748948a36769873bccfa3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jul 29 13:25:44 2017 -0700
+Date:   Sat Jul 29 16:17:42 2017 -0700
 
-    fix invalid slice
+    fix more of the shrunken addr apps
 
+M	apps
+M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 ```
 
 Argon commit
 ```
-commit 4d4f0d4a3c7671c601a6ebfb0baffac903930142
+commit 090ffe533f24797fef0db15f80ba97289d2c2132
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jul 29 12:40:20 2017 -0700
+Date:   Sat Jul 29 16:17:10 2017 -0700
 
-    fix #198
+    update random method in chizl
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -155,17 +158,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit b25643886a434c6b57294f3f515eefa7f4cf297e
+commit b0abf723a496eea67f4898b48d9d0f83720886fd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jul 29 13:18:50 2017 -0700
+Date:   Sat Jul 29 16:16:29 2017 -0700
 
-    help debug
+    dotprod dse out of bounds
 
-M	src/MachSuite.scala
+M	src/Products.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-07-29_13-26-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0563f | Argon- 4d4f0 | Virtualized- 1a5ad | Spatial-apps- b2564
+Creation Time- 2017-07-29_16-18-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- f7b4a | Argon- 090ff | Virtualized- 1a5ad | Spatial-apps- b0abf
