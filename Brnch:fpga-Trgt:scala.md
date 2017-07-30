@@ -1,5 +1,5 @@
 
-Time elapsed: 130 minutes, 46 seconds
+Time elapsed: 130 minutes, 33 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -66,6 +66,7 @@ Time elapsed: 130 minutes, 46 seconds
 **pass.5_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_LUTTest.csv)  
 **pass.4_Tensor5D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Tensor5D.csv)  
 **pass.45_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV2D.csv)  
+**pass.44_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
 **pass.43_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiWriteBuffer.csv)  
 **pass.42_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DiagBanking.csv)  
 **pass.41_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SpecialMath.csv)  
@@ -104,7 +105,6 @@ Time elapsed: 130 minutes, 46 seconds
 **pass.11_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest1D.csv)  
 **pass.10_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
-<----failed_execution_validation.44_SSV1D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV1D.csv)  
 
 
 ***
@@ -122,16 +122,13 @@ Time elapsed: 130 minutes, 46 seconds
 
 Spatial commit
 ```
-commit 64c52554844d791ed097ee9af5e472db33a34e6e
+commit 621b43eda73e2e99dc807092cb021fbd08f68872
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 30 00:01:56 2017 -0700
+Date:   Sun Jul 30 11:47:26 2017 -0700
 
-    fix most bugs but still hunting radix sort and file split bug where parent info gets corrupted on x43244
+    fix ssv
 
 M	apps
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
 ```
 
 Argon commit
@@ -158,13 +155,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 17aa8f5ddcd0ad9f8ebfdbb0f45d0bd775921449
+commit e899a960b68fc46907d0e4d773ea901369c9df7e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jul 29 23:59:38 2017 -0700
+Date:   Sun Jul 30 11:47:15 2017 -0700
 
-    debugging
+    fix ssv
 
-M	src/MachSuite.scala
 M	src/UnitTests.scala
 ```
 
@@ -172,4 +168,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-30_00-02-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 64c52 | Argon- 58bea | Virtualized- 1a5ad | Spatial-apps- 17aa8
+Creation Time- 2017-07-30_11-47-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 621b4 | Argon- 58bea | Virtualized- 1a5ad | Spatial-apps- e899a
