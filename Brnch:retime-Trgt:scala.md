@@ -1,5 +1,5 @@
 
-Time elapsed: 78 minutes, 58 seconds
+Time elapsed: 80 minutes, 24 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -79,6 +79,7 @@ Time elapsed: 78 minutes, 58 seconds
 **pass.35_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_CtrlEnable.csv)  
 **pass.34_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProductFSM.csv)  
 **pass.33_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BasicCondFSM.csv)  
+**pass.32_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BasicFSM.csv)  
 **pass.31_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FifoPushPop.csv)  
 **pass.30_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_ChangingCtrMax.csv)  
 **pass.2_Tensor3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Tensor3D.csv)  
@@ -104,7 +105,6 @@ Time elapsed: 78 minutes, 58 seconds
 **pass.11_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MemTest1D.csv)  
 **pass.10_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_InOutArg.csv)  
-<----------------failed_compile_backend_crash.32_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BasicFSM.csv)  
 
 
 ***
@@ -122,13 +122,21 @@ Time elapsed: 78 minutes, 58 seconds
 
 Spatial commit
 ```
-commit 770ba28bed750dc0f85cf3925bb11a2dad69be22
+commit a6e947966d0d840afcab3ccee6925f3d264b495a
+Merge: e1c853f 67914fb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 30 20:36:02 2017 -0700
+Date:   Mon Jul 31 01:35:20 2017 -0700
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	argon
+commit 67914fb0d3c40a59a38e566cc2d6066c68bcf995
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jul 31 00:55:42 2017 -0700
+
+    fix some apps, add bool SM in scala
+
+M	apps
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenStateMachine.scala
 ```
 
 Argon commit
@@ -162,19 +170,16 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit a0b4171356076e893fe4d7905eca77cb88060f55
-Merge: 1de8c30 b8a7081
+commit fa5c177f52ddad4a25d8728a18501a7fbb599028
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 30 20:35:04 2017 -0700
+Date:   Mon Jul 31 00:53:58 2017 -0700
 
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+    fix some apps
 
-commit b8a7081d2fce65b6e37b2a438d42985f95865978
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Jul 30 18:17:36 2017 -0700
-
-    add ExplicitIITest example
-
+M	src/BLAS3.scala
+M	src/CHStone.scala
+M	src/Classics.scala
+M	src/MachSuite.scala
 M	src/UnitTests.scala
 ```
 
@@ -182,4 +187,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-30_20-39-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 770ba | Argon- 0f87d | Virtualized- 1a5ad | Spatial-apps- a0b41
+Creation Time- 2017-07-31_01-35-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- a6e94 | Argon- 0f87d | Virtualized- 1a5ad | Spatial-apps- fa5c1
