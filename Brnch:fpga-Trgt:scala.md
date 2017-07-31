@@ -1,5 +1,5 @@
 
-Time elapsed: 130 minutes, 33 seconds
+Time elapsed: 130 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -79,7 +79,6 @@ Time elapsed: 130 minutes, 33 seconds
 **pass.35_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_CtrlEnable.csv)  
 **pass.34_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProductFSM.csv)  
 **pass.33_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BasicCondFSM.csv)  
-**pass.32_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BasicFSM.csv)  
 **pass.31_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoPushPop.csv)  
 **pass.30_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ChangingCtrMax.csv)  
 **pass.2_Tensor3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Tensor3D.csv)  
@@ -105,6 +104,7 @@ Time elapsed: 130 minutes, 33 seconds
 **pass.11_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest1D.csv)  
 **pass.10_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
+<----------------failed_compile_backend_crash.32_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BasicFSM.csv)  
 
 
 ***
@@ -122,24 +122,25 @@ Time elapsed: 130 minutes, 33 seconds
 
 Spatial commit
 ```
-commit 621b43eda73e2e99dc807092cb021fbd08f68872
+commit 76271e191f46267f1699cbcc7fb0cd69e2acf0d1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 30 11:47:26 2017 -0700
+Date:   Sun Jul 30 19:22:43 2017 -0700
 
-    fix ssv
+    fix dumb template thingz'
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
 ```
 
 Argon commit
 ```
-commit 58beace111f1576cc47752b9a774a625c1ac6d3b
+commit 518bcf24d98f2abe49f0c85695e96e0cb30b225a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jul 29 23:57:29 2017 -0700
+Date:   Sun Jul 30 18:19:30 2017 -0700
 
-    codegen file split hunting
+    cpp lsh
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
 ```
 
 Virtualized commit
@@ -155,11 +156,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit e899a960b68fc46907d0e4d773ea901369c9df7e
+commit a5c9b31a9a14e9c85d479d5a1fc46157f24ee245
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 30 11:47:15 2017 -0700
+Date:   Sun Jul 30 16:15:10 2017 -0700
 
-    fix ssv
+    add boolean sm
 
 M	src/UnitTests.scala
 ```
@@ -168,4 +169,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-30_11-47-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 621b4 | Argon- 58bea | Virtualized- 1a5ad | Spatial-apps- e899a
+Creation Time- 2017-07-30_19-22-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 76271 | Argon- 518bc | Virtualized- 1a5ad | Spatial-apps- a5c9b
