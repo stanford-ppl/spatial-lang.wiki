@@ -1,5 +1,5 @@
 
-Time elapsed: 130 minutes, 59 seconds
+Time elapsed: 130 minutes, 26 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,14 +122,17 @@ Time elapsed: 130 minutes, 59 seconds
 
 Spatial commit
 ```
-commit 76271e191f46267f1699cbcc7fb0cd69e2acf0d1
+commit 2fb0b70c541f5a62807c263eb2a4918afe640307
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 30 19:22:43 2017 -0700
+Date:   Sun Jul 30 20:35:26 2017 -0700
 
-    fix dumb template thingz'
+    retime numiter logic always
 
+M	apps
 M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -156,11 +159,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit a5c9b31a9a14e9c85d479d5a1fc46157f24ee245
+commit a0b4171356076e893fe4d7905eca77cb88060f55
+Merge: 1de8c30 b8a7081
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 30 16:15:10 2017 -0700
+Date:   Sun Jul 30 20:35:04 2017 -0700
 
-    add boolean sm
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+
+commit b8a7081d2fce65b6e37b2a438d42985f95865978
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sun Jul 30 18:17:36 2017 -0700
+
+    add ExplicitIITest example
 
 M	src/UnitTests.scala
 ```
@@ -169,4 +179,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-07-30_19-22-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 76271 | Argon- 518bc | Virtualized- 1a5ad | Spatial-apps- a5c9b
+Creation Time- 2017-07-30_20-35-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 2fb0b | Argon- 518bc | Virtualized- 1a5ad | Spatial-apps- a0b41
