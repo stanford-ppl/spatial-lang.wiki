@@ -1,5 +1,5 @@
 
-Time elapsed: 71 minutes, 17 seconds
+Time elapsed: 71 minutes, 28 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,22 +122,23 @@ Time elapsed: 71 minutes, 17 seconds
 
 Spatial commit
 ```
-commit 60b03ffa18904a3ecd63a9f8db6dec9c0a30c480
-Merge: c48f958 3efa6f9
+commit bc0c19ffec46088db470a69e5e015796c101383a
+Merge: 60b03ff 2dc4523
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 31 11:19:24 2017 -0700
+Date:   Mon Jul 31 19:59:55 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 3efa6f9566534c829471902d0ca2cb63b7721485
+commit 2dc4523ad0295993c786ace559680b7d9bc764f5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 31 11:18:38 2017 -0700
+Date:   Mon Jul 31 19:59:21 2017 -0700
 
-    fix retiming for innerpipes.. maybe?
+    fix last issue with retiming maybe yes weeee?
 
+M	bin/aws.sh
+M	bin/regression_functions.sh
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -184,4 +185,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-07-31_11-20-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 60b03 | Argon- 0f87d | Virtualized- 1a5ad | Spatial-apps- bad40
+Creation Time- 2017-07-31_20-00-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- bc0c1 | Argon- 0f87d | Virtualized- 1a5ad | Spatial-apps- bad40
