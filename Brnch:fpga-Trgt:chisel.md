@@ -1,5 +1,5 @@
 
-Time elapsed: 202 minutes, 13 seconds
+Time elapsed: 210 minutes, 42 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -103,8 +103,8 @@ Time elapsed: 202 minutes, 13 seconds
 **pass.4_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BFS_Bulk.csv)  
 **pass.3_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SPMV_ELL.csv)  
 **pass.2_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SPMV_CRS.csv)  
-**pass.1_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
 **pass.0_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GatherStore.csv)  
+<----------------failed_compile_backend_crash.1_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ScatterGather.csv)  
 
 
 ***
@@ -122,15 +122,16 @@ Time elapsed: 202 minutes, 13 seconds
 
 Spatial commit
 ```
-commit 3efa6f9566534c829471902d0ca2cb63b7721485
+commit 2dc4523ad0295993c786ace559680b7d9bc764f5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 31 11:18:38 2017 -0700
+Date:   Mon Jul 31 19:59:21 2017 -0700
 
-    fix retiming for innerpipes.. maybe?
+    fix last issue with retiming maybe yes weeee?
 
+M	bin/aws.sh
+M	bin/regression_functions.sh
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -170,4 +171,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-07-31_11-18-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- 3efa6 | Argon- 518bc | Virtualized- 1a5ad | Spatial-apps- bad40
+Creation Time- 2017-07-31_19-59-30 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- 2dc45 | Argon- 518bc | Virtualized- 1a5ad | Spatial-apps- bad40
