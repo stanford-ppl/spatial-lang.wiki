@@ -1,5 +1,5 @@
 
-Time elapsed: 71 minutes, 21 seconds
+Time elapsed: 71 minutes, 0 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,21 +122,24 @@ Time elapsed: 71 minutes, 21 seconds
 
 Spatial commit
 ```
-commit 0644022db16755c9aeed65f4714066fdb73f2701
-Merge: 70bee0a 4091e40
+commit 4b54ce481521aee868a43eed35682d636238b0e3
+Merge: 0644022 049f66b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 1 11:22:43 2017 -0700
+Date:   Tue Aug 1 14:18:37 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 4091e40358332150f6ad87ae51679c0e4afd937f
+commit 049f66b8a1879d2ae308c78e2c856a4803ee283a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 1 11:22:28 2017 -0700
+Date:   Tue Aug 1 14:18:01 2017 -0700
 
-    fix sha and sort_radix retime
+    I think I did a workaround for bug #202 for fifo deq's that happen inside of onehot mux switchcases and manual ii for pagerank and sort_merge
 
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps
+M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
@@ -171,12 +174,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit bad4009705b5baf31741ecab3a3e15657db05f98
+commit aa25767b00b393abab109ff0fcb32e95a0368c10
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 31 10:12:44 2017 -0700
+Date:   Tue Aug 1 14:17:03 2017 -0700
 
-    fix sort radix
+    add manual ii to apps
 
+M	src/Classics.scala
 M	src/MachSuite.scala
 ```
 
@@ -184,4 +188,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-01_11-23-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 06440 | Argon- 0f87d | Virtualized- 1a5ad | Spatial-apps- bad40
+Creation Time- 2017-08-01_14-19-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 4b54c | Argon- 0f87d | Virtualized- 1a5ad | Spatial-apps- aa257
