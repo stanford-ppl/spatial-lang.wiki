@@ -1,5 +1,5 @@
 
-Time elapsed: 71 minutes, 28 seconds
+Time elapsed: 71 minutes, 21 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,23 +122,22 @@ Time elapsed: 71 minutes, 28 seconds
 
 Spatial commit
 ```
-commit bc0c19ffec46088db470a69e5e015796c101383a
-Merge: 60b03ff 2dc4523
+commit 0644022db16755c9aeed65f4714066fdb73f2701
+Merge: 70bee0a 4091e40
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 31 19:59:55 2017 -0700
+Date:   Tue Aug 1 11:22:43 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 2dc4523ad0295993c786ace559680b7d9bc764f5
+commit 4091e40358332150f6ad87ae51679c0e4afd937f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jul 31 19:59:21 2017 -0700
+Date:   Tue Aug 1 11:22:28 2017 -0700
 
-    fix last issue with retiming maybe yes weeee?
+    fix sha and sort_radix retime
 
-M	bin/aws.sh
-M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -185,4 +184,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-07-31_20-00-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- bc0c1 | Argon- 0f87d | Virtualized- 1a5ad | Spatial-apps- bad40
+Creation Time- 2017-08-01_11-23-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 06440 | Argon- 0f87d | Virtualized- 1a5ad | Spatial-apps- bad40
