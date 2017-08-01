@@ -1,5 +1,5 @@
 
-Time elapsed: 76 minutes, 30 seconds
+Time elapsed: 77 minutes, 5 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -3565,4 +3565,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-07-31_20-05-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- e2e8b | Argon- bcba7 | Virtualized- 1a5ad | Spatial-apps- bad40
+Creation Time- 2017-08-01_10-26-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- e2e8b | Argon- bcba7 | Virtualized- 1a5ad | Spatial-apps- bad40
