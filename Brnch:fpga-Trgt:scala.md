@@ -1,5 +1,5 @@
 
-Time elapsed: 77 minutes, 14 seconds
+Time elapsed: 77 minutes, 6 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,18 +122,18 @@ Time elapsed: 77 minutes, 14 seconds
 
 Spatial commit
 ```
-commit 049f66b8a1879d2ae308c78e2c856a4803ee283a
+commit ca7a15acdf85aa8743dd4e0184b182f4787bd6bc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 1 14:18:01 2017 -0700
+Date:   Tue Aug 1 16:53:36 2017 -0700
 
-    I think I did a workaround for bug #202 for fifo deq's that happen inside of onehot mux switchcases and manual ii for pagerank and sort_merge
+    hacks for bug 202 to fix pageranky
 
-M	apps
 M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/lang/control/Reduce.scala
 ```
 
 Argon commit
@@ -174,4 +174,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-01_14-18-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 049f6 | Argon- 518bc | Virtualized- 1a5ad | Spatial-apps- aa257
+Creation Time- 2017-08-01_16-58-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- ca7a1 | Argon- 518bc | Virtualized- 1a5ad | Spatial-apps- aa257
