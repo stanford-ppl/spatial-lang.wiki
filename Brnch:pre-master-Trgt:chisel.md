@@ -1,5 +1,5 @@
 
-Time elapsed: 196 minutes, 17 seconds
+Time elapsed: 205 minutes, 29 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -12,6 +12,7 @@ Time elapsed: 196 minutes, 17 seconds
 **pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_GDA.csv)  
 **pass.6_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Differentiator.csv)  
 **pass.5_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_EdgeDetector.csv)  
+**pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Convolution_FPGA.csv)  
 **pass.3_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Kmeans.csv)  
 **pass.31_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MatMult_inner.csv)  
 **pass.30_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MatMult_outer.csv)  
@@ -38,7 +39,6 @@ Time elapsed: 196 minutes, 17 seconds
 **pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_TPCHQ6.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SGD_minibatch.csv)  
 **pass.0_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_SHA1.csv)  
-<----------------failed_compile_backend_crash.4_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Convolution_FPGA.csv)  
 
 
 # UNIT:
@@ -122,67 +122,71 @@ Time elapsed: 196 minutes, 17 seconds
 
 Spatial commit
 ```
-commit a670a0923832a2ed3c4f193fe7f8c74bf3281144
-Merge: 1e5f2f7 06ae40f
+commit b2511a20968a5d51e2a0ed0076099e055229d0a7
+Merge: a500bcb d7cdaf0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 1 17:00:24 2017 -0700
+Date:   Wed Aug 2 23:18:48 2017 -0700
 
     Merge remote-tracking branch 'origin/retime' into pre-master
 
-commit 06ae40f893c1bb66eae583bcd52cee7e39369fe6
+commit d7cdaf059d03aaf701ab31aacb8b1fa11a536af9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 1 16:58:36 2017 -0700
+Date:   Wed Aug 2 23:13:38 2017 -0700
 
-    auto merge
+    apps upd8
 
 M	apps
 
-commit d56775a48ceeb4325484205845f9ead1acd8f96f
-Merge: bf3a8fd ca7a15a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 1 16:58:35 2017 -0700
+commit b9d8d8d1e07392ca10e126c534177e60b89adc9b
+Author: raghu <raghup17@gmail.com>
+Date:   Wed Aug 2 20:19:36 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    Fix
 
-commit ca7a15acdf85aa8743dd4e0184b182f4787bd6bc
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 1 16:53:36 2017 -0700
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 
-    hacks for bug 202 to fix pageranky
+commit 78d13ff2b69e1217fd4ad5226163d8ef12605f88
+Merge: fc05b45 46aa85b
+Author: raghu <raghup17@gmail.com>
+Date:   Wed Aug 2 20:14:01 2017 -0700
 
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/lang/control/Reduce.scala
+    Merge branch 'develop' of https://github.com/stanford-ppl/spatial-lang into develop
 
-commit bf3a8fd6d4111a3329861f0c6fe69e031d85da41
+commit fc05b45c32375b059f3ad8acd065a60b01df9771
+Author: raghu <raghup17@gmail.com>
+Date:   Wed Aug 2 20:13:26 2017 -0700
+
+    Add a 'latchedRead' flag to Mem1D to selectively implement non-FIFO Mem1Ds with 1-cycle read
+
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+
+commit 46aa85b0507acbefa643368d3870d163595a9fc7
+Merge: 2040417 224ba1b
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Aug 1 16:34:22 2017 -0700
+Date:   Wed Aug 2 20:06:39 2017 -0700
 
-    update for PIR
+    Merge branch 'develop' of github.com:stanford-ppl/spatial-lang into develop
+
+commit 2040417d6f4b9cd8bf7432426294b7d4b502cc1d
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Aug 2 20:06:33 2017 -0700
+
+    Add dims rules for ArgIn, ArgOut, HostIO, and FILO
 
 M	apps
-M	spatial/core/src/spatial/transform/RewriteTransformer.scala
+M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
+M	spatial/core/src/spatial/utils.scala
 ```
 
 Argon commit
 ```
-commit 0f87d8bf8a8ae3301a977dabc5bd310bb499dadb
-Merge: da16958 518bcf2
+commit 45eda63d2cb14e3eecc8ee04448b98844abb88d8
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Jul 30 18:30:34 2017 -0700
+Date:   Wed Aug 2 15:08:26 2017 -0700
 
-    Merge branch 'develop' of github.com:stanford-ppl/argon into develop
+    commented out convert rewrite rule for now
 
-commit 518bcf24d98f2abe49f0c85695e96e0cb30b225a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 30 18:19:30 2017 -0700
-
-    cpp lsh
-
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
+M	core/src/argon/lang/FixPt.scala
 ```
 
 Virtualized commit
@@ -198,18 +202,24 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit aa25767b00b393abab109ff0fcb32e95a0368c10
+commit cd1cc9258e9c8fe69ece0f9f43b3b7fcb01c6992
+Merge: 6290ecb 086ccb0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 1 14:17:03 2017 -0700
+Date:   Wed Aug 2 19:32:50 2017 -0700
 
-    add manual ii to apps
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
 
-M	src/Classics.scala
-M	src/MachSuite.scala
+commit 086ccb00a37f2475eb2f790e0669f98c7e0a3763
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Aug 2 16:34:54 2017 -0700
+
+    Char for SRAM
+
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-01_17-00-30 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- pre-master | Spatial- a670a | Argon- 0f87d | Virtualized- 1a5ad | Spatial-apps- aa257
+Creation Time- 2017-08-02_23-18-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- pre-master | Spatial- b2511 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- cd1cc
