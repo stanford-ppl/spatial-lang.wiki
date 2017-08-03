@@ -1,5 +1,5 @@
 
-Time elapsed: 76 minutes, 13 seconds
+Time elapsed: 75 minutes, 35 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -45,14 +45,14 @@ Time elapsed: 76 minutes, 13 seconds
 
 
 
+**pass.7_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
+**pass.6_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
 **pass.5_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Queue.csv)  
 **pass.4_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Bulk.csv)  
-<----------------failed_compile_backend_crash.7_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
-<----------------failed_compile_backend_crash.6_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
-<----------------failed_compile_backend_crash.3_SPMV_ELL[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_ELL.csv)  
-<----------------failed_compile_backend_crash.2_SPMV_CRS[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_CRS.csv)  
-<----------------failed_compile_backend_crash.1_SPMV_DumbPack[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_DumbPack.csv)  
-<----------------failed_compile_backend_crash.0_PageRank[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_PageRank.csv)  
+**pass.3_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_ELL.csv)  
+**pass.2_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_CRS.csv)  
+**pass.1_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_DumbPack.csv)  
+**pass.0_PageRank**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_PageRank.csv)  
 
 
 # UNIT:
@@ -122,22 +122,23 @@ Time elapsed: 76 minutes, 13 seconds
 
 Spatial commit
 ```
-commit ecac89900bc07b5f39324627fe1608cd26d8f98a
+commit 224ba1b3f6bb76a64fbc756713d1d2bfcfa314b5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 2 11:57:24 2017 -0700
+Date:   Wed Aug 2 17:04:59 2017 -0700
 
-    auto merge
+    fix rsh for signed numbers, sgnextend was off by default
 
-M	apps
+M	bin/run_regression.sh
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
 ```
 
 Argon commit
 ```
-commit 38eb486afb2de94956d9030c7d373603cf9f7dae
+commit 45eda63d2cb14e3eecc8ee04448b98844abb88d8
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 2 03:08:07 2017 -0700
+Date:   Wed Aug 2 15:08:26 2017 -0700
 
-    Rewrite rule for convert
+    commented out convert rewrite rule for now
 
 M	core/src/argon/lang/FixPt.scala
 ```
@@ -169,4 +170,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-02_11-57-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- ecac8 | Argon- 38eb4 | Virtualized- 1a5ad | Spatial-apps- b6eb4
+Creation Time- 2017-08-02_17-05-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 224ba | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- b6eb4
