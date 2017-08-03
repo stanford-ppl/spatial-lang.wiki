@@ -1,5 +1,5 @@
 
-Time elapsed: 132 minutes, 46 seconds
+Time elapsed: 127 minutes, 18 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -22,7 +22,6 @@ Time elapsed: 132 minutes, 46 seconds
 **pass.27_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
 **pass.26_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
 **pass.25_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SHA1.csv)  
-**pass.24_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BTC.csv)  
 **pass.23_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TPCHQ6.csv)  
 **pass.22_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD_minibatch.csv)  
 **pass.21_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SGD.csv)  
@@ -39,6 +38,7 @@ Time elapsed: 132 minutes, 46 seconds
 **pass.11_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Radix.csv)  
 **pass.10_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Merge.csv)  
 **pass.0_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
+<--------------------failed_app_spatial_compile.24_BTC[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BTC.csv)  
 
 
 # SPARSE:
@@ -62,7 +62,6 @@ Time elapsed: 132 minutes, 46 seconds
 **pass.9_ArbitraryLambda**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ArbitraryLambda.csv)  
 **pass.8_BubbledWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BubbledWriteTest.csv)  
 **pass.7_MultiplexedWriteTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MultiplexedWriteTest.csv)  
-**pass.6_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MixedIOTest.csv)  
 **pass.5_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_LUTTest.csv)  
 **pass.4_Tensor5D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Tensor5D.csv)  
 **pass.45_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SSV2D.csv)  
@@ -75,7 +74,6 @@ Time elapsed: 132 minutes, 46 seconds
 **pass.39_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MaskedWrite.csv)  
 **pass.38_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FixPtInOutArg.csv)  
 **pass.37_LaneMaskPar**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_LaneMaskPar.csv)  
-**pass.36_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoStackFSM.csv)  
 **pass.35_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_CtrlEnable.csv)  
 **pass.34_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProductFSM.csv)  
 **pass.33_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BasicCondFSM.csv)  
@@ -92,7 +90,6 @@ Time elapsed: 132 minutes, 46 seconds
 **pass.23_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleFold.csv)  
 **pass.22_SimpleMemReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleMemReduce.csv)  
 **pass.21_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleReduce.csv)  
-**pass.20_StackLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_StackLoadStore.csv)  
 **pass.1_FloatBasics**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FloatBasics.csv)  
 **pass.19_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoLoadStore.csv)  
 **pass.18_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_ParFifoLoad.csv)  
@@ -105,6 +102,9 @@ Time elapsed: 132 minutes, 46 seconds
 **pass.11_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MemTest1D.csv)  
 **pass.10_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_InOutArg.csv)  
+<--------------------failed_app_spatial_compile.6_MixedIOTest[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MixedIOTest.csv)  
+<--------------------failed_app_spatial_compile.36_FifoStackFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FifoStackFSM.csv)  
+<--------------------failed_app_spatial_compile.20_StackLoadStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_StackLoadStore.csv)  
 
 
 ***
@@ -122,34 +122,25 @@ Time elapsed: 132 minutes, 46 seconds
 
 Spatial commit
 ```
-commit 3c844463422ee399360447005a6b5da2cf745269
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Tue Aug 1 19:35:41 2017 -0700
+commit 224ba1b3f6bb76a64fbc756713d1d2bfcfa314b5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Aug 2 17:04:59 2017 -0700
 
-    Chisel gen fix for backprop with inner loop par 16
+    fix rsh for signed numbers, sgnextend was off by default
 
-D	bin/exp
-D	bin/runapp
-D	bin/status
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	bin/run_regression.sh
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
 ```
 
 Argon commit
 ```
-commit 0f87d8bf8a8ae3301a977dabc5bd310bb499dadb
-Merge: da16958 518bcf2
+commit 45eda63d2cb14e3eecc8ee04448b98844abb88d8
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Jul 30 18:30:34 2017 -0700
+Date:   Wed Aug 2 15:08:26 2017 -0700
 
-    Merge branch 'develop' of github.com:stanford-ppl/argon into develop
+    commented out convert rewrite rule for now
 
-commit 518bcf24d98f2abe49f0c85695e96e0cb30b225a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jul 30 18:19:30 2017 -0700
-
-    cpp lsh
-
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
+M	core/src/argon/lang/FixPt.scala
 ```
 
 Virtualized commit
@@ -179,4 +170,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-02_11-47-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 3c844 | Argon- 0f87d | Virtualized- 1a5ad | Spatial-apps- b6eb4
+Creation Time- 2017-08-02_17-05-03 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 224ba | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- b6eb4
