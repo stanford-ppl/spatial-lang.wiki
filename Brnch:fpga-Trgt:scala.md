@@ -1,5 +1,5 @@
 
-Time elapsed: 131 minutes, 48 seconds
+Time elapsed: 132 minutes, 32 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,13 +122,16 @@ Time elapsed: 131 minutes, 48 seconds
 
 Spatial commit
 ```
-commit d7cdaf059d03aaf701ab31aacb8b1fa11a536af9
+commit 5574a68650a90be625dcef9a074b4e98847c422a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 2 23:13:38 2017 -0700
+Date:   Thu Aug 3 16:27:51 2017 -0700
 
-    apps upd8
+    fix gemm retime hang with much better stream child signals
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
 ```
 
 Argon commit
@@ -175,4 +178,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-08-02_23-13-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- d7cda | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- cd1cc
+Creation Time- 2017-08-03_16-27-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 5574a | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- cd1cc
