@@ -1,5 +1,5 @@
 
-Time elapsed: 71 minutes, 25 seconds
+Time elapsed: 71 minutes, 45 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,11 +122,11 @@ Time elapsed: 71 minutes, 25 seconds
 
 Spatial commit
 ```
-commit d7cdaf059d03aaf701ab31aacb8b1fa11a536af9
+commit d2dd6ab25eabfcc141266d31a4f1ca416b41df23
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 2 23:13:38 2017 -0700
+Date:   Thu Aug 3 19:45:37 2017 -0700
 
-    apps upd8
+    auto merge
 
 M	apps
 ```
@@ -155,24 +155,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit cd1cc9258e9c8fe69ece0f9f43b3b7fcb01c6992
-Merge: 6290ecb 086ccb0
+commit 41ec0baf4a7f9790ecec9a6f1b645dd75a9d0dd5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 2 19:32:50 2017 -0700
+Date:   Thu Aug 3 18:01:55 2017 -0700
 
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+    play
 
-commit 086ccb00a37f2475eb2f790e0669f98c7e0a3763
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 2 16:34:54 2017 -0700
-
-    Char for SRAM
-
-M	src/UnitTests.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-02_23-16-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- d7cda | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- cd1cc
+Creation Time- 2017-08-03_19-45-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- d2dd6 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- 41ec0
