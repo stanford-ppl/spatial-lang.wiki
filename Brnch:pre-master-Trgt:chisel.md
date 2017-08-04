@@ -1,5 +1,5 @@
 
-Time elapsed: 205 minutes, 29 seconds
+Time elapsed: 198 minutes, 14 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -65,7 +65,6 @@ Time elapsed: 205 minutes, 29 seconds
 **pass.35_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_CtrlEnable.csv)  
 **pass.34_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_DotProductFSM.csv)  
 **pass.33_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_BasicCondFSM.csv)  
-**pass.32_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_BasicFSM.csv)  
 **pass.31_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_FifoPushPop.csv)  
 **pass.30_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_ChangingCtrMax.csv)  
 **pass.2_Tensor3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Tensor3D.csv)  
@@ -91,6 +90,7 @@ Time elapsed: 205 minutes, 29 seconds
 **pass.11_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_MemTest1D.csv)  
 **pass.10_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_InOutArg.csv)  
+<----failed_execution_validation.32_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_pre-master_chisel_BasicFSM.csv)  
 
 
 # SPARSE:
@@ -122,60 +122,112 @@ Time elapsed: 205 minutes, 29 seconds
 
 Spatial commit
 ```
-commit b2511a20968a5d51e2a0ed0076099e055229d0a7
-Merge: a500bcb d7cdaf0
+commit 938ece742dcfef88ac5745e3710f7e559c4fe9f9
+Merge: b2511a2 d106477
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 2 23:18:48 2017 -0700
+Date:   Thu Aug 3 17:56:36 2017 -0700
 
     Merge remote-tracking branch 'origin/retime' into pre-master
 
-commit d7cdaf059d03aaf701ab31aacb8b1fa11a536af9
+commit d106477555b66512f5d82a649a999fd1989dde6c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 2 23:13:38 2017 -0700
+Date:   Thu Aug 3 17:54:34 2017 -0700
 
-    apps upd8
+    remove ottawa
 
-M	apps
+M	bin/run_regression.sh
 
-commit b9d8d8d1e07392ca10e126c534177e60b89adc9b
-Author: raghu <raghup17@gmail.com>
-Date:   Wed Aug 2 20:19:36 2017 -0700
+commit c6e88dc4709c3bbbb7c1ab7e8d9f96e754e0cf4c
+Merge: fd8526c 6d53777
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Aug 3 17:52:32 2017 -0700
 
-    Fix
+    Merge remote-tracking branch 'origin/fpga' into syncMem
+
+commit 6d537772801a7740827ce6c844ea185058953a64
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Aug 3 17:52:20 2017 -0700
+
+    update
+
+M	bin/regression_functions.sh
+M	bin/run_regression.sh
+
+commit 301081c67429ab48d34d7804f4e5e783a09db359
+Merge: 5574a68 9890249
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Aug 3 16:29:16 2017 -0700
+
+    merge
+
+commit 5574a68650a90be625dcef9a074b4e98847c422a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Aug 3 16:27:51 2017 -0700
+
+    fix gemm retime hang with much better stream child signals
 
 M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
 
-commit 78d13ff2b69e1217fd4ad5226163d8ef12605f88
-Merge: fc05b45 46aa85b
-Author: raghu <raghup17@gmail.com>
-Date:   Wed Aug 2 20:14:01 2017 -0700
-
-    Merge branch 'develop' of https://github.com/stanford-ppl/spatial-lang into develop
-
-commit fc05b45c32375b059f3ad8acd065a60b01df9771
-Author: raghu <raghup17@gmail.com>
-Date:   Wed Aug 2 20:13:26 2017 -0700
-
-    Add a 'latchedRead' flag to Mem1D to selectively implement non-FIFO Mem1Ds with 1-cycle read
-
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-
-commit 46aa85b0507acbefa643368d3870d163595a9fc7
-Merge: 2040417 224ba1b
+commit 9890249d4b7a45af790f842ee36ad4863735e44c
+Merge: baafb81 d7cdaf0
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 2 20:06:39 2017 -0700
+Date:   Thu Aug 3 15:41:42 2017 -0700
 
     Merge branch 'develop' of github.com:stanford-ppl/spatial-lang into develop
 
-commit 2040417d6f4b9cd8bf7432426294b7d4b502cc1d
+commit baafb81d6c7e1115808cb12c41471a4b3a3858a8
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 2 20:06:33 2017 -0700
+Date:   Thu Aug 3 15:41:37 2017 -0700
 
-    Add dims rules for ArgIn, ArgOut, HostIO, and FILO
+    Fixes to retiming for cycles
 
 M	apps
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRHackyLatencyAnalyzer.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRHackyModelingTraversal.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 M	spatial/core/src/spatial/utils.scala
+
+commit fd8526c2dd7d628a94a0e526e5a80e7324db0bc6
+Merge: 7ab87c6 50839c0
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Aug 3 00:59:24 2017 -0700
+
+    Merge remote-tracking branch 'origin/fpga' into syncMem
+
+commit 50839c0336bdb71e842cd0d194be38c832f37f3f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Aug 3 00:58:20 2017 -0700
+
+    fix a few typos from before
+
+M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/src/spatial/SpatialArgParser.scala
+
+commit 7ab87c6bde0a03302fe89c98c9e2754ed1792ab7
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Aug 3 00:15:09 2017 -0700
+
+    include syncmem flag
+
+M	bin/regression_functions.sh
+
+commit 6b7fb70a8b2eeb195434f850eaf6c78d1c7bd383
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Aug 3 00:13:07 2017 -0700
+
+    syncmem works for memtest1d
+
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/src/spatial/SpatialArgParser.scala
+M	spatial/core/src/spatial/SpatialConfig.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -222,4 +274,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-08-02_23-18-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- pre-master | Spatial- b2511 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- cd1cc
+Creation Time- 2017-08-03_17-56-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- pre-master | Spatial- 938ec | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- cd1cc
