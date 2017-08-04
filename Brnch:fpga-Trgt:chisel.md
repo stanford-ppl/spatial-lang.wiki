@@ -1,5 +1,5 @@
 
-Time elapsed: 198 minutes, 15 seconds
+Time elapsed: 212 minutes, 15 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -22,7 +22,6 @@ Time elapsed: 198 minutes, 15 seconds
 **pass.27_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Backprop.csv)  
 **pass.26_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Sort_Radix.csv)  
 **pass.25_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Sort_Merge.csv)  
-**pass.24_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GEMM_Blocked.csv)  
 **pass.23_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GEMM_NCubed.csv)  
 **pass.22_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_KMP.csv)  
 **pass.21_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MD_Grid.csv)  
@@ -39,6 +38,7 @@ Time elapsed: 198 minutes, 15 seconds
 **pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
 **pass.0_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SHA1.csv)  
+<----failed_execution_validation.24_GEMM_Blocked[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GEMM_Blocked.csv)  
 
 
 # UNIT:
@@ -65,7 +65,6 @@ Time elapsed: 198 minutes, 15 seconds
 **pass.35_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_CtrlEnable.csv)  
 **pass.34_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProductFSM.csv)  
 **pass.33_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicCondFSM.csv)  
-**pass.32_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
 **pass.31_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_FifoPushPop.csv)  
 **pass.30_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_ChangingCtrMax.csv)  
 **pass.2_Tensor3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Tensor3D.csv)  
@@ -91,6 +90,7 @@ Time elapsed: 198 minutes, 15 seconds
 **pass.11_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MemTest1D.csv)  
 **pass.10_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_InOutArg.csv)  
+<----failed_execution_validation.32_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_BasicFSM.csv)  
 
 
 # SPARSE:
@@ -122,16 +122,13 @@ Time elapsed: 198 minutes, 15 seconds
 
 Spatial commit
 ```
-commit 5574a68650a90be625dcef9a074b4e98847c422a
+commit 3a4c8b2e2904aec3e0899e4863bde398454f17c0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 16:27:51 2017 -0700
+Date:   Thu Aug 3 23:34:29 2017 -0700
 
-    fix gemm retime hang with much better stream child signals
+    scraper update
 
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	bin/aws_scraper.py
 ```
 
 Argon commit
@@ -158,24 +155,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit cd1cc9258e9c8fe69ece0f9f43b3b7fcb01c6992
-Merge: 6290ecb 086ccb0
+commit 41ec0baf4a7f9790ecec9a6f1b645dd75a9d0dd5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 2 19:32:50 2017 -0700
+Date:   Thu Aug 3 18:01:55 2017 -0700
 
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+    play
 
-commit 086ccb00a37f2475eb2f790e0669f98c7e0a3763
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 2 16:34:54 2017 -0700
-
-    Char for SRAM
-
-M	src/UnitTests.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-03_16-27-55 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- fpga | Spatial- 5574a | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- cd1cc
+Creation Time- 2017-08-04_10-55-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- fpga | Spatial- 3a4c8 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- 41ec0
