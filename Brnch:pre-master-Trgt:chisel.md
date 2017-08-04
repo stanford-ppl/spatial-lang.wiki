@@ -1,5 +1,5 @@
 
-Time elapsed: 198 minutes, 14 seconds
+Time elapsed: 198 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -274,4 +274,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-08-03_17-56-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- pre-master | Spatial- 938ec | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- cd1cc
+Creation Time- 2017-08-03_23-34-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- pre-master | Spatial- 938ec | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- cd1cc
