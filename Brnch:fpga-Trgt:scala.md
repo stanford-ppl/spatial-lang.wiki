@@ -1,5 +1,5 @@
 
-Time elapsed: 131 minutes, 50 seconds
+Time elapsed: 132 minutes, 29 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,13 +122,14 @@ Time elapsed: 131 minutes, 50 seconds
 
 Spatial commit
 ```
-commit 3a4c8b2e2904aec3e0899e4863bde398454f17c0
+commit 81c69d5dec4befe43e5e4467591ae9dc8bfdffeb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 23:34:29 2017 -0700
+Date:   Fri Aug 4 19:40:51 2017 -0700
 
-    scraper update
+    fix unaligned stores that are fully par
 
-M	bin/aws_scraper.py
+M	apps
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
 ```
 
 Argon commit
@@ -155,11 +156,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 41ec0baf4a7f9790ecec9a6f1b645dd75a9d0dd5
+commit 139e0990568c4a70bbbfef789426b06980aa7495
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 18:01:55 2017 -0700
+Date:   Fri Aug 4 19:40:15 2017 -0700
 
-    play
+    gemm back to normal
 
 M	src/MachSuite.scala
 ```
@@ -168,4 +169,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-04_10-55-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 3a4c8 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- 41ec0
+Creation Time- 2017-08-04_19-40-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 81c69 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- 139e0
