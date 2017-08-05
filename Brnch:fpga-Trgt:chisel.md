@@ -1,5 +1,5 @@
 
-Time elapsed: 212 minutes, 15 seconds
+Time elapsed: 197 minutes, 26 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -22,6 +22,7 @@ Time elapsed: 212 minutes, 15 seconds
 **pass.27_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Backprop.csv)  
 **pass.26_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Sort_Radix.csv)  
 **pass.25_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_Sort_Merge.csv)  
+**pass.24_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GEMM_Blocked.csv)  
 **pass.23_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GEMM_NCubed.csv)  
 **pass.22_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_KMP.csv)  
 **pass.21_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MD_Grid.csv)  
@@ -38,7 +39,6 @@ Time elapsed: 212 minutes, 15 seconds
 **pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TPCHQ6.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SGD_minibatch.csv)  
 **pass.0_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SHA1.csv)  
-<----failed_execution_validation.24_GEMM_Blocked[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GEMM_Blocked.csv)  
 
 
 # UNIT:
@@ -122,13 +122,14 @@ Time elapsed: 212 minutes, 15 seconds
 
 Spatial commit
 ```
-commit 3a4c8b2e2904aec3e0899e4863bde398454f17c0
+commit 81c69d5dec4befe43e5e4467591ae9dc8bfdffeb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 23:34:29 2017 -0700
+Date:   Fri Aug 4 19:40:51 2017 -0700
 
-    scraper update
+    fix unaligned stores that are fully par
 
-M	bin/aws_scraper.py
+M	apps
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
 ```
 
 Argon commit
@@ -155,11 +156,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 41ec0baf4a7f9790ecec9a6f1b645dd75a9d0dd5
+commit 139e0990568c4a70bbbfef789426b06980aa7495
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 18:01:55 2017 -0700
+Date:   Fri Aug 4 19:40:15 2017 -0700
 
-    play
+    gemm back to normal
 
 M	src/MachSuite.scala
 ```
@@ -168,4 +169,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-04_10-55-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- fpga | Spatial- 3a4c8 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- 41ec0
+Creation Time- 2017-08-04_19-40-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- fpga | Spatial- 81c69 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- 139e0
