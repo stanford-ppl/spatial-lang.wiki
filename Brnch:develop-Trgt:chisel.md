@@ -1,5 +1,5 @@
 
-Time elapsed: 166 minutes, 18 seconds
+Time elapsed: 163 minutes, 51 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -47,12 +47,12 @@ Time elapsed: 166 minutes, 18 seconds
 
 **pass.7_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_ScatterGather.csv)  
 **pass.6_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_GatherStore.csv)  
-**pass.5_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BFS_Queue.csv)  
 **pass.4_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BFS_Bulk.csv)  
 **pass.3_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SPMV_ELL.csv)  
 **pass.2_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SPMV_CRS.csv)  
 **pass.1_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SPMV_DumbPack.csv)  
 **pass.0_PageRank**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_PageRank.csv)  
+<----failed_execution_validation.5_BFS_Queue[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BFS_Queue.csv)  
 
 
 # UNIT:
@@ -122,13 +122,61 @@ Time elapsed: 166 minutes, 18 seconds
 
 Spatial commit
 ```
-commit d7cdaf059d03aaf701ab31aacb8b1fa11a536af9
+commit bb7a31c04530550d824bc049f21897380df7cef3
+Merge: 51e60fc 9d40357
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 2 23:13:38 2017 -0700
+Date:   Fri Aug 4 21:36:09 2017 -0700
 
-    apps upd8
+    merge
+
+commit 9d40357e4f3d5e8b36dbafaa3d29fb256b77a61e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Aug 4 21:35:00 2017 -0700
+
+    did I really fix inner FSMs?
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+
+commit 3ccdf93b67c0371efea0308b47d330e9e50f1e5a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Aug 4 21:26:42 2017 -0700
+
+    hopefully fix inner fsm??
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+
+commit 32a0f445e8164a8aec8adb2734c863df73798ffe
+Merge: 81c69d5 a054f85
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Aug 4 19:44:30 2017 -0700
+
+    merge
+
+commit 81c69d5dec4befe43e5e4467591ae9dc8bfdffeb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Aug 4 19:40:51 2017 -0700
+
+    fix unaligned stores that are fully par
 
 M	apps
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
+
+commit 3a4c8b2e2904aec3e0899e4863bde398454f17c0
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Aug 3 23:34:29 2017 -0700
+
+    scraper update
+
+M	bin/aws_scraper.py
+
+commit 4fdc251f1f828076a69803335ef0c043004b0865
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Aug 3 21:31:53 2017 -0700
+
+    updoot
+
+M	apps
+M	bin/aws.sh
 ```
 
 Argon commit
@@ -155,24 +203,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit cd1cc9258e9c8fe69ece0f9f43b3b7fcb01c6992
-Merge: 6290ecb 086ccb0
+commit 139e0990568c4a70bbbfef789426b06980aa7495
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 2 19:32:50 2017 -0700
+Date:   Fri Aug 4 19:40:15 2017 -0700
 
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+    gemm back to normal
 
-commit 086ccb00a37f2475eb2f790e0669f98c7e0a3763
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 2 16:34:54 2017 -0700
-
-    Char for SRAM
-
-M	src/UnitTests.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-02_23-16-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- d7cda | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- cd1cc
+Creation Time- 2017-08-04_21-36-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- bb7a3 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- 139e0
