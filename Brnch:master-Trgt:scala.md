@@ -1,5 +1,5 @@
 
-Time elapsed: 79 minutes, 1 seconds
+Time elapsed: 79 minutes, 34 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,83 +122,64 @@ Time elapsed: 79 minutes, 1 seconds
 
 Spatial commit
 ```
-commit 775fe1afe3125d6de461e22a5177ad865960bedf
-Merge: f0f305c bea111f
+commit 9038fc80adb5c0876d7e53bb3f423614d1ecd17e
+Merge: 5401833 429a0a9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 20:43:14 2017 -0700
+Date:   Sun Aug 6 00:36:53 2017 -0700
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit bea111fed3c5bfe8fa6e05c5f216e514e402bb5b
+commit 429a0a99c979ea3f604788a8a52d25e1a72d423f
+Merge: 240920a 0b75598
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 20:41:52 2017 -0700
-
-    auto merge
-
-M	argon
-
-commit 8503943733610d8aba94e228f4d8fe5493fc7fa2
-Merge: 2ff9ac2 a5c5350
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 20:41:51 2017 -0700
+Date:   Sun Aug 6 00:36:03 2017 -0700
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit a5c5350766ea82f357db9294be306d3f5a20633b
-Merge: 05a9816 9b19bc7
+commit 0b755984b1253c434fcec13b51ff85f289ac908c
+Merge: ecd55a8 e04eb5c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 20:40:13 2017 -0700
+Date:   Sun Aug 6 00:34:12 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 9b19bc792ca7527d8c79abadc0fa34a08f2f171b
+commit e04eb5c680a77e5b95e8d45092b67cddd592e006
+Merge: 5396228 737bddd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 20:38:34 2017 -0700
+Date:   Sun Aug 6 00:33:49 2017 -0700
 
-    matching argon commit for operation changes
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	argon
-
-commit 05a9816f7caa9a5f2fc4bf16303bf2da1deadc0c
-Merge: f235ac6 48f7b87
+commit 737bdddcd48aba574e7b593cf2113fac44cd8a3f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 20:37:01 2017 -0700
+Date:   Sun Aug 6 00:33:33 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into retime
+    fix combinde file dir
 
-commit 48f7b8741dafab8416a91cede6e7212755c7e1e8
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 20:35:28 2017 -0700
-
-    change all *, /, and % to our own *-* /-/ and %-% so we can override them
-
-M	spatial/core/resources/chiselgen/template-level/templates/Accum.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/FILO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit 693bd320463a28c4dd30b4706b99d3ed6a427788
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 20:34:58 2017 -0700
-
-    minor changes to regression flow and tracker buttons
-
-M	README.md
-M	bin/aws.sh
 M	bin/regression_functions.sh
-M	bin/window.sh
+
+commit 5396228967c31457dd0c1e65743a0dc20b7b5495
+Merge: e9f19cc 6b47099
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sat Aug 5 23:43:04 2017 -0700
+
+    Merge branch 'develop' of github.com:stanford-ppl/spatial-lang into develop
+
+commit e9f19cc7441a6bdaf0b394ec94d5ce6afa39c91c
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sat Aug 5 23:42:55 2017 -0700
+
+    update char
+
+M	spatial/core/src/spatial/models/characterization/Characterization.scala
+
+commit 8e016c708c69629cc36eb2ad1ac80d2784bb0752
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sat Aug 5 23:41:30 2017 -0700
+
+    update characterization
+
+M	spatial/core/src/spatial/models/characterization/Characterization.scala
 ```
 
 Argon commit
@@ -273,4 +254,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-05_20-43-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 775fe | Argon- 726fc | Virtualized- 1a5ad | Spatial-apps- ecdbd
+Creation Time- 2017-08-06_00-36-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 9038f | Argon- 726fc | Virtualized- 1a5ad | Spatial-apps- ecdbd
