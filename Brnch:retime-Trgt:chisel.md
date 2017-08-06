@@ -1,5 +1,5 @@
 
-Time elapsed: 211 minutes, 27 seconds
+Time elapsed: 199 minutes, 18 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -21,6 +21,7 @@ Time elapsed: 211 minutes, 27 seconds
 **pass.27_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Transpose.csv)  
 **pass.26_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Strided.csv)  
 **pass.25_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
+**pass.23_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
 **pass.22_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_Blocked.csv)  
 **pass.21_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_NCubed.csv)  
 **pass.20_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_KMP.csv)  
@@ -33,12 +34,11 @@ Time elapsed: 211 minutes, 27 seconds
 **pass.14_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Viterbi.csv)  
 **pass.13_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
 **pass.12_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SHA1.csv)  
+**pass.11_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BTC.csv)  
 **pass.10_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
 <----failed_execution_validation.24_Sort_Radix[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Radix.csv)  
-<----failed_execution_validation.11_BTC[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BTC.csv)  
 <--------failed_execution_nonexistent_validation.7_Gibbs_Ising2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Gibbs_Ising2D.csv)  
-<--------failed_execution_nonexistent_validation.23_Sort_Merge[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
 
 
 # SPARSE:
@@ -47,12 +47,12 @@ Time elapsed: 211 minutes, 27 seconds
 
 **pass.7_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_ScatterGather.csv)  
 **pass.6_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GatherStore.csv)  
+**pass.5_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BFS_Queue.csv)  
 **pass.4_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BFS_Bulk.csv)  
 **pass.3_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_ELL.csv)  
 **pass.2_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_CRS.csv)  
 **pass.1_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_DumbPack.csv)  
 **pass.0_PageRank**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_PageRank.csv)  
-<----failed_execution_validation.5_BFS_Queue[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BFS_Queue.csv)  
 
 
 # UNIT:
@@ -122,61 +122,36 @@ Time elapsed: 211 minutes, 27 seconds
 
 Spatial commit
 ```
-commit 83e81fc2244b96dfe78cee19515d487c74a3def2
-Merge: a7cfe9b 62e325c
+commit 976cfb011f632940a7c1a9997a595eb1eadcb59c
+Merge: 899b853 d084422
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 10:06:21 2017 -0700
+Date:   Sat Aug 5 14:02:26 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 62e325c8f34e13df364175b2d58d8227610238e5
+commit d0844226070ac2a196f1f2b94ba8022e37cc959a
+Merge: 62e325c 23b118b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 10:05:44 2017 -0700
-
-    auto merge
-
-M	apps
-
-commit b101dac73f8a0edd16eb2f686625f7d45f47ec23
-Merge: 9785b8f 2e0c297
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 10:05:43 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 9785b8f125324f16acb0af46fc1329c34813077e
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sat Aug 5 00:21:15 2017 -0700
-
-    Fix retiming of cycles?
-
-M	apps
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
-
-commit 149dd97a07f4359c877d0e76b7788079bec29dbc
-Merge: bc3758f bb7a31c
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Aug 4 23:20:23 2017 -0700
+Date:   Sat Aug 5 14:01:40 2017 -0700
 
     merge
 
-commit bc3758f65047194d4aae3e2eb9b031a36687c6f5
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Aug 4 23:20:09 2017 -0700
+commit 23b118b8c446e3563d44931d5645dc088d9f7e46
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Aug 5 14:01:01 2017 -0700
 
-    sync
+    fix state machines retimed
 
 M	apps
-
-commit 2e0c297d5bd9973287ba9183ac578d1f19d4143c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Aug 4 22:32:28 2017 -0700
-
-    add ottawa back
-
 M	bin/run_regression.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+
+commit 754e90ef678dc8409678c916a983ca00e2e32354
+Merge: 2e0c297 9785b8f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Aug 5 09:35:34 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
 ```
 
 Argon commit
@@ -203,17 +178,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 139e0990568c4a70bbbfef789426b06980aa7495
+commit 58aa688b206d8e052f5329c7884160a50343f9c3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Aug 4 19:40:15 2017 -0700
+Date:   Sat Aug 5 14:00:38 2017 -0700
 
-    gemm back to normal
+    fix apps
 
-M	src/MachSuite.scala
+M	src/CHStone.scala
+M	src/Classics.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-05_10-06-26q | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 83e81 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- 139e0
+Creation Time- 2017-08-05_14-02-32 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 976cf | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- 58aa6
