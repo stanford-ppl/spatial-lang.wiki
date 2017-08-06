@@ -1,5 +1,5 @@
 
-Time elapsed: 77 minutes, 30 seconds
+Time elapsed: 76 minutes, 29 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,111 +122,40 @@ Time elapsed: 77 minutes, 30 seconds
 
 Spatial commit
 ```
-commit 7d2609f5f15bd2144bac4ef0dca2976d48a745a7
-Merge: 9038fc8 c5e2819
+commit 712f58b23c1b4cbf9219bb5d116b7a3eec5b673b
+Merge: f199ba0 296ad42
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Aug 6 10:28:16 2017 -0700
+Date:   Sun Aug 6 13:32:58 2017 -0700
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit c5e2819da9e56ace8b0ad2054ab66a38ae52964b
-Merge: 429a0a9 57e56fe
+commit 296ad42c690c8d2e24a4a9344f243ccd3671a251
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Aug 6 10:24:45 2017 -0700
+Date:   Sun Aug 6 13:28:51 2017 -0700
 
-    Merge remote-tracking branch 'origin/syncMem' into pre-master
+    argon changes missing :(
 
-commit 57e56fe973eae93e91ce6d8376720901e3e27f4c
-Merge: 0b75598 8b25291
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Aug 6 10:19:59 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 8b252916cc47b3edd74768f23070c6f4fe5f3466
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Aug 6 10:19:22 2017 -0700
-
-    auto merge
-
-M	apps
-
-commit 17c9890ad49a102599412060c04c3813836ef3fe
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Aug 6 06:22:41 2017 -0700
-
-    ...
-
-M	spatial/core/src/spatial/models/characterization/Characterization.scala
-
-commit 2d90f5805bb36a8f28ecb010ac418d3fbcbb9d19
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Aug 6 06:10:04 2017 -0700
-
-    Allow skipping in characterization
-
-M	spatial/core/src/spatial/models/characterization/Characterization.scala
-
-commit 3aff72521431b3b537e305a4cd10e6d8bed1a553
-Merge: 88c3b88 e04eb5c
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Aug 6 06:00:46 2017 -0700
-
-    Merge branch 'develop' of github.com:stanford-ppl/spatial-lang into develop
-
-commit 88c3b88abe9a8f864771b1b5d48e9973e88b1d3d
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Aug 6 06:00:38 2017 -0700
-
-    ..stupid mistake in Fringe characterization
-
-M	spatial/core/src/spatial/models/characterization/Characterization.scala
-M	spatial/core/src/spatial/models/characterization/Fringe.scala
+M	argon
 ```
 
 Argon commit
 ```
-commit 726fcc4276d6cdcfb33d58ca83a2d977dcde80df
-Merge: bcba740 45eda63
+commit 800d60710deed6be9d04aa097c35cc549a3a5379
+Merge: 726fcc4 c1f4f9f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 18:15:49 2017 -0700
+Date:   Sun Aug 6 13:30:36 2017 -0700
 
-    Merge remote-tracking branch 'origin/pre-master'
+    Merge remote-tracking branch 'origin/fpga'
 
-commit 45eda63d2cb14e3eecc8ee04448b98844abb88d8
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 2 15:08:26 2017 -0700
+commit c1f4f9fc34c7da3496bad6d762ad5c6573f46fe5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Aug 5 20:38:19 2017 -0700
 
-    commented out convert rewrite rule for now
+    change *, /, % operations to our own
 
-M	core/src/argon/lang/FixPt.scala
-
-commit 38eb486afb2de94956d9030c7d373603cf9f7dae
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 2 03:08:07 2017 -0700
-
-    Rewrite rule for convert
-
-M	core/src/argon/lang/FixPt.scala
-
-commit 63e86f54e395cb502dc4f171e1e17459c59bd8b6
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 2 02:37:49 2017 -0700
-
-    Fixes to rewrite rules, access pattern analyzer
-
-M	core/src/argon/analysis/AccessPatternAnalyzer.scala
-M	core/src/argon/lang/FixPt.scala
-
-commit 8345bd4adb3ccb2c581b72fddef2469d4d92d320
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 2 00:15:47 2017 -0700
-
-    Additions to access pattern analysis
-
-M	core/src/argon/analysis/AccessPatternAnalyzer.scala
-M	core/src/argon/core/Config.scala
-M	core/src/argon/transform/SubstTransformer.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFltPt.scala
 ```
 
 Virtualized commit
@@ -255,4 +184,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-06_10-28-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 7d260 | Argon- 726fc | Virtualized- 1a5ad | Spatial-apps- 87047
+Creation Time- 2017-08-06_13-33-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- master | Spatial- 712f5 | Argon- 800d6 | Virtualized- 1a5ad | Spatial-apps- 87047
