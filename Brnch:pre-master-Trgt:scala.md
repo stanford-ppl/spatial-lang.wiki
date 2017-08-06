@@ -1,5 +1,5 @@
 
-Time elapsed: 79 minutes, 25 seconds
+Time elapsed: 77 minutes, 39 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,112 +122,82 @@ Time elapsed: 79 minutes, 25 seconds
 
 Spatial commit
 ```
-commit 938ece742dcfef88ac5745e3710f7e559c4fe9f9
-Merge: b2511a2 d106477
+commit 2ff9ac228f2c11e7da98beebeb34ca6ef6963ec8
+Merge: 8f0043a f235ac6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 17:56:36 2017 -0700
+Date:   Sat Aug 5 18:11:52 2017 -0700
 
-    Merge remote-tracking branch 'origin/retime' into pre-master
+    Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit d106477555b66512f5d82a649a999fd1989dde6c
+commit f235ac684decc8bebc526358d1d2c20b6cccba0b
+Merge: 92361fa 8d03741
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 17:54:34 2017 -0700
+Date:   Sat Aug 5 18:02:20 2017 -0700
 
-    remove ottawa
+    Merge remote-tracking branch 'origin/develop' into retime
+
+commit 8d037418c2b9020361f26218f742a4ce8b7d1534
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Aug 5 17:59:43 2017 -0700
+
+    dont wait fro slow servers
 
 M	bin/run_regression.sh
 
-commit c6e88dc4709c3bbbb7c1ab7e8d9f96e754e0cf4c
-Merge: fd8526c 6d53777
+commit e5d084317d86e27a931a384cad0100d8d51bbc66
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 17:52:32 2017 -0700
+Date:   Sat Aug 5 17:54:14 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into syncMem
+    update readme and fix some apps
 
-commit 6d537772801a7740827ce6c844ea185058953a64
+M	README.md
+M	apps
+
+commit 375e6532728ad4c7290a3ab93fbd1925da8c4adf
+Merge: e6828ec b8ffb59
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 17:52:20 2017 -0700
+Date:   Sat Aug 5 17:34:11 2017 -0700
 
-    update
+    Merge remote-tracking branch 'origin/develop' into fpga
 
-M	bin/regression_functions.sh
+commit e6828ec0a2d9f3c0fb9669ca12a1b511a12e0019
+Merge: c682275 6e27f6f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Aug 5 17:33:47 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
+
+commit c68227583598f7ade7010eeae8f6fcdf3101d63d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Aug 5 17:32:20 2017 -0700
+
+    weigh regression test packets appropriately
+
 M	bin/run_regression.sh
 
-commit 301081c67429ab48d34d7804f4e5e783a09db359
-Merge: 5574a68 9890249
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 16:29:16 2017 -0700
-
-    merge
-
-commit 5574a68650a90be625dcef9a074b4e98847c422a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 16:27:51 2017 -0700
-
-    fix gemm retime hang with much better stream child signals
-
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-
-commit 9890249d4b7a45af790f842ee36ad4863735e44c
-Merge: baafb81 d7cdaf0
+commit b8ffb59a88b6719ce4fa85f4d19a1986b5e237b4
+Merge: f0aeb85 6e27f6f
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Aug 3 15:41:42 2017 -0700
+Date:   Sat Aug 5 17:29:11 2017 -0700
 
     Merge branch 'develop' of github.com:stanford-ppl/spatial-lang into develop
 
-commit baafb81d6c7e1115808cb12c41471a4b3a3858a8
+commit f0aeb850d8147ed14a286ac02ac0ba4d47041584
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Aug 3 15:41:37 2017 -0700
+Date:   Sat Aug 5 17:28:57 2017 -0700
 
-    Fixes to retiming for cycles
+    major fix to a really stupid mistake in retiming
 
-M	apps
 M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRHackyLatencyAnalyzer.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRHackyModelingTraversal.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
 M	spatial/core/src/spatial/utils.scala
 
-commit fd8526c2dd7d628a94a0e526e5a80e7324db0bc6
-Merge: 7ab87c6 50839c0
+commit 04f9f224d21e0bf1867b97d6b536f35d66ac9da4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 00:59:24 2017 -0700
+Date:   Sat Aug 5 17:25:39 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into syncMem
-
-commit 50839c0336bdb71e842cd0d194be38c832f37f3f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 00:58:20 2017 -0700
-
-    fix a few typos from before
+    add complete regression test button
 
 M	bin/regression_functions.sh
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/src/spatial/SpatialArgParser.scala
-
-commit 7ab87c6bde0a03302fe89c98c9e2754ed1792ab7
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 00:15:09 2017 -0700
-
-    include syncmem flag
-
-M	bin/regression_functions.sh
-
-commit 6b7fb70a8b2eeb195434f850eaf6c78d1c7bd383
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 3 00:13:07 2017 -0700
-
-    syncmem works for memtest1d
-
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/src/spatial/SpatialArgParser.scala
-M	spatial/core/src/spatial/SpatialConfig.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -254,24 +224,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit cd1cc9258e9c8fe69ece0f9f43b3b7fcb01c6992
-Merge: 6290ecb 086ccb0
+commit ecdbdab257fa701efc2431af6b338c5b7ed9f552
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 2 19:32:50 2017 -0700
+Date:   Sat Aug 5 17:53:55 2017 -0700
 
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+    fix apps
 
-commit 086ccb00a37f2475eb2f790e0669f98c7e0a3763
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 2 16:34:54 2017 -0700
-
-    Char for SRAM
-
-M	src/UnitTests.scala
+M	src/Classics.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-03_23-34-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 938ec | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- cd1cc
+Creation Time- 2017-08-05_18-11-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- pre-master | Spatial- 2ff9a | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- ecdbd
