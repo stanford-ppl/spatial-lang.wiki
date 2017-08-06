@@ -1,5 +1,5 @@
 Compile times (in seconds) by commit (0 = failure)
-times, 0, 16.0190, 15.9160, 15.8760, 16.4420, 15.8760, 16.6570, 16.2340, 16.6360, 15.7660, 14.7650, 15.4390, 15.0470, 0, 16.3640, 16.3460, 15.0730, 0, 14.6290, 18.1350, 18.6170, 18.1120, 18.5880, 18.3410, 16.8960
+times, 0, 16.0190, 15.9160, 15.8760, 16.4420, 15.8760, 16.6570, 16.2340, 16.6360, 15.7660, 14.7650, 15.4390, 15.0470, 0, 16.3640, 16.3460, 15.0730, 0, 14.6290, 18.1350, 18.6170, 18.1120, 18.5880, 18.3410, 16.8960, 0
 Spatial 23f08 | Argon 14fc4 
 Spatial cf581 | Argon 14fc4 
 Spatial c1946 | Argon 14fc4 
@@ -24,3 +24,4 @@ Spatial b2511 | Argon 45eda | Virtualized 1a5ad | Spatial-apps cd1cc
 Spatial 938ec | Argon 45eda | Virtualized 1a5ad | Spatial-apps cd1cc
 Spatial 938ec | Argon 45eda | Virtualized 1a5ad | Spatial-apps cd1cc
 Spatial 2ff9a | Argon 45eda | Virtualized 1a5ad | Spatial-apps ecdbd
+Spatial bea11 | Argon 45eda | Virtualized 1a5ad | Spatial-apps ecdbd
