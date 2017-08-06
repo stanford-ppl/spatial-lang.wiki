@@ -1,5 +1,5 @@
 
-Time elapsed: 76 minutes, 21 seconds
+Time elapsed: 76 minutes, 23 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -13,7 +13,6 @@ Time elapsed: 76 minutes, 21 seconds
 **pass.6_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
 **pass.5_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
 **pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
-**pass.3_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
 **pass.31_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
 **pass.30_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
 **pass.2_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SHA1.csv)  
@@ -39,6 +38,7 @@ Time elapsed: 76 minutes, 21 seconds
 **pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+<----failed_execution_validation.3_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
 
 
 # SPARSE:
@@ -122,13 +122,13 @@ Time elapsed: 76 minutes, 21 seconds
 
 Spatial commit
 ```
-commit 62e325c8f34e13df364175b2d58d8227610238e5
+commit 8d037418c2b9020361f26218f742a4ce8b7d1534
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 10:05:44 2017 -0700
+Date:   Sat Aug 5 17:59:43 2017 -0700
 
-    auto merge
+    dont wait fro slow servers
 
-M	apps
+M	bin/run_regression.sh
 ```
 
 Argon commit
@@ -155,12 +155,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 139e0990568c4a70bbbfef789426b06980aa7495
+commit ecdbdab257fa701efc2431af6b338c5b7ed9f552
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Aug 4 19:40:15 2017 -0700
+Date:   Sat Aug 5 17:53:55 2017 -0700
 
-    gemm back to normal
+    fix apps
 
+M	src/Classics.scala
 M	src/MachSuite.scala
 ```
 
@@ -168,4 +169,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-05_10-05-49q | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 62e32 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- 139e0
+Creation Time- 2017-08-05_18-00-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 8d037 | Argon- 45eda | Virtualized- 1a5ad | Spatial-apps- ecdbd
