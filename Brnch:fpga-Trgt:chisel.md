@@ -1,5 +1,5 @@
 
-Time elapsed: 5 minutes, 19 seconds
+Time elapsed: 5 minutes, 29 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -171,4 +171,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-07_11-52-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- b615d | Argon- 0b387 | Virtualized- 1a5ad | Spatial-apps- 87047
+Creation Time- 2017-08-07_12-49-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- b615d | Argon- 0b387 | Virtualized- 1a5ad | Spatial-apps- 87047
