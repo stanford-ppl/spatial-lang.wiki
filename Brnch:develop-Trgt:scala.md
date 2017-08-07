@@ -1,5 +1,5 @@
 
-Time elapsed: 77 minutes, 17 seconds
+Time elapsed: 76 minutes, 24 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,13 +122,23 @@ Time elapsed: 77 minutes, 17 seconds
 
 Spatial commit
 ```
-commit b5dafb314e49d7c62a9db4bf8df62822315b0708
+commit 90f8d598c73b2d7bf705d0150556e7f44c0234d4
+Merge: ea825ff 60a4136
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Aug 7 00:39:38 2017 -0700
+Date:   Mon Aug 7 14:05:09 2017 -0700
 
-    bigger timeout
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+commit 60a413658335dd7510f85c1ff947ea7c59a90f95
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Aug 7 14:03:44 2017 -0700
+
+    fix templates
+
+M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/bigIP/BigIPSim.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -168,4 +178,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-07_00-44-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- b5daf | Argon- 0b387 | Virtualized- 1a5ad | Spatial-apps- 87047
+Creation Time- 2017-08-07_14-05-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 90f8d | Argon- 0b387 | Virtualized- 1a5ad | Spatial-apps- 87047
