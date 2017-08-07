@@ -1,5 +1,5 @@
 
-Time elapsed: 131 minutes, 39 seconds
+Time elapsed: 132 minutes, 21 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,26 +122,24 @@ Time elapsed: 131 minutes, 39 seconds
 
 Spatial commit
 ```
-commit 737bdddcd48aba574e7b593cf2113fac44cd8a3f
+commit b5dafb314e49d7c62a9db4bf8df62822315b0708
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Aug 6 00:33:33 2017 -0700
+Date:   Mon Aug 7 00:39:38 2017 -0700
 
-    fix combinde file dir
+    bigger timeout
 
-M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
 ```
 
 Argon commit
 ```
-commit c1f4f9fc34c7da3496bad6d762ad5c6573f46fe5
+commit 0b38736b6c781781680de1428a4c57e4aa4fecc3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 20:38:19 2017 -0700
+Date:   Sun Aug 6 16:20:38 2017 -0700
 
-    change *, /, % operations to our own
+    fix alphaconv renaming with chained delays
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenFltPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -157,13 +155,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ecdbdab257fa701efc2431af6b338c5b7ed9f552
+commit 8704799b2823bca4aa830baa1e18122166c69a00
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 17:53:55 2017 -0700
+Date:   Sun Aug 6 10:17:14 2017 -0700
 
-    fix apps
+    use aes that compiles faster
 
-M	src/Classics.scala
 M	src/MachSuite.scala
 ```
 
@@ -171,4 +168,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-06_10-17-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 737bd | Argon- c1f4f | Virtualized- 1a5ad | Spatial-apps- ecdbd
+Creation Time- 2017-08-07_00-41-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- b5daf | Argon- 0b387 | Virtualized- 1a5ad | Spatial-apps- 87047
