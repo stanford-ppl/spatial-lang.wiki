@@ -1,5 +1,5 @@
 
-Time elapsed: 79 minutes, 35 seconds
+Time elapsed: 94 minutes, 4 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,18 +7,18 @@ Time elapsed: 79 minutes, 35 seconds
 
 
 
-**pass.9_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD.csv)  
-**pass.8_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Gibbs_Ising2D.csv)  
-**pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GDA.csv)  
-**pass.6_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
-**pass.5_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
-**pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
-**pass.3_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
-**pass.31_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProduct.csv)  
-**pass.30_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_OuterProduct.csv)  
-**pass.2_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SHA1.csv)  
-**pass.29_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
-**pass.28_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
+**pass.9_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
+**pass.8_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD.csv)  
+**pass.7_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Gibbs_Ising2D.csv)  
+**pass.6_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_GDA.csv)  
+**pass.5_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Differentiator.csv)  
+**pass.4_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_EdgeDetector.csv)  
+**pass.3_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Convolution_FPGA.csv)  
+**pass.31_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_inner.csv)  
+**pass.30_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_MatMult_outer.csv)  
+**pass.2_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Kmeans.csv)  
+**pass.29_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_DotProduct.csv)  
+**pass.28_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_OuterProduct.csv)  
 **pass.27_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Transpose.csv)  
 **pass.26_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_FFT_Strided.csv)  
 **pass.25_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Backprop.csv)  
@@ -35,9 +35,9 @@ Time elapsed: 79 minutes, 35 seconds
 **pass.15_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Stencil2D.csv)  
 **pass.14_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_Viterbi.csv)  
 **pass.13_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_AES.csv)  
-**pass.12_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BTC.csv)  
-**pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
-**pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SGD_minibatch.csv)  
+**pass.12_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SHA1.csv)  
+**pass.11_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_BTC.csv)  
+**pass.10_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_TPCHQ6.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_scala_SYRK_col.csv)  
 
 
@@ -122,65 +122,74 @@ Time elapsed: 79 minutes, 35 seconds
 
 Spatial commit
 ```
-commit 57e56fe973eae93e91ce6d8376720901e3e27f4c
-Merge: 0b75598 8b25291
+commit d7d0859d61a24a42fe5507030cedbc96fadf3873
+Merge: a177fd6 b5dafb3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Aug 6 10:19:59 2017 -0700
+Date:   Mon Aug 7 00:46:08 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 8b252916cc47b3edd74768f23070c6f4fe5f3466
+commit b5dafb314e49d7c62a9db4bf8df62822315b0708
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Aug 6 10:19:22 2017 -0700
+Date:   Mon Aug 7 00:39:38 2017 -0700
 
-    auto merge
+    bigger timeout
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
 
-commit 17c9890ad49a102599412060c04c3813836ef3fe
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Aug 6 06:22:41 2017 -0700
+commit fe476cb923b370f228db17a87669f49c64ef8bd4
+Merge: b805e5c 328994d
+Author: raghu <raghup17@gmail.com>
+Date:   Mon Aug 7 00:19:53 2017 -0700
 
-    ...
+    Merge branch 'develop' into develop_aws_2
 
-M	spatial/core/src/spatial/models/characterization/Characterization.scala
+commit b805e5c43945fd44979c8cddf3b40047c484168d
+Author: raghu <raghup17@gmail.com>
+Date:   Mon Aug 7 00:18:09 2017 -0700
 
-commit 2d90f5805bb36a8f28ecb010ac418d3fbcbb9d19
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Aug 6 06:10:04 2017 -0700
+    Add support for target-specific IP core generation for mod.
+    Also, use combinational verilog divide and mod when the divisor is a
+    constant. Currently divides and mods are modeled as 16-cycle pipelined
+    operations.
 
-    Allow skipping in characterization
+M	spatial/core/resources/chiselgen/template-level/fringeHW/bigIP/BigIP.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/bigIP/BigIPSim.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/bigIP/BigIPZynq.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/bigIP/ZynqBlackBoxes.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 
-M	spatial/core/src/spatial/models/characterization/Characterization.scala
+commit 4622e5910f1fa13c92b55489045248931bb9d126
+Merge: e7a50ca fd78a20
+Author: raghu <raghup17@gmail.com>
+Date:   Sun Aug 6 19:56:21 2017 -0700
 
-commit 3aff72521431b3b537e305a4cd10e6d8bed1a553
-Merge: 88c3b88 e04eb5c
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Aug 6 06:00:46 2017 -0700
+    Merge branch 'develop' into develop_aws_2
+    
+    Conflicts:
+    	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 
-    Merge branch 'develop' of github.com:stanford-ppl/spatial-lang into develop
+commit e7a50ca4eebe44d16321f0da18efa44259124e97
+Author: raghu <raghup17@gmail.com>
+Date:   Sun Aug 6 19:50:06 2017 -0700
 
-commit 88c3b88abe9a8f864771b1b5d48e9973e88b1d3d
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Aug 6 06:00:38 2017 -0700
+    Prepare to run timing experiments
 
-    ..stupid mistake in Fringe characterization
-
-M	spatial/core/src/spatial/models/characterization/Characterization.scala
-M	spatial/core/src/spatial/models/characterization/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
 ```
-commit c1f4f9fc34c7da3496bad6d762ad5c6573f46fe5
+commit 0b38736b6c781781680de1428a4c57e4aa4fecc3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Aug 5 20:38:19 2017 -0700
+Date:   Sun Aug 6 16:20:38 2017 -0700
 
-    change *, /, % operations to our own
+    fix alphaconv renaming with chained delays
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenFltPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -209,4 +218,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-06_10-20-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- retime | Spatial- 57e56 | Argon- c1f4f | Virtualized- 1a5ad | Spatial-apps- 87047
+Creation Time- 2017-08-07_00-46-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- d7d08 | Argon- 0b387 | Virtualized- 1a5ad | Spatial-apps- 87047
