@@ -1,0 +1,87 @@
+000 ▁ = failed_app_initialized
+000 ▂ = failed_app_not_written 
+000 ▃ = failed_app_spatial_compile 
+000 ▄ = failed_compile_backend_crash or failed_compile_cpp_crash  
+000 ▅ = failed_execution_backend_crash  
+000 ▆ = failed_execution_nonexistent_validation  
+000 ▇ = failed_execution_validation  
+000 █ = Success
+000 □ = unknown
+00  KEY:
+1
+1
+1
+1 
+Dense:
+Dense|AES                                         ,,█
+Dense|Backprop                                    ,,█
+Dense|EdgeDetector                                ,,█
+Dense|FFT_Strided                                 ,,█
+Dense|GEMM_Blocked                                ,,█
+Dense|Gibbs_Ising2D                               ,,█
+Dense|Kmeans                                      ,,█
+Dense|KMP                                         ,,▆
+Dense|MatMult_inner                               ,,█
+Dense|MatMult_outer                               ,,█
+Dense|MD_Grid                                     ,,█
+Dense|NW                                          ,,█
+Dense|SHA1                                        ,,█
+Dense|Sort_Merge                                  ,,█
+Dense|Stencil3D                                   ,,█
+Dense|TPCHQ6                                      ,,█
+Dense|Viterbi                                     ,,█
+Sparse:
+Sparse|BFS_Queue                                  ,,█
+Sparse|GatherStore                                ,,█
+Sparse|PageRank                                   ,,█
+Sparse|ScatterGather                              ,,█
+Sparse|SPMV_CRS                                   ,,█
+Unit:
+Unit|ArbitraryLambda                              ,,█
+Unit|BasicCondFSM                                 ,,█
+Unit|BasicFSM                                     ,,█
+Unit|BlockReduce1D                                ,,█
+Unit|BlockReduce2D                                ,,█
+Unit|BubbledWriteTest                             ,,█
+Unit|ChangingCtrMax                               ,,█
+Unit|CtrlEnable                                   ,,█
+Unit|DeviceMemcpy                                 ,,█
+Unit|DiagBanking                                  ,,█
+Unit|DotProductFSM                                ,,█
+Unit|FifoLoad                                     ,,█
+Unit|FifoLoadStore                                ,,█
+Unit|FifoPushPop                                  ,,█
+Unit|FifoStackFSM                                 ,,█
+Unit|FixPtInOutArg                                ,,█
+Unit|FixPtMem                                     ,,█
+Unit|FloatBasics                                  ,,█
+Unit|InOutArg                                     ,,█
+Unit|LaneMaskPar                                  ,,█
+Unit|LUTTest                                      ,,█
+Unit|MaskedWrite                                  ,,█
+Unit|Memcpy2D                                     ,,█
+Unit|MemTest1D                                    ,,█
+Unit|MemTest2D                                    ,,█
+Unit|MixedIOTest                                  ,,█
+Unit|MultiplexedWriteTest                         ,,█
+Unit|MultiWriteBuffer                             ,,█
+Unit|Niter                                        ,,█
+Unit|ParFifoLoad                                  ,,█
+Unit|SequentialWrites                             ,,█
+Unit|SimpleFold                                   ,,█
+Unit|SimpleMemReduce                              ,,█
+Unit|SimpleReduce                                 ,,█
+Unit|SimpleSequential                             ,,█
+Unit|SimpleTileLoadStore                          ,,█
+Unit|SingleFifoLoad                               ,,█
+Unit|SpecialMath                                  ,,█
+Unit|SSV1D                                        ,,█
+Unit|SSV2D                                        ,,█
+Unit|StackLoadStore                               ,,█
+Unit|Tensor3D                                     ,,█
+Unit|Tensor4D                                     ,,█
+Unit|Tensor5D                                     ,,█
+Unit|UnalignedLd                                  ,,█
+Unit|UniqueParallelLoad                           ,,█
+Z Latest Update: 2017-08-06_16-26-20
+ZZ 2017-08-06_17-26-59 - Spatial 2ef5d | Argon 0b387 | Virtualized 1a5ad | Spatial-apps 9b825
