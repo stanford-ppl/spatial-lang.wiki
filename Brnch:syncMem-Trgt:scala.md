@@ -1,5 +1,5 @@
 
-Time elapsed: 138 minutes, 21 seconds
+Time elapsed: 137 minutes, 30 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -122,70 +122,34 @@ Time elapsed: 138 minutes, 21 seconds
 
 Spatial commit
 ```
-commit ecec3451e6981b72ae4bfc739c435344e316012e
-Merge: 95fbfb0 d7d0859
+commit e141da7b4ca21e4ed42765b26d9d40026d9491ee
+Merge: 5ea432e 146a7f6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Aug 7 00:47:24 2017 -0700
+Date:   Mon Aug 7 15:07:56 2017 -0700
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit d7d0859d61a24a42fe5507030cedbc96fadf3873
-Merge: a177fd6 b5dafb3
+commit 146a7f616763372fe3d9f2e47cc2693006db5ba3
+Merge: 4bf4f0e 1a8ec57
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Aug 7 00:46:08 2017 -0700
+Date:   Mon Aug 7 15:05:56 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit b5dafb314e49d7c62a9db4bf8df62822315b0708
+commit 1a8ec57943303b632f84581f366293bd244a7582
+Merge: 90f8d59 a10e212
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Aug 7 00:39:38 2017 -0700
+Date:   Mon Aug 7 15:04:27 2017 -0700
 
-    bigger timeout
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+commit a10e2120e7a984980f76858e8cf65ce0a75db8dd
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Aug 7 15:04:15 2017 -0700
 
-commit fe476cb923b370f228db17a87669f49c64ef8bd4
-Merge: b805e5c 328994d
-Author: raghu <raghup17@gmail.com>
-Date:   Mon Aug 7 00:19:53 2017 -0700
+    fix retime bug when max_retime is so long that it interferes with first stage of app
 
-    Merge branch 'develop' into develop_aws_2
-
-commit b805e5c43945fd44979c8cddf3b40047c484168d
-Author: raghu <raghup17@gmail.com>
-Date:   Mon Aug 7 00:18:09 2017 -0700
-
-    Add support for target-specific IP core generation for mod.
-    Also, use combinational verilog divide and mod when the divisor is a
-    constant. Currently divides and mods are modeled as 16-cycle pipelined
-    operations.
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/bigIP/BigIP.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/bigIP/BigIPSim.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/bigIP/BigIPZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/bigIP/ZynqBlackBoxes.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-
-commit 4622e5910f1fa13c92b55489045248931bb9d126
-Merge: e7a50ca fd78a20
-Author: raghu <raghup17@gmail.com>
-Date:   Sun Aug 6 19:56:21 2017 -0700
-
-    Merge branch 'develop' into develop_aws_2
-    
-    Conflicts:
-    	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-
-commit e7a50ca4eebe44d16321f0da18efa44259124e97
-Author: raghu <raghup17@gmail.com>
-Date:   Sun Aug 6 19:50:06 2017 -0700
-
-    Prepare to run timing experiments
-
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -232,4 +196,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-08-07_00-47-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- syncMem | Spatial- ecec3 | Argon- a5302 | Virtualized- 1a5ad | Spatial-apps- 87047
+Creation Time- 2017-08-07_15-08-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- syncMem | Spatial- e141d | Argon- a5302 | Virtualized- 1a5ad | Spatial-apps- 87047
