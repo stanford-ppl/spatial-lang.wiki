@@ -108,7 +108,7 @@ Unit|Tensor4D                                     ,,██▁██████
 Unit|Tensor5D                                     ,,██▁██████
 Unit|UnalignedLd                                  ,,██▁██████
 Unit|UniqueParallelLoad                           ,,██▁██████
-Z Latest Update: 2017-08-08_23-27-31
+Z Latest Update: 2017-08-09_12-09-31
 ZZ 2017-08-06_19-04-14 - Spatial 2ef5d | Argon 0b387 | Virtualized 1a5ad | Spatial-apps 9b825
 ZZ 2017-08-07_04-02-14 - Spatial b5daf | Argon 0b387 | Virtualized 1a5ad | Spatial-apps 87047
 ZZ 2017-08-07_11-58-03 - Spatial b615d | Argon 0b387 | Virtualized 1a5ad | Spatial-apps 87047
@@ -118,3 +118,4 @@ ZZ 2017-08-08_02-38-38 - Spatial a94ec | Argon 12283 | Virtualized 1a5ad | Spati
 ZZ 2017-08-08_08-41-19 - Spatial 642d4 | Argon 12283 | Virtualized 1a5ad | Spatial-apps 738e5
 ZZ 2017-08-08_16-40-32 - Spatial 794ff | Argon 12283 | Virtualized 1a5ad | Spatial-apps f9887
 ZZ 2017-08-09_02-35-40 - Spatial 88939 | Argon 12283 | Virtualized 1a5ad | Spatial-apps 26a03
+ZZ 2017-08-09_14-16-48 - Spatial 006af | Argon 12283 | Virtualized 1a5ad | Spatial-apps 0f336
