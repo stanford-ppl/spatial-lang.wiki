@@ -1,5 +1,5 @@
 
-Time elapsed: 74 minutes, 11 seconds
+Time elapsed: 74 minutes, 0 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,118 +130,151 @@ Time elapsed: 74 minutes, 11 seconds
 
 Spatial commit
 ```
-commit a55afdf06e109844d586fe45d20c5fcd134282c5
-Merge: 93207ea a29b352
+commit 55bce5bc2b050f9d86d459e0140efe85bc33274c
+Merge: a55afdf a1cbcfd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 9 14:19:13 2017 -0700
+Date:   Wed Aug 9 18:36:18 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit a29b352a12d5386b1cacf59714aefbc4c2f04ead
-Merge: 006af68 26da309
+commit a1cbcfd0d20b93d2dbd1d814e94c8e43e361b3e0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 9 14:18:56 2017 -0700
+Date:   Wed Aug 9 18:28:59 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    udpate new critical path break
 
-commit 26da309ddcf2d23049190f17a500cf00f2fc9a5a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 9 14:15:08 2017 -0700
-
-    app updates and codegen changes for critical path stuff and collision on struct var names
-
-M	apps
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-
-commit a9e6764c74e9d856d097999bb968489f72971835
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 9 14:14:16 2017 -0700
-
-    break more critical paths like a crusher
-
-M	bin/aws.sh
-M	bin/aws_scraper.py
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-
-commit 006af6874c0bc6ba297453fb03ea06cb607f1534
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 9 12:09:27 2017 -0700
-
-    auto merge
-
-M	apps
-
-commit 3d0e099dc6916221a1e5d406c2be0c647bd004af
-Merge: 75546da a2b1b9f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 9 12:09:26 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 475237ec1c25e7fb2617a3744375d3d0f3c62c5f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 9 12:08:51 2017 -0700
-
-    udpate apps
-
-M	apps
-
-commit a2b1b9ffd44b937296dd7d4606af10bbf3e77354
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 9 12:05:30 2017 -0700
-
-    fix lingering retime optimization bugs in kmeans
-
-M	bin/aws.sh
-M	bin/zynq.sh
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 
-commit 75546daddb2c052376102e411f00d2a90a09b803
-Merge: daca213 88939ef
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 9 02:01:46 2017 -0700
-
-    Merge branch 'develop' of github.com:stanford-ppl/spatial-lang into develop
-
-commit daca2134eabd61b2320596a637c64f51ad2af5f2
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 9 02:01:39 2017 -0700
-
-    really stupid mistake in area model
-
-M	apps
-M	spatial/core/src/spatial/models/AreaModel.scala
-M	spatial/core/src/spatial/models/characterization/Modeling.scala
-M	spatial/core/src/spatial/models/characterization/Regression.scala
-M	spatial/core/src/spatial/models/package.scala
-
-commit fdc76656c3e4dee20338854bd9afaa8e43944f1a
+commit 84aaf11488086759b5967db6912b2785d9b5bd71
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 8 23:21:40 2017 -0700
+Date:   Wed Aug 9 18:22:51 2017 -0700
 
-    update apps
+    update files liste
 
-M	apps
+M	spatial/core/resources/files_list
 
-commit b66b62b1f45788ce68b8cbcd8ad3e6fc0e4c5d25
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 8 21:58:38 2017 -0700
+commit ea0abafd3b5cf28348076529b1fd16f58022762b
+Merge: 2d6d4d5 ee38adf
+Author: raghu <raghup17@gmail.com>
+Date:   Wed Aug 9 17:37:51 2017 -0700
 
-    break another timing path
+    Merge branch 'develop_aws_2' into develop
+    
+    Conflicts:
+    	spatial/core/resources/files_list
 
-M	bin/zynq.sh
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+commit 2d6d4d50467dbc739a4ad685d5fb291370346dbb
+Merge: 32e38db a29b352
+Author: raghu <raghup17@gmail.com>
+Date:   Wed Aug 9 17:21:59 2017 -0700
+
+    Merge branch 'develop' of https://github.com/stanford-ppl/spatial-lang into develop
+
+commit 32e38db577c73833c7145417e4c3875bb2b959c4
+Author: raghu <raghup17@gmail.com>
+Date:   Wed Aug 9 17:21:52 2017 -0700
+
+    Remove clockFreq.tcl. All clock frequency and target are specified in settings.tcl
+
+D	spatial/core/resources/chiselgen/template-level/fringeZynq/build/clockFreq.tcl
+M	spatial/core/resources/files_list
+
+commit a7e51fcd35461c4831688e4446100052b0aba958
+Author: raghu <raghup17@gmail.com>
+Date:   Wed Aug 9 17:20:45 2017 -0700
+
+    Change vivado script to work with other zynq families (zedboard). All settings are now handled in settings.tcl
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/Makefile
+A	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+D	spatial/core/resources/chiselgen/template-level/fringeZynq/build/design_1.v
+D	spatial/core/resources/chiselgen/template-level/fringeZynq/build/design_1_auto_ds_0.xci
+D	spatial/core/resources/chiselgen/template-level/fringeZynq/build/design_1_auto_pc_0.xci
+D	spatial/core/resources/chiselgen/template-level/fringeZynq/build/design_1_auto_pc_1.xci
+D	spatial/core/resources/chiselgen/template-level/fringeZynq/build/design_1_wrapper.v
+D	spatial/core/resources/chiselgen/template-level/fringeZynq/build/proc_sys_reset_0.xci
+A	spatial/core/resources/chiselgen/template-level/fringeZynq/build/settings.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+M	spatial/core/resources/files_list
+
+commit ee38adf147c60e522935cb5fbb47f0742aea41ea
+Merge: 09475f9 01198a4
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Aug 8 02:59:10 2017 -0700
+
+    Merge branch 'develop' into develop_aws_2
+    
+    Conflicts:
+    	spatial/core/resources/files_list
+
+commit 09475f98fed38444cbdfda3d6083b7cfbaa84f6e
+Author: raghu <raghup17@gmail.com>
+Date:   Tue Aug 8 02:51:43 2017 -0700
+
+    Add floating point black boxes
+
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/bigIP/ZynqBlackBoxes.scala
+
+commit fca8106e0a53c0f54b0938a9ec8f1ad6d94f9aff
+Merge: 3fa9e02 4e7adae
+Author: raghu <raghup17@gmail.com>
+Date:   Mon Aug 7 23:41:33 2017 -0700
+
+    Merge branch 'develop_aws_2' of https://github.com/stanford-ppl/spatial-lang into develop_aws_2
+
+commit 3fa9e029efda10fe68cd0cfbfd3992127f208bcb
+Author: raghu <raghup17@gmail.com>
+Date:   Mon Aug 7 23:41:27 2017 -0700
+
+    Register MAG IO for timing
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
+
+commit 4e7adae3c480da6abb47ac7a495e5586bcfb5614
+Author: Raghu Prabhakar <raghup17@gmail.com>
+Date:   Mon Aug 7 23:38:21 2017 -0700
+
+    Create AWS bigIP
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
+
+commit 93f9fe192fd2b0be8763800d8a5fb4bdf9d6d508
+Merge: af0bd06 0d01cfa
+Author: raghu <raghup17@gmail.com>
+Date:   Mon Aug 7 23:25:18 2017 -0700
+
+    Merge branch 'develop' into develop_aws_2
+
+commit af0bd06a1a34897dc631681c53939c99640e35f3
+Merge: fc21300 e0e1820
+Author: raghu <raghup17@gmail.com>
+Date:   Mon Aug 7 23:24:22 2017 -0700
+
+    Merge branch 'develop_aws_2' of https://github.com/stanford-ppl/spatial-lang into develop_aws_2
+
+commit e0e182006f0699e5fa552f7e9755712e20f64dcd
+Author: Raghu Prabhakar <raghup17@gmail.com>
+Date:   Mon Aug 7 23:04:35 2017 -0700
+
+    Add bigIP support for AWS, reusing Zynq code. Add relevant scripts and
+    update Makefile.
+
+M	spatial/core/resources/chiselgen/app-level/Makefile
+A	spatial/core/resources/chiselgen/template-level/fringeAWS/bigIP/BigIPAWS.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/bigIP/ZynqBlackBoxes.scala
+A	spatial/core/resources/cppgen/fringeAWS/build/clockFreq.tcl
+A	spatial/core/resources/cppgen/fringeAWS/build/synth_cl_dram_dma.tcl
+M	spatial/core/resources/files_list
+
+commit fc2130034ecf9b39060889d590802ba02abb4fa0
+Author: raghu <raghup17@gmail.com>
+Date:   Mon Aug 7 22:48:52 2017 -0700
+
+    Report high fanout nets
+
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
 ```
 
 Argon commit
@@ -282,4 +315,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2017-08-09_14-19-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- a55af | Argon- 12283 | Virtualized- 1a5ad | Spatial-apps- af221
+Creation Time- 2017-08-09_18-36-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 55bce | Argon- 12283 | Virtualized- 1a5ad | Spatial-apps- af221
