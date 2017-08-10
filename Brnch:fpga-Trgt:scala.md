@@ -1,5 +1,5 @@
 
-Time elapsed: 70 minutes, 24 seconds
+Time elapsed: 70 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,26 +130,25 @@ Time elapsed: 70 minutes, 24 seconds
 
 Spatial commit
 ```
-commit 26da309ddcf2d23049190f17a500cf00f2fc9a5a
+commit a1cbcfd0d20b93d2dbd1d814e94c8e43e361b3e0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 9 14:15:08 2017 -0700
+Date:   Wed Aug 9 18:28:59 2017 -0700
 
-    app updates and codegen changes for critical path stuff and collision on struct var names
+    udpate new critical path break
 
-M	apps
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
 ```
 
 Argon commit
 ```
-commit 0b38736b6c781781680de1428a4c57e4aa4fecc3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Aug 6 16:20:38 2017 -0700
+commit 12283ce6708ff4e037afe3e670292ad86d8aa068
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Aug 7 23:22:44 2017 -0700
 
-    fix alphaconv renaming with chained delays
+    Added init() methods to CompilerPass
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/ArgonApp.scala
+M	core/src/argon/traversal/CompilerPass.scala
 ```
 
 Virtualized commit
@@ -178,4 +177,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2017-08-09_14-18-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- fpga | Spatial- 26da3 | Argon- 0b387 | Virtualized- 1a5ad | Spatial-apps- af221
+Creation Time- 2017-08-09_18-30-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- fpga | Spatial- a1cbc | Argon- 12283 | Virtualized- 1a5ad | Spatial-apps- af221
