@@ -1,5 +1,5 @@
 
-Time elapsed: 141 minutes, 26 seconds
+Time elapsed: 141 minutes, 57 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,6 +7,7 @@ Time elapsed: 141 minutes, 26 seconds
 
 
 
+**pass.9_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_Blocked.csv)  
 **pass.8_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_NCubed.csv)  
 **pass.7_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_KMP.csv)  
 **pass.6_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_Grid.csv)  
@@ -40,7 +41,6 @@ Time elapsed: 141 minutes, 26 seconds
 **pass.11_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Radix.csv)  
 **pass.10_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Merge.csv)  
 **pass.0_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
-<--------failed_execution_nonexistent_validation.9_GEMM_Blocked[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_GEMM_Blocked.csv)  
 
 
 # SPARSE:
@@ -125,17 +125,13 @@ Time elapsed: 141 minutes, 26 seconds
 
 Spatial commit
 ```
-commit 8b9c42af48651692e7fa696bd1964f825ceb5495
+commit 596fd21010f1ec6045d6304d36026fe15d53abd5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Aug 14 15:58:44 2017 -0700
+Date:   Tue Aug 15 14:43:39 2017 -0700
 
-    udpates
+    fgix sobel and gemm
 
 M	apps
-M	bin/aws.sh
-M	bin/aws_scraper.py
-M	bin/regression_functions.sh
-M	spatial/core/src/spatial/Spatial.scala
 ```
 
 Argon commit
@@ -163,17 +159,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 71f2f4e748a319c45c52cd4e58c7549fe0cdbb53
+commit 932240d3da89076244cbdd83344684b0a011aef9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Aug 14 15:58:13 2017 -0700
+Date:   Tue Aug 15 14:41:42 2017 -0700
 
-    update
+    fix sobeol
 
-M	src/MachSuite.scala
+M	src/Classics.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-14_16-41-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8b9c4 | Argon- 12283 | Virtualized- 1a5ad | Spatial-apps- 71f2f
+Creation Time- 2017-08-15_14-43-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 596fd | Argon- 12283 | Virtualized- 1a5ad | Spatial-apps- 93224
