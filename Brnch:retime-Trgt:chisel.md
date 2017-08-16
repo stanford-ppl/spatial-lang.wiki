@@ -1,5 +1,5 @@
 
-Time elapsed: 259 minutes, 29 seconds
+Time elapsed: 206 minutes, 42 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -37,10 +37,10 @@ Time elapsed: 259 minutes, 29 seconds
 **pass.15_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
 **pass.14_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SHA1.csv)  
 **pass.12_SW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SW.csv)  
+**pass.11_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BTC.csv)  
 **pass.10_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
 <--------failed_execution_nonexistent_validation.13_Sobel[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sobel.csv)  
-<----------------failed_compile_backend_crash.11_BTC[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BTC.csv)  
 
 
 # SPARSE:
@@ -202,4 +202,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2017-08-15_14-48-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 2755e | Argon- 12283 | Virtualized- 1a5ad | Spatial-apps- 93224
+Creation Time- 2017-08-16_09-35-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 2755e | Argon- 12283 | Virtualized- 1a5ad | Spatial-apps- 93224
