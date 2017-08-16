@@ -1,5 +1,5 @@
 
-Time elapsed: 141 minutes, 57 seconds
+Time elapsed: 142 minutes, 37 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -125,13 +125,13 @@ Time elapsed: 141 minutes, 57 seconds
 
 Spatial commit
 ```
-commit 596fd21010f1ec6045d6304d36026fe15d53abd5
+commit d5e205c7cf10ad2f9b2c83f05e8d2571183d562f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 15 14:43:39 2017 -0700
+Date:   Tue Aug 15 14:47:19 2017 -0700
 
-    fgix sobel and gemm
+    make runreg faster
 
-M	apps
+M	bin/run_regression.sh
 ```
 
 Argon commit
@@ -172,4 +172,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2017-08-15_14-43-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 596fd | Argon- 12283 | Virtualized- 1a5ad | Spatial-apps- 93224
+Creation Time- 2017-08-16_09-33-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- d5e20 | Argon- 12283 | Virtualized- 1a5ad | Spatial-apps- 93224
