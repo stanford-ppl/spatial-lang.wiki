@@ -1,5 +1,5 @@
 
-Time elapsed: 486 minutes, 0 seconds
+Time elapsed: 467 minutes, 36 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -216,4 +216,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2017-08-15_14-48-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- syncMem | Spatial- 4e763 | Argon- 7bc09 | Virtualized- 1a5ad | Spatial-apps- 93224
+Creation Time- 2017-08-16_09-35-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- syncMem | Spatial- 4e763 | Argon- 7bc09 | Virtualized- 1a5ad | Spatial-apps- 93224
