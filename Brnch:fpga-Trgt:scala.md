@@ -1,5 +1,5 @@
 
-Time elapsed: 141 minutes, 37 seconds
+Time elapsed: 142 minutes, 39 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -126,49 +126,14 @@ Time elapsed: 141 minutes, 37 seconds
 
 Spatial commit
 ```
-commit c54c25a0af33a1d4a84d1faf919591ea1e9181ca
-Merge: 35c98c5 ed390fe
+commit e046376988868481b11e9cd42088f375820c1bee
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 17 12:02:08 2017 -0700
+Date:   Fri Aug 18 16:50:14 2017 -0700
 
-    fix bug with boolean wire in emitValids
+    fix bugs in first attempt to revive verilator
 
-commit ed390fe8f75bf62e416ebb62b7c32a70fca6064e
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 16 19:48:41 2017 -0700
-
-    Fix unit pipe insertion / level analysis of Switch
-
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/analysis/PipeLevelAnalyzer.scala
-M	spatial/core/src/spatial/transform/SwitchTransformer.scala
-M	spatial/core/src/spatial/transform/UnitPipeTransformer.scala
-M	spatial/core/src/spatial/utils.scala
-
-commit d9ef6ba3481c483e8ab62d8c5744aefda5b30bba
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 16 17:42:20 2017 -0700
-
-    sync
-
-M	apps
-M	argon
-M	build.sbt
-
-commit 78b20985923954baea228183d2cb6061fddc078d
-Merge: af3a5b7 d5e205c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 15 14:47:30 2017 -0700
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit af3a5b76c2b19b428a238aa453faab0cebe57ff4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Aug 14 16:42:09 2017 -0700
-
-    auto merge
-
-M	apps
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 ```
 
 Argon commit
@@ -219,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-08-17_14-38-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- c54c2 | Argon- 1248e | Virtualized- 1a5ad | Spatial-apps- bfbf1
+Creation Time- 2017-08-18_20-39-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- e0463 | Argon- 1248e | Virtualized- 1a5ad | Spatial-apps- bfbf1
