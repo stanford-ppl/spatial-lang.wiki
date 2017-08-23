@@ -1,5 +1,5 @@
 
-Time elapsed: 76 minutes, 0 seconds
+Time elapsed: 76 minutes, 35 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -127,66 +127,61 @@ Time elapsed: 76 minutes, 0 seconds
 
 Spatial commit
 ```
-commit f5eae8163f8cbda38c6ebf537ea1a65d18cc2c47
-Merge: 2755e35 ce43249
+commit 249f6e566a50ea35ef6b38bf27791790a511cfce
+Merge: 489e3b9 dd30891
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 17 14:39:12 2017 -0700
+Date:   Tue Aug 22 15:45:39 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit ce43249bd52f44ad339d1a26169f0be40a7ff908
+commit dd30891ddc7af0a7764507d448f8ec0579674c88
+Merge: 263ed56 6725592
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 17 14:38:50 2017 -0700
+Date:   Tue Aug 22 15:45:19 2017 -0700
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	apps
-
-commit c54c25a0af33a1d4a84d1faf919591ea1e9181ca
-Merge: 35c98c5 ed390fe
+commit 672559226e5f8f0821d42934a41c812adf08eff6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 17 12:02:08 2017 -0700
+Date:   Tue Aug 22 15:44:57 2017 -0700
 
-    fix bug with boolean wire in emitValids
+    remove cmemnt
 
-commit ed390fe8f75bf62e416ebb62b7c32a70fca6064e
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 16 19:48:41 2017 -0700
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 
-    Fix unit pipe insertion / level analysis of Switch
-
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/analysis/PipeLevelAnalyzer.scala
-M	spatial/core/src/spatial/transform/SwitchTransformer.scala
-M	spatial/core/src/spatial/transform/UnitPipeTransformer.scala
-M	spatial/core/src/spatial/utils.scala
-
-commit d9ef6ba3481c483e8ab62d8c5744aefda5b30bba
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 16 17:42:20 2017 -0700
-
-    sync
-
-M	apps
-M	argon
-M	build.sbt
-
-commit 35c98c545d963b233fa1bd82f328d624fb7ad3ae
+commit 91510babf98583cf3367061bc288bcfaf513395a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 16 11:08:06 2017 -0700
+Date:   Tue Aug 22 15:12:37 2017 -0700
 
-    fix unaligend fifo per issue #209
+    remove bad error
 
-M	apps
-M	argon
-M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+
+commit dc432c43af3e75624b7444d23481a47bc07e22e1
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Aug 22 15:03:30 2017 -0700
+
+    cosmetic change for error
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+
+commit 6e1867badcab2085df59417e8f7cc584ea21f997
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Aug 22 15:02:41 2017 -0700
+
+    add new crash for unused argins
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+
+commit fc2a8387869a32bd30b089d98fdc0bd62a14215a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Aug 22 15:01:33 2017 -0700
+
+    fix issue with bug #211 misquoting constant bools and fix incorrect usage of UnitPipe en signals
+
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/lang/cake/Aliases.scala
-M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
-M	spatial/core/src/spatial/utils.scala
 ```
 
 Argon commit
@@ -223,19 +218,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 930c678239126bce673a4d91ab72d87243ef0d26
+commit 6afe366bc3b4dd05537338666c3680ea80e4c17c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 17 14:38:15 2017 -0700
+Date:   Fri Aug 18 20:38:54 2017 -0700
 
-    fix kmp
+    remove decompression from reg
 
 M	src/CHStone.scala
-M	src/Classics.scala
-M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-17_14-39-16 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- f5eae | Argon- 1248e | Virtualized- 1a5ad | Spatial-apps- 930c6
+Creation Time- 2017-08-22_15-45-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 249f6 | Argon- 1248e | Virtualized- 1a5ad | Spatial-apps- 6afe3
