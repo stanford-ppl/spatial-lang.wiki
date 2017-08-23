@@ -1,5 +1,5 @@
 
-Time elapsed: 223 minutes, 32 seconds
+Time elapsed: 218 minutes, 52 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,20 +14,20 @@ Time elapsed: 223 minutes, 32 seconds
 **pass.5_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Stencil3D.csv)  
 **pass.4_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Stencil2D.csv)  
 **pass.3_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Viterbi.csv)  
-**pass.34_Sobel**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sobel.csv)  
-**pass.33_SW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SW.csv)  
-**pass.32_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BTC.csv)  
-**pass.31_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_TPCHQ6.csv)  
-**pass.30_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SGD_minibatch.csv)  
+**pass.35_Sobel**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sobel.csv)  
+**pass.34_SW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SW.csv)  
+**pass.33_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BTC.csv)  
+**pass.32_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_TPCHQ6.csv)  
+**pass.31_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SGD_minibatch.csv)  
+**pass.30_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SGD.csv)  
 **pass.2_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_AES.csv)  
-**pass.29_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SGD.csv)  
-**pass.28_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Gibbs_Ising2D.csv)  
-**pass.27_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GDA.csv)  
-**pass.26_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Differentiator.csv)  
-**pass.25_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_EdgeDetector.csv)  
-**pass.24_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Convolution_FPGA.csv)  
-**pass.23_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Kmeans.csv)  
-**pass.22_JPEG_Markers**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_JPEG_Markers.csv)  
+**pass.29_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Gibbs_Ising2D.csv)  
+**pass.28_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GDA.csv)  
+**pass.27_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Differentiator.csv)  
+**pass.26_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_EdgeDetector.csv)  
+**pass.25_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Convolution_FPGA.csv)  
+**pass.24_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Kmeans.csv)  
+**pass.23_JPEG_Decompress**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_JPEG_Decompress.csv)  
 **pass.21_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SHA1.csv)  
 **pass.20_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_TRSM.csv)  
 **pass.1_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MatMult_inner.csv)  
@@ -36,12 +36,13 @@ Time elapsed: 223 minutes, 32 seconds
 **pass.17_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_OuterProduct.csv)  
 **pass.16_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_FFT_Transpose.csv)  
 **pass.15_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_FFT_Strided.csv)  
+**pass.14_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Backprop.csv)  
 **pass.13_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sort_Radix.csv)  
 **pass.12_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sort_Merge.csv)  
 **pass.11_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GEMM_Blocked.csv)  
 **pass.10_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GEMM_NCubed.csv)  
 **pass.0_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MatMult_outer.csv)  
-<--------failed_execution_nonexistent_validation.14_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Backprop.csv)  
+<--------------------failed_app_spatial_compile.22_JPEG_Markers[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_JPEG_Markers.csv)  
 
 
 # UNIT:
@@ -127,68 +128,66 @@ Time elapsed: 223 minutes, 32 seconds
 
 Spatial commit
 ```
-commit 32d77d0c4c1313ab945703d8bca2975c946083e9
-Merge: 4c9221a 249f6e5
+commit b5203a82fce77d0842bcb4724303996502f3e1ed
+Merge: 32d77d0 5970eb0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 22 15:46:52 2017 -0700
+Date:   Wed Aug 23 10:19:33 2017 -0700
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit 249f6e566a50ea35ef6b38bf27791790a511cfce
-Merge: 489e3b9 dd30891
+commit 5970eb0bff02ddb0fbd17e6ba4abaf883660813f
+Merge: 249f6e5 e471179
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 22 15:45:39 2017 -0700
+Date:   Wed Aug 23 10:19:23 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit dd30891ddc7af0a7764507d448f8ec0579674c88
-Merge: 263ed56 6725592
+commit e471179a433d7c06d009269996fef360ce891940
+Merge: dd30891 b0207ed
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 22 15:45:19 2017 -0700
+Date:   Wed Aug 23 10:19:08 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 672559226e5f8f0821d42934a41c812adf08eff6
+commit b0207edf9b28ec69daa1a31786ef75172f460106
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 22 15:44:57 2017 -0700
+Date:   Wed Aug 23 10:18:59 2017 -0700
 
-    remove cmemnt
+    make backprop quicker
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	apps
 
-commit 91510babf98583cf3367061bc288bcfaf513395a
+commit 405726de8b204de5b6bb7164f3a06b929c67f647
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 22 15:12:37 2017 -0700
+Date:   Tue Aug 22 23:51:53 2017 -0700
 
-    remove bad error
+    back to old timeout
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	bin/regression_functions.sh
 
-commit dc432c43af3e75624b7444d23481a47bc07e22e1
+commit a13342048eef2232c2ee81b3dda29610292035d9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 22 15:03:30 2017 -0700
+Date:   Tue Aug 22 23:17:56 2017 -0700
 
-    cosmetic change for error
+    add new jpeg app
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	apps
 
-commit 6e1867badcab2085df59417e8f7cc584ea21f997
+commit ac6ed4e2ff847b30367e22802e3769653a795eb9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 22 15:02:41 2017 -0700
+Date:   Tue Aug 22 22:07:34 2017 -0700
 
-    add new crash for unused argins
+    make tmeuout longer
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	bin/regression_functions.sh
 
-commit fc2a8387869a32bd30b089d98fdc0bd62a14215a
+commit c4b295251c5850589a178f3310b45423ee237784
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 22 15:01:33 2017 -0700
+Date:   Tue Aug 22 18:19:00 2017 -0700
 
-    fix issue with bug #211 misquoting constant bools and fix incorrect usage of UnitPipe en signals
+    fix issue with FSM sequentials per bug #213
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
 ```
 
 Argon commit
@@ -240,17 +239,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6afe366bc3b4dd05537338666c3680ea80e4c17c
+commit a518b1228fd01d30c00aa405a6450fdb5b2dd1f6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Aug 18 20:38:54 2017 -0700
+Date:   Wed Aug 23 10:18:42 2017 -0700
 
-    remove decompression from reg
+    make backprop easier
 
-M	src/CHStone.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-22_23-52-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- syncMem | Spatial- 32d77 | Argon- 17083 | Virtualized- 1a5ad | Spatial-apps- 6afe3
+Creation Time- 2017-08-23_10-19-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- syncMem | Spatial- b5203 | Argon- 17083 | Virtualized- 1a5ad | Spatial-apps- a518b
