@@ -1,5 +1,5 @@
 
-Time elapsed: 145 minutes, 20 seconds
+Time elapsed: 150 minutes, 6 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -13,14 +13,14 @@ Time elapsed: 145 minutes, 20 seconds
 **pass.6_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_Grid.csv)  
 **pass.5_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_KNN.csv)  
 **pass.4_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_NW.csv)  
-**pass.3_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil3D.csv)  
-**pass.34_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
-**pass.33_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
-**pass.32_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
-**pass.31_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
-**pass.30_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
+**pass.35_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
+**pass.34_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
+**pass.33_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_TRSM.csv)  
+**pass.32_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SYRK_col.csv)  
+**pass.31_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_inner.csv)  
+**pass.30_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
 **pass.2_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil2D.csv)  
-**pass.29_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MatMult_outer.csv)  
+**pass.29_JPEG_Decompress**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_JPEG_Decompress.csv)  
 **pass.28_JPEG_Markers**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_JPEG_Markers.csv)  
 **pass.27_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SHA1.csv)  
 **pass.26_Sobel**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sobel.csv)  
@@ -42,6 +42,7 @@ Time elapsed: 145 minutes, 20 seconds
 **pass.11_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Radix.csv)  
 **pass.10_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Merge.csv)  
 **pass.0_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
+<--------failed_execution_nonexistent_validation.3_Stencil3D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil3D.csv)  
 
 
 # SPARSE:
@@ -127,13 +128,13 @@ Time elapsed: 145 minutes, 20 seconds
 
 Spatial commit
 ```
-commit 672559226e5f8f0821d42934a41c812adf08eff6
+commit aae8b3bc9390d9266f6b6c56a61ab154780796c7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Aug 22 15:44:57 2017 -0700
+Date:   Wed Aug 23 19:03:04 2017 -0700
 
-    remove cmemnt
+    fix jpeg
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	apps
 ```
 
 Argon commit
@@ -170,17 +171,42 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6afe366bc3b4dd05537338666c3680ea80e4c17c
+commit bed02e9a44f93debd3797db3341ec6ead0a86afe
+Merge: 1ad5ebb 074f8aa
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Wed Aug 23 18:58:56 2017 -0700
+
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+
+commit 074f8aa02ff6852804006dde629e68ef87d872c9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Aug 18 20:38:54 2017 -0700
+Date:   Wed Aug 23 14:44:45 2017 -0700
 
-    remove decompression from reg
+    ignoreh otfix apps
 
-M	src/CHStone.scala
+M	.gitignore
+
+commit c6059bc76c2f7cd2e9c9e4b52cb2b0913aa0283d
+Merge: 70161a3 bf4f5f1
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Aug 23 14:42:49 2017 -0700
+
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+
+commit 70161a31456b5ed814528e2736d54c0d9b8eba7b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Aug 23 14:42:37 2017 -0700
+
+    add stencile data
+
+A	data/stencil/stencil2d_data.csv
+A	data/stencil/stencil2d_gold.csv
+A	data/stencil/stencil3d_data.csv
+A	data/stencil/stencil3d_gold.csv
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-22_15-45-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 67255 | Argon- 1248e | Virtualized- 1a5ad | Spatial-apps- 6afe3
+Creation Time- 2017-08-23_19-03-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- aae8b | Argon- 1248e | Virtualized- 1a5ad | Spatial-apps- bed02
