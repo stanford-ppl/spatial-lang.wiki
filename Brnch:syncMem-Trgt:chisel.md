@@ -1,5 +1,5 @@
 
-Time elapsed: 193 minutes, 25 seconds
+Time elapsed: 193 minutes, 43 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -128,27 +128,27 @@ Time elapsed: 193 minutes, 25 seconds
 
 Spatial commit
 ```
-commit 6ef82c95e9d801c9be394466950dffc212308969
-Merge: 30e283e 3dc1013
+commit 98f33d1e31f7bbbbee4476f2d6291082d1604da7
+Merge: 6ef82c9 7f4fc4f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 24 18:26:14 2017 -0700
+Date:   Thu Aug 24 18:33:57 2017 -0700
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit 3dc1013277d3aa53e4e8cae3f689d541172fd38f
-Merge: 3f854c5 e8d7db6
+commit 7f4fc4f5dd638fdf3b308e6ad699719efac1e11a
+Merge: 3dc1013 47fa310
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 24 18:25:57 2017 -0700
+Date:   Thu Aug 24 18:33:35 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit e8d7db6ac7f51aa5f627b706a6d79843ccbfb96b
+commit 47fa3105f0d76275851dd8d2b22dbfa96ca947e6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 24 18:25:16 2017 -0700
+Date:   Thu Aug 24 18:32:57 2017 -0700
 
-    fix bin/spatila
+    use https for travis in gitmodules
 
-M	bin/spatial
+M	.gitmodules
 ```
 
 Argon commit
@@ -204,4 +204,4 @@ A	src/.gitignore
 
 
 
-Creation Time- 2017-08-24_18-26-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 6ef82 | Argon- 724f2 | Virtualized- 1a5ad | Spatial-apps- b61c1
+Creation Time- 2017-08-24_18-34-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 98f33 | Argon- 724f2 | Virtualized- 1a5ad | Spatial-apps- b61c1
