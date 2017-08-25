@@ -1,5 +1,5 @@
 
-Time elapsed: 5 minutes, 22 seconds
+Time elapsed: 5 minutes, 39 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -128,209 +128,27 @@ Time elapsed: 5 minutes, 22 seconds
 
 Spatial commit
 ```
-commit f57be44bc0d83f0805908743139cd801ef09fd71
-Merge: f1b71e9 b0e2606
+commit 3f854c54b947a6ffd37fe6f6aee4f533d8d23e36
+Merge: f57be44 ce49ea5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 24 17:31:41 2017 -0700
+Date:   Thu Aug 24 18:16:17 2017 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit b0e26063c9ab87d93865e52bafc98338cf8ede1e
-Merge: 7acf7f6 decf69c
+commit ce49ea5efdecad9abc71304a267ea27e02f3ce5b
+Merge: b0e2606 2f6f09c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 24 17:29:42 2017 -0700
+Date:   Thu Aug 24 18:15:08 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit decf69c234cb1986e629cf5f9e179bdc6e55b306
+commit 2f6f09c62c3ad88ea5ae519b0debd204957c3765
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 24 17:26:12 2017 -0700
+Date:   Thu Aug 24 18:15:00 2017 -0700
 
-    instrumentation hooks done
+    fix bug in instrument script
 
-M	apps
-M	argon
-M	bin/run_regression.sh
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-A	spatial/core/resources/chiselgen/app-level/instrument.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeDE1SoC.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/SpatialArgParser.scala
-M	spatial/core/src/spatial/SpatialConfig.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenUnrolled.scala
-
-commit 7acf7f6ae42ba16b31fd5380eeb0956c4dfab2ca
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Thu Aug 24 12:07:41 2017 -0700
-
-    track apps regression
-
-M	apps
-
-commit 08ceb8e1980ce4960f832404e51673cc9f45de1a
-Merge: ff365eb c5dd841
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Thu Aug 24 12:01:08 2017 -0700
-
-    fix conflict
-
-commit ff365eb1b49e6d4dd218d68c796b8808b12f0a63
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Thu Aug 17 15:11:36 2017 -0700
-
-    uncomment spatial script print
-
-M	bin/spatial
-
-commit f8b147f5ec344a7f60b5462bcd63fb5d80a3c0a1
-Merge: 215be2b ce43249
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Thu Aug 17 14:56:11 2017 -0700
-
-    fix merge conflict
-
-commit 215be2bbd27dff45fa0505f6e2c6d1c037c20b75
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Thu Aug 17 14:52:56 2017 -0700
-
-    refactor pirgen
-
-M	build.sbt
-M	spatial/core/src/spatial/codegen/pirgen/PIR.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRAreaModelHack.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRCodegen.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRDSE.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRGenController.scala
-D	spatial/core/src/spatial/codegen/pirgen/PIRHacks.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIROptimizer.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRPrintout.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRScheduler.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRSplitter.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRTraversal.scala
-M	spatial/core/src/spatial/codegen/pirgen/Partitions.scala
-M	spatial/core/src/spatial/codegen/pirgen/package.scala
-
-commit 9de1b036627edd89f7f2b0ce71ed004189541e3f
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Aug 16 16:48:44 2017 -0700
-
-    add gen-ctags. refactoring
-
-M	bin/gen-ctags
-M	spatial/core/src/spatial/codegen/pirgen/PIR.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRGenController.scala
-M	spatial/core/src/spatial/codegen/pirgen/Partitions.scala
-
-commit 2b20bfdfcfed425748f0f4b017ae127f5a7e9b26
-Merge: b95a643 31a3410
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Aug 16 16:14:55 2017 -0700
-
-    Merge branch 'pir' of github.com:stanford-ppl/spatial-lang into pir
-
-commit b95a6430dd047ce104bd0a2522567f7bb66e5025
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Aug 16 16:14:48 2017 -0700
-
-    add gen-ctags
-
-A	bin/gen-ctags
-
-commit 31a3410979503bc77d1beeb858ea14dd1c1dce8a
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Thu Aug 10 02:55:09 2017 -0700
-
-    bug fixes for pir allocation
-
-M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
-
-commit 3e8a69f8918fb71d3acdb0eb22f8e304df4e3833
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Aug 9 23:14:23 2017 -0700
-
-    fix spatial script
-
-M	apps
-M	bin/spatial
-
-commit 6cf98be9a0b4a6cd007d99deacf8568d5b521053
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Aug 9 23:10:27 2017 -0700
-
-    change simulation timeout limit. remove spatial script print
-
-M	apps
-M	bin/spatial
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-
-commit 406506d4fb871956dfe638a3281a7be16afde0ba
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Aug 9 22:00:56 2017 -0700
-
-    bug fixes to PIR allocation
-
-M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
-
-commit f9acaaecdd35beb6c72f43397b83013b0ef42727
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Aug 9 16:43:50 2017 -0700
-
-    bug fix to sram size
-
-M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
-
-commit 6497ecedf3bbfb67e8d6e407c4d73fd10dd46416
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Aug 9 03:24:42 2017 -0700
-
-    track develop instead for argon
-
-M	argon
-
-commit 23e9c5cdc04f7b44a40cb58cfe7265b0e8cec33e
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Wed Aug 9 02:57:24 2017 -0700
-
-    lower splitting threshold in chisel codegen. Bug fix in partition.
-
-M	.gitmodules
-M	apps
-M	argon
-D	bin/runexp
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRFileGen.scala
-M	spatial/core/src/spatial/codegen/pirgen/Partitions.scala
-
-commit 4b10258df11accf725364641db080318e6ce631b
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Mon Aug 7 23:23:10 2017 -0700
-
-    bug fixes to explict accumulator in Kmeans
-
-M	build.sbt
-M	spatial/core/src/spatial/codegen/pirgen/PIR.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRAreaModelHack.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRFileGen.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRRetiming.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRTraversal.scala
-M	spatial/core/src/spatial/codegen/pirgen/package.scala
-
-commit 193a21e75b3d0d0e10f4cdf4b650727602d49897
-Author: Yaqi Zhang <hsbzyq@gmail.com>
-Date:   Sun Aug 6 00:25:54 2017 -0700
-
-    bug fixes to bank across PMU
-
-M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
+M	spatial/core/resources/chiselgen/app-level/instrument.sh
 ```
 
 Argon commit
@@ -379,4 +197,4 @@ A	src/.gitignore
 
 
 
-Creation Time- 2017-08-24_17-31-47 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- f57be | Argon- 9eb7d | Virtualized- 1a5ad | Spatial-apps- b61c1
+Creation Time- 2017-08-24_18-16-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 3f854 | Argon- 9eb7d | Virtualized- 1a5ad | Spatial-apps- b61c1
