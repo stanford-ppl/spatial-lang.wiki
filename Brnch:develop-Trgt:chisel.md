@@ -1,5 +1,5 @@
 
-Time elapsed: 0 minutes, 13 seconds
+Time elapsed: 0 minutes, 20 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -128,36 +128,20 @@ Time elapsed: 0 minutes, 13 seconds
 
 Spatial commit
 ```
-commit b0e26063c9ab87d93865e52bafc98338cf8ede1e
-Merge: 7acf7f6 decf69c
+commit ce49ea5efdecad9abc71304a267ea27e02f3ce5b
+Merge: b0e2606 2f6f09c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 24 17:29:42 2017 -0700
+Date:   Thu Aug 24 18:15:08 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit decf69c234cb1986e629cf5f9e179bdc6e55b306
+commit 2f6f09c62c3ad88ea5ae519b0debd204957c3765
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 24 17:26:12 2017 -0700
+Date:   Thu Aug 24 18:15:00 2017 -0700
 
-    instrumentation hooks done
+    fix bug in instrument script
 
-M	apps
-M	argon
-M	bin/run_regression.sh
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-A	spatial/core/resources/chiselgen/app-level/instrument.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeDE1SoC.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/SpatialArgParser.scala
-M	spatial/core/src/spatial/SpatialConfig.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenUnrolled.scala
+M	spatial/core/resources/chiselgen/app-level/instrument.sh
 ```
 
 Argon commit
@@ -206,4 +190,4 @@ A	src/.gitignore
 
 
 
-Creation Time- 2017-08-24_17-29-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- develop | Spatial- b0e26 | Argon- 9eb7d | Virtualized- 1a5ad | Spatial-apps- b61c1
+Creation Time- 2017-08-24_18-15-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- develop | Spatial- ce49e | Argon- 9eb7d | Virtualized- 1a5ad | Spatial-apps- b61c1
