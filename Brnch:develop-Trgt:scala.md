@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 18 seconds
+Time elapsed: 85 minutes, 12 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -30,6 +30,7 @@ Time elapsed: 85 minutes, 18 seconds
 **pass.23_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_Grid.csv)  
 **pass.22_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_KNN.csv)  
 **pass.21_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_NW.csv)  
+**pass.20_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil3D.csv)  
 **pass.1_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 **pass.19_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil2D.csv)  
 **pass.18_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Viterbi.csv)  
@@ -42,7 +43,6 @@ Time elapsed: 85 minutes, 18 seconds
 **pass.11_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
 **pass.10_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Gibbs_Ising2D.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
-<--------failed_execution_nonexistent_validation.20_Stencil3D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil3D.csv)  
 
 
 # SPARSE:
@@ -128,65 +128,26 @@ Time elapsed: 85 minutes, 18 seconds
 
 Spatial commit
 ```
-commit c5dd841803547ed13721f8303ea4aad16029819f
-Merge: e471179 aae8b3b
+commit e8d7db6ac7f51aa5f627b706a6d79843ccbfb96b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 23 19:03:46 2017 -0700
+Date:   Thu Aug 24 18:25:16 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    fix bin/spatila
 
-commit aae8b3bc9390d9266f6b6c56a61ab154780796c7
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 23 19:03:04 2017 -0700
-
-    fix jpeg
-
-M	apps
-
-commit 2eab31608ffbbfdf8fa0a79f57d1b471c7f3effc
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 23 13:29:09 2017 -0700
-
-    remove data submodule
-
-M	.gitmodules
-
-commit 040cc10488d648e5956928322dba6629a2325688
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 23 13:26:36 2017 -0700
-
-    make data a directory in apps
-
-M	apps
-
-commit 9e769984b00003c9dc6eeee06fd2fccd4bedf759
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 23 13:23:04 2017 -0700
-
-    add datafiles submodule
-
-M	.gitmodules
+M	bin/spatial
 ```
 
 Argon commit
 ```
-commit 1248e02eb426a2cf3b54d18e112d6ca2ad5d09cc
-Merge: 3ce5889 de9db12
+commit 9eb7db102618585f395bd388d0a59725d2a05c3f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 17 11:47:49 2017 -0700
+Date:   Thu Aug 24 17:24:59 2017 -0700
 
-    Merge remote-tracking branch 'origin/develop' into fpga
+    add instrumentation stuff
 
-commit de9db12f1d38dfcc8cd5c426f3fc51d36c380688
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 16 17:41:06 2017 -0700
-
-    Random updates
-
-M	core/src/argon/lang/Array.scala
-M	core/src/argon/lang/direct/typeclasses/OrderExp.scala
-M	core/src/argon/nodes/Array.scala
-M	core/test/argon/test/IfThenElseTest.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/cppgen/CppCodegen.scala
 ```
 
 Virtualized commit
@@ -202,42 +163,24 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit bed02e9a44f93debd3797db3341ec6ead0a86afe
-Merge: 1ad5ebb 074f8aa
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Wed Aug 23 18:58:56 2017 -0700
+commit b61c16ad557f8e609f5422c50d6897456f677c4d
+Merge: c4c70eb cae0714
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Aug 24 17:24:39 2017 -0700
 
     Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
 
-commit 074f8aa02ff6852804006dde629e68ef87d872c9
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 23 14:44:45 2017 -0700
+commit cae0714e0e794dcb49adf700e9b8c6c0e726a315
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Thu Aug 24 12:07:19 2017 -0700
 
-    ignoreh otfix apps
+    add ignore file
 
-M	.gitignore
-
-commit c6059bc76c2f7cd2e9c9e4b52cb2b0913aa0283d
-Merge: 70161a3 bf4f5f1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 23 14:42:49 2017 -0700
-
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
-
-commit 70161a31456b5ed814528e2736d54c0d9b8eba7b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Aug 23 14:42:37 2017 -0700
-
-    add stencile data
-
-A	data/stencil/stencil2d_data.csv
-A	data/stencil/stencil2d_gold.csv
-A	data/stencil/stencil3d_data.csv
-A	data/stencil/stencil3d_gold.csv
+A	src/.gitignore
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-23_19-03-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- c5dd8 | Argon- 1248e | Virtualized- 1a5ad | Spatial-apps- bed02
+Creation Time- 2017-08-24_18-25-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- e8d7d | Argon- 9eb7d | Virtualized- 1a5ad | Spatial-apps- b61c1
