@@ -1,5 +1,5 @@
 
-Time elapsed: 153 minutes, 58 seconds
+Time elapsed: 154 minutes, 8 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -129,11 +129,11 @@ Time elapsed: 153 minutes, 58 seconds
 
 Spatial commit
 ```
-commit e4b17aa803aa985ceab312b7fdc78a873a1f75ab
+commit ad231820e6f7a0846c6e4c894ecf729ec72b09b0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Aug 25 16:00:50 2017 -0700
+Date:   Mon Aug 28 14:48:53 2017 -0700
 
-    update blas app args
+    more progress on jpeg
 
 M	apps
 ```
@@ -162,17 +162,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 911f4c0105773163b662ab15b766aa0d49a2f067
+commit ed20733a0fc565c7244d091324f0d8b3e5d48c20
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Aug 25 16:00:39 2017 -0700
+Date:   Mon Aug 28 14:48:48 2017 -0700
 
-    make blas type bigger to avoid overflow
+    more progress on jpeg
 
-M	src/UnitTests.scala
+M	src/CHStone.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-25_16-01-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- e4b17 | Argon- 2e480 | Virtualized- 1a5ad | Spatial-apps- 911f4
+Creation Time- 2017-08-28_14-48-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ad231 | Argon- 2e480 | Virtualized- 1a5ad | Spatial-apps- ed207
