@@ -1,5 +1,5 @@
 
-Time elapsed: 154 minutes, 8 seconds
+Time elapsed: 153 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -129,13 +129,19 @@ Time elapsed: 154 minutes, 8 seconds
 
 Spatial commit
 ```
-commit ad231820e6f7a0846c6e4c894ecf729ec72b09b0
+commit 0abe2cf8942923db40c24430bc7683b295b3e5bf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Aug 28 14:48:53 2017 -0700
+Date:   Thu Aug 31 11:27:47 2017 -0700
 
-    more progress on jpeg
+    add more support for compacting fifo
 
 M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/src/spatial/SpatialArgParser.scala
+M	spatial/core/src/spatial/SpatialConfig.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -162,17 +168,31 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ed20733a0fc565c7244d091324f0d8b3e5d48c20
+commit c31081da9d3a0dd39132656b4e91bec355641a54
+Merge: 62710fa 150e438
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Aug 28 14:48:48 2017 -0700
+Date:   Thu Aug 31 11:27:07 2017 -0700
 
-    more progress on jpeg
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
 
-M	src/CHStone.scala
+commit 150e438f5957fdbd24562ee1c2fc60b6ec7bf549
+Merge: 9094d66 ed20733
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Aug 28 15:17:46 2017 -0700
+
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+
+commit 9094d66a4e74091222e314194486ec507f7289a8
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Aug 28 15:17:40 2017 -0700
+
+    Added simple test for fix mod rewrite
+
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-28_14-48-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ad231 | Argon- 2e480 | Virtualized- 1a5ad | Spatial-apps- ed207
+Creation Time- 2017-08-31_11-27-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0abe2 | Argon- 2e480 | Virtualized- 1a5ad | Spatial-apps- c3108
