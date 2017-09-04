@@ -1,5 +1,5 @@
 
-Time elapsed: 155 minutes, 25 seconds
+Time elapsed: 155 minutes, 24 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,13 +130,23 @@ Time elapsed: 155 minutes, 25 seconds
 
 Spatial commit
 ```
-commit a865c7e964d8ac60c489f252b919b81a24d57524
+commit 163ba6ef5f6fe618a1ba8581ec51528f0c095dee
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 31 18:14:50 2017 -0700
+Date:   Sun Sep 3 23:37:37 2017 -0700
 
-    fix app compacting fifo
+    fix bugs #215 and #86 in backend
 
 M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+A	spatial/core/resources/chiselgen/template-level/templates/SystolicArray.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	spatial/core/src/spatial/analysis/ArgMappingAnalyzer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
 ```
 
 Argon commit
@@ -163,11 +173,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 4b2e22edcd2f20e90d9dd5d0e4ee2b8971bc86e0
+commit 359a78923b1b4c31daeef767a46d49c4f9cd76da
+Merge: 315915d 3327f0e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 31 18:14:23 2017 -0700
+Date:   Sun Sep 3 23:36:16 2017 -0700
 
-    update compacting args
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+
+commit 3327f0e02b7adab6eca730d7e247a502d7892660
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Fri Sep 1 15:35:10 2017 -0700
+
+    Add FriendlyTest
 
 M	src/UnitTests.scala
 ```
@@ -176,4 +193,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-08-31_18-15-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- a865c | Argon- 2e480 | Virtualized- 1a5ad | Spatial-apps- 4b2e2
+Creation Time- 2017-09-03_23-37-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 163ba | Argon- 2e480 | Virtualized- 1a5ad | Spatial-apps- 359a7
