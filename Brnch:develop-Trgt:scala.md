@@ -1,5 +1,5 @@
 
-Time elapsed: 64 minutes, 32 seconds
+Time elapsed: 67 minutes, 10 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,40 +130,44 @@ Time elapsed: 64 minutes, 32 seconds
 
 Spatial commit
 ```
-commit 840549f2c50a4eb4761d94824b97981d6cbfaf47
-Merge: cd12c54 163ba6e
+commit c5b0ddba6a4abcafcb077fdf54e09ea173112222
+Merge: 840549f 93efaec
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Sep 3 23:38:34 2017 -0700
+Date:   Tue Sep 5 10:27:59 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 163ba6ef5f6fe618a1ba8581ec51528f0c095dee
+commit 93efaec71be5cd7141e50baa0f04bd162da933a2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Sep 3 23:37:37 2017 -0700
+Date:   Tue Sep 5 10:27:21 2017 -0700
 
-    fix bugs #215 and #86 in backend
+    remove extra parentheses. oatmeal is delicious
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-A	spatial/core/resources/chiselgen/template-level/templates/SystolicArray.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/src/spatial/analysis/ArgMappingAnalyzer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenVector.scala
+
+commit 2b8e0ff0e0b6952236682b67258f690ac4910482
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Sep 5 10:23:49 2017 -0700
+
+    fix bug with int2vec in cpp. itty bitty bug
+
+M	spatial/core/src/spatial/codegen/cppgen/CppGenVector.scala
+
+commit 5f55adf8d6bdd17635a52a4db209fa3ff4858152
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Sep 5 10:16:36 2017 -0700
+
+    fix some new bugs
+
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenVector.scala
 
-commit f7b130b2e996f413287063840239634dc12f9800
+commit f8332581cf2c28142a0197df2691a400be7a7bb2
+Merge: 163ba6e cd12c54
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 31 22:05:44 2017 -0700
+Date:   Sun Sep 3 23:38:23 2017 -0700
 
-    add stride to shiftregtemplate
-
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
+    Merge remote-tracking branch 'origin/develop' into fpga
 ```
 
 Argon commit
@@ -210,4 +214,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-03_23-38-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 84054 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 359a7
+Creation Time- 2017-09-05_10-28-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- c5b0d | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 359a7
