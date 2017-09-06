@@ -1,5 +1,5 @@
 
-Time elapsed: 112 minutes, 18 seconds
+Time elapsed: 111 minutes, 8 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,12 +130,15 @@ Time elapsed: 112 minutes, 18 seconds
 
 Spatial commit
 ```
-commit 93efaec71be5cd7141e50baa0f04bd162da933a2
+commit a387ea9f298c7591c146011c6c8b139a05c98241
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Sep 5 10:27:21 2017 -0700
+Date:   Wed Sep 6 12:48:44 2017 -0700
 
-    remove extra parentheses. oatmeal is delicious
+    fix cpp bug where you have a getArg on an ArgIn
 
+M	spatial/core/resources/chiselgen/app-level/run.sh
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 M	spatial/core/src/spatial/codegen/cppgen/CppGenVector.scala
 ```
 
@@ -183,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-05_10-28-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 93efa | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 359a7
+Creation Time- 2017-09-06_12-48-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- a387e | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 359a7
