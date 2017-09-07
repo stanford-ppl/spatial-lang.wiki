@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 10 seconds
+Time elapsed: 85 minutes, 49 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,18 +130,13 @@ Time elapsed: 85 minutes, 10 seconds
 
 Spatial commit
 ```
-commit 3d0d9424f80fc7284ba1f7a62a4f2709f126933a
+commit be551972abe332590db389d4f2409ef10e79e301
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Sep 6 23:36:37 2017 -0700
+Date:   Thu Sep 7 12:02:15 2017 -0700
 
-    add systolic array 2d, seems to work but the test needs to be more comprehensive
+    add virtualiz macro in app
 
-M	spatial/core/resources/chiselgen/template-level/templates/SystolicArray.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-A	spatial/core/resources/chiselgen/template-level/tests/templates/SystolicArray.scala
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	apps
 ```
 
 Argon commit
@@ -168,18 +163,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 359a78923b1b4c31daeef767a46d49c4f9cd76da
-Merge: 315915d 3327f0e
+commit 58461feb6d3a205117c6ff068a122e7d802187ec
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Sep 3 23:36:16 2017 -0700
+Date:   Thu Sep 7 12:02:08 2017 -0700
 
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
-
-commit 3327f0e02b7adab6eca730d7e247a502d7892660
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Sep 1 15:35:10 2017 -0700
-
-    Add FriendlyTest
+    add virtualize macro
 
 M	src/UnitTests.scala
 ```
@@ -188,4 +176,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-06_23-37-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 3d0d9 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 359a7
+Creation Time- 2017-09-07_12-03-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- be551 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 58461
