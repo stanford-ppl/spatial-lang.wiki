@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 27 seconds
+Time elapsed: 85 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,13 +130,16 @@ Time elapsed: 85 minutes, 27 seconds
 
 Spatial commit
 ```
-commit 43bddf04249f1db23c9eebcc785032bc05fd8d89
+commit 6d4e1fc42e0887228ff6065d9933bc26b4b02502
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 7 21:35:00 2017 -0700
+Date:   Fri Sep 8 10:34:05 2017 -0700
 
-    auto merge
+    merge woes. the sky is grey
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/LineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
 ```
 
 Argon commit
@@ -163,11 +166,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 58461feb6d3a205117c6ff068a122e7d802187ec
+commit 275e8aef7f9c73a83fab7706b165a8737ddd5d0f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 7 12:02:08 2017 -0700
+Date:   Fri Sep 8 10:23:19 2017 -0700
 
-    add virtualize macro
+    make blas test quicker
 
 M	src/UnitTests.scala
 ```
@@ -176,4 +179,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-07_21-39-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 43bdd | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 58461
+Creation Time- 2017-09-08_10-35-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 6d4e1 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
