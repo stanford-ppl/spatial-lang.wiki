@@ -1,5 +1,5 @@
 
-Time elapsed: 206 minutes, 21 seconds
+Time elapsed: 201 minutes, 7 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,13 +130,14 @@ Time elapsed: 206 minutes, 21 seconds
 
 Spatial commit
 ```
-commit be551972abe332590db389d4f2409ef10e79e301
+commit b7399d4ac8127e288fd07276f6d033301bf30949
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 7 12:02:15 2017 -0700
+Date:   Thu Sep 7 21:34:29 2017 -0700
 
-    add virtualiz macro in app
+    fix retimed general fifo compactors, eventually maybe we should include math in the latency though (issue #221)
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -163,11 +164,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 58461feb6d3a205117c6ff068a122e7d802187ec
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 7 12:02:08 2017 -0700
+commit 7f072819fb8f7ad459bfef647ff54506d3bcad13
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Thu Sep 7 14:08:56 2017 -0700
 
-    add virtualize macro
+    switch test
 
 M	src/UnitTests.scala
 ```
@@ -176,4 +177,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-07_12-02-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- be551 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 58461
+Creation Time- 2017-09-07_21-34-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- b7399 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 7f072
