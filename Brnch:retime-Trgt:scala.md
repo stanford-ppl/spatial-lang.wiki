@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 49 seconds
+Time elapsed: 85 minutes, 27 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,11 +130,11 @@ Time elapsed: 85 minutes, 49 seconds
 
 Spatial commit
 ```
-commit be551972abe332590db389d4f2409ef10e79e301
+commit 43bddf04249f1db23c9eebcc785032bc05fd8d89
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 7 12:02:15 2017 -0700
+Date:   Thu Sep 7 21:35:00 2017 -0700
 
-    add virtualiz macro in app
+    auto merge
 
 M	apps
 ```
@@ -176,4 +176,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-07_12-03-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- be551 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 58461
+Creation Time- 2017-09-07_21-39-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 43bdd | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 58461
