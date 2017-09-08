@@ -1,5 +1,5 @@
 
-Time elapsed: 91 minutes, 49 seconds
+Time elapsed: 93 minutes, 14 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,16 +130,13 @@ Time elapsed: 91 minutes, 49 seconds
 
 Spatial commit
 ```
-commit 6d4e1fc42e0887228ff6065d9933bc26b4b02502
+commit fc3280b80b9198b41ac7f8e0493271fa0b1c148e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 8 10:34:05 2017 -0700
+Date:   Fri Sep 8 14:11:15 2017 -0700
 
-    merge woes. the sky is grey
+    update with comment to rerun reg..... yayayay
 
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/LineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/lang/LUTs.scala
 ```
 
 Argon commit
@@ -179,4 +176,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-08_10-34-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 6d4e1 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
+Creation Time- 2017-09-08_14-12-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- fc328 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
