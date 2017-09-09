@@ -1,5 +1,5 @@
 
-Time elapsed: 201 minutes, 7 seconds
+Time elapsed: 200 minutes, 36 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,14 +130,13 @@ Time elapsed: 201 minutes, 7 seconds
 
 Spatial commit
 ```
-commit b7399d4ac8127e288fd07276f6d033301bf30949
+commit fc3280b80b9198b41ac7f8e0493271fa0b1c148e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 7 21:34:29 2017 -0700
+Date:   Fri Sep 8 14:11:15 2017 -0700
 
-    fix retimed general fifo compactors, eventually maybe we should include math in the latency though (issue #221)
+    update with comment to rerun reg..... yayayay
 
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/lang/LUTs.scala
 ```
 
 Argon commit
@@ -164,11 +163,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 7f072819fb8f7ad459bfef647ff54506d3bcad13
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Sep 7 14:08:56 2017 -0700
+commit 275e8aef7f9c73a83fab7706b165a8737ddd5d0f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Sep 8 10:23:19 2017 -0700
 
-    switch test
+    make blas test quicker
 
 M	src/UnitTests.scala
 ```
@@ -177,4 +176,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-07_21-34-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- b7399 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 7f072
+Creation Time- 2017-09-08_14-11-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- fc328 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
