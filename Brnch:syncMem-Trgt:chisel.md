@@ -1,5 +1,5 @@
 
-Time elapsed: 255 minutes, 41 seconds
+Time elapsed: 192 minutes, 36 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,43 +7,58 @@ Time elapsed: 255 minutes, 41 seconds
 
 
 
-**pass.9_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Differentiator.csv)  
-**pass.8_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_EdgeDetector.csv)  
-**pass.7_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Convolution_FPGA.csv)  
-**pass.6_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Kmeans.csv)  
-**pass.5_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_DotProduct.csv)  
-**pass.4_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_OuterProduct.csv)  
-**pass.36_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MatMult_inner.csv)  
-**pass.35_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MatMult_outer.csv)  
-**pass.34_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_FFT_Transpose.csv)  
-**pass.33_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_FFT_Strided.csv)  
-**pass.32_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Backprop.csv)  
-**pass.31_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sort_Radix.csv)  
-**pass.30_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sort_Merge.csv)  
-**pass.2_JPEG_Decompress**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_JPEG_Decompress.csv)  
-**pass.29_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GEMM_Blocked.csv)  
-**pass.28_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GEMM_NCubed.csv)  
-**pass.27_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_KMP.csv)  
-**pass.26_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MD_Grid.csv)  
-**pass.25_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MD_KNN.csv)  
-**pass.24_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_NW.csv)  
-**pass.23_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Stencil3D.csv)  
-**pass.22_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Stencil2D.csv)  
-**pass.21_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Viterbi.csv)  
-**pass.20_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_AES.csv)  
-**pass.1_JPEG_Markers**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_JPEG_Markers.csv)  
-**pass.19_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_TRSM.csv)  
-**pass.18_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SYRK_col.csv)  
-**pass.17_Sobel**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sobel.csv)  
-**pass.16_SW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SW.csv)  
-**pass.15_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BTC.csv)  
-**pass.14_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_TPCHQ6.csv)  
-**pass.13_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SGD_minibatch.csv)  
-**pass.12_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SGD.csv)  
-**pass.11_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Gibbs_Ising2D.csv)  
-**pass.10_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GDA.csv)  
-**pass.0_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SHA1.csv)  
-<--------failed_execution_nonexistent_validation.3_BasicBLAS[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BasicBLAS.csv)  
+**pass.9_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BTC.csv)  
+**pass.8_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_TPCHQ6.csv)  
+**pass.7_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SGD_minibatch.csv)  
+**pass.6_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SGD.csv)  
+**pass.5_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Gibbs_Ising2D.csv)  
+**pass.4_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GDA.csv)  
+**pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Differentiator.csv)  
+**pass.36_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_TRSM.csv)  
+**pass.35_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SYRK_col.csv)  
+**pass.34_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MatMult_inner.csv)  
+**pass.33_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MatMult_outer.csv)  
+**pass.32_JPEG_Decompress**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_JPEG_Decompress.csv)  
+**pass.31_JPEG_Markers**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_JPEG_Markers.csv)  
+**pass.30_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SHA1.csv)  
+**pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_EdgeDetector.csv)  
+**pass.29_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_DotProduct.csv)  
+**pass.28_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_OuterProduct.csv)  
+**pass.27_BasicBLAS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BasicBLAS.csv)  
+**pass.26_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_FFT_Transpose.csv)  
+**pass.25_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_FFT_Strided.csv)  
+**pass.24_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Backprop.csv)  
+**pass.23_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sort_Radix.csv)  
+**pass.22_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sort_Merge.csv)  
+**pass.21_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GEMM_Blocked.csv)  
+**pass.20_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GEMM_NCubed.csv)  
+**pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Convolution_FPGA.csv)  
+**pass.19_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_KMP.csv)  
+**pass.18_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MD_Grid.csv)  
+**pass.17_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MD_KNN.csv)  
+**pass.16_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_NW.csv)  
+**pass.15_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Stencil3D.csv)  
+**pass.14_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Stencil2D.csv)  
+**pass.13_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Viterbi.csv)  
+**pass.12_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_AES.csv)  
+**pass.11_Sobel**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sobel.csv)  
+**pass.10_SW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SW.csv)  
+**pass.0_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Kmeans.csv)  
+
+
+# SPARSE:
+
+
+
+**pass.8_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_ScatterGather.csv)  
+**pass.7_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GatherStore.csv)  
+**pass.6_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BFS_Queue.csv)  
+**pass.5_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BFS_Bulk.csv)  
+**pass.4_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SPMV_ELL.csv)  
+**pass.3_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SPMV_CRS.csv)  
+**pass.2_PageRank_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_PageRank_Bulk.csv)  
+**pass.1_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SPMV_DumbPack.csv)  
+**pass.0_PageRank**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_PageRank.csv)  
 
 
 # UNIT:
@@ -100,21 +115,6 @@ Time elapsed: 255 minutes, 41 seconds
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_InOutArg.csv)  
 
 
-# SPARSE:
-
-
-
-**pass.8_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BFS_Queue.csv)  
-**pass.7_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BFS_Bulk.csv)  
-**pass.6_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SPMV_ELL.csv)  
-**pass.5_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SPMV_CRS.csv)  
-**pass.4_PageRank_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_PageRank_Bulk.csv)  
-**pass.3_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SPMV_DumbPack.csv)  
-**pass.2_PageRank**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_PageRank.csv)  
-**pass.1_ScatterGather**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_ScatterGather.csv)  
-**pass.0_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GatherStore.csv)  
-
-
 ***
 
 
@@ -130,13 +130,13 @@ Time elapsed: 255 minutes, 41 seconds
 
 Spatial commit
 ```
-commit 43bddf04249f1db23c9eebcc785032bc05fd8d89
+commit fc3280b80b9198b41ac7f8e0493271fa0b1c148e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 7 21:35:00 2017 -0700
+Date:   Fri Sep 8 14:11:15 2017 -0700
 
-    auto merge
+    update with comment to rerun reg..... yayayay
 
-M	apps
+M	spatial/core/src/spatial/lang/LUTs.scala
 ```
 
 Argon commit
@@ -163,11 +163,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 58461feb6d3a205117c6ff068a122e7d802187ec
+commit 275e8aef7f9c73a83fab7706b165a8737ddd5d0f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 7 12:02:08 2017 -0700
+Date:   Fri Sep 8 10:23:19 2017 -0700
 
-    add virtualize macro
+    make blas test quicker
 
 M	src/UnitTests.scala
 ```
@@ -176,4 +176,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-07_21-39-32 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- syncMem | Spatial- 43bdd | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 58461
+Creation Time- 2017-09-08_14-12-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- fc328 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
