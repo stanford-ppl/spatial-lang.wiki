@@ -1,5 +1,5 @@
 
-Time elapsed: 162 minutes, 6 seconds
+Time elapsed: 162 minutes, 46 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,13 +130,13 @@ Time elapsed: 162 minutes, 6 seconds
 
 Spatial commit
 ```
-commit be551972abe332590db389d4f2409ef10e79e301
+commit fc3280b80b9198b41ac7f8e0493271fa0b1c148e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 7 12:02:15 2017 -0700
+Date:   Fri Sep 8 14:11:15 2017 -0700
 
-    add virtualiz macro in app
+    update with comment to rerun reg..... yayayay
 
-M	apps
+M	spatial/core/src/spatial/lang/LUTs.scala
 ```
 
 Argon commit
@@ -163,11 +163,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 58461feb6d3a205117c6ff068a122e7d802187ec
+commit 275e8aef7f9c73a83fab7706b165a8737ddd5d0f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 7 12:02:08 2017 -0700
+Date:   Fri Sep 8 10:23:19 2017 -0700
 
-    add virtualize macro
+    make blas test quicker
 
 M	src/UnitTests.scala
 ```
@@ -176,4 +176,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-07_12-03-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- be551 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 58461
+Creation Time- 2017-09-08_14-13-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- fc328 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
