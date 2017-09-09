@@ -1,5 +1,5 @@
 
-Time elapsed: 150 minutes, 42 seconds
+Time elapsed: 161 minutes, 57 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,6 +14,7 @@ Time elapsed: 150 minutes, 42 seconds
 **pass.5_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MD_KNN.csv)  
 **pass.4_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_NW.csv)  
 **pass.3_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Stencil3D.csv)  
+**pass.36_BasicBLAS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BasicBLAS.csv)  
 **pass.35_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DotProduct.csv)  
 **pass.34_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_OuterProduct.csv)  
 **pass.33_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_TRSM.csv)  
@@ -70,37 +71,38 @@ Time elapsed: 150 minutes, 42 seconds
 **pass.6_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MixedIOTest.csv)  
 **pass.5_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_LUTTest.csv)  
 **pass.4_Tensor5D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Tensor5D.csv)  
-**pass.46_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SSV2D.csv)  
-**pass.45_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SSV1D.csv)  
-**pass.44_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MultiWriteBuffer.csv)  
-**pass.43_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DiagBanking.csv)  
-**pass.42_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SpecialMath.csv)  
-**pass.41_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtMem.csv)  
-**pass.40_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MaskedWrite.csv)  
+**pass.47_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SSV2D.csv)  
+**pass.46_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SSV1D.csv)  
+**pass.45_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MultiWriteBuffer.csv)  
+**pass.44_DiagBanking**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DiagBanking.csv)  
+**pass.43_SpecialMath**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SpecialMath.csv)  
+**pass.42_FixPtMem**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtMem.csv)  
+**pass.41_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_MaskedWrite.csv)  
+**pass.40_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtInOutArg.csv)  
 **pass.3_Tensor4D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Tensor4D.csv)  
-**pass.39_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FixPtInOutArg.csv)  
-**pass.38_LaneMaskPar**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_LaneMaskPar.csv)  
-**pass.37_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoStackFSM.csv)  
-**pass.36_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_CtrlEnable.csv)  
-**pass.35_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DotProductFSM.csv)  
-**pass.34_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BasicCondFSM.csv)  
-**pass.33_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BasicFSM.csv)  
-**pass.32_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoPushPop.csv)  
-**pass.31_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_ChangingCtrMax.csv)  
-**pass.30_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SequentialWrites.csv)  
+**pass.39_LaneMaskPar**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_LaneMaskPar.csv)  
+**pass.38_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoStackFSM.csv)  
+**pass.37_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_CtrlEnable.csv)  
+**pass.36_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_DotProductFSM.csv)  
+**pass.35_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BasicCondFSM.csv)  
+**pass.34_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BasicFSM.csv)  
+**pass.33_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoPushPop.csv)  
+**pass.32_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_ChangingCtrMax.csv)  
+**pass.31_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SequentialWrites.csv)  
+**pass.30_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BlockReduce2D.csv)  
 **pass.2_Tensor3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Tensor3D.csv)  
-**pass.29_BlockReduce2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BlockReduce2D.csv)  
-**pass.28_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_UnalignedLd.csv)  
-**pass.27_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BlockReduce1D.csv)  
-**pass.26_UniqueParallelLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_UniqueParallelLoad.csv)  
-**pass.25_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Memcpy2D.csv)  
-**pass.24_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleFold.csv)  
-**pass.23_SimpleMemReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleMemReduce.csv)  
-**pass.22_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleReduce.csv)  
-**pass.21_StackLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_StackLoadStore.csv)  
-**pass.20_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoLoadStore.csv)  
+**pass.29_UnalignedLd**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_UnalignedLd.csv)  
+**pass.28_BlockReduce1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_BlockReduce1D.csv)  
+**pass.27_UniqueParallelLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_UniqueParallelLoad.csv)  
+**pass.26_Memcpy2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_Memcpy2D.csv)  
+**pass.25_SimpleFold**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleFold.csv)  
+**pass.24_SimpleMemReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleMemReduce.csv)  
+**pass.23_SimpleReduce**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleReduce.csv)  
+**pass.22_StackLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_StackLoadStore.csv)  
+**pass.21_FifoLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FifoLoadStore.csv)  
+**pass.20_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_ParFifoLoad.csv)  
 **pass.1_FloatBasics**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_FloatBasics.csv)  
-**pass.19_ParFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_ParFifoLoad.csv)  
+**pass.19_CompactingFifo**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_CompactingFifo.csv)  
 **pass.18_UnalignedFifoLoad**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_UnalignedFifoLoad.csv)  
 **pass.17_OHM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_OHM.csv)  
 **pass.16_SimpleTileLoadStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_master_scala_SimpleTileLoadStore.csv)  
@@ -128,32 +130,79 @@ Time elapsed: 150 minutes, 42 seconds
 
 Spatial commit
 ```
-commit dcc82bc6a4bd5e43ddf167aa59561245e08e2887
+commit 35a8223197f9db905f1bf43d97ddacffa3fabddf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Aug 25 11:50:26 2017 -0700
+Date:   Sat Sep 9 10:01:59 2017 -0700
 
     auto merge
 
-M	apps
+M	argon
 ```
 
 Argon commit
 ```
-commit 724f271fb5cbc2bdd6ec02b854805d86558442ac
-Merge: 170839a 9eb7db1
+commit 7f10135d21171cd2e929025670d66c6a2ea4b699
+Merge: 7458fb9 2e130fc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 24 18:16:32 2017 -0700
+Date:   Sat Sep 9 10:01:51 2017 -0700
 
-    Merge remote-tracking branch 'origin/retime' into syncMem
+    Merge remote-tracking branch 'origin/pre-master'
 
-commit 9eb7db102618585f395bd388d0a59725d2a05c3f
+commit 2e130fcd6fcec573e375a04ea696949c96718a3a
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Fri Sep 1 15:34:48 2017 -0700
+
+    ?
+
+M	core/src/argon/emul/FloatPoint.scala
+
+commit 37ddfd55cd4da73830307c970f0bd5831d6606e7
+Merge: fad73ec 724f271
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Aug 30 16:32:57 2017 -0700
+
+    Merge remote-tracking branch 'origin/master' into compile
+
+commit fad73ec65c7fe9515b99470d5e701b72d3523011
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Aug 30 16:20:46 2017 -0700
+
+    Add Mirrored unapply object to SubstTransformer (moved from Spatial)
+
+M	core/src/argon/transform/SubstTransformer.scala
+A	forge/src/forge/rewritable.scala
+
+commit d8090b07865de5b75bce8fc87f5fc5d26b01740c
+Merge: addb9ef 2e4804e
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Aug 28 15:16:53 2017 -0700
+
+    Merge branch 'develop' of github.com:stanford-ppl/argon into develop
+
+commit addb9ef057056cff06898bfb540ce87314223e4e
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Aug 28 15:16:48 2017 -0700
+
+    Added Lambda5 and Lambda6. Changed int* in FixPt to int*s, added int* method for wrapped version of constant creation.
+
+M	core/src/argon/codegen/scalagen/ScalaGenHashMap.scala
+M	core/src/argon/core/Blocks.scala
+M	core/src/argon/core/cake/LayerBlocks.scala
+M	core/src/argon/core/cake/package.scala
+M	core/src/argon/lang/FixPt.scala
+D	core/src/argon/lang/Patterns.scala
+M	core/src/argon/lang/String.scala
+M	core/src/argon/lang/direct/FixPtExp.scala
+M	core/src/argon/transform/SubstTransformer.scala
+M	core/src/argon/transform/Transformer.scala
+M	core/test/argon/test/MirroringTest.scala
+
+commit 2e4804e9a8f7b2752a2709dfbbfe688474182eb9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Aug 24 17:24:59 2017 -0700
+Date:   Fri Aug 25 15:55:43 2017 -0700
 
-    add instrumentation stuff
+    update instrumentation
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 M	core/src/argon/codegen/cppgen/CppCodegen.scala
 ```
 
@@ -170,17 +219,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 393f0a6f83f373ff802611a34e8cbfc8b2229f87
+commit 275e8aef7f9c73a83fab7706b165a8737ddd5d0f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Aug 25 11:04:59 2017 -0700
+Date:   Fri Sep 8 10:23:19 2017 -0700
 
-    more progress on jpeg decode
+    make blas test quicker
 
-M	src/CHStone.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-08-25_11-50-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- dcc82 | Argon- 724f2 | Virtualized- 1a5ad | Spatial-apps- 393f0
+Creation Time- 2017-09-09_10-02-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- master | Spatial- 35a82 | Argon- 7f101 | Virtualized- 1a5ad | Spatial-apps- 275e8
