@@ -1,5 +1,5 @@
 
-Time elapsed: 93 minutes, 14 seconds
+Time elapsed: 92 minutes, 44 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,13 +130,13 @@ Time elapsed: 93 minutes, 14 seconds
 
 Spatial commit
 ```
-commit fc3280b80b9198b41ac7f8e0493271fa0b1c148e
+commit 5452ee77cd7b3663da745d9aa5b2d4c84c6b7859
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 8 14:11:15 2017 -0700
+Date:   Fri Sep 15 00:07:53 2017 -0700
 
-    update with comment to rerun reg..... yayayay
+    auto merge
 
-M	spatial/core/src/spatial/lang/LUTs.scala
+M	apps
 ```
 
 Argon commit
@@ -176,4 +176,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-08_14-12-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- fc328 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
+Creation Time- 2017-09-15_00-07-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 5452e | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
