@@ -1,5 +1,5 @@
 
-Time elapsed: 162 minutes, 4 seconds
+Time elapsed: 162 minutes, 41 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,13 +130,27 @@ Time elapsed: 162 minutes, 4 seconds
 
 Spatial commit
 ```
-commit fc3280b80b9198b41ac7f8e0493271fa0b1c148e
+commit f9aa2410a1627985ee7797fbbcc0fa358f0566db
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 8 14:11:15 2017 -0700
+Date:   Fri Sep 15 00:07:31 2017 -0700
 
-    update with comment to rerun reg..... yayayay
+    fix chisels latest screw ups
 
-M	spatial/core/src/spatial/lang/LUTs.scala
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+A	spatial/core/resources/chiselgen/template-level/bigIP.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -163,6 +177,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
+commit ef2f79684e4feebc621dad733d2fb1a880480b32
+Merge: 97d5121 275e8ae
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Fri Sep 8 17:39:56 2017 -0700
+
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+
 commit 275e8aef7f9c73a83fab7706b165a8737ddd5d0f
 Author: Matthew Feldman <mattfel@stanford.edu>
 Date:   Fri Sep 8 10:23:19 2017 -0700
@@ -176,4 +197,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-08_14-11-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- fc328 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
+Creation Time- 2017-09-15_00-07-38 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- f9aa2 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- ef2f7
