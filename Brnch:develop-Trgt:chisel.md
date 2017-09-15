@@ -1,5 +1,5 @@
 
-Time elapsed: 211 minutes, 12 seconds
+Time elapsed: 209 minutes, 17 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -24,8 +24,10 @@ Time elapsed: 211 minutes, 12 seconds
 **pass.2_JPEG_Decompress**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_JPEG_Decompress.csv)  
 **pass.29_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_GEMM_Blocked.csv)  
 **pass.28_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_GEMM_NCubed.csv)  
+**pass.27_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_KMP.csv)  
 **pass.26_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MD_Grid.csv)  
 **pass.25_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MD_KNN.csv)  
+**pass.24_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_NW.csv)  
 **pass.23_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Stencil3D.csv)  
 **pass.22_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Stencil2D.csv)  
 **pass.21_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Viterbi.csv)  
@@ -34,6 +36,7 @@ Time elapsed: 211 minutes, 12 seconds
 **pass.19_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TRSM.csv)  
 **pass.18_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SYRK_col.csv)  
 **pass.17_Sobel**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Sobel.csv)  
+**pass.16_SW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SW.csv)  
 **pass.15_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BTC.csv)  
 **pass.14_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TPCHQ6.csv)  
 **pass.13_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SGD_minibatch.csv)  
@@ -41,9 +44,6 @@ Time elapsed: 211 minutes, 12 seconds
 **pass.11_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Gibbs_Ising2D.csv)  
 **pass.10_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_GDA.csv)  
 **pass.0_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SHA1.csv)  
-<----------------failed_compile_backend_crash.27_KMP[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_KMP.csv)  
-<----------------failed_compile_backend_crash.24_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_NW.csv)  
-<----------------failed_compile_backend_crash.16_SW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SW.csv)  
 
 
 # UNIT:
@@ -70,6 +70,7 @@ Time elapsed: 211 minutes, 12 seconds
 **pass.37_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_CtrlEnable.csv)  
 **pass.36_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProductFSM.csv)  
 **pass.35_BasicCondFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicCondFSM.csv)  
+**pass.34_BasicFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicFSM.csv)  
 **pass.33_FifoPushPop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FifoPushPop.csv)  
 **pass.32_ChangingCtrMax**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_ChangingCtrMax.csv)  
 **pass.31_SequentialWrites**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SequentialWrites.csv)  
@@ -97,7 +98,6 @@ Time elapsed: 211 minutes, 12 seconds
 **pass.11_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_MemTest1D.csv)  
 **pass.10_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_InOutArg.csv)  
-<----------------failed_compile_backend_crash.34_BasicFSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicFSM.csv)  
 
 
 # SPARSE:
@@ -130,13 +130,21 @@ Time elapsed: 211 minutes, 12 seconds
 
 Spatial commit
 ```
-commit 5452ee77cd7b3663da745d9aa5b2d4c84c6b7859
+commit 07651ee37a56899c6eb719a15378d25df32e69e2
+Merge: 5452ee7 6b4e468
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 15 00:07:53 2017 -0700
+Date:   Fri Sep 15 11:15:29 2017 -0700
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	apps
+commit 6b4e4683d5eb85afbf4244d686f83cc81485e347
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Sep 15 11:15:11 2017 -0700
+
+    fix last few chisel.core.reset issues
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -176,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-15_00-07-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- develop | Spatial- 5452e | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
+Creation Time- 2017-09-15_11-15-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- develop | Spatial- 07651 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
