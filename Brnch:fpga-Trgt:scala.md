@@ -1,5 +1,5 @@
 
-Time elapsed: 162 minutes, 41 seconds
+Time elapsed: 162 minutes, 10 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,26 +130,13 @@ Time elapsed: 162 minutes, 41 seconds
 
 Spatial commit
 ```
-commit f9aa2410a1627985ee7797fbbcc0fa358f0566db
+commit 6b4e4683d5eb85afbf4244d686f83cc81485e347
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 15 00:07:31 2017 -0700
+Date:   Fri Sep 15 11:15:11 2017 -0700
 
-    fix chisels latest screw ups
+    fix last few chisel.core.reset issues
 
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-A	spatial/core/resources/chiselgen/template-level/bigIP.tcl
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
@@ -197,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-15_00-07-38 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- f9aa2 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- ef2f7
+Creation Time- 2017-09-15_11-15-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 6b4e4 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- ef2f7
