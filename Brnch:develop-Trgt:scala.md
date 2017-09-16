@@ -1,5 +1,5 @@
 
-Time elapsed: 92 minutes, 23 seconds
+Time elapsed: 91 minutes, 57 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,32 +130,24 @@ Time elapsed: 92 minutes, 23 seconds
 
 Spatial commit
 ```
-commit 07651ee37a56899c6eb719a15378d25df32e69e2
-Merge: 5452ee7 6b4e468
+commit 215493233a084aafb438c7c69bd2f2a1f45b171a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 15 11:15:29 2017 -0700
+Date:   Sat Sep 16 13:51:41 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    remove conv test
 
-commit 6b4e4683d5eb85afbf4244d686f83cc81485e347
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 15 11:15:11 2017 -0700
-
-    fix last few chisel.core.reset issues
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	apps
 ```
 
 Argon commit
 ```
-commit 2e130fcd6fcec573e375a04ea696949c96718a3a
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Sep 1 15:34:48 2017 -0700
+commit 1493d75128d4141da2b05a05cd943ec5550e9543
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Sep 15 16:14:11 2017 -0700
 
-    ?
+    udpate cpp file gen to make arg poking nicer
 
-M	core/src/argon/emul/FloatPoint.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -171,11 +163,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 275e8aef7f9c73a83fab7706b165a8737ddd5d0f
+commit 80199e676812facd1beb5b1bbc6e47032a5da2ef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 8 10:23:19 2017 -0700
+Date:   Sat Sep 16 13:51:32 2017 -0700
 
-    make blas test quicker
+    remove convolution WIP
 
 M	src/UnitTests.scala
 ```
@@ -184,4 +176,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-15_11-15-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 07651 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
+Creation Time- 2017-09-16_13-52-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 21549 | Argon- 1493d | Virtualized- 1a5ad | Spatial-apps- 80199
