@@ -1,5 +1,5 @@
 
-Time elapsed: 213 minutes, 25 seconds
+Time elapsed: 202 minutes, 43 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,13 +130,16 @@ Time elapsed: 213 minutes, 25 seconds
 
 Spatial commit
 ```
-commit 215493233a084aafb438c7c69bd2f2a1f45b171a
+commit 9e41178acad9915a3057caf149624d6e9e5f65d1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Sep 16 13:51:41 2017 -0700
+Date:   Mon Sep 18 19:45:23 2017 -0700
 
-    remove conv test
+    update
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenRegFile.scala
+M	spatial/core/src/spatial/lang/static/MatrixApi.scala
 ```
 
 Argon commit
@@ -176,4 +179,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-16_13-51-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- 21549 | Argon- 1493d | Virtualized- 1a5ad | Spatial-apps- 80199
+Creation Time- 2017-09-18_19-45-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- 9e411 | Argon- 1493d | Virtualized- 1a5ad | Spatial-apps- 80199
