@@ -1,5 +1,5 @@
 
-Time elapsed: 160 minutes, 50 seconds
+Time elapsed: 162 minutes, 23 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,24 +130,24 @@ Time elapsed: 160 minutes, 50 seconds
 
 Spatial commit
 ```
-commit fc3280b80b9198b41ac7f8e0493271fa0b1c148e
+commit 833297bc65cd118882e118e740bf15408fe294d3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 8 14:11:15 2017 -0700
+Date:   Tue Sep 19 00:06:44 2017 -0700
 
-    update with comment to rerun reg..... yayayay
+    fix double topelitz
 
-M	spatial/core/src/spatial/lang/LUTs.scala
+M	spatial/core/src/spatial/lang/static/MatrixApi.scala
 ```
 
 Argon commit
 ```
-commit 2e130fcd6fcec573e375a04ea696949c96718a3a
+commit ce67dca71010a74c2afd0604f3bdb6dca287d581
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Sep 1 15:34:48 2017 -0700
+Date:   Mon Sep 18 18:47:59 2017 -0700
 
-    ?
+    Comments in FltPt
 
-M	core/src/argon/emul/FloatPoint.scala
+M	core/src/argon/lang/FltPt.scala
 ```
 
 Virtualized commit
@@ -163,11 +163,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 275e8aef7f9c73a83fab7706b165a8737ddd5d0f
+commit 80199e676812facd1beb5b1bbc6e47032a5da2ef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 8 10:23:19 2017 -0700
+Date:   Sat Sep 16 13:51:32 2017 -0700
 
-    make blas test quicker
+    remove convolution WIP
 
 M	src/UnitTests.scala
 ```
@@ -176,4 +176,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-15_11-18-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- fc328 | Argon- 2e130 | Virtualized- 1a5ad | Spatial-apps- 275e8
+Creation Time- 2017-09-19_00-09-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 83329 | Argon- ce67d | Virtualized- 1a5ad | Spatial-apps- 80199
