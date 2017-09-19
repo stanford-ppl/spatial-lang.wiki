@@ -1,5 +1,5 @@
 
-Time elapsed: 199 minutes, 30 seconds
+Time elapsed: 204 minutes, 3 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,80 +130,217 @@ Time elapsed: 199 minutes, 30 seconds
 
 Spatial commit
 ```
-commit 35a8223197f9db905f1bf43d97ddacffa3fabddf
+commit 14daa5a60846f0e03bc413786ccb60801c24c69f
+Merge: 25a888f 833297b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Sep 9 10:01:59 2017 -0700
+Date:   Tue Sep 19 11:01:37 2017 -0700
+
+    automerge manually
+
+commit 833297bc65cd118882e118e740bf15408fe294d3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Sep 19 00:06:44 2017 -0700
+
+    fix double topelitz
+
+M	spatial/core/src/spatial/lang/static/MatrixApi.scala
+
+commit 280026fba1867248069cc549d982bf3303cc09f3
+Merge: df71442 7d983f7
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Sep 19 00:04:51 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
+
+commit df71442d3d572414c5735bbdc7dc664d219ba429
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Sep 19 00:04:15 2017 -0700
+
+    remove 3d shiftregfile test temporarily because I think there is problem with test addressing, not the template itself
+
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+
+commit 7d983f7ad1d0ac74b8d79a565917bd3252176cd5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Sep 18 22:08:27 2017 -0700
 
     auto merge
 
+M	apps
+
+commit 02232b22818167e650f26a6d1e2d87d50305a51e
+Merge: 129199a 9e41178
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Sep 18 22:08:26 2017 -0700
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 9e41178acad9915a3057caf149624d6e9e5f65d1
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Sep 18 19:45:23 2017 -0700
+
+    update
+
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenRegFile.scala
+M	spatial/core/src/spatial/lang/static/MatrixApi.scala
+
+commit 129199ac156d1bd7f4bb0563e4a99de20bc59834
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Sep 18 18:48:14 2017 -0700
+
+    sync
+
 M	argon
+
+commit e138750b6bfe097061e1d82d99db25d4363793ad
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Sep 18 15:16:07 2017 -0700
+
+    sync
+
+M	apps
+
+commit 495626f79c3291ec8185911f2e10a949ea7014f4
+Merge: 58a42f9 2154932
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Sep 18 15:15:26 2017 -0700
+
+    merge
+
+commit 58a42f9b10d5e3c3e4406be89c2adec013965338
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Sep 18 15:14:56 2017 -0700
+
+    added doc comments
+
+M	apps
+M	argon
+M	build.sbt
+M	spatial/core/src/spatial/lang/Counter.scala
+M	spatial/core/src/spatial/lang/CounterChain.scala
+M	spatial/core/src/spatial/lang/DRAMs.scala
+M	spatial/core/src/spatial/lang/FIFO.scala
+M	spatial/core/src/spatial/lang/FILO.scala
+M	spatial/core/src/spatial/lang/LUTs.scala
+M	spatial/core/src/spatial/lang/LineBuffer.scala
+M	spatial/core/src/spatial/lang/Mem.scala
+M	spatial/core/src/spatial/lang/Range.scala
+M	spatial/core/src/spatial/lang/Reg.scala
+M	spatial/core/src/spatial/lang/RegFiles.scala
+M	spatial/core/src/spatial/lang/SRAMs.scala
+M	spatial/core/src/spatial/lang/Streams.scala
+M	spatial/core/src/spatial/lang/static/HostTransferApi.scala
+M	spatial/core/src/spatial/lang/static/MatrixApi.scala
+
+commit 215493233a084aafb438c7c69bd2f2a1f45b171a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Sep 16 13:51:41 2017 -0700
+
+    remove conv test
+
+M	apps
+
+commit 76032c22d85ddb0258afc1b0664b6184762e4336
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Sep 16 13:49:33 2017 -0700
+
+    udpate apps
+
+M	apps
+
+commit 0d5175c247fd16b6526218fdf334fc86b33c9172
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Sep 16 13:45:51 2017 -0700
+
+    remove the fancy argin naming stuff because it crashes some apps
+
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
+M	spatial/core/src/spatial/lang/static/MatrixApi.scala
+
+commit 10cbfa78ce1f75f0110715b93ec702b836b15d23
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Sep 15 22:22:26 2017 -0700
+
+    update toeplitz
+
+M	spatial/core/src/spatial/lang/static/MatrixApi.scala
+
+commit 571a0d60e6166219a34ac2f92995c8c01a8515ca
+Merge: 4c57c77 07651ee
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Sep 15 16:18:47 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
+    
+    Conflicts:
+    	apps
+
+commit 4c57c77849a83b4782f053cf25faf90148b50a9b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Sep 15 16:14:39 2017 -0700
+
+    make arg poking nicer, fix some templates and conv strides
+
+M	apps
+M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
+M	spatial/core/src/spatial/lang/static/MatrixApi.scala
 ```
 
 Argon commit
 ```
-commit 7f10135d21171cd2e929025670d66c6a2ea4b699
-Merge: 7458fb9 2e130fc
+commit 8e22534ce7348908b84a09c3534b31ea543ebef1
+Merge: 7f10135 ce67dca
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Sep 9 10:01:51 2017 -0700
+Date:   Tue Sep 19 10:58:20 2017 -0700
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 2e130fcd6fcec573e375a04ea696949c96718a3a
+commit ce67dca71010a74c2afd0604f3bdb6dca287d581
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Sep 1 15:34:48 2017 -0700
+Date:   Mon Sep 18 18:47:59 2017 -0700
 
-    ?
+    Comments in FltPt
 
-M	core/src/argon/emul/FloatPoint.scala
+M	core/src/argon/lang/FltPt.scala
 
-commit 37ddfd55cd4da73830307c970f0bd5831d6606e7
-Merge: fad73ec 724f271
+commit 744ee1271c7cfc0e8792c805c9fd0d5d2647a407
+Merge: 9388ac8 1493d75
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 30 16:32:57 2017 -0700
-
-    Merge remote-tracking branch 'origin/master' into compile
-
-commit fad73ec65c7fe9515b99470d5e701b72d3523011
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Aug 30 16:20:46 2017 -0700
-
-    Add Mirrored unapply object to SubstTransformer (moved from Spatial)
-
-M	core/src/argon/transform/SubstTransformer.scala
-A	forge/src/forge/rewritable.scala
-
-commit d8090b07865de5b75bce8fc87f5fc5d26b01740c
-Merge: addb9ef 2e4804e
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Aug 28 15:16:53 2017 -0700
+Date:   Mon Sep 18 15:15:05 2017 -0700
 
     Merge branch 'develop' of github.com:stanford-ppl/argon into develop
 
-commit addb9ef057056cff06898bfb540ce87314223e4e
+commit 9388ac85c9b9251a02b72bc0571d7499e404b239
 Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Aug 28 15:16:48 2017 -0700
+Date:   Mon Sep 18 15:14:39 2017 -0700
 
-    Added Lambda5 and Lambda6. Changed int* in FixPt to int*s, added int* method for wrapped version of constant creation.
+    added doc comments
 
-M	core/src/argon/codegen/scalagen/ScalaGenHashMap.scala
-M	core/src/argon/core/Blocks.scala
-M	core/src/argon/core/cake/LayerBlocks.scala
-M	core/src/argon/core/cake/package.scala
+M	core/src/argon/lang/Boolean.scala
 M	core/src/argon/lang/FixPt.scala
-D	core/src/argon/lang/Patterns.scala
-M	core/src/argon/lang/String.scala
-M	core/src/argon/lang/direct/FixPtExp.scala
-M	core/src/argon/transform/SubstTransformer.scala
-M	core/src/argon/transform/Transformer.scala
-M	core/test/argon/test/MirroringTest.scala
+M	core/src/argon/lang/HashMap.scala
+M	core/src/argon/lang/cake/Aliases.scala
 
-commit 2e4804e9a8f7b2752a2709dfbbfe688474182eb9
+commit 1493d75128d4141da2b05a05cd943ec5550e9543
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Aug 25 15:55:43 2017 -0700
+Date:   Fri Sep 15 16:14:11 2017 -0700
 
-    update instrumentation
+    udpate cpp file gen to make arg poking nicer
 
-M	core/src/argon/codegen/cppgen/CppCodegen.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -219,11 +356,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 275e8aef7f9c73a83fab7706b165a8737ddd5d0f
+commit 80199e676812facd1beb5b1bbc6e47032a5da2ef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 8 10:23:19 2017 -0700
+Date:   Sat Sep 16 13:51:32 2017 -0700
 
-    make blas test quicker
+    remove convolution WIP
 
 M	src/UnitTests.scala
 ```
@@ -232,4 +369,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-09_10-02-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- master | Spatial- 35a82 | Argon- 7f101 | Virtualized- 1a5ad | Spatial-apps- 275e8
+Creation Time- 2017-09-19_11-01-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- master | Spatial- 14daa | Argon- 8e225 | Virtualized- 1a5ad | Spatial-apps- 80199
