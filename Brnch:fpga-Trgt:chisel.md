@@ -1,5 +1,5 @@
 
-Time elapsed: 202 minutes, 43 seconds
+Time elapsed: 203 minutes, 31 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,27 +130,24 @@ Time elapsed: 202 minutes, 43 seconds
 
 Spatial commit
 ```
-commit 9e41178acad9915a3057caf149624d6e9e5f65d1
+commit 833297bc65cd118882e118e740bf15408fe294d3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Sep 18 19:45:23 2017 -0700
+Date:   Tue Sep 19 00:06:44 2017 -0700
 
-    update
+    fix double topelitz
 
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenRegFile.scala
 M	spatial/core/src/spatial/lang/static/MatrixApi.scala
 ```
 
 Argon commit
 ```
-commit 1493d75128d4141da2b05a05cd943ec5550e9543
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 15 16:14:11 2017 -0700
+commit ce67dca71010a74c2afd0604f3bdb6dca287d581
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Sep 18 18:47:59 2017 -0700
 
-    udpate cpp file gen to make arg poking nicer
+    Comments in FltPt
 
-M	core/src/argon/codegen/cppgen/CppFileGen.scala
+M	core/src/argon/lang/FltPt.scala
 ```
 
 Virtualized commit
@@ -179,4 +176,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-18_19-45-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- 9e411 | Argon- 1493d | Virtualized- 1a5ad | Spatial-apps- 80199
+Creation Time- 2017-09-19_00-06-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- 83329 | Argon- ce67d | Virtualized- 1a5ad | Spatial-apps- 80199
