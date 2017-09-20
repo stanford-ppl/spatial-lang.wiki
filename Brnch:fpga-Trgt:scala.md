@@ -1,5 +1,5 @@
 
-Time elapsed: 162 minutes, 0 seconds
+Time elapsed: 162 minutes, 3 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -37,13 +37,13 @@ Time elapsed: 162 minutes, 0 seconds
 **pass.18_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
 **pass.17_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
 **pass.16_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
-**pass.15_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 **pass.14_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Transpose.csv)  
 **pass.13_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Strided.csv)  
 **pass.12_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Backprop.csv)  
 **pass.11_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Radix.csv)  
 **pass.10_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Merge.csv)  
 **pass.0_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
+<----failed_execution_validation.15_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 
 
 # SPARSE:
@@ -130,24 +130,32 @@ Time elapsed: 162 minutes, 0 seconds
 
 Spatial commit
 ```
-commit 833297bc65cd118882e118e740bf15408fe294d3
+commit 135709f7cc532650a0d662baa4d199cfa363921e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Sep 19 00:06:44 2017 -0700
+Date:   Tue Sep 19 22:21:14 2017 -0700
 
-    fix double topelitz
+    fix wasteful math ops and try to make pipe templates leaner
 
+M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/lang/static/MatrixApi.scala
 ```
 
 Argon commit
 ```
-commit ce67dca71010a74c2afd0604f3bdb6dca287d581
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Sep 18 18:47:59 2017 -0700
+commit 577e536fefeeda1b72d56cff30e5806ecdd41225
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Sep 19 22:20:32 2017 -0700
 
-    Comments in FltPt
+    fix 0 file split flag bug
 
-M	core/src/argon/lang/FltPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -176,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-19_00-06-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 83329 | Argon- ce67d | Virtualized- 1a5ad | Spatial-apps- 80199
+Creation Time- 2017-09-19_22-21-19 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 13570 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 80199
