@@ -1,5 +1,5 @@
 
-Time elapsed: 162 minutes, 3 seconds
+Time elapsed: 161 minutes, 29 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -37,13 +37,13 @@ Time elapsed: 162 minutes, 3 seconds
 **pass.18_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Differentiator.csv)  
 **pass.17_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_EdgeDetector.csv)  
 **pass.16_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolution_FPGA.csv)  
+**pass.15_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 **pass.14_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Transpose.csv)  
 **pass.13_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_FFT_Strided.csv)  
 **pass.12_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Backprop.csv)  
 **pass.11_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Radix.csv)  
 **pass.10_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Merge.csv)  
 **pass.0_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
-<----failed_execution_validation.15_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Kmeans.csv)  
 
 
 # SPARSE:
@@ -130,21 +130,14 @@ Time elapsed: 162 minutes, 3 seconds
 
 Spatial commit
 ```
-commit 135709f7cc532650a0d662baa4d199cfa363921e
+commit 8db1888434c2fb1fd0dba6fe236fa4c522faae3a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Sep 19 22:21:14 2017 -0700
+Date:   Wed Sep 20 12:44:12 2017 -0700
 
-    fix wasteful math ops and try to make pipe templates leaner
+    fix parallel chisel test
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/lang/static/MatrixApi.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Parallel.scala
 ```
 
 Argon commit
@@ -184,4 +177,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-19_22-21-19 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 13570 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 80199
+Creation Time- 2017-09-20_12-44-16 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8db18 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 80199
