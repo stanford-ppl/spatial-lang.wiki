@@ -1,5 +1,5 @@
 
-Time elapsed: 161 minutes, 29 seconds
+Time elapsed: 162 minutes, 3 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,14 +130,13 @@ Time elapsed: 161 minutes, 29 seconds
 
 Spatial commit
 ```
-commit 8db1888434c2fb1fd0dba6fe236fa4c522faae3a
+commit bb1422a4073828703b001ab87006e634d4dfe549
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Sep 20 12:44:12 2017 -0700
+Date:   Wed Sep 20 17:13:49 2017 -0700
 
-    fix parallel chisel test
+    update apps after cleaning templates
 
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Parallel.scala
+M	apps
 ```
 
 Argon commit
@@ -164,12 +163,14 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 80199e676812facd1beb5b1bbc6e47032a5da2ef
+commit dd74c07b84f1c8f714caca7bf6e1c04fdd29d96a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Sep 16 13:51:32 2017 -0700
+Date:   Wed Sep 20 17:13:35 2017 -0700
 
-    remove convolution WIP
+    update apps after cleaning templates
 
+M	src/BLAS3.scala
+M	src/Classics.scala
 M	src/UnitTests.scala
 ```
 
@@ -177,4 +178,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-20_12-44-16 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8db18 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 80199
+Creation Time- 2017-09-20_17-14-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- bb142 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- dd74c
