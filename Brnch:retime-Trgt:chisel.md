@@ -1,5 +1,5 @@
 
-Time elapsed: 215 minutes, 2 seconds
+Time elapsed: 213 minutes, 16 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -22,7 +22,6 @@ Time elapsed: 215 minutes, 2 seconds
 **pass.31_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Transpose.csv)  
 **pass.30_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Strided.csv)  
 **pass.2_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
-**pass.29_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
 **pass.28_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Radix.csv)  
 **pass.27_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
 **pass.26_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_Blocked.csv)  
@@ -44,6 +43,7 @@ Time elapsed: 215 minutes, 2 seconds
 **pass.11_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BTC.csv)  
 **pass.10_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
+<----failed_execution_validation.29_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
 
 
 # SPARSE:
@@ -80,7 +80,6 @@ Time elapsed: 215 minutes, 2 seconds
 **pass.41_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MaskedWrite.csv)  
 **pass.40_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FixPtInOutArg.csv)  
 **pass.3_Tensor4D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Tensor4D.csv)  
-**pass.39_LaneMaskPar**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_LaneMaskPar.csv)  
 **pass.38_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoStackFSM.csv)  
 **pass.37_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_CtrlEnable.csv)  
 **pass.36_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProductFSM.csv)  
@@ -113,6 +112,7 @@ Time elapsed: 215 minutes, 2 seconds
 **pass.11_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MemTest1D.csv)  
 **pass.10_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_InOutArg.csv)  
+<----failed_execution_validation.39_LaneMaskPar[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_LaneMaskPar.csv)  
 
 
 ***
@@ -130,24 +130,24 @@ Time elapsed: 215 minutes, 2 seconds
 
 Spatial commit
 ```
-commit 833297bc65cd118882e118e740bf15408fe294d3
+commit bb1422a4073828703b001ab87006e634d4dfe549
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Sep 19 00:06:44 2017 -0700
+Date:   Wed Sep 20 17:13:49 2017 -0700
 
-    fix double topelitz
+    update apps after cleaning templates
 
-M	spatial/core/src/spatial/lang/static/MatrixApi.scala
+M	apps
 ```
 
 Argon commit
 ```
-commit ce67dca71010a74c2afd0604f3bdb6dca287d581
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Sep 18 18:47:59 2017 -0700
+commit 577e536fefeeda1b72d56cff30e5806ecdd41225
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Sep 19 22:20:32 2017 -0700
 
-    Comments in FltPt
+    fix 0 file split flag bug
 
-M	core/src/argon/lang/FltPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -163,12 +163,14 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 80199e676812facd1beb5b1bbc6e47032a5da2ef
+commit dd74c07b84f1c8f714caca7bf6e1c04fdd29d96a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Sep 16 13:51:32 2017 -0700
+Date:   Wed Sep 20 17:13:35 2017 -0700
 
-    remove convolution WIP
+    update apps after cleaning templates
 
+M	src/BLAS3.scala
+M	src/Classics.scala
 M	src/UnitTests.scala
 ```
 
@@ -176,4 +178,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-19_00-07-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 83329 | Argon- ce67d | Virtualized- 1a5ad | Spatial-apps- 80199
+Creation Time- 2017-09-20_18-03-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- bb142 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- dd74c
