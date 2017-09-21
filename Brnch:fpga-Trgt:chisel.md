@@ -1,5 +1,5 @@
 
-Time elapsed: 200 minutes, 5 seconds
+Time elapsed: 200 minutes, 46 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -30,6 +30,7 @@ Time elapsed: 200 minutes, 5 seconds
 **pass.24_JPEG_Decompress**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_JPEG_Decompress.csv)  
 **pass.23_JPEG_Markers**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_JPEG_Markers.csv)  
 **pass.22_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SHA1.csv)  
+**pass.21_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 **pass.20_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_SYRK_col.csv)  
 **pass.1_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_inner.csv)  
 **pass.19_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_DotProduct.csv)  
@@ -43,7 +44,6 @@ Time elapsed: 200 minutes, 5 seconds
 **pass.11_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_GEMM_NCubed.csv)  
 **pass.10_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_KMP.csv)  
 **pass.0_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_MatMult_outer.csv)  
-<----failed_execution_validation.21_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_chisel_TRSM.csv)  
 
 
 # UNIT:
@@ -130,14 +130,13 @@ Time elapsed: 200 minutes, 5 seconds
 
 Spatial commit
 ```
-commit 8db1888434c2fb1fd0dba6fe236fa4c522faae3a
+commit bb1422a4073828703b001ab87006e634d4dfe549
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Sep 20 12:44:12 2017 -0700
+Date:   Wed Sep 20 17:13:49 2017 -0700
 
-    fix parallel chisel test
+    update apps after cleaning templates
 
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Parallel.scala
+M	apps
 ```
 
 Argon commit
@@ -164,12 +163,14 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 80199e676812facd1beb5b1bbc6e47032a5da2ef
+commit dd74c07b84f1c8f714caca7bf6e1c04fdd29d96a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Sep 16 13:51:32 2017 -0700
+Date:   Wed Sep 20 17:13:35 2017 -0700
 
-    remove convolution WIP
+    update apps after cleaning templates
 
+M	src/BLAS3.scala
+M	src/Classics.scala
 M	src/UnitTests.scala
 ```
 
@@ -177,4 +178,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-20_12-44-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- 8db18 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 80199
+Creation Time- 2017-09-20_17-14-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- ottawa | Branch- fpga | Spatial- bb142 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- dd74c
