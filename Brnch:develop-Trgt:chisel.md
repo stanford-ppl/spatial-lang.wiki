@@ -1,5 +1,5 @@
 
-Time elapsed: 207 minutes, 2 seconds
+Time elapsed: 212 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,13 +130,21 @@ Time elapsed: 207 minutes, 2 seconds
 
 Spatial commit
 ```
-commit bb1422a4073828703b001ab87006e634d4dfe549
+commit 8d8a2e3a61f0acaefa8691ed72268805c09d2c8d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Sep 20 17:13:49 2017 -0700
+Date:   Thu Sep 21 18:02:15 2017 -0700
 
-    update apps after cleaning templates
+    a little effort to revive de1soc, stdlib started, fix accum reset bug with retime and lane enables turned on hopefully
 
-M	apps
+M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextDE1SoC.h
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
+M	spatial/core/src/spatial/lang/LUTs.scala
+M	spatial/core/src/spatial/lang/static/MatrixApi.scala
+A	spatial/core/src/spatial/stdlib/BLAS.scala
+A	spatial/core/src/spatial/stdlib/Convolution.scala
+A	spatial/core/src/spatial/stdlib/SpatialSTDLIBApi.scala
 ```
 
 Argon commit
@@ -178,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-20_17-14-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- develop | Spatial- bb142 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- dd74c
+Creation Time- 2017-09-21_18-02-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- develop | Spatial- 8d8a2 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- dd74c
