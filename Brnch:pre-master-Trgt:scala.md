@@ -1,5 +1,5 @@
 
-Time elapsed: 162 minutes, 23 seconds
+Time elapsed: 162 minutes, 14 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -130,24 +130,32 @@ Time elapsed: 162 minutes, 23 seconds
 
 Spatial commit
 ```
-commit 833297bc65cd118882e118e740bf15408fe294d3
+commit 8d8a2e3a61f0acaefa8691ed72268805c09d2c8d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Sep 19 00:06:44 2017 -0700
+Date:   Thu Sep 21 18:02:15 2017 -0700
 
-    fix double topelitz
+    a little effort to revive de1soc, stdlib started, fix accum reset bug with retime and lane enables turned on hopefully
 
+M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextDE1SoC.h
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
+M	spatial/core/src/spatial/lang/LUTs.scala
 M	spatial/core/src/spatial/lang/static/MatrixApi.scala
+A	spatial/core/src/spatial/stdlib/BLAS.scala
+A	spatial/core/src/spatial/stdlib/Convolution.scala
+A	spatial/core/src/spatial/stdlib/SpatialSTDLIBApi.scala
 ```
 
 Argon commit
 ```
-commit ce67dca71010a74c2afd0604f3bdb6dca287d581
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Sep 18 18:47:59 2017 -0700
+commit 577e536fefeeda1b72d56cff30e5806ecdd41225
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Sep 19 22:20:32 2017 -0700
 
-    Comments in FltPt
+    fix 0 file split flag bug
 
-M	core/src/argon/lang/FltPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -163,12 +171,14 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 80199e676812facd1beb5b1bbc6e47032a5da2ef
+commit dd74c07b84f1c8f714caca7bf6e1c04fdd29d96a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Sep 16 13:51:32 2017 -0700
+Date:   Wed Sep 20 17:13:35 2017 -0700
 
-    remove convolution WIP
+    update apps after cleaning templates
 
+M	src/BLAS3.scala
+M	src/Classics.scala
 M	src/UnitTests.scala
 ```
 
@@ -176,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-19_00-09-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 83329 | Argon- ce67d | Virtualized- 1a5ad | Spatial-apps- 80199
+Creation Time- 2017-09-21_18-15-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- 8d8a2 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- dd74c
