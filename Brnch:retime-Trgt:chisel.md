@@ -1,5 +1,5 @@
 
-Time elapsed: 213 minutes, 16 seconds
+Time elapsed: 220 minutes, 21 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -22,6 +22,7 @@ Time elapsed: 213 minutes, 16 seconds
 **pass.31_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Transpose.csv)  
 **pass.30_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Strided.csv)  
 **pass.2_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
+**pass.29_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
 **pass.28_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Radix.csv)  
 **pass.27_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
 **pass.26_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_Blocked.csv)  
@@ -43,7 +44,6 @@ Time elapsed: 213 minutes, 16 seconds
 **pass.11_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BTC.csv)  
 **pass.10_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
-<----failed_execution_validation.29_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
 
 
 # SPARSE:
@@ -80,6 +80,7 @@ Time elapsed: 213 minutes, 16 seconds
 **pass.41_MaskedWrite**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MaskedWrite.csv)  
 **pass.40_FixPtInOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FixPtInOutArg.csv)  
 **pass.3_Tensor4D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Tensor4D.csv)  
+**pass.39_LaneMaskPar**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_LaneMaskPar.csv)  
 **pass.38_FifoStackFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FifoStackFSM.csv)  
 **pass.37_CtrlEnable**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_CtrlEnable.csv)  
 **pass.36_DotProductFSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProductFSM.csv)  
@@ -112,7 +113,6 @@ Time elapsed: 213 minutes, 16 seconds
 **pass.11_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MemTest1D.csv)  
 **pass.10_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_InOutArg.csv)  
-<----failed_execution_validation.39_LaneMaskPar[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_LaneMaskPar.csv)  
 
 
 ***
@@ -130,13 +130,21 @@ Time elapsed: 213 minutes, 16 seconds
 
 Spatial commit
 ```
-commit bb1422a4073828703b001ab87006e634d4dfe549
+commit 8d8a2e3a61f0acaefa8691ed72268805c09d2c8d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Sep 20 17:13:49 2017 -0700
+Date:   Thu Sep 21 18:02:15 2017 -0700
 
-    update apps after cleaning templates
+    a little effort to revive de1soc, stdlib started, fix accum reset bug with retime and lane enables turned on hopefully
 
-M	apps
+M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextDE1SoC.h
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
+M	spatial/core/src/spatial/lang/LUTs.scala
+M	spatial/core/src/spatial/lang/static/MatrixApi.scala
+A	spatial/core/src/spatial/stdlib/BLAS.scala
+A	spatial/core/src/spatial/stdlib/Convolution.scala
+A	spatial/core/src/spatial/stdlib/SpatialSTDLIBApi.scala
 ```
 
 Argon commit
@@ -178,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-20_18-03-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- bb142 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- dd74c
+Creation Time- 2017-09-21_18-03-55 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 8d8a2 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- dd74c
