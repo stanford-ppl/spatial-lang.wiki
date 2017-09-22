@@ -1,5 +1,5 @@
 
-Time elapsed: 91 minutes, 18 seconds
+Time elapsed: 94 minutes, 35 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,6 +14,7 @@ Time elapsed: 91 minutes, 18 seconds
 **pass.5_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
 **pass.4_JPEG_Decompress**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_JPEG_Decompress.csv)  
 **pass.3_JPEG_Markers**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_JPEG_Markers.csv)  
+**pass.38_SimpleRowStridedConv**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleRowStridedConv.csv)  
 **pass.36_BasicBLAS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BasicBLAS.csv)  
 **pass.35_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
 **pass.34_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
@@ -43,7 +44,8 @@ Time elapsed: 91 minutes, 18 seconds
 **pass.12_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 **pass.11_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
 **pass.10_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Gibbs_Ising2D.csv)  
-**pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+<----------------failed_compile_backend_crash.37_Convolutions[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolutions.csv)  
+<--------------------failed_app_spatial_compile.0_SYRK_col[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
 
 
 # SPARSE:
@@ -130,21 +132,13 @@ Time elapsed: 91 minutes, 18 seconds
 
 Spatial commit
 ```
-commit 8d8a2e3a61f0acaefa8691ed72268805c09d2c8d
+commit a666beaed73e31b04fed40c8a87565df3c7f7cce
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 21 18:02:15 2017 -0700
+Date:   Fri Sep 22 15:01:19 2017 -0700
 
-    a little effort to revive de1soc, stdlib started, fix accum reset bug with retime and lane enables turned on hopefully
+    change Utils target in chisel gen
 
-M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextDE1SoC.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
-M	spatial/core/src/spatial/lang/LUTs.scala
-M	spatial/core/src/spatial/lang/static/MatrixApi.scala
-A	spatial/core/src/spatial/stdlib/BLAS.scala
-A	spatial/core/src/spatial/stdlib/Convolution.scala
-A	spatial/core/src/spatial/stdlib/SpatialSTDLIBApi.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -171,14 +165,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit dd74c07b84f1c8f714caca7bf6e1c04fdd29d96a
+commit f8c216bdb554eb34650a12e557933370b1c15195
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Sep 20 17:13:35 2017 -0700
+Date:   Fri Sep 22 14:59:23 2017 -0700
 
-    update apps after cleaning templates
+    update apps
 
-M	src/BLAS3.scala
-M	src/Classics.scala
+M	src/MachSuite.scala
 M	src/UnitTests.scala
 ```
 
@@ -186,4 +179,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-21_18-02-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 8d8a2 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- dd74c
+Creation Time- 2017-09-22_15-02-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- a666b | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- f8c21
