@@ -1,5 +1,5 @@
 
-Time elapsed: 66 minutes, 7 seconds
+Time elapsed: 75 minutes, 16 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,16 +14,16 @@ Time elapsed: 66 minutes, 7 seconds
 **pass.5_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_Gibbs_Ising2D.csv)  
 **pass.4_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_GDA.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_Differentiator.csv)  
-**pass.36_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_TRSM.csv)  
-**pass.35_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_SYRK_col.csv)  
-**pass.34_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_MatMult_inner.csv)  
-**pass.33_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_MatMult_outer.csv)  
-**pass.32_JPEG_Decompress**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_JPEG_Decompress.csv)  
-**pass.31_JPEG_Markers**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_JPEG_Markers.csv)  
-**pass.30_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_SHA1.csv)  
+**pass.38_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_TRSM.csv)  
+**pass.37_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_SYRK_col.csv)  
+**pass.36_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_MatMult_inner.csv)  
+**pass.35_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_MatMult_outer.csv)  
+**pass.34_JPEG_Decompress**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_JPEG_Decompress.csv)  
+**pass.33_JPEG_Markers**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_JPEG_Markers.csv)  
+**pass.32_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_SHA1.csv)  
+**pass.31_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_DotProduct.csv)  
+**pass.30_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_OuterProduct.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_EdgeDetector.csv)  
-**pass.29_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_DotProduct.csv)  
-**pass.28_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_OuterProduct.csv)  
 **pass.27_BasicBLAS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_BasicBLAS.csv)  
 **pass.26_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_FFT_Transpose.csv)  
 **pass.25_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_FFT_Strided.csv)  
@@ -44,6 +44,8 @@ Time elapsed: 66 minutes, 7 seconds
 **pass.11_Sobel**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_Sobel.csv)  
 **pass.10_SW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_SW.csv)  
 **pass.0_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_Kmeans.csv)  
+<----failed_execution_validation.29_SimpleRowStridedConv[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_SimpleRowStridedConv.csv)  
+<----------------failed_compile_backend_crash.28_Convolutions[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_Convolutions.csv)  
 
 
 # SPARSE:
@@ -130,21 +132,13 @@ Time elapsed: 66 minutes, 7 seconds
 
 Spatial commit
 ```
-commit 8d8a2e3a61f0acaefa8691ed72268805c09d2c8d
+commit a666beaed73e31b04fed40c8a87565df3c7f7cce
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 21 18:02:15 2017 -0700
+Date:   Fri Sep 22 15:01:19 2017 -0700
 
-    a little effort to revive de1soc, stdlib started, fix accum reset bug with retime and lane enables turned on hopefully
+    change Utils target in chisel gen
 
-M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextDE1SoC.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
-M	spatial/core/src/spatial/lang/LUTs.scala
-M	spatial/core/src/spatial/lang/static/MatrixApi.scala
-A	spatial/core/src/spatial/stdlib/BLAS.scala
-A	spatial/core/src/spatial/stdlib/Convolution.scala
-A	spatial/core/src/spatial/stdlib/SpatialSTDLIBApi.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -171,14 +165,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit dd74c07b84f1c8f714caca7bf6e1c04fdd29d96a
+commit f8c216bdb554eb34650a12e557933370b1c15195
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Sep 20 17:13:35 2017 -0700
+Date:   Fri Sep 22 14:59:23 2017 -0700
 
-    update apps after cleaning templates
+    update apps
 
-M	src/BLAS3.scala
-M	src/Classics.scala
+M	src/MachSuite.scala
 M	src/UnitTests.scala
 ```
 
@@ -186,4 +179,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-21_18-06-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 8d8a2 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- dd74c
+Creation Time- 2017-09-22_15-07-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- a666b | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- f8c21
