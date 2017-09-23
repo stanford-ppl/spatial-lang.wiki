@@ -1,5 +1,5 @@
 
-Time elapsed: 94 minutes, 35 seconds
+Time elapsed: 94 minutes, 41 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -44,8 +44,8 @@ Time elapsed: 94 minutes, 35 seconds
 **pass.12_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
 **pass.11_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
 **pass.10_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Gibbs_Ising2D.csv)  
+**pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
 <----------------failed_compile_backend_crash.37_Convolutions[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolutions.csv)  
-<--------------------failed_app_spatial_compile.0_SYRK_col[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
 
 
 # SPARSE:
@@ -132,12 +132,14 @@ Time elapsed: 94 minutes, 35 seconds
 
 Spatial commit
 ```
-commit a666beaed73e31b04fed40c8a87565df3c7f7cce
+commit 48793f86e895e2b9080713ebb5f8dbf59a96a42d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 22 15:01:19 2017 -0700
+Date:   Fri Sep 22 19:11:45 2017 -0700
 
-    change Utils target in chisel gen
+    update build so tests dont fail
 
+M	spatial/core/resources/chiselgen/template-level/build.sbt
+M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
@@ -179,4 +181,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-22_15-02-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- a666b | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- f8c21
+Creation Time- 2017-09-22_19-12-16 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 48793 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- f8c21
