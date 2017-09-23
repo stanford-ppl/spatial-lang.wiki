@@ -1,5 +1,5 @@
 
-Time elapsed: 213 minutes, 23 seconds
+Time elapsed: 215 minutes, 29 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -132,12 +132,14 @@ Time elapsed: 213 minutes, 23 seconds
 
 Spatial commit
 ```
-commit a666beaed73e31b04fed40c8a87565df3c7f7cce
+commit 48793f86e895e2b9080713ebb5f8dbf59a96a42d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 22 15:01:19 2017 -0700
+Date:   Fri Sep 22 19:11:45 2017 -0700
 
-    change Utils target in chisel gen
+    update build so tests dont fail
 
+M	spatial/core/resources/chiselgen/template-level/build.sbt
+M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
@@ -179,4 +181,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-22_15-03-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- a666b | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- f8c21
+Creation Time- 2017-09-22_19-15-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 48793 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- f8c21
