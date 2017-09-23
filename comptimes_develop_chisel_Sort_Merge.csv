@@ -1,5 +1,5 @@
 Compile times (in seconds) by commit (0 = failure)
-times, 0, 4.9580, 4.8830, 0, 4.9640, 5.0060, 0, 5.0360, 7.1550, 4.7900, 11.2800, 4.5100, 4.8210, 5.0630, 5.3170, 5.0790, 5.1680, 0, 0, 4.9170, 5.1980, 0, 4.9900, 5.3330, 5.3640, 10.8160, 5.5710, 5.4630, 5.8530, 5.5460, 5.5590, 5.4870, 5.2760, 5.5680, 0, 5.5310, 5.6370, 5.5710, 5.6970
+times, 0, 4.9580, 4.8830, 0, 4.9640, 5.0060, 0, 5.0360, 7.1550, 4.7900, 11.2800, 4.5100, 4.8210, 5.0630, 5.3170, 5.0790, 5.1680, 0, 0, 4.9170, 5.1980, 0, 4.9900, 5.3330, 5.3640, 10.8160, 5.5710, 5.4630, 5.8530, 5.5460, 5.5590, 5.4870, 5.2760, 5.5680, 0, 5.5310, 5.6370, 5.5710, 5.6970, 5.2860
 Spatial 2ef5d | Argon 0b387 | Virtualized 1a5ad | Spatial-apps 9b825
 Spatial b5daf | Argon 0b387 | Virtualized 1a5ad | Spatial-apps 87047
 Spatial b615d | Argon 0b387 | Virtualized 1a5ad | Spatial-apps 87047
@@ -38,3 +38,4 @@ Spatial 83329 | Argon ce67d | Virtualized 1a5ad | Spatial-apps 80199
 Spatial bb142 | Argon 577e5 | Virtualized 1a5ad | Spatial-apps dd74c
 Spatial 8d8a2 | Argon 577e5 | Virtualized 1a5ad | Spatial-apps dd74c
 Spatial a666b | Argon 577e5 | Virtualized 1a5ad | Spatial-apps f8c21
+Spatial 48793 | Argon 577e5 | Virtualized 1a5ad | Spatial-apps f8c21
