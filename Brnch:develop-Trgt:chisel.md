@@ -1,5 +1,5 @@
 
-Time elapsed: 182 minutes, 13 seconds
+Time elapsed: 186 minutes, 32 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -19,6 +19,7 @@ Time elapsed: 182 minutes, 13 seconds
 **pass.36_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_DotProduct.csv)  
 **pass.35_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_OuterProduct.csv)  
 **pass.34_SimpleRowStridedConv**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SimpleRowStridedConv.csv)  
+**pass.33_Convolutions**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolutions.csv)  
 **pass.32_BasicBLAS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BasicBLAS.csv)  
 **pass.31_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FFT_Transpose.csv)  
 **pass.30_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_FFT_Strided.csv)  
@@ -45,7 +46,6 @@ Time elapsed: 182 minutes, 13 seconds
 **pass.11_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_BTC.csv)  
 **pass.10_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_TPCHQ6.csv)  
 **pass.0_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_SYRK_col.csv)  
-<--------------------failed_app_spatial_compile.33_Convolutions[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_chisel_Convolutions.csv)  
 
 
 # SPARSE:
@@ -132,13 +132,14 @@ Time elapsed: 182 minutes, 13 seconds
 
 Spatial commit
 ```
-commit 21eec61122df50338f2de9887e94da35f3761892
+commit 6f56271640163bc1a3068e68facbd16cd2a1cd7a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Sep 24 21:39:21 2017 -0700
+Date:   Mon Sep 25 12:51:22 2017 -0700
 
-    add transient lb load test
+    fix scala convolutions
 
-M	apps
+M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenLineBuffer.scala
 ```
 
 Argon commit
@@ -165,11 +166,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 9576b9b53670b55d044e620eca573fb3656b67ef
+commit 434d87d873a1d1aaa4bd45f8b982f67ea9615f19
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Sep 24 21:39:12 2017 -0700
+Date:   Mon Sep 25 10:32:12 2017 -0700
 
-    add transient-loaded line buffer test
+    better transient test
 
 M	src/UnitTests.scala
 ```
@@ -178,4 +179,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-24_21-40-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 21eec | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 9576b
+Creation Time- 2017-09-25_12-51-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 6f562 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 434d8
