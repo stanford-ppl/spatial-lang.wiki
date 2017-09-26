@@ -1,5 +1,5 @@
 
-Time elapsed: 96 minutes, 41 seconds
+Time elapsed: 96 minutes, 26 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -132,13 +132,13 @@ Time elapsed: 96 minutes, 41 seconds
 
 Spatial commit
 ```
-commit 3fc30aed933d702a8be5597b47e1543d92e4c674
+commit 45e720bc1f51ad86b863eedabef7b05cf81ede3d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Sep 25 23:49:39 2017 -0700
+Date:   Tue Sep 26 14:53:20 2017 -0700
 
-    retime traced the wrong side of the equation.  Like my momma used to say, use your head for more than a hat rack
+    workaround chisel bug where RegInit takes on the wrong value
 
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenLineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
 ```
 
 Argon commit
@@ -178,4 +178,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-25_23-49-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3fc30 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- bff6a
+Creation Time- 2017-09-26_14-53-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 45e72 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- bff6a
