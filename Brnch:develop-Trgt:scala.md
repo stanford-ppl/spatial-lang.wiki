@@ -1,5 +1,5 @@
 
-Time elapsed: 83 minutes, 20 seconds
+Time elapsed: 82 minutes, 42 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -132,14 +132,14 @@ Time elapsed: 83 minutes, 20 seconds
 
 Spatial commit
 ```
-commit 6f56271640163bc1a3068e68facbd16cd2a1cd7a
+commit f72b98fd3332ed5a51d8d9c407b24e9f0c3c8630
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Sep 25 12:51:22 2017 -0700
+Date:   Mon Sep 25 15:58:12 2017 -0700
 
-    fix scala convolutions
+    fix scala lb rotate signals by adding retime traceback to utils
 
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
 M	spatial/core/src/spatial/codegen/scalagen/ScalaGenLineBuffer.scala
+M	spatial/core/src/spatial/utils.scala
 ```
 
 Argon commit
@@ -179,4 +179,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-25_12-51-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- develop | Spatial- 6f562 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 434d8
+Creation Time- 2017-09-25_15-58-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- develop | Spatial- f72b9 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 434d8
