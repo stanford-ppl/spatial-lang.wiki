@@ -1,5 +1,5 @@
 
-Time elapsed: 86 minutes, 59 seconds
+Time elapsed: 88 minutes, 39 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -16,6 +16,8 @@ Time elapsed: 86 minutes, 59 seconds
 **pass.3_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_Kmeans.csv)  
 **pass.38_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_MatMult_inner.csv)  
 **pass.37_MatMult_outer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_MatMult_outer.csv)  
+**pass.36_SimpleRowStridedConv**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_SimpleRowStridedConv.csv)  
+**pass.35_Convolutions**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_Convolutions.csv)  
 **pass.34_BasicBLAS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_BasicBLAS.csv)  
 **pass.33_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_DotProduct.csv)  
 **pass.32_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_OuterProduct.csv)  
@@ -44,8 +46,6 @@ Time elapsed: 86 minutes, 59 seconds
 **pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_TPCHQ6.csv)  
 **pass.10_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_SGD_minibatch.csv)  
 **pass.0_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_SHA1.csv)  
-<----failed_execution_validation.36_SimpleRowStridedConv[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_SimpleRowStridedConv.csv)  
-<----failed_execution_validation.35_Convolutions[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_scala_Convolutions.csv)  
 
 
 # SPARSE:
@@ -132,13 +132,29 @@ Time elapsed: 86 minutes, 59 seconds
 
 Spatial commit
 ```
-commit 41b79b44f9ae18cb7d26edbfe239851c1cded427
+commit 6b8b0cdffc030228e180981a2641885f0735f80c
+Merge: ab26388 3fc30ae
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Sep 25 17:33:53 2017 -0700
+Date:   Mon Sep 25 23:49:59 2017 -0700
 
-    fix swap signals on linebuffer loading from 3+ dimensoinal mem
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
+commit 3fc30aed933d702a8be5597b47e1543d92e4c674
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Sep 25 23:49:39 2017 -0700
+
+    retime traced the wrong side of the equation.  Like my momma used to say, use your head for more than a hat rack
+
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenLineBuffer.scala
+
+commit c86620696b0521728110ce81b23c11a66a686cc8
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Sep 25 23:02:51 2017 -0700
+
+    add fully parallelilized conv with metaprogramming
+
+M	apps
+M	spatial/core/src/spatial/stdlib/Convolution.scala
 ```
 
 Argon commit
@@ -165,11 +181,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 434d87d873a1d1aaa4bd45f8b982f67ea9615f19
+commit bff6a29a47ff0177082e58542188c627fdab3224
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Sep 25 10:32:12 2017 -0700
+Date:   Mon Sep 25 23:02:36 2017 -0700
 
-    better transient test
+    add metaprogrammed fully parallelized conv
 
 M	src/UnitTests.scala
 ```
@@ -178,4 +194,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-25_17-35-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- syncMem | Spatial- 41b79 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 434d8
+Creation Time- 2017-09-25_23-51-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- syncMem | Spatial- 6b8b0 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- bff6a
