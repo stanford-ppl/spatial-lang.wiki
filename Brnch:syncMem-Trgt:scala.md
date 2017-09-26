@@ -1,5 +1,5 @@
 
-Time elapsed: 86 minutes, 56 seconds
+Time elapsed: 86 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -132,14 +132,13 @@ Time elapsed: 86 minutes, 56 seconds
 
 Spatial commit
 ```
-commit f72b98fd3332ed5a51d8d9c407b24e9f0c3c8630
+commit 41b79b44f9ae18cb7d26edbfe239851c1cded427
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Sep 25 15:58:12 2017 -0700
+Date:   Mon Sep 25 17:33:53 2017 -0700
 
-    fix scala lb rotate signals by adding retime traceback to utils
+    fix swap signals on linebuffer loading from 3+ dimensoinal mem
 
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenLineBuffer.scala
-M	spatial/core/src/spatial/utils.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
 ```
 
 Argon commit
@@ -179,4 +178,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-25_16-00-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- syncMem | Spatial- f72b9 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 434d8
+Creation Time- 2017-09-25_17-35-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- syncMem | Spatial- 41b79 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 434d8
