@@ -1,5 +1,5 @@
 
-Time elapsed: 95 minutes, 14 seconds
+Time elapsed: 96 minutes, 41 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -132,13 +132,13 @@ Time elapsed: 95 minutes, 14 seconds
 
 Spatial commit
 ```
-commit 41b79b44f9ae18cb7d26edbfe239851c1cded427
+commit 3fc30aed933d702a8be5597b47e1543d92e4c674
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Sep 25 17:33:53 2017 -0700
+Date:   Mon Sep 25 23:49:39 2017 -0700
 
-    fix swap signals on linebuffer loading from 3+ dimensoinal mem
+    retime traced the wrong side of the equation.  Like my momma used to say, use your head for more than a hat rack
 
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenLineBuffer.scala
 ```
 
 Argon commit
@@ -165,11 +165,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 434d87d873a1d1aaa4bd45f8b982f67ea9615f19
+commit bff6a29a47ff0177082e58542188c627fdab3224
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Sep 25 10:32:12 2017 -0700
+Date:   Mon Sep 25 23:02:36 2017 -0700
 
-    better transient test
+    add metaprogrammed fully parallelized conv
 
 M	src/UnitTests.scala
 ```
@@ -178,4 +178,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-25_17-34-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 41b79 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 434d8
+Creation Time- 2017-09-25_23-49-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- fpga | Spatial- 3fc30 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- bff6a
