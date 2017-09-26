@@ -1,5 +1,5 @@
 
-Time elapsed: 186 minutes, 32 seconds
+Time elapsed: 186 minutes, 24 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -132,14 +132,13 @@ Time elapsed: 186 minutes, 32 seconds
 
 Spatial commit
 ```
-commit 6f56271640163bc1a3068e68facbd16cd2a1cd7a
+commit 41b79b44f9ae18cb7d26edbfe239851c1cded427
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Sep 25 12:51:22 2017 -0700
+Date:   Mon Sep 25 17:33:53 2017 -0700
 
-    fix scala convolutions
+    fix swap signals on linebuffer loading from 3+ dimensoinal mem
 
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenUnrolled.scala
 ```
 
 Argon commit
@@ -179,4 +178,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-25_12-51-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 6f562 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 434d8
+Creation Time- 2017-09-25_17-34-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 41b79 | Argon- 577e5 | Virtualized- 1a5ad | Spatial-apps- 434d8
