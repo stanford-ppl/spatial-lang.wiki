@@ -1,5 +1,5 @@
 
-Time elapsed: 67 minutes, 53 seconds
+Time elapsed: 66 minutes, 32 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -7,60 +7,45 @@ Time elapsed: 67 minutes, 53 seconds
 
 
 
-**pass.8_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Gibbs_Ising2D.csv)  
-**pass.7_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
-**pass.6_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
-**pass.4_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
-**pass.36_SimpleRowStridedConv**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleRowStridedConv.csv)  
-**pass.32_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
-**pass.31_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
+**pass.9_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolution_FPGA.csv)  
+**pass.6_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_OuterProduct.csv)  
+**pass.5_SimpleRowStridedConv**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SimpleRowStridedConv.csv)  
+**pass.36_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Transpose.csv)  
+**pass.35_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Strided.csv)  
+**pass.34_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Backprop.csv)  
+**pass.33_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Radix.csv)  
+**pass.32_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Merge.csv)  
+**pass.30_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_NCubed.csv)  
 **pass.2_JPEG_Decompress**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_JPEG_Decompress.csv)  
-**pass.29_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Transpose.csv)  
-**pass.28_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FFT_Strided.csv)  
-**pass.27_Backprop**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Backprop.csv)  
-**pass.26_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Radix.csv)  
-**pass.25_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sort_Merge.csv)  
-**pass.23_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_NCubed.csv)  
-**pass.22_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_KMP.csv)  
-**pass.20_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_KNN.csv)  
+**pass.29_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_KMP.csv)  
+**pass.27_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_KNN.csv)  
+**pass.25_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil3D.csv)  
+**pass.24_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil2D.csv)  
+**pass.23_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Viterbi.csv)  
+**pass.21_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TRSM.csv)  
 **pass.1_JPEG_Markers**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_JPEG_Markers.csv)  
-**pass.18_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil3D.csv)  
-**pass.17_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Stencil2D.csv)  
-**pass.16_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Viterbi.csv)  
-**pass.12_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BTC.csv)  
-**pass.11_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
+**pass.17_BTC**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BTC.csv)  
+**pass.16_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_TPCHQ6.csv)  
+**pass.13_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Gibbs_Ising2D.csv)  
+**pass.12_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GDA.csv)  
+**pass.11_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Differentiator.csv)  
 **pass.0_SHA1**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SHA1.csv)  
-<--------failed_execution_nonexistent_validation.21_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_Grid.csv)  
-<--------------------failed_app_spatial_compile.9_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
-<--------------------failed_app_spatial_compile.5_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
-<--------------------failed_app_spatial_compile.3_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
+<--------failed_execution_nonexistent_validation.28_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MD_Grid.csv)  
+<--------------------failed_app_spatial_compile.8_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Kmeans.csv)  
+<--------------------failed_app_spatial_compile.7_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
+<--------------------failed_app_spatial_compile.4_Convolutions[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolutions.csv)  
+<--------------------failed_app_spatial_compile.3_BasicBLAS[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BasicBLAS.csv)  
 <--------------------failed_app_spatial_compile.38_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_inner.csv)  
 <--------------------failed_app_spatial_compile.37_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_MatMult_outer.csv)  
-<--------------------failed_app_spatial_compile.35_Convolutions[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Convolutions.csv)  
-<--------------------failed_app_spatial_compile.34_BasicBLAS[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BasicBLAS.csv)  
-<--------------------failed_app_spatial_compile.33_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_DotProduct.csv)  
-<--------------------failed_app_spatial_compile.30_SYRK_col[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
-<--------------------failed_app_spatial_compile.24_GEMM_Blocked[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_Blocked.csv)  
-<--------------------failed_app_spatial_compile.19_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_NW.csv)  
-<--------------------failed_app_spatial_compile.15_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_AES.csv)  
-<--------------------failed_app_spatial_compile.14_Sobel[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sobel.csv)  
-<--------------------failed_app_spatial_compile.13_SW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SW.csv)  
-<--------------------failed_app_spatial_compile.10_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
-
-
-# SPARSE:
-
-
-
-**pass.7_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
-**pass.6_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Queue.csv)  
-**pass.5_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Bulk.csv)  
-**pass.4_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_ELL.csv)  
-**pass.3_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_CRS.csv)  
-**pass.2_PageRank_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_PageRank_Bulk.csv)  
-**pass.0_PageRank**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_PageRank.csv)  
-<--------------------failed_app_spatial_compile.8_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
-<--------------------failed_app_spatial_compile.1_SPMV_DumbPack[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_DumbPack.csv)  
+<--------------------failed_app_spatial_compile.31_GEMM_Blocked[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GEMM_Blocked.csv)  
+<--------------------failed_app_spatial_compile.26_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_NW.csv)  
+<--------------------failed_app_spatial_compile.22_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_AES.csv)  
+<--------------------failed_app_spatial_compile.20_SYRK_col[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SYRK_col.csv)  
+<--------------------failed_app_spatial_compile.19_Sobel[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_Sobel.csv)  
+<--------------------failed_app_spatial_compile.18_SW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SW.csv)  
+<--------------------failed_app_spatial_compile.15_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD_minibatch.csv)  
+<--------------------failed_app_spatial_compile.14_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SGD.csv)  
+<--------------------failed_app_spatial_compile.10_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_EdgeDetector.csv)  
 
 
 # UNIT:
@@ -117,6 +102,21 @@ Time elapsed: 67 minutes, 53 seconds
 <--------------------failed_app_spatial_compile.13_FifoLoadSRAMStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_FifoLoadSRAMStore.csv)  
 
 
+# SPARSE:
+
+
+
+**pass.8_BFS_Queue**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Queue.csv)  
+**pass.7_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_BFS_Bulk.csv)  
+**pass.6_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_ELL.csv)  
+**pass.5_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_CRS.csv)  
+**pass.4_PageRank_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_PageRank_Bulk.csv)  
+**pass.2_PageRank**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_PageRank.csv)  
+**pass.0_GatherStore**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_GatherStore.csv)  
+<--------------------failed_app_spatial_compile.3_SPMV_DumbPack[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_SPMV_DumbPack.csv)  
+<--------------------failed_app_spatial_compile.1_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_develop_scala_ScatterGather.csv)  
+
+
 ***
 
 
@@ -132,21 +132,30 @@ Time elapsed: 67 minutes, 53 seconds
 
 Spatial commit
 ```
-commit 1131bf2034b4b56d4590f63053d628621c3411db
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Sep 27 19:33:23 2017 -0700
+commit abc111e08e63eaf4b08c8ee773f1cb2715061909
+Merge: cda8858 20ca083
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Sep 28 00:15:46 2017 -0700
 
-    Made iterators being global a bug
+    stupid merging
 
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
-A	spatial/core/src/spatial/analysis/SanityCheck.scala
-D	spatial/core/src/spatial/analysis/ScopeCheck.scala
-M	spatial/core/src/spatial/transform/FriendlyTransformer.scala
+commit 20ca0836e4dc6d036f39e37d0f1b29e36741e685
+Merge: 47346ec 1131bf2
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Sep 27 22:34:06 2017 -0700
+
+    mereg develop
 ```
 
 Argon commit
 ```
+commit 8d01c59d64227662363931446f02ee7b8cb8d846
+Merge: f719458 43bee0b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Sep 27 22:33:12 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
+
 commit 43bee0bbd430f901b1b71afd3f4335513b151d82
 Author: David Koeplinger <dkoeplinger@gmail.com>
 Date:   Tue Sep 26 20:22:50 2017 -0700
@@ -154,6 +163,103 @@ Date:   Tue Sep 26 20:22:50 2017 -0700
     Missing parenthesis in ScalaGenArray
 
 M	core/src/argon/codegen/scalagen/ScalaGenArray.scala
+
+commit 073e656d72b069971df6c19527dc9aa41abe5021
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Sep 25 23:20:58 2017 -0700
+
+    include effects and anti-deps when printing block
+
+M	core/src/argon/traversal/IRPrinter.scala
+
+commit 1d88cf6df2dab0a3378a7b3ac96c8d91819a0e2b
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Sep 25 21:52:54 2017 -0700
+
+    Added generate rules for ArrayFromSeq
+
+M	core/src/argon/codegen/chiselgen/ChiselGenArray.scala
+M	core/src/argon/codegen/cppgen/CppGenArray.scala
+
+commit 756750cfdea3d9bd93e193881b934136547d12ad
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Fri Sep 22 19:15:05 2017 -0700
+
+    Add isExactInt and isExactLong to FixFormat
+
+M	core/src/argon/emul/FixedPoint.scala
+
+commit 721dbcacd0a9c7f2de2278220394ca855784d871
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Thu Sep 21 15:02:29 2017 -0700
+
+    Updates to FixedPoint and FloatPoint
+
+M	core/src/argon/emul/FixedPoint.scala
+M	core/src/argon/emul/FloatPoint.scala
+M	core/src/argon/lang/Array.scala
+M	core/src/argon/lang/FixPt.scala
+M	core/src/argon/lang/direct/FixPtExp.scala
+
+commit e03b21170bd32c0b91e2d4ed8c43578f3cdeba56
+Merge: 1ef978f 577e536
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Sep 20 22:20:14 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into compile
+
+commit 1ef978fad21503401c5e8875a56c7cc4df034ce8
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Sep 20 22:20:03 2017 -0700
+
+    More comments
+
+M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFltPt.scala
+M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
+M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
+M	core/src/argon/codegen/scalagen/ScalaGenArray.scala
+M	core/src/argon/codegen/scalagen/ScalaGenFixPt.scala
+M	core/src/argon/codegen/scalagen/ScalaGenFltPt.scala
+M	core/src/argon/emul/FixedPoint.scala
+M	core/src/argon/emul/FloatPoint.scala
+M	core/src/argon/lang/Array.scala
+M	core/src/argon/lang/FixPt.scala
+M	core/src/argon/lang/FltPt.scala
+M	core/src/argon/lang/Tuple2.scala
+M	core/src/argon/lang/cake/Aliases.scala
+M	core/src/argon/lang/direct/AssertApi.scala
+M	core/src/argon/lang/direct/HashMapApi.scala
+M	core/src/argon/lang/direct/PrintApi.scala
+M	core/src/argon/lang/direct/Tuple2Api.scala
+M	core/src/argon/lang/typeclasses/Arith.scala
+M	core/src/argon/lang/typeclasses/Bits.scala
+M	core/src/argon/lang/typeclasses/Num.scala
+M	core/src/argon/lang/typeclasses/Order.scala
+M	core/src/argon/nodes/Array.scala
+M	core/src/argon/nodes/FixPt.scala
+M	core/src/argon/nodes/FltPt.scala
+M	core/src/argon/util/package.scala
+
+commit 35509e723263f4a2f37fe208855d2e93257a8c7b
+Merge: 3f209b9 ce67dca
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Sep 18 18:48:35 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into compile
+
+commit 3f209b9a397973e44b11677e1b16ce1f93c6237e
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Sep 6 12:46:43 2017 -0700
+
+    Working on moving to FixedPoint and FloatPoint for constants
+
+M	core/src/argon/core/Symbols.scala
+M	core/src/argon/emul/DataImplicits.scala
+M	core/src/argon/emul/FloatPoint.scala
+M	core/src/argon/lang/FixPt.scala
+M	core/src/argon/lang/MetaAny.scala
 ```
 
 Virtualized commit
@@ -169,11 +275,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit bff6a29a47ff0177082e58542188c627fdab3224
+commit fb0ce9343a6f5845028b88650474245af84dc420
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Sep 25 23:02:36 2017 -0700
+Date:   Wed Sep 27 22:14:10 2017 -0700
 
-    add metaprogrammed fully parallelized conv
+    strided conv gemm now working
 
 M	src/UnitTests.scala
 ```
@@ -182,4 +288,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-27_22-44-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- develop | Spatial- 1131b | Argon- 8d01c | Virtualized- 1a5ad | Spatial-apps- fb0ce
+Creation Time- 2017-09-28_00-17-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop2 | Branch- develop | Spatial- abc11 | Argon- 8d01c | Virtualized- 1a5ad | Spatial-apps- fb0ce
