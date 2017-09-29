@@ -1,5 +1,5 @@
 
-Time elapsed: 172 minutes, 39 seconds
+Time elapsed: 174 minutes, 28 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 
 
@@ -14,7 +14,6 @@ Time elapsed: 172 minutes, 39 seconds
 **pass.4_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_NW.csv)  
 **pass.3_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Stencil3D.csv)  
 **pass.38_SimpleRowStridedConv**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_SimpleRowStridedConv.csv)  
-**pass.37_Convolutions**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolutions.csv)  
 **pass.36_BasicBLAS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_BasicBLAS.csv)  
 **pass.35_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_DotProduct.csv)  
 **pass.34_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_OuterProduct.csv)  
@@ -45,6 +44,7 @@ Time elapsed: 172 minutes, 39 seconds
 **pass.11_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Radix.csv)  
 **pass.10_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Sort_Merge.csv)  
 **pass.0_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_AES.csv)  
+<----failed_execution_validation.37_Convolutions[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_Convolutions.csv)  
 <--------failed_execution_nonexistent_validation.6_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_fpga_scala_MD_Grid.csv)  
 
 
@@ -132,30 +132,13 @@ Time elapsed: 172 minutes, 39 seconds
 
 Spatial commit
 ```
-commit ab1c23e32c24f6b504bdeb9fe2e4c0b3b7403947
-Merge: abc111e e6a03a0
+commit a80340dc1bd87c2fcf7afdd48a0ad945116a1192
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Sep 28 10:29:47 2017 -0700
+Date:   Thu Sep 28 18:07:42 2017 -0700
 
-    Merge remote-tracking branch 'origin/compile' into fpga
+    update apps, not sure what I did
 
-commit e6a03a02e742c34ce07b2ab1abaeff91f25761f8
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Sep 28 10:22:00 2017 -0700
-
-    Workaround for DRAM dimensions transformation
-
-M	spatial/core/src/spatial/transform/FriendlyTransformer.scala
-
-commit 2f5a6582b8ff641c24a01f07bd8bd58f7a1ce059
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Sep 27 19:47:09 2017 -0700
-
-    PipeLevel -> ControlLevel
-
-M	spatial/core/src/spatial/Spatial.scala
-A	spatial/core/src/spatial/analysis/ControlLevelAnalyzer.scala
-D	spatial/core/src/spatial/analysis/PipeLevelAnalyzer.scala
+M	apps
 ```
 
 Argon commit
@@ -299,4 +282,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-28_10-30-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- ab1c2 | Argon- 8d01c | Virtualized- 1a5ad | Spatial-apps- fb0ce
+Creation Time- 2017-09-28_18-07-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- a8034 | Argon- 8d01c | Virtualized- 1a5ad | Spatial-apps- fb0ce
