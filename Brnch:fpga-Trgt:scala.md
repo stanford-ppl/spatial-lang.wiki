@@ -1,6 +1,7 @@
 
-Time elapsed: 173 minutes, 37 seconds
+Time elapsed: 174 minutes, 39 seconds
 * <---- indicates relative amount of work needed before app will **pass**
+* Flags: --sim --multifile=4   
 
 
 # DENSE:
@@ -132,24 +133,27 @@ Time elapsed: 173 minutes, 37 seconds
 
 Spatial commit
 ```
-commit a173aa190413d17e41f384472c21ed3f91fdf582
+commit f58a368aab7f7bc144190817413ac00e0ff30798
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 29 20:50:39 2017 -0700
+Date:   Sat Sep 30 17:13:51 2017 -0700
 
-    add somting in regression I guess
+    fix reg accum delay issue furthur
 
-M	apps
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit e064558f110564f16deea57ca88bf8f365d41014
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Sep 29 20:19:38 2017 -0700
+commit fbc7803e0504ae6e43cb96771dbf40da831e6c40
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Sep 30 14:44:42 2017 -0700
 
-    added isParam
+    fix some multifile 5 nonsense and tweak the file splitting rules by adding a flag to force in the same file (disableSplit)
 
-M	core/src/argon/core/Symbols.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -178,4 +182,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-29_20-51-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- a173a | Argon- e0645 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
+Creation Time- 2017-09-30_17-13-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- f58a3 | Argon- fbc78 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
