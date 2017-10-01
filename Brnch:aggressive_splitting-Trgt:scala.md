@@ -1,6 +1,7 @@
 
-Time elapsed: 98 minutes, 24 seconds
+Time elapsed: 98 minutes, 39 seconds
 * <---- indicates relative amount of work needed before app will **pass**
+* Flags: --sim --multifile=5   
 
 
 # DENSE:
@@ -132,24 +133,25 @@ Time elapsed: 98 minutes, 24 seconds
 
 Spatial commit
 ```
-commit 5c83e9735fda24cd640457d799ed21669043ff7a
+commit 0b4023b9d6cc8bdc16c21571a532cef3ff2e5d1b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 29 21:01:43 2017 -0700
+Date:   Sat Sep 30 17:14:36 2017 -0700
 
-    add branch for aggro splitting
+    add xsim placeholder to makefile
 
-M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
 ```
-commit e064558f110564f16deea57ca88bf8f365d41014
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Sep 29 20:19:38 2017 -0700
+commit fbc7803e0504ae6e43cb96771dbf40da831e6c40
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Sep 30 14:44:42 2017 -0700
 
-    added isParam
+    fix some multifile 5 nonsense and tweak the file splitting rules by adding a flag to force in the same file (disableSplit)
 
-M	core/src/argon/core/Symbols.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -178,4 +180,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-29_21-01-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- aggressive_splitting | Spatial- 5c83e | Argon- e0645 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
+Creation Time- 2017-09-30_17-16-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- aggressive_splitting | Spatial- 0b402 | Argon- fbc78 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
