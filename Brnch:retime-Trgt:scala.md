@@ -1,6 +1,7 @@
 
-Time elapsed: 91 minutes, 16 seconds
+Time elapsed: 90 minutes, 45 seconds
 * <---- indicates relative amount of work needed before app will **pass**
+* Flags: --sim --multifile=4 --retiming  
 
 
 # DENSE:
@@ -132,24 +133,25 @@ Time elapsed: 91 minutes, 16 seconds
 
 Spatial commit
 ```
-commit a173aa190413d17e41f384472c21ed3f91fdf582
+commit 0b4023b9d6cc8bdc16c21571a532cef3ff2e5d1b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Sep 29 20:50:39 2017 -0700
+Date:   Sat Sep 30 17:14:36 2017 -0700
 
-    add somting in regression I guess
+    add xsim placeholder to makefile
 
-M	apps
+M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
 ```
-commit e064558f110564f16deea57ca88bf8f365d41014
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Sep 29 20:19:38 2017 -0700
+commit fbc7803e0504ae6e43cb96771dbf40da831e6c40
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Sep 30 14:44:42 2017 -0700
 
-    added isParam
+    fix some multifile 5 nonsense and tweak the file splitting rules by adding a flag to force in the same file (disableSplit)
 
-M	core/src/argon/core/Symbols.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -178,4 +180,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-29_20-53-37 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- a173a | Argon- e0645 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
+Creation Time- 2017-09-30_17-15-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 0b402 | Argon- fbc78 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
