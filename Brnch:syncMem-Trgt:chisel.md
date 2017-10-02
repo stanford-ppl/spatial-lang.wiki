@@ -1,5 +1,5 @@
 
-Time elapsed: 157 minutes, 8 seconds
+Time elapsed: 193 minutes, 27 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --synth --multifile=5  --syncMem 
 
@@ -8,44 +8,44 @@ Time elapsed: 157 minutes, 8 seconds
 
 
 
+**pass.8_TPCHQ6**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_TPCHQ6.csv)  
 **pass.7_SGD_minibatch**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SGD_minibatch.csv)  
+**pass.6_SGD**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SGD.csv)  
+**pass.5_Gibbs_Ising2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Gibbs_Ising2D.csv)  
+**pass.4_GDA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GDA.csv)  
 **pass.3_Differentiator**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Differentiator.csv)  
 **pass.37_TRSM**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_TRSM.csv)  
 **pass.36_SYRK_col**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SYRK_col.csv)  
+**pass.35_MatMult_inner**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MatMult_inner.csv)  
 **pass.33_JPEG_Decompress**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_JPEG_Decompress.csv)  
 **pass.32_JPEG_Markers**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_JPEG_Markers.csv)  
+**pass.30_DotProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_DotProduct.csv)  
 **pass.2_EdgeDetector**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_EdgeDetector.csv)  
 **pass.29_OuterProduct**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_OuterProduct.csv)  
+**pass.28_Convolutions**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Convolutions.csv)  
 **pass.27_BasicBLAS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BasicBLAS.csv)  
 **pass.26_FFT_Transpose**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_FFT_Transpose.csv)  
+**pass.25_FFT_Strided**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_FFT_Strided.csv)  
+**pass.23_Sort_Radix**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sort_Radix.csv)  
+**pass.22_Sort_Merge**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sort_Merge.csv)  
 **pass.21_GEMM_Blocked**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GEMM_Blocked.csv)  
 **pass.20_GEMM_NCubed**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GEMM_NCubed.csv)  
 **pass.1_Convolution_FPGA**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Convolution_FPGA.csv)  
+**pass.19_KMP**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_KMP.csv)  
 **pass.18_MD_Grid**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MD_Grid.csv)  
 **pass.17_MD_KNN**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MD_KNN.csv)  
+**pass.16_NW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_NW.csv)  
 **pass.15_Stencil3D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Stencil3D.csv)  
 **pass.14_Stencil2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Stencil2D.csv)  
 **pass.13_Viterbi**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Viterbi.csv)  
+**pass.12_AES**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_AES.csv)  
+**pass.11_Sobel**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sobel.csv)  
+**pass.10_SW**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SW.csv)  
 **pass.0_Kmeans**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Kmeans.csv)  
 <----------------failed_compile_backend_crash.9_BTC[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BTC.csv)  
-<----------------failed_compile_backend_crash.8_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_TPCHQ6.csv)  
-<----------------failed_compile_backend_crash.6_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SGD.csv)  
-<----------------failed_compile_backend_crash.5_Gibbs_Ising2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Gibbs_Ising2D.csv)  
-<----------------failed_compile_backend_crash.4_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_GDA.csv)  
-<----------------failed_compile_backend_crash.35_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MatMult_inner.csv)  
 <----------------failed_compile_backend_crash.34_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MatMult_outer.csv)  
 <----------------failed_compile_backend_crash.31_SHA1[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SHA1.csv)  
-<----------------failed_compile_backend_crash.30_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_DotProduct.csv)  
-<----------------failed_compile_backend_crash.28_Convolutions[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Convolutions.csv)  
-<----------------failed_compile_backend_crash.25_FFT_Strided[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_FFT_Strided.csv)  
 <----------------failed_compile_backend_crash.24_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Backprop.csv)  
-<----------------failed_compile_backend_crash.23_Sort_Radix[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sort_Radix.csv)  
-<----------------failed_compile_backend_crash.22_Sort_Merge[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sort_Merge.csv)  
-<----------------failed_compile_backend_crash.19_KMP[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_KMP.csv)  
-<----------------failed_compile_backend_crash.16_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_NW.csv)  
-<----------------failed_compile_backend_crash.12_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_AES.csv)  
-<----------------failed_compile_backend_crash.11_Sobel[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Sobel.csv)  
-<----------------failed_compile_backend_crash.10_SW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SW.csv)  
 
 
 # SPARSE:
@@ -58,9 +58,9 @@ Time elapsed: 157 minutes, 8 seconds
 **pass.5_BFS_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_BFS_Bulk.csv)  
 **pass.4_SPMV_ELL**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SPMV_ELL.csv)  
 **pass.3_SPMV_CRS**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SPMV_CRS.csv)  
+**pass.2_PageRank_Bulk**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_PageRank_Bulk.csv)  
 **pass.1_SPMV_DumbPack**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SPMV_DumbPack.csv)  
-<----------------failed_compile_backend_crash.2_PageRank_Bulk[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_PageRank_Bulk.csv)  
-<----------------failed_compile_backend_crash.0_PageRank[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_PageRank.csv)  
+**pass.0_PageRank**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_PageRank.csv)  
 
 
 # UNIT:
@@ -73,6 +73,7 @@ Time elapsed: 157 minutes, 8 seconds
 **pass.6_MixedIOTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MixedIOTest.csv)  
 **pass.5_LUTTest**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_LUTTest.csv)  
 **pass.4_Tensor5D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Tensor5D.csv)  
+**pass.48_SimpleRowStridedConv**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SimpleRowStridedConv.csv)  
 **pass.47_SSV2D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SSV2D.csv)  
 **pass.46_SSV1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SSV1D.csv)  
 **pass.45_MultiWriteBuffer**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MultiWriteBuffer.csv)  
@@ -115,7 +116,6 @@ Time elapsed: 157 minutes, 8 seconds
 **pass.11_MemTest1D**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_MemTest1D.csv)  
 **pass.10_Niter**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_Niter.csv)  
 **pass.0_InOutArg**[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_InOutArg.csv)  
-<----------------failed_compile_backend_crash.48_SimpleRowStridedConv[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_syncMem_chisel_SimpleRowStridedConv.csv)  
 
 
 ***
@@ -133,25 +133,116 @@ Time elapsed: 157 minutes, 8 seconds
 
 Spatial commit
 ```
-commit 0b4023b9d6cc8bdc16c21571a532cef3ff2e5d1b
+commit 27d194f710143a9b0cbeffcb2c5892cc4e0e5395
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Sep 30 17:14:36 2017 -0700
+Date:   Sun Oct 1 22:23:34 2017 -0700
 
-    add xsim placeholder to makefile
+    add some intial xsim stuff where I just copied vcs stuff and fix some more multifile = 5 with retime on stuff
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
+M	argon
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+A	spatial/core/resources/chiselgen/app-level/xsim.mk
+M	spatial/core/resources/chiselgen/template-level/fringeHW/CommonMain.scala
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/CoalescingCache.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAM.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/.gitignore
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/AddressMapping.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/AddressMapping.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/Bank.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/Bank.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/BankState.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/BankState.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/BusPacket.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/BusPacket.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/CSVWriter.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/Callback.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ClockDomain.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ClockDomain.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/CommandQueue.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/CommandQueue.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/DRAMSim.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/IniReader.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/IniReader.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/Makefile
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/MemoryController.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/MemoryController.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/MemorySystem.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/MemorySystem.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/MultiChannelMemorySystem.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/MultiChannelMemorySystem.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/PrintMacros.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/PrintMacros.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/README
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/README.pdf
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/README.tex
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/README.txt
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/Rank.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/Rank.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/SimulatorObject.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/SimulatorObject.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/SystemConfiguration.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/TraceBasedSim.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/Transaction.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/Transaction.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/addgpl.sh
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/comparison_gen.py
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/docs/classes.png
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/docs/classes_relationships.dia
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/example_app/.gitignore
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/example_app/Makefile
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/example_app/dramsim_test.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/example_app/dramsim_test.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ini/DDR2_micron_16M_8b_x8_sg3E.ini
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ini/DDR2_micron_32M_4B_x4_sg3E.ini
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ini/DDR2_micron_32M_8B_x4_sg25E.ini
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ini/DDR3_micron_16M_8B_x8_sg15.ini
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ini/DDR3_micron_32M_8B_x4_sg125.ini
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ini/DDR3_micron_32M_8B_x4_sg15.ini
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ini/DDR3_micron_32M_8B_x8_sg15.ini
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ini/DDR3_micron_32M_8B_x8_sg25E.ini
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ini/DDR3_micron_64M_8B_x4_sg15.ini
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/ini/DDR3_micron_8M_8B_x16_sg15.ini
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/spatial.dram.ini
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/spatial.dram.ini.old
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/system.ini.example
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/traces/.gitignore
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/traces/README
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/traces/k6_aoe_02_short.trc.gz
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/traces/mase_art.trc.gz
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/DRAMSim2/traces/traceParse.py
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/Makefile
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/SRAMVerilogSim.v
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/Streams.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/Top-harness.sv
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/dramShim/DRAMRequest.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/dramShim/Makefile
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/dramShim/dram.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/dramShim/dramDefs.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/sim.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/svImports.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/vc_hdrs.h
+A	spatial/core/resources/cppgen/fringeXSIM/FringeContext.h
+A	spatial/core/resources/cppgen/fringeXSIM/FringeContextBase.h
+A	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
+A	spatial/core/resources/cppgen/fringeXSIM/channel.h
+A	spatial/core/resources/cppgen/fringeXSIM/commonDefs.h
+A	spatial/core/resources/cppgen/fringeXSIM/simDefs.h
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
 ```
-commit fbc7803e0504ae6e43cb96771dbf40da831e6c40
+commit 6bb14d535b1faeffeeeeb040e025dc55afccf260
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Sep 30 14:44:42 2017 -0700
+Date:   Sun Oct 1 22:22:51 2017 -0700
 
-    fix some multifile 5 nonsense and tweak the file splitting rules by adding a flag to force in the same file (disableSplit)
+    changed a piece of code that made other code work
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -180,4 +271,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-09-30_17-15-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 0b402 | Argon- fbc78 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
+Creation Time- 2017-10-01_22-26-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 27d19 | Argon- 6bb14 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
