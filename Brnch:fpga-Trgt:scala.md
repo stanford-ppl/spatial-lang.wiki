@@ -1,5 +1,5 @@
 
-Time elapsed: 174 minutes, 39 seconds
+Time elapsed: 172 minutes, 32 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --sim --multifile=5   
 
@@ -133,13 +133,19 @@ Time elapsed: 174 minutes, 39 seconds
 
 Spatial commit
 ```
-commit 8895d673b0a3cdf2db47312e26d8c67377e9912f
+commit 0a22e1cec8cd9b7ee06cfb79069c349e8207dc84
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 3 17:30:18 2017 -0700
+Date:   Tue Oct 3 23:33:51 2017 -0700
 
-    fix missing swaps
+    fix more multifile 5 things.  Still, buy a toaster if you want something guarnateed to work
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -180,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-03_17-31-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8895d | Argon- 1f6bd | Virtualized- 1a5ad | Spatial-apps- 5e7e1
+Creation Time- 2017-10-03_23-33-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 0a22e | Argon- 1f6bd | Virtualized- 1a5ad | Spatial-apps- 5e7e1
