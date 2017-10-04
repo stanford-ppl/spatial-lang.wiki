@@ -1,5 +1,5 @@
 
-Time elapsed: 173 minutes, 2 seconds
+Time elapsed: 174 minutes, 39 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --sim --multifile=5   
 
@@ -133,26 +133,13 @@ Time elapsed: 173 minutes, 2 seconds
 
 Spatial commit
 ```
-commit f9241b1cb1340ec06a23681500eada2f6a2cc8b0
+commit 8895d673b0a3cdf2db47312e26d8c67377e9912f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 3 13:45:48 2017 -0700
+Date:   Tue Oct 3 17:30:18 2017 -0700
 
-    bool wire separation for mf=5
+    fix missing swaps
 
-M	argon
-M	bin/regression_functions.sh
-M	spatial/core/resources/chiselgen/template-level/fringeXSIM/Makefile
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContext.h
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -193,4 +180,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-03_13-45-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- f9241 | Argon- 1f6bd | Virtualized- 1a5ad | Spatial-apps- 5e7e1
+Creation Time- 2017-10-03_17-31-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- 8895d | Argon- 1f6bd | Virtualized- 1a5ad | Spatial-apps- 5e7e1
