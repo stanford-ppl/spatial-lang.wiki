@@ -1,5 +1,5 @@
 
-Time elapsed: 99 minutes, 33 seconds
+Time elapsed: 99 minutes, 9 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --sim --multifile=5   
 
@@ -133,13 +133,22 @@ Time elapsed: 99 minutes, 33 seconds
 
 Spatial commit
 ```
-commit 7dcc3394aca9809f520e8f1dbd6d3a2b703c5dfa
+commit 7c43164624d8dea7963827e0c98f770b4c7e1259
+Merge: 7dcc339 a1baadc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 3 23:34:20 2017 -0700
+Date:   Wed Oct 4 11:00:39 2017 -0700
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	argon
+commit a1baadc37e797e8506eb7edc5b992606329eb96e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Oct 4 11:00:00 2017 -0700
+
+    fix more stray unswapped signals
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -187,4 +196,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-03_23-34-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 7dcc3 | Argon- 86009 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
+Creation Time- 2017-10-04_11-00-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 7c431 | Argon- 86009 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
