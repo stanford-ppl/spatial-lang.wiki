@@ -1,5 +1,5 @@
 
-Time elapsed: 222 minutes, 48 seconds
+Time elapsed: 94 minutes, 27 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --synth --multifile=5 --retiming  
 
@@ -8,44 +8,44 @@ Time elapsed: 222 minutes, 48 seconds
 
 
 
-<----------------failed_compile_backend_crash.9_GEMM_Blocked[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_Blocked.csv)  
-<----------------failed_compile_backend_crash.8_GEMM_NCubed[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_NCubed.csv)  
-<----------------failed_compile_backend_crash.7_KMP[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_KMP.csv)  
-<----------------failed_compile_backend_crash.6_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MD_Grid.csv)  
-<----------------failed_compile_backend_crash.5_MD_KNN[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MD_KNN.csv)  
-<----------------failed_compile_backend_crash.4_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_NW.csv)  
-<----------------failed_compile_backend_crash.3_Stencil3D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Stencil3D.csv)  
-<----------------failed_compile_backend_crash.37_Convolutions[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolutions.csv)  
-<----------------failed_compile_backend_crash.36_BasicBLAS[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicBLAS.csv)  
+<----------------failed_compile_backend_crash.9_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD_minibatch.csv)  
+<----------------failed_compile_backend_crash.8_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD.csv)  
+<----------------failed_compile_backend_crash.7_Gibbs_Ising2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Gibbs_Ising2D.csv)  
+<----------------failed_compile_backend_crash.6_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
+<----------------failed_compile_backend_crash.5_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Differentiator.csv)  
+<----------------failed_compile_backend_crash.4_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_EdgeDetector.csv)  
+<----------------failed_compile_backend_crash.3_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolution_FPGA.csv)  
+<----------------failed_compile_backend_crash.37_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_inner.csv)  
+<----------------failed_compile_backend_crash.36_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_outer.csv)  
 <----------------failed_compile_backend_crash.35_DotProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_DotProduct.csv)  
 <----------------failed_compile_backend_crash.34_OuterProduct[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_OuterProduct.csv)  
-<----------------failed_compile_backend_crash.33_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TRSM.csv)  
-<----------------failed_compile_backend_crash.32_SYRK_col[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
-<----------------failed_compile_backend_crash.31_MatMult_inner[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_inner.csv)  
-<----------------failed_compile_backend_crash.30_MatMult_outer[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MatMult_outer.csv)  
-<----------------failed_compile_backend_crash.2_Stencil2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Stencil2D.csv)  
-<----------------failed_compile_backend_crash.29_JPEG_Decompress[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_JPEG_Decompress.csv)  
-<----------------failed_compile_backend_crash.28_JPEG_Markers[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_JPEG_Markers.csv)  
-<----------------failed_compile_backend_crash.27_SHA1[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SHA1.csv)  
-<----------------failed_compile_backend_crash.26_Sobel[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sobel.csv)  
-<----------------failed_compile_backend_crash.25_SW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SW.csv)  
-<----------------failed_compile_backend_crash.24_BTC[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BTC.csv)  
-<----------------failed_compile_backend_crash.23_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
-<----------------failed_compile_backend_crash.22_SGD_minibatch[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD_minibatch.csv)  
-<----------------failed_compile_backend_crash.21_SGD[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SGD.csv)  
-<----------------failed_compile_backend_crash.20_Gibbs_Ising2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Gibbs_Ising2D.csv)  
-<----------------failed_compile_backend_crash.1_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Viterbi.csv)  
-<----------------failed_compile_backend_crash.19_GDA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GDA.csv)  
-<----------------failed_compile_backend_crash.18_Differentiator[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Differentiator.csv)  
-<----------------failed_compile_backend_crash.17_EdgeDetector[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_EdgeDetector.csv)  
-<----------------failed_compile_backend_crash.16_Convolution_FPGA[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolution_FPGA.csv)  
-<----------------failed_compile_backend_crash.15_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
-<----------------failed_compile_backend_crash.14_FFT_Transpose[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Transpose.csv)  
-<----------------failed_compile_backend_crash.13_FFT_Strided[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Strided.csv)  
-<----------------failed_compile_backend_crash.12_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
-<----------------failed_compile_backend_crash.11_Sort_Radix[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Radix.csv)  
-<----------------failed_compile_backend_crash.10_Sort_Merge[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
-<----------------failed_compile_backend_crash.0_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
+<----------------failed_compile_backend_crash.33_Convolutions[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Convolutions.csv)  
+<----------------failed_compile_backend_crash.32_BasicBLAS[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BasicBLAS.csv)  
+<----------------failed_compile_backend_crash.31_FFT_Transpose[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Transpose.csv)  
+<----------------failed_compile_backend_crash.30_FFT_Strided[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_FFT_Strided.csv)  
+<----------------failed_compile_backend_crash.2_Kmeans[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Kmeans.csv)  
+<----------------failed_compile_backend_crash.29_Backprop[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Backprop.csv)  
+<----------------failed_compile_backend_crash.28_Sort_Radix[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Radix.csv)  
+<----------------failed_compile_backend_crash.27_Sort_Merge[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sort_Merge.csv)  
+<----------------failed_compile_backend_crash.26_GEMM_Blocked[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_Blocked.csv)  
+<----------------failed_compile_backend_crash.25_GEMM_NCubed[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GEMM_NCubed.csv)  
+<----------------failed_compile_backend_crash.24_KMP[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_KMP.csv)  
+<----------------failed_compile_backend_crash.23_MD_Grid[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MD_Grid.csv)  
+<----------------failed_compile_backend_crash.22_MD_KNN[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_MD_KNN.csv)  
+<----------------failed_compile_backend_crash.21_NW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_NW.csv)  
+<----------------failed_compile_backend_crash.20_Stencil3D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Stencil3D.csv)  
+<----------------failed_compile_backend_crash.1_TRSM[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TRSM.csv)  
+<----------------failed_compile_backend_crash.19_Stencil2D[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Stencil2D.csv)  
+<----------------failed_compile_backend_crash.18_Viterbi[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Viterbi.csv)  
+<----------------failed_compile_backend_crash.17_AES[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_AES.csv)  
+<----------------failed_compile_backend_crash.16_JPEG_Decompress[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_JPEG_Decompress.csv)  
+<----------------failed_compile_backend_crash.15_JPEG_Markers[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_JPEG_Markers.csv)  
+<----------------failed_compile_backend_crash.14_SHA1[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SHA1.csv)  
+<----------------failed_compile_backend_crash.13_Sobel[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_Sobel.csv)  
+<----------------failed_compile_backend_crash.12_SW[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SW.csv)  
+<----------------failed_compile_backend_crash.11_BTC[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BTC.csv)  
+<----------------failed_compile_backend_crash.10_TPCHQ6[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_TPCHQ6.csv)  
+<----------------failed_compile_backend_crash.0_SYRK_col[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SYRK_col.csv)  
 
 
 # SPARSE:
@@ -54,13 +54,13 @@ Time elapsed: 222 minutes, 48 seconds
 
 <----------------failed_compile_backend_crash.8_ScatterGather[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_ScatterGather.csv)  
 <----------------failed_compile_backend_crash.7_GatherStore[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_GatherStore.csv)  
-<----------------failed_compile_backend_crash.6_PageRank_Bulk[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_PageRank_Bulk.csv)  
-<----------------failed_compile_backend_crash.5_SPMV_DumbPack[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_DumbPack.csv)  
-<----------------failed_compile_backend_crash.4_PageRank[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_PageRank.csv)  
-<----------------failed_compile_backend_crash.3_BFS_Queue[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BFS_Queue.csv)  
-<----------------failed_compile_backend_crash.2_BFS_Bulk[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BFS_Bulk.csv)  
-<----------------failed_compile_backend_crash.1_SPMV_ELL[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_ELL.csv)  
-<----------------failed_compile_backend_crash.0_SPMV_CRS[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_CRS.csv)  
+<----------------failed_compile_backend_crash.6_BFS_Queue[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BFS_Queue.csv)  
+<----------------failed_compile_backend_crash.5_BFS_Bulk[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_BFS_Bulk.csv)  
+<----------------failed_compile_backend_crash.4_SPMV_ELL[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_ELL.csv)  
+<----------------failed_compile_backend_crash.3_SPMV_CRS[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_CRS.csv)  
+<----------------failed_compile_backend_crash.2_PageRank_Bulk[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_PageRank_Bulk.csv)  
+<----------------failed_compile_backend_crash.1_SPMV_DumbPack[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_SPMV_DumbPack.csv)  
+<----------------failed_compile_backend_crash.0_PageRank[🗠](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/comptimes_retime_chisel_PageRank.csv)  
 
 
 # UNIT:
@@ -133,13 +133,22 @@ Time elapsed: 222 minutes, 48 seconds
 
 Spatial commit
 ```
-commit 7dcc3394aca9809f520e8f1dbd6d3a2b703c5dfa
+commit 7c43164624d8dea7963827e0c98f770b4c7e1259
+Merge: 7dcc339 a1baadc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 3 23:34:20 2017 -0700
+Date:   Wed Oct 4 11:00:39 2017 -0700
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	argon
+commit a1baadc37e797e8506eb7edc5b992606329eb96e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Oct 4 11:00:00 2017 -0700
+
+    fix more stray unswapped signals
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -187,4 +196,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-03_23-58-47 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- retime | Spatial- 7dcc3 | Argon- 86009 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
+Creation Time- 2017-10-04_11-02-30 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 7c431 | Argon- 86009 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
