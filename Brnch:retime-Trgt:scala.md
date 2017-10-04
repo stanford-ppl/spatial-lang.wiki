@@ -1,5 +1,5 @@
 
-Time elapsed: 91 minutes, 27 seconds
+Time elapsed: 91 minutes, 53 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --sim --multifile=5 --retiming  
 
@@ -133,22 +133,30 @@ Time elapsed: 91 minutes, 27 seconds
 
 Spatial commit
 ```
-commit 7c43164624d8dea7963827e0c98f770b4c7e1259
-Merge: 7dcc339 a1baadc
+commit 88aef34264002e9d65f75c1b3c34e4b5a0fc2d66
+Merge: 7c43164 b8234df
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 4 11:00:39 2017 -0700
+Date:   Wed Oct 4 14:50:51 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a1baadc37e797e8506eb7edc5b992606329eb96e
+commit b8234dfd2b040ebf67bc2254e21d7a112dbff9f4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 4 11:00:00 2017 -0700
+Date:   Wed Oct 4 14:50:29 2017 -0700
 
-    fix more stray unswapped signals
+    fixed a stray _done for ertime
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+
+commit c453e9911934a40de8befe4372f9b7a56047363a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Oct 4 14:46:21 2017 -0700
+
+    more fixes for retime + multifile 5 not playing nicely.  Did you buy that toaster yet?
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -196,4 +204,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-04_11-02-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 7c431 | Argon- 86009 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
+Creation Time- 2017-10-04_14-51-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tflop1 | Branch- retime | Spatial- 88aef | Argon- 86009 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
