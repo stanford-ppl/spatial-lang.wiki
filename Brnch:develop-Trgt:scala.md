@@ -1,5 +1,5 @@
 
-Time elapsed: 98 minutes, 43 seconds
+Time elapsed: 97 minutes, 46 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --sim --multifile=5   
 
@@ -133,30 +133,29 @@ Time elapsed: 98 minutes, 43 seconds
 
 Spatial commit
 ```
-commit 88aef34264002e9d65f75c1b3c34e4b5a0fc2d66
-Merge: 7c43164 b8234df
+commit 68429e7a33bd2f56a54821397492bf400b4bf366
+Merge: 88aef34 efd2688
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 4 14:50:51 2017 -0700
+Date:   Wed Oct 4 18:12:13 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit b8234dfd2b040ebf67bc2254e21d7a112dbff9f4
+commit efd26888ea737cc96619b973c1a4fe3c7862cc44
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 4 14:50:29 2017 -0700
+Date:   Wed Oct 4 18:11:41 2017 -0700
 
-    fixed a stray _done for ertime
+    make statically configured counters possible for bug #233
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit c453e9911934a40de8befe4372f9b7a56047363a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 4 14:46:21 2017 -0700
-
-    more fixes for retime + multifile 5 not playing nicely.  Did you buy that toaster yet?
-
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -204,4 +203,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-04_14-50-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 88aef | Argon- 86009 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
+Creation Time- 2017-10-04_18-12-19 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- max-2 | Branch- develop | Spatial- 68429 | Argon- 86009 | Virtualized- 1a5ad | Spatial-apps- 5e7e1
