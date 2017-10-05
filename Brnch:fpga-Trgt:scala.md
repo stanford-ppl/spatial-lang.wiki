@@ -1,5 +1,5 @@
 
-Time elapsed: 173 minutes, 19 seconds
+Time elapsed: 175 minutes, 6 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --sim --multifile=5   
 
@@ -133,15 +133,13 @@ Time elapsed: 173 minutes, 19 seconds
 
 Spatial commit
 ```
-commit a1baadc37e797e8506eb7edc5b992606329eb96e
+commit b8234dfd2b040ebf67bc2254e21d7a112dbff9f4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 4 11:00:00 2017 -0700
+Date:   Wed Oct 4 14:50:29 2017 -0700
 
-    fix more stray unswapped signals
+    fixed a stray _done for ertime
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -182,4 +180,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-04_11-00-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- a1baa | Argon- 1f6bd | Virtualized- 1a5ad | Spatial-apps- 5e7e1
+Creation Time- 2017-10-04_14-50-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- fpga | Spatial- b8234 | Argon- 1f6bd | Virtualized- 1a5ad | Spatial-apps- 5e7e1
