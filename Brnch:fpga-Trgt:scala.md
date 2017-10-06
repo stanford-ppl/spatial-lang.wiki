@@ -3,7 +3,7 @@ Time elapsed: 12 minutes, 17 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --sim --multifile=5   
 
-Scala.Dense.AES: **Pass**
+Scala.Dense.AES: **Pass**  
 Scala.Dense.Backprop: **Pass**
 
 Scala.Dense.BasicBLAS: **Pass**
