@@ -1,9 +1,10 @@
 
-Time elapsed: 12 minutes, 17 seconds
+Time elapsed: 12 minutes, 8 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --sim --multifile=5   
 
-Scala.Dense.AES: **Pass**  
+Scala.Dense.AES: **Pass**
+
 Scala.Dense.Backprop: **Pass**
 
 Scala.Dense.BasicBLAS: **Pass**
@@ -194,6 +195,198 @@ Scala.Unit.UnalignedLd: **Pass**
 
 Scala.Unit.UniqueParallelLoad: **Pass**
 
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
+Some(/usr/local/bin:/usr/bin:/bin:/usr/X11R6/bin)
+
 
 
 ***
@@ -211,14 +404,13 @@ Scala.Unit.UniqueParallelLoad: **Pass**
 
 Spatial commit
 ```
-commit a85221da63f3ddf81e0be0d8c62ecba44a9dd016
+commit 6fed7968ea4ca5415b50f72379d7b54376be42af
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 5 22:42:35 2017 -0700
+Date:   Fri Oct 6 11:42:54 2017 -0700
 
-    another try for reg
+    another dang test
 
-M	bin/regression_functions.sh
-M	bin/run_regression.sh
+M	apps
 ```
 
 Argon commit
@@ -245,11 +437,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit b92f425520620142049bdffcd2afdf2ea2f2c4e9
+commit ab8b30487eab81e3d8a92f962e932a80d8666941
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 5 20:47:29 2017 -0700
+Date:   Fri Oct 6 11:42:44 2017 -0700
 
-    fix mistake
+    another dang test
 
 M	src/Regression.scala
 ```
@@ -258,4 +450,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-06_09-38-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- a8522 | Argon- cb1d3 | Virtualized- 1a5ad | Spatial-apps- b92f4
+Creation Time- 2017-10-06_12-00-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 6fed7 | Argon- cb1d3 | Virtualized- 1a5ad | Spatial-apps- ab8b3
