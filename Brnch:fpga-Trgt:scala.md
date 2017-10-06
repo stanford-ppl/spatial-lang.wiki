@@ -4,7 +4,6 @@ Time elapsed: 12 minutes, 17 seconds
 * Flags: --sim --multifile=5   
 
 Scala.Dense.AES: **Pass**
-
 Scala.Dense.Backprop: **Pass**
 
 Scala.Dense.BasicBLAS: **Pass**
