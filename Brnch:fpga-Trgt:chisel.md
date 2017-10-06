@@ -7,7 +7,7 @@ Chisel.Dense.AES: Fail [Backend Compile]
 
   Cause: Non-zero exit code
 
-\t\tSee /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-06_09-38-06.chisel.all/spatial-lang/logs/Chisel/Dense/AES/make.log
+&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-06_09-38-06.chisel.all/spatial-lang/logs/Chisel/Dense/AES/make.log
 
 Chisel.Dense.Backprop: Fail [Backend Compile]
 
