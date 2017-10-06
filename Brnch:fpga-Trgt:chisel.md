@@ -95,11 +95,11 @@ Chisel.Dense.TPCHQ6: **Pass**
 Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: **Pass**  
 Chisel.Sparse.GatherStore: Fail [Spatial Compile]  
-&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /home/mattfel/regression/testdir-fpga.2017-10-06_14-39-47.chisel.all/spatial-lang/logs/Chisel/Sparse/GatherStore/console.log (Too many open files)  
+> &nbsp;&nbsp;Cause: java.io.FileNotFoundException: /home/mattfel/regression/testdir-fpga.2017-10-06_14-39-47.chisel.all/spatial-lang/logs/Chisel/Sparse/GatherStore/console.log (Too many open files)  
 &nbsp;&nbsp;&nbsp;&nbsp;/home/mattfel/regression/testdir-fpga.2017-10-06_14-39-47.chisel.all/spatial-lang/logs/Chisel/Sparse/GatherStore/console.log (Too many open files)  
 Chisel.Sparse.PageRank_Bulk: Fail [Spatial Compile]  
-> Cause: java.io.FileNotFoundException: /home/mattfel/regression/testdir-fpga.2017-10-06_14-39-47.chisel.all/spatial-lang/gen/Chisel/Sparse/PageRank_Bulk/chisel/x8908.scala (Too many open files)  
-> /home/mattfel/regression/testdir-fpga.2017-10-06_14-39-47.chisel.all/spatial-lang/gen/Chisel/Sparse/PageRank_Bulk/chisel/x8908.scala (Too many open files)  
+Cause: java.io.FileNotFoundException: /home/mattfel/regression/testdir-fpga.2017-10-06_14-39-47.chisel.all/spatial-lang/gen/Chisel/Sparse/PageRank_Bulk/chisel/x8908.scala (Too many open files)  
+/home/mattfel/regression/testdir-fpga.2017-10-06_14-39-47.chisel.all/spatial-lang/gen/Chisel/Sparse/PageRank_Bulk/chisel/x8908.scala (Too many open files)  
 Chisel.Sparse.ScatterGather: Fail [Spatial Compile]  
 &nbsp;&nbsp;Cause: java.io.FileNotFoundException: /home/mattfel/regression/testdir-fpga.2017-10-06_14-39-47.chisel.all/spatial-lang/logs/Chisel/Sparse/ScatterGather/console.log (Too many open files)  
 &nbsp;&nbsp;&nbsp;&nbsp;/home/mattfel/regression/testdir-fpga.2017-10-06_14-39-47.chisel.all/spatial-lang/logs/Chisel/Sparse/ScatterGather/console.log (Too many open files)  
