@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 15 seconds
+Time elapsed: 16 minutes, 59 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --sim --multifile=5    **Fixme, should get directly from scala test since this may be incorrect!**
 
@@ -516,28 +516,13 @@ Scala.Unit.UniqueParallelLoad: **Pass**
 
 Spatial commit
 ```
-commit 3cda157c37fa2c352a0b1d0e8c1de1c7d6be7973
+commit e593a9bc0fb13b5a3da0e3e204de71995c1b1d0e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 6 13:49:50 2017 -0700
+Date:   Fri Oct 6 14:18:35 2017 -0700
 
-    add some crap to xsim and continual updates to new reg
+    remove tucson bc it is using sbt 1.0.0
 
-M	bin/receive.sh
-M	bin/regression_functions.sh
 M	bin/run_regression.sh
-M	spatial/core/resources/chiselgen/template-level/fringeXSIM/Makefile
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/include/cl_dram_dma.h
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/include/sh_dpi_tasks.h
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/scripts/top.vivado.f
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/scripts/waves.tcl
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/src/test_dram_dma.c
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/src/test_null.c
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_ddr.sv
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_dram_dma.sv
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_int.sv
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_null.sv
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_peek_poke.sv
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_peek_poke_pcis_axsize.sv
 ```
 
 Argon commit
@@ -577,4 +562,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-06_13-51-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 3cda1 | Argon- cb1d3 | Virtualized- 1a5ad | Spatial-apps- 0e241
+Creation Time- 2017-10-06_14-39-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e593a | Argon- cb1d3 | Virtualized- 1a5ad | Spatial-apps- 0e241
