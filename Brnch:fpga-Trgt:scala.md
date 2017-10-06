@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 32 seconds
+Time elapsed: 12 minutes, 17 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --sim --multifile=5   
 
@@ -259,4 +259,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-05_22-42-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- a8522 | Argon- cb1d3 | Virtualized- 1a5ad | Spatial-apps- b92f4
+Creation Time- 2017-10-06_09-38-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- a8522 | Argon- cb1d3 | Virtualized- 1a5ad | Spatial-apps- b92f4
