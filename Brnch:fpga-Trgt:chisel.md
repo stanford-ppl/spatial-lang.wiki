@@ -4,13 +4,20 @@ Time elapsed: 15 minutes, 5 seconds
 * Flags: 
 
 Chisel.Dense.AES: Fail [Backend Compile]
+
   Cause: Non-zero exit code
+
     See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-05_20-47-49.chisel.all/spatial-lang/logs/Chisel/Dense/AES/make.log
+
 Chisel.Dense.Backprop: Fail [Backend Compile]
+
   Cause: Non-zero exit code
+
     See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-05_20-47-49.chisel.all/spatial-lang/logs/Chisel/Dense/Backprop/make.log
 Chisel.Dense.BTC: Fail [Backend Compile]
+
   Cause: Non-zero exit code
+
     See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-05_20-47-49.chisel.all/spatial-lang/logs/Chisel/Dense/BTC/make.log
 Chisel.Dense.Convolution_FPGA: Fail [Backend Compile]
   Cause: Non-zero exit code
