@@ -1,14 +1,15 @@
 
-Time elapsed: 35 minutes, 19 seconds
+Time elapsed: 29 minutes, 11 seconds
 * <---- indicates relative amount of work needed before app will **pass**
-* Flags: --synth --multifile=5    **Fixme, should get directly from scala test since this may be incorrect!**
+
+Flags: --multifile=5 --synth
 
 Results
 -------
 
 
 
-## Unit
+### Unit
 
 Chisel.Unit.ArbitraryLambda: **Pass**  
 Chisel.Unit.BasicCondFSM: **Pass**  
@@ -59,7 +60,7 @@ Chisel.Unit.UnalignedFifoLoad: **Pass**
 Chisel.Unit.UnalignedLd: **Pass**  
 Chisel.Unit.UniqueParallelLoad: **Pass**  
 
-## Dense
+### Dense
 
 Chisel.Dense.AES: **Pass**  
 Chisel.Dense.Backprop: **Pass**  
@@ -101,7 +102,7 @@ Chisel.Dense.TPCHQ6: **Pass**
 Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: **Pass**  
 
-## Sparse
+### Sparse
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
@@ -113,7 +114,7 @@ Chisel.Sparse.SPMV_CRS: **Pass**
 Chisel.Sparse.SPMV_DumbPack: **Pass**  
 Chisel.Sparse.SPMV_ELL: **Pass**  
 
-## Fixme
+### Fixme
 
 
 
@@ -132,26 +133,27 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 51956694e46632ff628085a6a68157d3752be867
+commit 0ba31c2464100d30f1092f4595b1feecd1bc46f5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 09:19:03 2017 -0700
+Date:   Sat Oct 7 11:34:43 2017 -0700
 
-    prettier print
+    add thredz to be server specific in reg
 
+M	bin/receive.sh
 M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit 5518a7e784f228030686e5e01d87eb86743dacf7
+commit 7d0e598abcc1dd46bcb12479191f18e20387ac78
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 6 16:31:29 2017 -0700
+Date:   Sat Oct 7 11:32:05 2017 -0700
 
-    add sym remaps to multifile 5
+    add uint, sint, and fix32 to mf 5/6
 
 M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenBoolean.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
@@ -168,11 +170,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 0e2414340e22ab1bb6bc910a4e9e25e900b33169
+commit 7473523c29c2c200b7710d059220f1e2136bbef3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 6 13:28:30 2017 -0700
+Date:   Sat Oct 7 11:31:38 2017 -0700
 
-    call me mr fix it
+    add flags thing
 
 M	src/Regression.scala
 ```
@@ -181,4 +183,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-07_09-19-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 51956 | Argon- 5518a | Virtualized- 1a5ad | Spatial-apps- 0e241
+Creation Time- 2017-10-07_11-35-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 0ba31 | Argon- 7d0e5 | Virtualized- 1a5ad | Spatial-apps- 74735
