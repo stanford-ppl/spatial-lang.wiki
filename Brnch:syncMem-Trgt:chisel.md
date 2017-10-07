@@ -1,5 +1,5 @@
 
-Time elapsed: 37 minutes, 35 seconds
+Time elapsed: 52 minutes, 18 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --synth --multifile=4  --syncMem  **Fixme, should get directly from scala test since this may be incorrect!**
 
@@ -11,31 +11,23 @@ Results
 ## Unit
 
 Chisel.Unit.ArbitraryLambda: **Pass**  
-Chisel.Unit.BasicCondFSM: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Unit/BasicCondFSM/make.log  
-Chisel.Unit.BasicFSM: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Unit/BasicFSM/make.log  
+Chisel.Unit.BasicCondFSM: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.BasicFSM: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.BlockReduce1D: **Pass**  
 Chisel.Unit.BlockReduce2D: **Pass**  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
-Chisel.Unit.CompactingFifo: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Unit/CompactingFifo/make.log  
+Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
 Chisel.Unit.DiagBanking: **Pass**  
-Chisel.Unit.DotProductFSM: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Unit/DotProductFSM/make.log  
+Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Unit/FifoStackFSM/make.log  
+Chisel.Unit.FifoStackFSM: **Pass**  
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
@@ -86,38 +78,30 @@ Chisel.Dense.GDA: **Pass**
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.JPEG_Decompress: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
-Chisel.Dense.JPEG_Markers: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Markers/make.log  
+Chisel.Dense.JPEG_Decompress: **Pass**  
+Chisel.Dense.JPEG_Markers: Fail [Validation]  
+&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.KMP: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/make.log  
+Chisel.Dense.KMP: Fail [Execution]  
+&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.NW: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Dense/NW/make.log  
+Chisel.Dense.NW: Fail [Execution]  
+&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Merge/make.log  
+Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SW: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Dense/SW/make.log  
+Chisel.Dense.SW: Fail [Execution]  
+&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
@@ -125,12 +109,8 @@ Chisel.Dense.Viterbi: **Pass**
 
 ## Sparse
 
-Chisel.Sparse.BFS_Bulk: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Sparse/BFS_Bulk/make.log  
-Chisel.Sparse.BFS_Queue: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Sparse/BFS_Queue/make.log  
+Chisel.Sparse.BFS_Bulk: **Pass**  
+Chisel.Sparse.BFS_Queue: **Pass**  
 Chisel.Sparse.GatherStore: **Pass**  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: **Pass**  
@@ -158,13 +138,13 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit becfa320efbc914e4c8ce1bc0d36c4e0cd848161
+commit 51956694e46632ff628085a6a68157d3752be867
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 6 16:49:06 2017 -0700
+Date:   Sat Oct 7 09:19:03 2017 -0700
 
-    fix bug in sm
+    prettier print
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -207,4 +187,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-06_16-50-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- becfa | Argon- 5518a | Virtualized- 1a5ad | Spatial-apps- 0e241
+Creation Time- 2017-10-07_11-11-55 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 51956 | Argon- 5518a | Virtualized- 1a5ad | Spatial-apps- 0e241
