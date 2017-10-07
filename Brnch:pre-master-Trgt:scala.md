@@ -1,5 +1,5 @@
 
-Time elapsed: 65 minutes, 45 seconds
+Time elapsed: 13 minutes, 26 seconds
 * <---- indicates relative amount of work needed before app will **pass**
 * Flags: --sim --multifile=5   --instrument **Fixme, should get directly from scala test since this may be incorrect!**
 
@@ -132,13 +132,13 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit becfa320efbc914e4c8ce1bc0d36c4e0cd848161
+commit 51956694e46632ff628085a6a68157d3752be867
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 6 16:49:06 2017 -0700
+Date:   Sat Oct 7 09:19:03 2017 -0700
 
-    fix bug in sm
+    prettier print
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -181,4 +181,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-06_16-51-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- portland | Branch- pre-master | Spatial- becfa | Argon- 5518a | Virtualized- 1a5ad | Spatial-apps- 0e241
+Creation Time- 2017-10-07_11-12-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 51956 | Argon- 5518a | Virtualized- 1a5ad | Spatial-apps- 0e241
