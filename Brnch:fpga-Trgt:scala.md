@@ -1,6 +1,5 @@
 
-Time elapsed: 16 minutes, 50 seconds
-* <---- indicates relative amount of work needed before app will **pass**
+Time elapsed: 16 minutes, 40 seconds
 
 Flags: --sim
 
@@ -133,28 +132,36 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 0ba31c2464100d30f1092f4595b1feecd1bc46f5
+commit bc803535c83fc8b014466184e33d95747b07c00e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 11:34:43 2017 -0700
+Date:   Sat Oct 7 15:38:35 2017 -0700
 
-    add thredz to be server specific in reg
+    more mf 5 stuff'
+    and fix travis button
 
-M	bin/receive.sh
+M	argon
 M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRetiming.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenVector.scala
 ```
 
 Argon commit
 ```
-commit 7d0e598abcc1dd46bcb12479191f18e20387ac78
+commit 0b0f8f248b5ae576e2f8c8d487b2d6780ea76847
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 11:32:05 2017 -0700
+Date:   Sat Oct 7 15:38:13 2017 -0700
 
-    add uint, sint, and fix32 to mf 5/6
+    more mf bugs fixed
 
 M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -183,4 +190,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-07_11-34-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 0ba31 | Argon- 7d0e5 | Virtualized- 1a5ad | Spatial-apps- 74735
+Creation Time- 2017-10-07_15-38-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- bc803 | Argon- 0b0f8 | Virtualized- 1a5ad | Spatial-apps- 74735
