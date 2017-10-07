@@ -12,8 +12,8 @@ Results
 
 Chisel.Unit.ArbitraryLambda: **Pass**  
 Chisel.Unit.BasicCondFSM: Fail [Backend Compile]  
-*&nbsp;&nbsp;Cause: Non-zero exit code  
-*&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Unit/BasicCondFSM/make.log  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Unit/BasicCondFSM/make.log  
 Chisel.Unit.BasicFSM: Fail [Backend Compile]  
 &nbsp;&nbsp;Cause: Non-zero exit code  
 &nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-10-06_16-50-58.chisel.all/spatial-lang/logs/Chisel/Unit/BasicFSM/make.log  
