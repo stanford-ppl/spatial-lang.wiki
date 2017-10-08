@@ -1,6 +1,5 @@
 
-Time elapsed: 29 minutes, 11 seconds
-* <---- indicates relative amount of work needed before app will **pass**
+Time elapsed: 30 minutes, 49 seconds
 
 Flags: --multifile=5 --synth
 
@@ -12,21 +11,31 @@ Results
 ### Unit
 
 Chisel.Unit.ArbitraryLambda: **Pass**  
-Chisel.Unit.BasicCondFSM: **Pass**  
-Chisel.Unit.BasicFSM: **Pass**  
+Chisel.Unit.BasicCondFSM: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Unit/BasicCondFSM/make.log  
+Chisel.Unit.BasicFSM: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Unit/BasicFSM/make.log  
 Chisel.Unit.BlockReduce1D: **Pass**  
 Chisel.Unit.BlockReduce2D: **Pass**  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
-Chisel.Unit.CompactingFifo: **Pass**  
+Chisel.Unit.CompactingFifo: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Unit/CompactingFifo/make.log  
 Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
 Chisel.Unit.DiagBanking: **Pass**  
-Chisel.Unit.DotProductFSM: **Pass**  
+Chisel.Unit.DotProductFSM: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Unit/DotProductFSM/make.log  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: **Pass**  
+Chisel.Unit.FifoStackFSM: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Unit/FifoStackFSM/make.log  
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
@@ -77,26 +86,38 @@ Chisel.Dense.GDA: **Pass**
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.JPEG_Decompress: **Pass**  
-Chisel.Dense.JPEG_Markers: **Pass**  
+Chisel.Dense.JPEG_Decompress: Fail [Backend Compile]  
+&nbsp;&nbsp;Cause: Non-zero exit code  
+&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
+Chisel.Dense.JPEG_Markers: Fail [Backend Compile]  
+&nbsp;&nbsp;Cause: Non-zero exit code  
+&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Markers/make.log  
 Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.KMP: **Pass**  
+Chisel.Dense.KMP: Fail [Backend Compile]  
+&nbsp;&nbsp;Cause: Non-zero exit code  
+&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/make.log  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.NW: **Pass**  
+Chisel.Dense.NW: Fail [Backend Compile]  
+&nbsp;&nbsp;Cause: Non-zero exit code  
+&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Dense/NW/make.log  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: **Pass**  
+Chisel.Dense.Sort_Merge: Fail [Backend Compile]  
+&nbsp;&nbsp;Cause: Non-zero exit code  
+&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Merge/make.log  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SW: **Pass**  
+Chisel.Dense.SW: Fail [Backend Compile]  
+&nbsp;&nbsp;Cause: Non-zero exit code  
+&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Dense/SW/make.log  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
@@ -104,8 +125,12 @@ Chisel.Dense.Viterbi: **Pass**
 
 ### Sparse
 
-Chisel.Sparse.BFS_Bulk: **Pass**  
-Chisel.Sparse.BFS_Queue: **Pass**  
+Chisel.Sparse.BFS_Bulk: Fail [Backend Compile]  
+&nbsp;&nbsp;Cause: Non-zero exit code  
+&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Sparse/BFS_Bulk/make.log  
+Chisel.Sparse.BFS_Queue: Fail [Backend Compile]  
+&nbsp;&nbsp;Cause: Non-zero exit code  
+&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-10-07_16-11-01.chisel.all/spatial-lang/logs/Chisel/Sparse/BFS_Queue/make.log  
 Chisel.Sparse.GatherStore: **Pass**  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: **Pass**  
@@ -133,27 +158,25 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 0ba31c2464100d30f1092f4595b1feecd1bc46f5
+commit 49cce518b3da831e452d81f877aca0e95758ee5c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 11:34:43 2017 -0700
+Date:   Sat Oct 7 16:10:36 2017 -0700
 
-    add thredz to be server specific in reg
+    squished more buggy bugs in LUT and reg reset
 
-M	bin/receive.sh
-M	bin/regression_functions.sh
+M	bin/run_regression.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
 ```
-commit 7d0e598abcc1dd46bcb12479191f18e20387ac78
+commit 8d1f74a6e093d0752a4f268cf8d568c483331f52
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 11:32:05 2017 -0700
+Date:   Sat Oct 7 15:55:33 2017 -0700
 
-    add uint, sint, and fix32 to mf 5/6
+    scrubbed multifile 5 6 more
 
-M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
@@ -183,4 +206,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-07_11-35-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 0ba31 | Argon- 7d0e5 | Virtualized- 1a5ad | Spatial-apps- 74735
+Creation Time- 2017-10-07_16-11-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 49cce | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
