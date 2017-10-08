@@ -1,5 +1,5 @@
 
-Time elapsed: 31 minutes, 45 seconds
+Time elapsed: 32 minutes, 32 seconds
 
 Flags: --multifile=5 --synth
 
@@ -14,7 +14,7 @@ Chisel.Unit.ArbitraryLambda: **Pass**
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: Fail [Backend Compile]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-07_19-14-53.chisel.all/spatial-lang/logs/Chisel/Unit/BasicFSM/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-07_19-38-24.chisel.all/spatial-lang/logs/Chisel/Unit/BasicFSM/make.log  
 Chisel.Unit.BlockReduce1D: **Pass**  
 Chisel.Unit.BlockReduce2D: **Pass**  
 Chisel.Unit.BubbledWriteTest: **Pass**  
@@ -68,9 +68,7 @@ Chisel.Dense.Backprop: **Pass**
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-07_19-14-53.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/make.log  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -93,9 +91,7 @@ Chisel.Dense.OuterProduct: **Pass**
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: Fail [Backend Compile]  
-&nbsp;&nbsp;Cause: Non-zero exit code  
-&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-07_19-14-53.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/make.log  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
@@ -138,13 +134,13 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 1804719a9a971f1a36b89cbf5c2d5c2d48ba753a
+commit ec66155b7aa9b63a3dc5be1c70e6e030ca5033af
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 19:14:48 2017 -0700
+Date:   Sat Oct 7 19:38:19 2017 -0700
 
-    fix unrforeach
+    fix linebufs
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
 ```
 
 Argon commit
@@ -184,4 +180,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-07_19-14-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 18047 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
+Creation Time- 2017-10-07_19-38-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- ec661 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
