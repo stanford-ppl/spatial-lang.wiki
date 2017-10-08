@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 6 seconds
+Time elapsed: 17 minutes, 23 seconds
 
 Flags: --sim
 
@@ -132,13 +132,13 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 7814ff148e8ab35cef57a89ebb3076da413dda71
+commit 1804719a9a971f1a36b89cbf5c2d5c2d48ba753a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 18:08:17 2017 -0700
+Date:   Sat Oct 7 19:14:48 2017 -0700
 
-    wtf is going on with these inihibit sigs...
+    fix unrforeach
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -178,4 +178,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-07_18-08-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 7814f | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
+Creation Time- 2017-10-07_19-14-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 18047 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
