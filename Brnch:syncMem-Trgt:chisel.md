@@ -1,14 +1,14 @@
 
-Time elapsed: 52 minutes, 18 seconds
-* <---- indicates relative amount of work needed before app will **pass**
-* Flags: --synth --multifile=4  --syncMem  **Fixme, should get directly from scala test since this may be incorrect!**
+Time elapsed: 52 minutes, 43 seconds
+
+Flags: --syncMem --multifile=4 --synth
 
 Results
 -------
 
 
 
-## Unit
+### Unit
 
 Chisel.Unit.ArbitraryLambda: **Pass**  
 Chisel.Unit.BasicCondFSM: Fail [Validation]  
@@ -61,7 +61,7 @@ Chisel.Unit.UnalignedFifoLoad: **Pass**
 Chisel.Unit.UnalignedLd: **Pass**  
 Chisel.Unit.UniqueParallelLoad: **Pass**  
 
-## Dense
+### Dense
 
 Chisel.Dense.AES: **Pass**  
 Chisel.Dense.Backprop: **Pass**  
@@ -107,7 +107,7 @@ Chisel.Dense.TPCHQ6: **Pass**
 Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: **Pass**  
 
-## Sparse
+### Sparse
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
@@ -119,7 +119,7 @@ Chisel.Sparse.SPMV_CRS: **Pass**
 Chisel.Sparse.SPMV_DumbPack: **Pass**  
 Chisel.Sparse.SPMV_ELL: **Pass**  
 
-## Fixme
+### Fixme
 
 
 
@@ -138,26 +138,23 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 51956694e46632ff628085a6a68157d3752be867
+commit c4db8ecf65a8a056595fae2fca9056e688be9c3d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 09:19:03 2017 -0700
+Date:   Sat Oct 7 21:06:15 2017 -0700
 
-    prettier print
+    fix sm bug if notDone is a bound sym
 
-M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
 ```
 
 Argon commit
 ```
-commit 5518a7e784f228030686e5e01d87eb86743dacf7
+commit 8d1f74a6e093d0752a4f268cf8d568c483331f52
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 6 16:31:29 2017 -0700
+Date:   Sat Oct 7 15:55:33 2017 -0700
 
-    add sym remaps to multifile 5
+    scrubbed multifile 5 6 more
 
-M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenBoolean.scala
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
@@ -174,11 +171,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 0e2414340e22ab1bb6bc910a4e9e25e900b33169
+commit 7473523c29c2c200b7710d059220f1e2136bbef3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 6 13:28:30 2017 -0700
+Date:   Sat Oct 7 11:31:38 2017 -0700
 
-    call me mr fix it
+    add flags thing
 
 M	src/Regression.scala
 ```
@@ -187,4 +184,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-07_11-11-55 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 51956 | Argon- 5518a | Virtualized- 1a5ad | Spatial-apps- 0e241
+Creation Time- 2017-10-07_21-10-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- c4db8 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
