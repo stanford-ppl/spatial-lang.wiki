@@ -1,6 +1,5 @@
 
-Time elapsed: 13 minutes, 35 seconds
-* <---- indicates relative amount of work needed before app will **pass**
+Time elapsed: 17 minutes, 15 seconds
 
 Flags: --sim
 
@@ -133,27 +132,25 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 0ba31c2464100d30f1092f4595b1feecd1bc46f5
+commit 49cce518b3da831e452d81f877aca0e95758ee5c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 11:34:43 2017 -0700
+Date:   Sat Oct 7 16:10:36 2017 -0700
 
-    add thredz to be server specific in reg
+    squished more buggy bugs in LUT and reg reset
 
-M	bin/receive.sh
-M	bin/regression_functions.sh
+M	bin/run_regression.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
 ```
-commit 7d0e598abcc1dd46bcb12479191f18e20387ac78
+commit 8d1f74a6e093d0752a4f268cf8d568c483331f52
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 11:32:05 2017 -0700
+Date:   Sat Oct 7 15:55:33 2017 -0700
 
-    add uint, sint, and fix32 to mf 5/6
+    scrubbed multifile 5 6 more
 
-M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
@@ -183,4 +180,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-07_11-35-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 0ba31 | Argon- 7d0e5 | Virtualized- 1a5ad | Spatial-apps- 74735
+Creation Time- 2017-10-07_16-11-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 49cce | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
