@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 15 seconds
+Time elapsed: 17 minutes, 10 seconds
 
 Flags: --sim
 
@@ -132,15 +132,13 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 49cce518b3da831e452d81f877aca0e95758ee5c
+commit 1804719a9a971f1a36b89cbf5c2d5c2d48ba753a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 16:10:36 2017 -0700
+Date:   Sat Oct 7 19:14:48 2017 -0700
 
-    squished more buggy bugs in LUT and reg reset
+    fix unrforeach
 
-M	bin/run_regression.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -180,4 +178,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-07_16-11-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 49cce | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
+Creation Time- 2017-10-07_19-33-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 18047 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
