@@ -1,14 +1,14 @@
 
-Time elapsed: 13 minutes, 26 seconds
-* <---- indicates relative amount of work needed before app will **pass**
-* Flags: --sim --multifile=5   --instrument **Fixme, should get directly from scala test since this may be incorrect!**
+Time elapsed: 14 minutes, 22 seconds
+
+Flags: --sim
 
 Results
 -------
 
 
 
-## Unit
+### Unit
 
 Scala.Unit.ArbitraryLambda: **Pass**  
 Scala.Unit.BasicCondFSM: **Pass**  
@@ -59,7 +59,7 @@ Scala.Unit.UnalignedFifoLoad: **Pass**
 Scala.Unit.UnalignedLd: **Pass**  
 Scala.Unit.UniqueParallelLoad: **Pass**  
 
-## Dense
+### Dense
 
 Scala.Dense.AES: **Pass**  
 Scala.Dense.Backprop: **Pass**  
@@ -101,7 +101,7 @@ Scala.Dense.TPCHQ6: **Pass**
 Scala.Dense.TRSM: **Pass**  
 Scala.Dense.Viterbi: **Pass**  
 
-## Sparse
+### Sparse
 
 Scala.Sparse.BFS_Bulk: **Pass**  
 Scala.Sparse.BFS_Queue: **Pass**  
@@ -113,7 +113,7 @@ Scala.Sparse.SPMV_CRS: **Pass**
 Scala.Sparse.SPMV_DumbPack: **Pass**  
 Scala.Sparse.SPMV_ELL: **Pass**  
 
-## Fixme
+### Fixme
 
 
 
@@ -132,26 +132,25 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 51956694e46632ff628085a6a68157d3752be867
+commit 49cce518b3da831e452d81f877aca0e95758ee5c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 09:19:03 2017 -0700
+Date:   Sat Oct 7 16:10:36 2017 -0700
 
-    prettier print
+    squished more buggy bugs in LUT and reg reset
 
-M	bin/regression_functions.sh
+M	bin/run_regression.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
 ```
-commit 5518a7e784f228030686e5e01d87eb86743dacf7
+commit 8d1f74a6e093d0752a4f268cf8d568c483331f52
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 6 16:31:29 2017 -0700
+Date:   Sat Oct 7 15:55:33 2017 -0700
 
-    add sym remaps to multifile 5
+    scrubbed multifile 5 6 more
 
-M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenBoolean.scala
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
@@ -168,11 +167,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 0e2414340e22ab1bb6bc910a4e9e25e900b33169
+commit 7473523c29c2c200b7710d059220f1e2136bbef3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 6 13:28:30 2017 -0700
+Date:   Sat Oct 7 11:31:38 2017 -0700
 
-    call me mr fix it
+    add flags thing
 
 M	src/Regression.scala
 ```
@@ -181,4 +180,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-07_11-12-28 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 51956 | Argon- 5518a | Virtualized- 1a5ad | Spatial-apps- 0e241
+Creation Time- 2017-10-07_16-14-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 49cce | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
