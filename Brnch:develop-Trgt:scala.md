@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 27 seconds
+Time elapsed: 17 minutes, 14 seconds
 
 Flags: --sim
 
@@ -132,13 +132,27 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit c4db8ecf65a8a056595fae2fca9056e688be9c3d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 21:06:15 2017 -0700
+commit 6f30d4dd568782be0e255abd13113bc27783c773
+Author: raghu <raghup17@gmail.com>
+Date:   Sun Oct 8 17:11:26 2017 -0700
 
-    fix sm bug if notDone is a bound sym
+    Re-introducing ideal DRAM simulation for N3XT memory experiments. The
+    memory system can be configured with 3 environment variables:
+    1: N3XT_LOAD_DELAY: Load latency in cycles (clock period assumed to be
+    same as the design)
+    2. N3XT_STORE_DELAY: Store latency in cycles
+    3. N3XT_NUM_CHANNELS: Number of channels (max 128, capped arbitrarily).
+    The current change implements multiple channels in software, where
+    requests from a single channel from Top is spread out to multiple queues
+    in software. This hides some of the benefits of multiple channels. A
+    "true" multi-channel system will be here soon-ish.
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/resources/chiselgen/app-level/run.sh
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/sim.cpp
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	spatial/core/resources/files_list
 ```
 
 Argon commit
@@ -178,4 +192,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-07_21-06-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- c4db8 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
+Creation Time- 2017-10-08_17-15-51 | Status- debug | Type- scala | tests- all | User- raghup17 | Origin- holodeck | Destination- tucson | Branch- develop | Spatial- 6f30d | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
