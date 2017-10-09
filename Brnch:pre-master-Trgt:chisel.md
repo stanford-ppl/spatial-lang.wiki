@@ -1,14 +1,14 @@
 
-Time elapsed: 38 minutes, 26 seconds
-* <---- indicates relative amount of work needed before app will **pass**
-* Flags: --synth --multifile=5   --instrument **Fixme, should get directly from scala test since this may be incorrect!**
+Time elapsed: 32 minutes, 6 seconds
+
+Flags: --multifile=5 --instrument --synth
 
 Results
 -------
 
 
 
-## Unit
+### Unit
 
 Chisel.Unit.ArbitraryLambda: **Pass**  
 Chisel.Unit.BasicCondFSM: **Pass**  
@@ -59,7 +59,7 @@ Chisel.Unit.UnalignedFifoLoad: **Pass**
 Chisel.Unit.UnalignedLd: **Pass**  
 Chisel.Unit.UniqueParallelLoad: **Pass**  
 
-## Dense
+### Dense
 
 Chisel.Dense.AES: **Pass**  
 Chisel.Dense.Backprop: **Pass**  
@@ -73,14 +73,14 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: Fail [Execution]  
-&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.KMP: **Pass**  
+Chisel.Dense.KMP: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion `0' failed.  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
@@ -102,19 +102,25 @@ Chisel.Dense.TPCHQ6: **Pass**
 Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: **Pass**  
 
-## Sparse
+### Sparse
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.GatherStore: **Pass**  
+Chisel.Sparse.GatherStore: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
-Chisel.Sparse.PageRank: **Pass**  
-Chisel.Sparse.ScatterGather: **Pass**  
-Chisel.Sparse.SPMV_CRS: **Pass**  
-Chisel.Sparse.SPMV_DumbPack: **Pass**  
-Chisel.Sparse.SPMV_ELL: **Pass**  
+Chisel.Sparse.PageRank: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+Chisel.Sparse.ScatterGather: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+Chisel.Sparse.SPMV_CRS: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+Chisel.Sparse.SPMV_DumbPack: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+Chisel.Sparse.SPMV_ELL: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
 
-## Fixme
+### Fixme
 
 
 
@@ -133,26 +139,29 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 51956694e46632ff628085a6a68157d3752be867
+commit 22a5735f1a522ec329c89b25bd2faf0771243a06
+Merge: d6ba2a8 b7bfab3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 09:19:03 2017 -0700
+Date:   Mon Oct 9 00:08:51 2017 -0700
 
-    prettier print
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	bin/regression_functions.sh
+commit b7bfab3d5f7aadbb123e80637414a866ee15f021
+Merge: d755680 cebe48d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Oct 9 00:06:54 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
 ```
 
 Argon commit
 ```
-commit 5518a7e784f228030686e5e01d87eb86743dacf7
+commit 8d1f74a6e093d0752a4f268cf8d568c483331f52
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 6 16:31:29 2017 -0700
+Date:   Sat Oct 7 15:55:33 2017 -0700
 
-    add sym remaps to multifile 5
+    scrubbed multifile 5 6 more
 
-M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselGenBoolean.scala
 M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
@@ -169,17 +178,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 0e2414340e22ab1bb6bc910a4e9e25e900b33169
+commit 315a14f7c01054df47949bb202ecd8b7326f503d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 6 13:28:30 2017 -0700
+Date:   Mon Oct 9 00:06:21 2017 -0700
 
-    call me mr fix it
+    update kmp
 
-M	src/Regression.scala
+A	data/kmp/kmp_string.csv
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-07_11-12-28 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 51956 | Argon- 5518a | Virtualized- 1a5ad | Spatial-apps- 0e241
+Creation Time- 2017-10-09_00-12-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 22a57 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 315a1
