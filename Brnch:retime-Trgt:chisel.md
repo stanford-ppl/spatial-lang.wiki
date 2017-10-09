@@ -1,5 +1,5 @@
 
-Time elapsed: 44 minutes, 11 seconds
+Time elapsed: 35 minutes, 40 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -10,7 +10,8 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: **Pass**  
+Chisel.Unit.ArbitraryLambda: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
@@ -79,8 +80,8 @@ Chisel.Dense.Gibbs_Ising2D: **Pass**
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.KMP: Fail [Validation]  
-&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.KMP: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion `0' failed.  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
@@ -106,13 +107,19 @@ Chisel.Dense.Viterbi: **Pass**
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.GatherStore: **Pass**  
+Chisel.Sparse.GatherStore: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
-Chisel.Sparse.PageRank: **Pass**  
-Chisel.Sparse.ScatterGather: **Pass**  
-Chisel.Sparse.SPMV_CRS: **Pass**  
-Chisel.Sparse.SPMV_DumbPack: **Pass**  
-Chisel.Sparse.SPMV_ELL: **Pass**  
+Chisel.Sparse.PageRank: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+Chisel.Sparse.ScatterGather: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+Chisel.Sparse.SPMV_CRS: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+Chisel.Sparse.SPMV_DumbPack: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+Chisel.Sparse.SPMV_ELL: Fail [Execution]  
+&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
 
 ### Fixme
 
@@ -133,13 +140,19 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit c4db8ecf65a8a056595fae2fca9056e688be9c3d
+commit 22a5735f1a522ec329c89b25bd2faf0771243a06
+Merge: d6ba2a8 b7bfab3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 21:06:15 2017 -0700
+Date:   Mon Oct 9 00:08:51 2017 -0700
 
-    fix sm bug if notDone is a bound sym
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+commit b7bfab3d5f7aadbb123e80637414a866ee15f021
+Merge: d755680 cebe48d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Oct 9 00:06:54 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
 ```
 
 Argon commit
@@ -166,17 +179,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 7473523c29c2c200b7710d059220f1e2136bbef3
+commit 315a14f7c01054df47949bb202ecd8b7326f503d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 11:31:38 2017 -0700
+Date:   Mon Oct 9 00:06:21 2017 -0700
 
-    add flags thing
+    update kmp
 
-M	src/Regression.scala
+A	data/kmp/kmp_string.csv
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-07_21-08-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- c4db8 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
+Creation Time- 2017-10-09_00-10-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 22a57 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 315a1
