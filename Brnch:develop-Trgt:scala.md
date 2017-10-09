@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 14 seconds
+Time elapsed: 17 minutes, 47 seconds
 
 Flags: --sim
 
@@ -132,27 +132,41 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 6f30d4dd568782be0e255abd13113bc27783c773
-Author: raghu <raghup17@gmail.com>
-Date:   Sun Oct 8 17:11:26 2017 -0700
+commit cebe48d68c775ac3beac5dd6d616df87fe6cb7d4
+Merge: 6f30d4d 02ec941
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Oct 9 00:05:19 2017 -0700
 
-    Re-introducing ideal DRAM simulation for N3XT memory experiments. The
-    memory system can be configured with 3 environment variables:
-    1: N3XT_LOAD_DELAY: Load latency in cycles (clock period assumed to be
-    same as the design)
-    2. N3XT_STORE_DELAY: Store latency in cycles
-    3. N3XT_NUM_CHANNELS: Number of channels (max 128, capped arbitrarily).
-    The current change implements multiple channels in software, where
-    requests from a single channel from Top is spread out to multiple queues
-    in software. This hides some of the benefits of multiple channels. A
-    "true" multi-channel system will be here soon-ish.
+    merge
 
-M	spatial/core/resources/chiselgen/app-level/run.sh
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/sim.cpp
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+commit 02ec9413545e0cdc60d8cdfcc30d4e18c50e65cc
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Oct 9 00:02:07 2017 -0700
+
+    i don't know why the fixes I did are fixing kmp but let's see if regression has anything to say about it, for reg unrreduce and statemachine inhibits
+
+M	spatial/core/resources/chiselgen/template-level/fringeXSIM/Makefile
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/RetimeShiftRegister.sv
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/accel.prj
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/include/cl_dram_dma.h
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/include/sh_dpi_tasks.h
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/scripts/top.vivado.f
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/scripts/waves.tcl
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/src/test_dram_dma.c
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/src/test_null.c
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_ddr.sv
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_dram_dma.sv
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_int.sv
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_null.sv
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_peek_poke.sv
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_peek_poke_pcis_axsize.sv
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/xsi_loader.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/xsi_loader.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/xsi_shared_lib.h
 M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -192,4 +206,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-08_17-15-51 | Status- debug | Type- scala | tests- all | User- raghup17 | Origin- holodeck | Destination- tucson | Branch- develop | Spatial- 6f30d | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
+Creation Time- 2017-10-09_00-05-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- cebe4 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
