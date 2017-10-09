@@ -1,5 +1,5 @@
 
-Time elapsed: 48 minutes, 11 seconds
+Time elapsed: 43 minutes, 3 seconds
 
 Flags: --multifile=5 --synth
 
@@ -72,7 +72,8 @@ Chisel.Dense.DotProduct: **Pass**
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: **Pass**  
+Chisel.Dense.GDA: Fail [Execution]  
+&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
@@ -85,8 +86,7 @@ Chisel.Dense.MatMult_outer: **Pass**
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: Fail [Execution]  
-&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
@@ -133,13 +133,34 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit c4db8ecf65a8a056595fae2fca9056e688be9c3d
+commit 02ec9413545e0cdc60d8cdfcc30d4e18c50e65cc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 21:06:15 2017 -0700
+Date:   Mon Oct 9 00:02:07 2017 -0700
 
-    fix sm bug if notDone is a bound sym
+    i don't know why the fixes I did are fixing kmp but let's see if regression has anything to say about it, for reg unrreduce and statemachine inhibits
 
+M	spatial/core/resources/chiselgen/template-level/fringeXSIM/Makefile
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/RetimeShiftRegister.sv
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/accel.prj
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/include/cl_dram_dma.h
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/include/sh_dpi_tasks.h
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/scripts/top.vivado.f
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/scripts/waves.tcl
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/src/test_dram_dma.c
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/src/test_null.c
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_ddr.sv
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_dram_dma.sv
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_int.sv
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_null.sv
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_peek_poke.sv
+D	spatial/core/resources/chiselgen/template-level/fringeXSIM/verif/test_peek_poke_pcis_axsize.sv
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/xsi_loader.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/xsi_loader.h
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/xsi_shared_lib.h
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -179,4 +200,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-07_21-06-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- c4db8 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
+Creation Time- 2017-10-09_00-02-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 02ec9 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
