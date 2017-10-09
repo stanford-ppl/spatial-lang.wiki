@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 20 seconds
+Time elapsed: 17 minutes, 34 seconds
 
 Flags: --sim
 
@@ -132,20 +132,19 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit d6ba2a8b5b0951d7618f7c6dce140e6f9afefb3a
-Merge: cebe48d d755680
+commit 22a5735f1a522ec329c89b25bd2faf0771243a06
+Merge: d6ba2a8 b7bfab3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:07:12 2017 -0700
+Date:   Mon Oct 9 00:08:51 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit d755680b42e208c18e7402e13edffa6eee832934
+commit b7bfab3d5f7aadbb123e80637414a866ee15f021
+Merge: d755680 cebe48d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:06:35 2017 -0700
+Date:   Mon Oct 9 00:06:54 2017 -0700
 
-    whoops forgot 2 push
-
-M	apps
+    Merge remote-tracking branch 'origin/develop' into fpga
 ```
 
 Argon commit
@@ -186,4 +185,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-09_00-07-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- d6ba2 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 315a1
+Creation Time- 2017-10-09_00-08-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 22a57 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 315a1
