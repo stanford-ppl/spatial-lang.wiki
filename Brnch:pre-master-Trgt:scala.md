@@ -1,5 +1,5 @@
 
-Time elapsed: 14 minutes, 22 seconds
+Time elapsed: 14 minutes, 35 seconds
 
 Flags: --sim
 
@@ -132,15 +132,19 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 49cce518b3da831e452d81f877aca0e95758ee5c
+commit 22a5735f1a522ec329c89b25bd2faf0771243a06
+Merge: d6ba2a8 b7bfab3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 16:10:36 2017 -0700
+Date:   Mon Oct 9 00:08:51 2017 -0700
 
-    squished more buggy bugs in LUT and reg reset
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	bin/run_regression.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+commit b7bfab3d5f7aadbb123e80637414a866ee15f021
+Merge: d755680 cebe48d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Oct 9 00:06:54 2017 -0700
+
+    Merge remote-tracking branch 'origin/develop' into fpga
 ```
 
 Argon commit
@@ -167,17 +171,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 7473523c29c2c200b7710d059220f1e2136bbef3
+commit 315a14f7c01054df47949bb202ecd8b7326f503d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 11:31:38 2017 -0700
+Date:   Mon Oct 9 00:06:21 2017 -0700
 
-    add flags thing
+    update kmp
 
-M	src/Regression.scala
+A	data/kmp/kmp_string.csv
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-07_16-14-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 49cce | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 74735
+Creation Time- 2017-10-09_00-12-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 22a57 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 315a1
