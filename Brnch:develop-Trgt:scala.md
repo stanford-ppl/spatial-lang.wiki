@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 34 seconds
+Time elapsed: 17 minutes, 42 seconds
 
 Flags: --sim
 
@@ -79,7 +79,6 @@ Scala.Dense.Gibbs_Ising2D: **Pass**
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
-Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -105,16 +104,17 @@ Scala.Dense.Viterbi: **Pass**
 
 Scala.Sparse.BFS_Bulk: **Pass**  
 Scala.Sparse.BFS_Queue: **Pass**  
-Scala.Sparse.GatherStore: **Pass**  
 Scala.Sparse.PageRank_Bulk: **Pass**  
-Scala.Sparse.PageRank: **Pass**  
-Scala.Sparse.ScatterGather: **Pass**  
-Scala.Sparse.SPMV_CRS: **Pass**  
-Scala.Sparse.SPMV_DumbPack: **Pass**  
-Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
+Scala.Fixme.GatherStore: **Pass**  
+Scala.Fixme.KMP: **Pass**  
+Scala.Fixme.PageRank: **Pass**  
+Scala.Fixme.ScatterGather: **Pass**  
+Scala.Fixme.SPMV_CRS: **Pass**  
+Scala.Fixme.SPMV_DumbPack: **Pass**  
+Scala.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -132,19 +132,13 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 22a5735f1a522ec329c89b25bd2faf0771243a06
-Merge: d6ba2a8 b7bfab3
+commit cabfc9b1b5a527cb9cc5509cb56120b2a5ab18f9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:08:51 2017 -0700
+Date:   Tue Oct 10 12:01:29 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    escape backticks in results md
 
-commit b7bfab3d5f7aadbb123e80637414a866ee15f021
-Merge: d755680 cebe48d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:06:54 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -171,18 +165,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 315a14f7c01054df47949bb202ecd8b7326f503d
+commit c0e8adf04ca1648acba3de9deea6cce3ebe561ec
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:06:21 2017 -0700
+Date:   Tue Oct 10 11:55:14 2017 -0700
 
-    update kmp
+    update reg for fixme
 
-A	data/kmp/kmp_string.csv
-M	src/MachSuite.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-09_00-08-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 22a57 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 315a1
+Creation Time- 2017-10-10_12-03-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- cabfc | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- c0e8a
