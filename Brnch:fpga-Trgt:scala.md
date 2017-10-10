@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 15 seconds
+Time elapsed: 17 minutes, 16 seconds
 
 Flags: --sim
 
@@ -79,7 +79,6 @@ Scala.Dense.Gibbs_Ising2D: **Pass**
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
-Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -105,16 +104,17 @@ Scala.Dense.Viterbi: **Pass**
 
 Scala.Sparse.BFS_Bulk: **Pass**  
 Scala.Sparse.BFS_Queue: **Pass**  
-Scala.Sparse.GatherStore: **Pass**  
 Scala.Sparse.PageRank_Bulk: **Pass**  
-Scala.Sparse.PageRank: **Pass**  
-Scala.Sparse.ScatterGather: **Pass**  
-Scala.Sparse.SPMV_CRS: **Pass**  
-Scala.Sparse.SPMV_DumbPack: **Pass**  
-Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
+Scala.Fixme.GatherStore: **Pass**  
+Scala.Fixme.KMP: **Pass**  
+Scala.Fixme.PageRank: **Pass**  
+Scala.Fixme.ScatterGather: **Pass**  
+Scala.Fixme.SPMV_CRS: **Pass**  
+Scala.Fixme.SPMV_DumbPack: **Pass**  
+Scala.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -132,13 +132,26 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit f797dbe9b3963e4ef1dfd20cb329edb5d8d6074b
+commit a57c62c0fec4de5d812956e91aaabaf5cdc5dcb1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 10:45:38 2017 -0700
+Date:   Tue Oct 10 11:56:26 2017 -0700
 
-    unhack arbitary lambda?
+    try to revive zynq, update regression
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	apps
+M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeAWS/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/fringeXSIM/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeXSIM/RetimeShiftRegister.sv
+A	spatial/core/resources/chiselgen/template-level/fringeXSIM/RetimeShiftRegister.v
+M	spatial/core/resources/chiselgen/template-level/fringeXSIM/sim.cpp
+A	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
+A	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.v
+M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
+M	spatial/core/resources/files_list
 ```
 
 Argon commit
@@ -165,18 +178,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 315a14f7c01054df47949bb202ecd8b7326f503d
+commit c0e8adf04ca1648acba3de9deea6cce3ebe561ec
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:06:21 2017 -0700
+Date:   Tue Oct 10 11:55:14 2017 -0700
 
-    update kmp
+    update reg for fixme
 
-A	data/kmp/kmp_string.csv
-M	src/MachSuite.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-09_10-45-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- f797d | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 315a1
+Creation Time- 2017-10-10_11-56-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- a57c6 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- c0e8a
