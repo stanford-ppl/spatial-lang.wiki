@@ -1,5 +1,5 @@
 
-Time elapsed: 31 minutes, 50 seconds
+Time elapsed: 33 minutes, 2 seconds
 
 Flags: --multifile=5 --synth
 
@@ -109,19 +109,19 @@ Chisel.Sparse.PageRank_Bulk: **Pass**
 ### Fixme
 
 Chisel.Fixme.GatherStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion `0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.ScatterGather: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_ELL: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 
 
 ***
@@ -139,37 +139,35 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit a57c62c0fec4de5d812956e91aaabaf5cdc5dcb1
+commit 0e60cb513e5f2f700c1e2d7a583d2b9ea1f984b9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 11:56:26 2017 -0700
+Date:   Tue Oct 10 16:43:04 2017 -0700
 
-    try to revive zynq, update regression
+    add s10.22 for stefan, fix zynq backend, add multifilter conv
 
 M	apps
-M	bin/regression_functions.sh
+M	argon
 M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/template-level/fringeAWS/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/fringeXSIM/Makefile
-M	spatial/core/resources/chiselgen/template-level/fringeXSIM/RetimeShiftRegister.sv
-A	spatial/core/resources/chiselgen/template-level/fringeXSIM/RetimeShiftRegister.v
-M	spatial/core/resources/chiselgen/template-level/fringeXSIM/sim.cpp
-A	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
-A	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.v
-M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
-M	spatial/core/resources/files_list
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.v
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/settings.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/stdlib/Convolution.scala
+A	spatial/core/src/spatial/targets/ZCU102.scala
 ```
 
 Argon commit
 ```
-commit 8d1f74a6e093d0752a4f268cf8d568c483331f52
+commit 77a9ff34941cfe8bc64c084610a9f73b47700547
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 15:55:33 2017 -0700
+Date:   Tue Oct 10 16:41:42 2017 -0700
 
-    scrubbed multifile 5 6 more
+    add s 10 22 fixpt for stefan
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -185,17 +183,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c0e8adf04ca1648acba3de9deea6cce3ebe561ec
+commit 53a4a72e895f14c27136f8fc98f30548cb14f1f7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 11:55:14 2017 -0700
+Date:   Tue Oct 10 16:41:01 2017 -0700
 
-    update reg for fixme
+    update multifilter conv
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-10_11-56-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- a57c6 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- c0e8a
+Creation Time- 2017-10-10_16-43-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 0e60c | Argon- 77a9f | Virtualized- 1a5ad | Spatial-apps- 53a4a
