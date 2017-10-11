@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 51 seconds
+Time elapsed: 17 minutes, 44 seconds
 
 Flags: --sim
 
@@ -132,32 +132,27 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 0e60cb513e5f2f700c1e2d7a583d2b9ea1f984b9
+commit 938f2b6eae041640e98606c5932926440782ac02
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 16:43:04 2017 -0700
+Date:   Tue Oct 10 18:13:16 2017 -0700
 
-    add s10.22 for stefan, fix zynq backend, add multifilter conv
+    fix convolution I guess but mainly I focused of the general fix for compressing types
 
-M	apps
 M	argon
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.v
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/settings.tcl
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+D	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.v
+M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
+M	spatial/core/resources/files_list
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	spatial/core/src/spatial/stdlib/Convolution.scala
-A	spatial/core/src/spatial/targets/ZCU102.scala
 ```
 
 Argon commit
 ```
-commit 77a9ff34941cfe8bc64c084610a9f73b47700547
+commit 425ace55ff598a3a5c86617ba0e138085e9a64c3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 16:41:42 2017 -0700
+Date:   Tue Oct 10 18:12:23 2017 -0700
 
-    add s 10 22 fixpt for stefan
+    general fix for compression
 
 M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
@@ -189,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-10_16-43-16 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 0e60c | Argon- 77a9f | Virtualized- 1a5ad | Spatial-apps- 53a4a
+Creation Time- 2017-10-10_18-13-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 938f2 | Argon- 425ac | Virtualized- 1a5ad | Spatial-apps- 53a4a
