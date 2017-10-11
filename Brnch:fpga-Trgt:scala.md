@@ -1,5 +1,5 @@
 
-Time elapsed: 11 minutes, 43 seconds
+Time elapsed: 11 minutes, 57 seconds
 
 Flags: --sim
 
@@ -132,13 +132,15 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 5d1eae93d62a2f6899a6d53ee68d6c9992885fc4
+commit f1072519686a22d7a5769bfa1c7f9166c03be71d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 19:53:36 2017 -0700
+Date:   Tue Oct 10 20:33:41 2017 -0700
 
-    whoops
+    seek and destroy more multifile 5 6 stuffz'
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenVector.scala
 ```
 
 Argon commit
@@ -178,4 +180,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-10_19-53-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 5d1ea | Argon- 18216 | Virtualized- 1a5ad | Spatial-apps- 53a4a
+Creation Time- 2017-10-10_20-34-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f1072 | Argon- 18216 | Virtualized- 1a5ad | Spatial-apps- 53a4a
