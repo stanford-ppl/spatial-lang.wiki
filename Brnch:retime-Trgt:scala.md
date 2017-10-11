@@ -1,5 +1,5 @@
 
-Time elapsed: 14 minutes, 14 seconds
+Time elapsed: 15 minutes, 9 seconds
 
 Flags: --sim
 
@@ -79,7 +79,6 @@ Scala.Dense.Gibbs_Ising2D: **Pass**
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
-Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -105,16 +104,17 @@ Scala.Dense.Viterbi: **Pass**
 
 Scala.Sparse.BFS_Bulk: **Pass**  
 Scala.Sparse.BFS_Queue: **Pass**  
-Scala.Sparse.GatherStore: **Pass**  
 Scala.Sparse.PageRank_Bulk: **Pass**  
-Scala.Sparse.PageRank: **Pass**  
-Scala.Sparse.ScatterGather: **Pass**  
-Scala.Sparse.SPMV_CRS: **Pass**  
-Scala.Sparse.SPMV_DumbPack: **Pass**  
-Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
+Scala.Fixme.GatherStore: **Pass**  
+Scala.Fixme.KMP: **Pass**  
+Scala.Fixme.PageRank: **Pass**  
+Scala.Fixme.ScatterGather: **Pass**  
+Scala.Fixme.SPMV_CRS: **Pass**  
+Scala.Fixme.SPMV_DumbPack: **Pass**  
+Scala.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -132,30 +132,35 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 22a5735f1a522ec329c89b25bd2faf0771243a06
-Merge: d6ba2a8 b7bfab3
+commit 0e60cb513e5f2f700c1e2d7a583d2b9ea1f984b9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:08:51 2017 -0700
+Date:   Tue Oct 10 16:43:04 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    add s10.22 for stefan, fix zynq backend, add multifilter conv
 
-commit b7bfab3d5f7aadbb123e80637414a866ee15f021
-Merge: d755680 cebe48d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:06:54 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
+M	apps
+M	argon
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.v
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/settings.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/stdlib/Convolution.scala
+A	spatial/core/src/spatial/targets/ZCU102.scala
 ```
 
 Argon commit
 ```
-commit 8d1f74a6e093d0752a4f268cf8d568c483331f52
+commit 77a9ff34941cfe8bc64c084610a9f73b47700547
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 15:55:33 2017 -0700
+Date:   Tue Oct 10 16:41:42 2017 -0700
 
-    scrubbed multifile 5 6 more
+    add s 10 22 fixpt for stefan
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -171,18 +176,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 315a14f7c01054df47949bb202ecd8b7326f503d
+commit 53a4a72e895f14c27136f8fc98f30548cb14f1f7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:06:21 2017 -0700
+Date:   Tue Oct 10 16:41:01 2017 -0700
 
-    update kmp
+    update multifilter conv
 
-A	data/kmp/kmp_string.csv
-M	src/MachSuite.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-09_00-10-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 22a57 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 315a1
+Creation Time- 2017-10-10_16-44-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 0e60c | Argon- 77a9f | Virtualized- 1a5ad | Spatial-apps- 53a4a
