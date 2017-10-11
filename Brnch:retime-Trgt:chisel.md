@@ -1,5 +1,5 @@
 
-Time elapsed: 35 minutes, 40 seconds
+Time elapsed: 31 minutes, 43 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -10,55 +10,116 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Unit.BasicCondFSM: **Pass**  
-Chisel.Unit.BasicFSM: **Pass**  
-Chisel.Unit.BlockReduce1D: **Pass**  
-Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.ArbitraryLambda: **Pass**  
+Chisel.Unit.BasicCondFSM: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/BasicCondFSM/make.log  
+Chisel.Unit.BasicFSM: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/BasicFSM/make.log  
+Chisel.Unit.BlockReduce1D: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/BlockReduce1D/make.log  
+Chisel.Unit.BlockReduce2D: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/BlockReduce2D/make.log  
 Chisel.Unit.BubbledWriteTest: **Pass**  
-Chisel.Unit.ChangingCtrMax: **Pass**  
-Chisel.Unit.CompactingFifo: **Pass**  
-Chisel.Unit.CtrlEnable: **Pass**  
-Chisel.Unit.DeviceMemcpy: **Pass**  
+Chisel.Unit.ChangingCtrMax: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/ChangingCtrMax/make.log  
+Chisel.Unit.CompactingFifo: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/CompactingFifo/make.log  
+Chisel.Unit.CtrlEnable: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/CtrlEnable/make.log  
+Chisel.Unit.DeviceMemcpy: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/DeviceMemcpy/make.log  
 Chisel.Unit.DiagBanking: **Pass**  
-Chisel.Unit.DotProductFSM: **Pass**  
+Chisel.Unit.DotProductFSM: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/DotProductFSM/make.log  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
-Chisel.Unit.FifoLoadStore: **Pass**  
-Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: **Pass**  
-Chisel.Unit.FixPtMem: **Pass**  
-Chisel.Unit.FloatBasics: **Pass**  
+Chisel.Unit.FifoLoadStore: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/FifoLoadStore/make.log  
+Chisel.Unit.FifoPushPop: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/FifoPushPop/make.log  
+Chisel.Unit.FifoStackFSM: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/FifoStackFSM/make.log  
+Chisel.Unit.FixPtInOutArg: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtInOutArg/make.log  
+Chisel.Unit.FixPtMem: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtMem/make.log  
+Chisel.Unit.FloatBasics: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/FloatBasics/make.log  
 Chisel.Unit.InOutArg: **Pass**  
-Chisel.Unit.LaneMaskPar: **Pass**  
+Chisel.Unit.LaneMaskPar: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/LaneMaskPar/make.log  
 Chisel.Unit.LUTTest: **Pass**  
-Chisel.Unit.MaskedWrite: **Pass**  
-Chisel.Unit.Memcpy2D: **Pass**  
+Chisel.Unit.MaskedWrite: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/MaskedWrite/make.log  
+Chisel.Unit.Memcpy2D: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/Memcpy2D/make.log  
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
 Chisel.Unit.MixedIOTest: **Pass**  
 Chisel.Unit.MultiplexedWriteTest: **Pass**  
 Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
-Chisel.Unit.OHM: **Pass**  
-Chisel.Unit.ParFifoLoad: **Pass**  
+Chisel.Unit.OHM: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/OHM/make.log  
+Chisel.Unit.ParFifoLoad: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/ParFifoLoad/make.log  
 Chisel.Unit.SequentialWrites: **Pass**  
-Chisel.Unit.SimpleFold: **Pass**  
-Chisel.Unit.SimpleMemReduce: **Pass**  
-Chisel.Unit.SimpleReduce: **Pass**  
-Chisel.Unit.SimpleSequential: **Pass**  
-Chisel.Unit.SimpleTileLoadStore: **Pass**  
-Chisel.Unit.SpecialMath: **Pass**  
+Chisel.Unit.SimpleFold: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleFold/make.log  
+Chisel.Unit.SimpleMemReduce: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleMemReduce/make.log  
+Chisel.Unit.SimpleReduce: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleReduce/make.log  
+Chisel.Unit.SimpleSequential: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleSequential/make.log  
+Chisel.Unit.SimpleTileLoadStore: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleTileLoadStore/make.log  
+Chisel.Unit.SpecialMath: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/SpecialMath/make.log  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
-Chisel.Unit.StackLoadStore: **Pass**  
-Chisel.Unit.Tensor3D: **Pass**  
+Chisel.Unit.StackLoadStore: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/StackLoadStore/make.log  
+Chisel.Unit.Tensor3D: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/Tensor3D/make.log  
 Chisel.Unit.Tensor4D: **Pass**  
 Chisel.Unit.Tensor5D: **Pass**  
-Chisel.Unit.UnalignedFifoLoad: **Pass**  
-Chisel.Unit.UnalignedLd: **Pass**  
-Chisel.Unit.UniqueParallelLoad: **Pass**  
+Chisel.Unit.UnalignedFifoLoad: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedFifoLoad/make.log  
+Chisel.Unit.UnalignedLd: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedLd/make.log  
+Chisel.Unit.UniqueParallelLoad: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-10-10_16-44-10.chisel.all/spatial-lang/logs/Chisel/Unit/UniqueParallelLoad/make.log  
 
 ### Dense
 
@@ -80,8 +141,6 @@ Chisel.Dense.Gibbs_Ising2D: **Pass**
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.KMP: Fail [Execution]  
-&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion `0' failed.  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
@@ -107,22 +166,24 @@ Chisel.Dense.Viterbi: **Pass**
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.GatherStore: Fail [Execution]  
-&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
-Chisel.Sparse.PageRank: Fail [Execution]  
-&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
-Chisel.Sparse.ScatterGather: Fail [Execution]  
-&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
-Chisel.Sparse.SPMV_CRS: Fail [Execution]  
-&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
-Chisel.Sparse.SPMV_DumbPack: Fail [Execution]  
-&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
-Chisel.Sparse.SPMV_ELL: Fail [Execution]  
-&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion `0' failed.  
 
 ### Fixme
 
+Chisel.Fixme.GatherStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+Chisel.Fixme.KMP: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+Chisel.Fixme.PageRank: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+Chisel.Fixme.ScatterGather: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+Chisel.Fixme.SPMV_CRS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+Chisel.Fixme.SPMV_ELL: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 
 
 ***
@@ -140,30 +201,35 @@ Chisel.Sparse.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 22a5735f1a522ec329c89b25bd2faf0771243a06
-Merge: d6ba2a8 b7bfab3
+commit 0e60cb513e5f2f700c1e2d7a583d2b9ea1f984b9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:08:51 2017 -0700
+Date:   Tue Oct 10 16:43:04 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    add s10.22 for stefan, fix zynq backend, add multifilter conv
 
-commit b7bfab3d5f7aadbb123e80637414a866ee15f021
-Merge: d755680 cebe48d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:06:54 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into fpga
+M	apps
+M	argon
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.v
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/settings.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/stdlib/Convolution.scala
+A	spatial/core/src/spatial/targets/ZCU102.scala
 ```
 
 Argon commit
 ```
-commit 8d1f74a6e093d0752a4f268cf8d568c483331f52
+commit 77a9ff34941cfe8bc64c084610a9f73b47700547
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 7 15:55:33 2017 -0700
+Date:   Tue Oct 10 16:41:42 2017 -0700
 
-    scrubbed multifile 5 6 more
+    add s 10 22 fixpt for stefan
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -179,18 +245,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 315a14f7c01054df47949bb202ecd8b7326f503d
+commit 53a4a72e895f14c27136f8fc98f30548cb14f1f7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 9 00:06:21 2017 -0700
+Date:   Tue Oct 10 16:41:01 2017 -0700
 
-    update kmp
+    update multifilter conv
 
-A	data/kmp/kmp_string.csv
-M	src/MachSuite.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-09_00-10-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 22a57 | Argon- 8d1f7 | Virtualized- 1a5ad | Spatial-apps- 315a1
+Creation Time- 2017-10-10_16-44-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 0e60c | Argon- 77a9f | Virtualized- 1a5ad | Spatial-apps- 53a4a
