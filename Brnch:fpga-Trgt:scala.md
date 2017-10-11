@@ -1,5 +1,5 @@
 
-Time elapsed: 11 minutes, 57 seconds
+Time elapsed: 15 minutes, 51 seconds
 
 Flags: --sim
 
@@ -132,26 +132,24 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit f1072519686a22d7a5769bfa1c7f9166c03be71d
+commit f3524da2a1a7940731a84dd81a9290c0821d6e30
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 20:33:41 2017 -0700
+Date:   Tue Oct 10 20:49:36 2017 -0700
 
-    seek and destroy more multifile 5 6 stuffz'
+    fix floatingpoints in multifile 5 6
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenVector.scala
+M	argon
 ```
 
 Argon commit
 ```
-commit 18216d59cf1c9b6c4f5a29984aa848ea2ecdafb4
+commit eeeb94d5e5bb5e727138e6065b8475be45021ea9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 19:51:40 2017 -0700
+Date:   Tue Oct 10 20:49:27 2017 -0700
 
-    fix mf 5 6 and new compression scheme
+    fix float mf 5 6
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/Codegen.scala
 ```
 
 Virtualized commit
@@ -180,4 +178,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-10_20-34-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f1072 | Argon- 18216 | Virtualized- 1a5ad | Spatial-apps- 53a4a
+Creation Time- 2017-10-10_20-49-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- f3524 | Argon- eeeb9 | Virtualized- 1a5ad | Spatial-apps- 53a4a
