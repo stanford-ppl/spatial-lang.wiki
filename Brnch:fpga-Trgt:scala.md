@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 44 seconds
+Time elapsed: 11 minutes, 43 seconds
 
 Flags: --sim
 
@@ -132,29 +132,23 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 938f2b6eae041640e98606c5932926440782ac02
+commit 5d1eae93d62a2f6899a6d53ee68d6c9992885fc4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 18:13:16 2017 -0700
+Date:   Tue Oct 10 19:53:36 2017 -0700
 
-    fix convolution I guess but mainly I focused of the general fix for compressing types
+    whoops
 
-M	argon
-D	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.v
-M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/stdlib/Convolution.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
 ```
-commit 425ace55ff598a3a5c86617ba0e138085e9a64c3
+commit 18216d59cf1c9b6c4f5a29984aa848ea2ecdafb4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 18:12:23 2017 -0700
+Date:   Tue Oct 10 19:51:40 2017 -0700
 
-    general fix for compression
+    fix mf 5 6 and new compression scheme
 
-M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
@@ -184,4 +178,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-10_18-13-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 938f2 | Argon- 425ac | Virtualized- 1a5ad | Spatial-apps- 53a4a
+Creation Time- 2017-10-10_19-53-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 5d1ea | Argon- 18216 | Virtualized- 1a5ad | Spatial-apps- 53a4a
