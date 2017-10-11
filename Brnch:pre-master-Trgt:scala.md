@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 10 seconds
+Time elapsed: 16 minutes, 3 seconds
 
 Flags: --sim
 
@@ -78,7 +78,8 @@ Scala.Dense.GEMM_NCubed: **Pass**
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: **Pass**  
+Scala.Dense.Kmeans: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -132,34 +133,23 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 0e60cb513e5f2f700c1e2d7a583d2b9ea1f984b9
+commit 3332542441f50ee0db72c399ea11c73aaeccdc5e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 16:43:04 2017 -0700
+Date:   Tue Oct 10 19:54:02 2017 -0700
 
-    add s10.22 for stefan, fix zynq backend, add multifilter conv
+    auto merge
 
-M	apps
 M	argon
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.v
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/settings.tcl
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/stdlib/Convolution.scala
-A	spatial/core/src/spatial/targets/ZCU102.scala
 ```
 
 Argon commit
 ```
-commit 77a9ff34941cfe8bc64c084610a9f73b47700547
+commit 18216d59cf1c9b6c4f5a29984aa848ea2ecdafb4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 16:41:42 2017 -0700
+Date:   Tue Oct 10 19:51:40 2017 -0700
 
-    add s 10 22 fixpt for stefan
+    fix mf 5 6 and new compression scheme
 
-M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
@@ -189,4 +179,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-10-10_16-45-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 0e60c | Argon- 77a9f | Virtualized- 1a5ad | Spatial-apps- 53a4a
+Creation Time- 2017-10-10_20-30-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 33325 | Argon- 18216 | Virtualized- 1a5ad | Spatial-apps- 53a4a
