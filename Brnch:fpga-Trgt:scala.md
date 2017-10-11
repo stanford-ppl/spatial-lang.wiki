@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 51 seconds
+Time elapsed: 16 minutes, 45 seconds
 
 Flags: --sim
 
@@ -62,7 +62,8 @@ Scala.Unit.UniqueParallelLoad: **Pass**
 ### Dense
 
 Scala.Dense.AES: **Pass**  
-Scala.Dense.Backprop: **Pass**  
+Scala.Dense.Backprop: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.BasicBLAS: **Pass**  
 Scala.Dense.BTC: **Pass**  
 Scala.Dense.Convolution_FPGA: **Pass**  
@@ -132,24 +133,32 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit f3524da2a1a7940731a84dd81a9290c0821d6e30
+commit 8bffc99e65553f5330f79aa18a0b61f9431a6471
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 20:49:36 2017 -0700
+Date:   Wed Oct 11 15:14:28 2017 -0700
 
-    fix floatingpoints in multifile 5 6
+    better compression
 
 M	argon
+M	bin/receive.sh
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit eeeb94d5e5bb5e727138e6065b8475be45021ea9
+commit cb27660e9cc3e57d19cf16582183671b1530de88
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 20:49:27 2017 -0700
+Date:   Wed Oct 11 15:13:54 2017 -0700
 
-    fix float mf 5 6
+    better compression
 
 M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -165,17 +174,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 53a4a72e895f14c27136f8fc98f30548cb14f1f7
+commit a789623c2be8cd43264bbabd119e432353f49b2e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 16:41:01 2017 -0700
+Date:   Wed Oct 11 11:56:21 2017 -0700
 
-    update multifilter conv
+    update regression and some appsz'
 
-M	src/UnitTests.scala
+M	src/Classics.scala
+M	src/MachSuite.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-10_20-49-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- f3524 | Argon- eeeb9 | Virtualized- 1a5ad | Spatial-apps- 53a4a
+Creation Time- 2017-10-11_15-14-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 8bffc | Argon- cb276 | Virtualized- 1a5ad | Spatial-apps- a7896
