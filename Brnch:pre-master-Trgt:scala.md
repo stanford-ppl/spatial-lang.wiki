@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 48 seconds
+Time elapsed: 18 minutes, 29 seconds
 
 Flags: --sim
 
@@ -62,8 +62,6 @@ Scala.Unit.UniqueParallelLoad: **Pass**
 ### Dense
 
 Scala.Dense.AES: **Pass**  
-Scala.Dense.Backprop: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.BasicBLAS: **Pass**  
 Scala.Dense.BTC: **Pass**  
 Scala.Dense.Convolution_FPGA: **Pass**  
@@ -109,6 +107,8 @@ Scala.Sparse.PageRank_Bulk: **Pass**
 
 ### Fixme
 
+Scala.Fixme.Backprop: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Fixme.GatherStore: **Pass**  
 Scala.Fixme.KMP: **Pass**  
 Scala.Fixme.PageRank: **Pass**  
@@ -133,20 +133,20 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit d30ba43ee38b821c04887ba15ac410398e876064
-Merge: d399099 8b98572
+commit 4a86b07c0570b5b9561b7ca0e5e8f79daad8003a
+Merge: 95c9a4c 385a5ad
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 17:00:35 2017 -0700
+Date:   Wed Oct 11 23:36:48 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 8b98572b25acfa1eeede18617b866b7d0a123088
+commit 385a5adc72d0c2024efd9ddf7fe967ebbaa6ce8e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 17:00:19 2017 -0700
+Date:   Wed Oct 11 23:36:27 2017 -0700
 
-    fix bound without renaming bug
+    move evil backporp to fixme category
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	apps
 ```
 
 Argon commit
@@ -174,14 +174,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit a789623c2be8cd43264bbabd119e432353f49b2e
+commit 2b9916e3a13c6ad04bd530c97d59b53479ae4eb8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 11:56:21 2017 -0700
+Date:   Wed Oct 11 23:36:12 2017 -0700
 
-    update regression and some appsz'
+    move backprop to fixme
 
-M	src/Classics.scala
-M	src/MachSuite.scala
 M	src/Regression.scala
 ```
 
@@ -189,4 +187,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-11_17-02-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- d30ba | Argon- cb276 | Virtualized- 1a5ad | Spatial-apps- a7896
+Creation Time- 2017-10-11_23-40-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 4a86b | Argon- cb276 | Virtualized- 1a5ad | Spatial-apps- 2b991
