@@ -1,5 +1,5 @@
 
-Time elapsed: 11 minutes, 51 seconds
+Time elapsed: 11 minutes, 52 seconds
 
 Flags: --sim
 
@@ -62,7 +62,8 @@ Scala.Unit.UniqueParallelLoad: **Pass**
 ### Dense
 
 Scala.Dense.AES: **Pass**  
-Scala.Dense.Backprop: **Pass**  
+Scala.Dense.Backprop: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.BasicBLAS: **Pass**  
 Scala.Dense.BTC: **Pass**  
 Scala.Dense.Convolution_FPGA: **Pass**  
@@ -132,72 +133,32 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit e25c7cf589bbeec43091ff6b7b7b70729819f870
-Merge: 3332542 f3524da
+commit d30ba43ee38b821c04887ba15ac410398e876064
+Merge: d399099 8b98572
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 20:49:58 2017 -0700
+Date:   Wed Oct 11 17:00:35 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit f3524da2a1a7940731a84dd81a9290c0821d6e30
+commit 8b98572b25acfa1eeede18617b866b7d0a123088
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 20:49:36 2017 -0700
+Date:   Wed Oct 11 17:00:19 2017 -0700
 
-    fix floatingpoints in multifile 5 6
-
-M	argon
-
-commit f1072519686a22d7a5769bfa1c7f9166c03be71d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 20:33:41 2017 -0700
-
-    seek and destroy more multifile 5 6 stuffz'
+    fix bound without renaming bug
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenVector.scala
-
-commit 5d1eae93d62a2f6899a6d53ee68d6c9992885fc4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 19:53:36 2017 -0700
-
-    whoops
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 94e64c89541bb91c427c8ca3a5ec66d0089a8f8f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 19:53:13 2017 -0700
-
-    instrument compression added and fix bug
-
-M	argon
-M	bin/receive.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 938f2b6eae041640e98606c5932926440782ac02
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 18:13:16 2017 -0700
-
-    fix convolution I guess but mainly I focused of the general fix for compressing types
-
-M	argon
-D	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.v
-M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/stdlib/Convolution.scala
 ```
 
 Argon commit
 ```
-commit eeeb94d5e5bb5e727138e6065b8475be45021ea9
+commit cb27660e9cc3e57d19cf16582183671b1530de88
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 20:49:27 2017 -0700
+Date:   Wed Oct 11 15:13:54 2017 -0700
 
-    fix float mf 5 6
+    better compression
 
 M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -213,17 +174,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 53a4a72e895f14c27136f8fc98f30548cb14f1f7
+commit a789623c2be8cd43264bbabd119e432353f49b2e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 10 16:41:01 2017 -0700
+Date:   Wed Oct 11 11:56:21 2017 -0700
 
-    update multifilter conv
+    update regression and some appsz'
 
-M	src/UnitTests.scala
+M	src/Classics.scala
+M	src/MachSuite.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-10_20-50-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- e25c7 | Argon- eeeb9 | Virtualized- 1a5ad | Spatial-apps- 53a4a
+Creation Time- 2017-10-11_17-00-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- d30ba | Argon- cb276 | Virtualized- 1a5ad | Spatial-apps- a7896
