@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 45 seconds
+Time elapsed: 16 minutes, 4 seconds
 
 Flags: --sim
 
@@ -133,20 +133,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 8bffc99e65553f5330f79aa18a0b61f9431a6471
+commit 8b98572b25acfa1eeede18617b866b7d0a123088
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 15:14:28 2017 -0700
+Date:   Wed Oct 11 17:00:19 2017 -0700
 
-    better compression
+    fix bound without renaming bug
 
-M	argon
-M	bin/receive.sh
-M	bin/regression_functions.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -189,4 +182,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-11_15-14-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 8bffc | Argon- cb276 | Virtualized- 1a5ad | Spatial-apps- a7896
+Creation Time- 2017-10-11_17-00-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 8b985 | Argon- cb276 | Virtualized- 1a5ad | Spatial-apps- a7896
