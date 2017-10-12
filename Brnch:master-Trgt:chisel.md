@@ -1,5 +1,5 @@
 
-Time elapsed: 19 minutes, 24 seconds
+Time elapsed: 20 minutes, 16 seconds
 
 Flags: --multifile=5 --synth
 
@@ -74,8 +74,7 @@ Chisel.Dense.FFT_Transpose: **Pass**
 Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
-Chisel.Dense.Gibbs_Ising2D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
@@ -1487,4 +1486,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-11_23-42-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- b79ca | Argon- 6e75a | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-12_09-53-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- b79ca | Argon- 6e75a | Virtualized- 1a5ad | Spatial-apps- 2b991
