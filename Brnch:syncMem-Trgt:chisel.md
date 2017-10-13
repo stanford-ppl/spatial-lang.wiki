@@ -1,5 +1,5 @@
 
-Time elapsed: 34 minutes, 51 seconds
+Time elapsed: 35 minutes, 5 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -139,29 +139,28 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 4a86b07c0570b5b9561b7ca0e5e8f79daad8003a
-Merge: 95c9a4c 385a5ad
+commit d9a1edf41da76dc1adcaa62629a5b76baa1c826e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 23:36:48 2017 -0700
+Date:   Thu Oct 12 18:11:36 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    compress more
 
-commit 385a5adc72d0c2024efd9ddf7fe967ebbaa6ce8e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 23:36:27 2017 -0700
-
-    move evil backporp to fixme category
-
-M	apps
+M	argon
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit cb27660e9cc3e57d19cf16582183671b1530de88
+commit 64d0943ac687a885472026f515bf4f3a14006b3b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 15:13:54 2017 -0700
+Date:   Thu Oct 12 17:52:32 2017 -0700
 
-    better compression
+    add vec compression
 
 M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
@@ -193,4 +192,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-11_23-40-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 4a86b | Argon- cb276 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-12_18-36-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- d9a1e | Argon- 64d09 | Virtualized- 1a5ad | Spatial-apps- 2b991
