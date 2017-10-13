@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 54 seconds
+Time elapsed: 31 minutes, 34 seconds
 
 Flags: --multifile=5 --synth
 
@@ -61,13 +61,9 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Cannot compress Wire(Vec(1,new multidimRegW(2,List(4,4),8)))!  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot compress Wire(Vec(1,new multidimRegW(2,List(4,4),8)))!  
+Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: **Pass**  
-Chisel.Dense.BTC: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Cannot compress Wire(Vec(8,new multidimRegW(1,List(8),32)))!  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot compress Wire(Vec(8,new multidimRegW(1,List(8),32)))!  
+Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
@@ -143,28 +139,23 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit d9a1edf41da76dc1adcaa62629a5b76baa1c826e
+commit 4877b542be438f1de838c4e2040be0b38fed1261
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 12 18:11:36 2017 -0700
+Date:   Thu Oct 12 22:40:06 2017 -0700
 
-    compress more
+    fix mf 5 6 retime bug scrambling like eggs
 
 M	argon
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 64d0943ac687a885472026f515bf4f3a14006b3b
+commit 4acb03a9f35e8b27c851aa880e8ae3a000faa195
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 12 17:52:32 2017 -0700
+Date:   Thu Oct 12 22:39:49 2017 -0700
 
-    add vec compression
+    fix retime mf 5 6 bug
 
 M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
@@ -196,4 +187,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-12_18-11-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- d9a1e | Argon- 64d09 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-12_22-45-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 4877b | Argon- 4acb0 | Virtualized- 1a5ad | Spatial-apps- 2b991
