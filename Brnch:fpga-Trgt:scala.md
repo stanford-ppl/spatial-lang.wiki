@@ -1,5 +1,5 @@
 
-Time elapsed: 11 minutes, 35 seconds
+Time elapsed: 16 minutes, 25 seconds
 
 Flags: --sim
 
@@ -133,22 +133,28 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 385a5adc72d0c2024efd9ddf7fe967ebbaa6ce8e
+commit d9a1edf41da76dc1adcaa62629a5b76baa1c826e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 23:36:27 2017 -0700
+Date:   Thu Oct 12 18:11:36 2017 -0700
 
-    move evil backporp to fixme category
+    compress more
 
-M	apps
+M	argon
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStructs.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit cb27660e9cc3e57d19cf16582183671b1530de88
+commit 64d0943ac687a885472026f515bf4f3a14006b3b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 15:13:54 2017 -0700
+Date:   Thu Oct 12 17:52:32 2017 -0700
 
-    better compression
+    add vec compression
 
 M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
@@ -180,4 +186,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-11_23-36-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 385a5 | Argon- cb276 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-12_18-35-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- d9a1e | Argon- 64d09 | Virtualized- 1a5ad | Spatial-apps- 2b991
