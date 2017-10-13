@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 27 seconds
+Time elapsed: 15 minutes, 39 seconds
 
 Flags: --sim
 
@@ -133,14 +133,18 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 4877b542be438f1de838c4e2040be0b38fed1261
+commit 11277742cf1545e785336b6f2338ab7f20e41d9b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 12 22:40:06 2017 -0700
+Date:   Fri Oct 13 10:27:52 2017 -0700
 
-    fix mf 5 6 retime bug scrambling like eggs
+    fix regression with temp hack using env variable and compress ready_options
 
-M	argon
+M	spatial/core/resources/chiselgen/template-level/run-templates.sh
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -181,4 +185,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-12_22-40-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 4877b | Argon- 4acb0 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-13_10-28-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 11277 | Argon- 4acb0 | Virtualized- 1a5ad | Spatial-apps- 2b991
