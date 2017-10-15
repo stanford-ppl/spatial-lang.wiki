@@ -119,7 +119,7 @@ Chisel.Fixme.ScatterGather: Fail [Execution]
 Chisel.Fixme.SPMV_CRS: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_ELL: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 
@@ -139,27 +139,36 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 11277742cf1545e785336b6f2338ab7f20e41d9b
+commit 86621f87ecb9017d6601358ce29c50c4fdd63215
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 13 10:27:52 2017 -0700
+Date:   Sat Oct 14 17:08:11 2017 -0700
 
-    fix regression with temp hack using env variable and compress ready_options
+    add controllers to compression. it was tricky so expecting errors. Also add some zcu102 intergertion
 
-M	spatial/core/resources/chiselgen/template-level/run-templates.sh
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	argon
+M	bin/ezgit.sh
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/CommonMain.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 4acb03a9f35e8b27c851aa880e8ae3a000faa195
+commit 9b227bc284eaa7851bb035537ed540c3358447f3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 12 22:39:49 2017 -0700
+Date:   Sat Oct 14 17:07:02 2017 -0700
 
-    fix retime mf 5 6 bug
+    add controllers to compression
 
 M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
@@ -191,4 +200,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-13_10-28-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 11277 | Argon- 4acb0 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-14_17-08-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 86621 | Argon- 9b227 | Virtualized- 1a5ad | Spatial-apps- 2b991
