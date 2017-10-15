@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 43 seconds
+Time elapsed: 62 minutes, 7 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -10,22 +10,26 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: **Pass**  
+Chisel.Unit.ArbitraryLambda: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
-Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.BlockReduce2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: **Pass**  
+Chisel.Unit.DiagBanking: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: **Pass**  
+Chisel.Unit.FifoStackFSM: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
@@ -38,9 +42,11 @@ Chisel.Unit.MemTest1D: **Pass**
 Chisel.Unit.MemTest2D: **Pass**  
 Chisel.Unit.MixedIOTest: **Pass**  
 Chisel.Unit.MultiplexedWriteTest: **Pass**  
-Chisel.Unit.MultiWriteBuffer: **Pass**  
+Chisel.Unit.MultiWriteBuffer: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.Niter: **Pass**  
-Chisel.Unit.OHM: **Pass**  
+Chisel.Unit.OHM: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.ParFifoLoad: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
@@ -50,13 +56,18 @@ Chisel.Unit.SimpleSequential: **Pass**
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
-Chisel.Unit.SSV2D: **Pass**  
+Chisel.Unit.SSV2D: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.StackLoadStore: **Pass**  
-Chisel.Unit.Tensor3D: **Pass**  
-Chisel.Unit.Tensor4D: **Pass**  
-Chisel.Unit.Tensor5D: **Pass**  
+Chisel.Unit.Tensor3D: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.Tensor4D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Unit.Tensor5D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Unit.UnalignedFifoLoad: **Pass**  
-Chisel.Unit.UnalignedLd: **Pass**  
+Chisel.Unit.UnalignedLd: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
@@ -64,41 +75,54 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
-Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Convolution_FPGA: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Convolutions: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
-Chisel.Dense.EdgeDetector: **Pass**  
+Chisel.Dense.EdgeDetector: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.FFT_Strided: **Pass**  
-Chisel.Dense.FFT_Transpose: **Pass**  
+Chisel.Dense.FFT_Transpose: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: **Pass**  
-Chisel.Dense.GEMM_NCubed: **Pass**  
+Chisel.Dense.GEMM_Blocked: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.GEMM_NCubed: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.JPEG_Decompress: **Pass**  
+Chisel.Dense.JPEG_Decompress: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.JPEG_Markers: **Pass**  
-Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.MatMult_inner: **Pass**  
+Chisel.Dense.Kmeans: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.MatMult_inner: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: **Pass**  
-Chisel.Dense.MD_KNN: **Pass**  
+Chisel.Dense.MD_Grid: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.MD_KNN: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: **Pass**  
-Chisel.Dense.Sobel: **Pass**  
+Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.Sobel: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
-Chisel.Dense.SYRK_col: **Pass**  
+Chisel.Dense.SYRK_col: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
@@ -140,27 +164,36 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 11277742cf1545e785336b6f2338ab7f20e41d9b
+commit 86621f87ecb9017d6601358ce29c50c4fdd63215
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 13 10:27:52 2017 -0700
+Date:   Sat Oct 14 17:08:11 2017 -0700
 
-    fix regression with temp hack using env variable and compress ready_options
+    add controllers to compression. it was tricky so expecting errors. Also add some zcu102 intergertion
 
-M	spatial/core/resources/chiselgen/template-level/run-templates.sh
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	argon
+M	bin/ezgit.sh
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/CommonMain.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 4acb03a9f35e8b27c851aa880e8ae3a000faa195
+commit 9b227bc284eaa7851bb035537ed540c3358447f3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 12 22:39:49 2017 -0700
+Date:   Sat Oct 14 17:07:02 2017 -0700
 
-    fix retime mf 5 6 bug
+    add controllers to compression
 
 M	core/src/argon/codegen/Codegen.scala
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
@@ -192,4 +225,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-13_10-30-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 11277 | Argon- 4acb0 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-14_21-41-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 86621 | Argon- 9b227 | Virtualized- 1a5ad | Spatial-apps- 2b991
