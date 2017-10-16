@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 51 seconds
+Time elapsed: 15 minutes, 54 seconds
 
 Flags: --sim
 
@@ -133,14 +133,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 6cd726f9707e60965be70101aa2aac07d3ce2efb
+commit d2879803b62c637fd5d877070fcc0b8ee85cfb8f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 16 12:17:56 2017 -0700
+Date:   Mon Oct 16 12:48:51 2017 -0700
 
-    fix bug with retime mapping not mapping correctly
+    fix jpeg bug with _copied compressed signal quoting in stream pipes
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -180,4 +179,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-16_12-18-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 6cd72 | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-16_12-48-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- d2879 | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
