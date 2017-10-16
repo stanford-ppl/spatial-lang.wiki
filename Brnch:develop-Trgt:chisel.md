@@ -1,5 +1,5 @@
 
-Time elapsed: 30 minutes, 57 seconds
+Time elapsed: 33 minutes, 53 seconds
 
 Flags: --multifile=5 --synth
 
@@ -77,7 +77,7 @@ Chisel.Dense.GEMM_NCubed: **Pass**
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: Fail [Backend Compile]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-15_18-06-30.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-16_12-18-33.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
@@ -124,7 +124,7 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_ELL: Fail [Backend Compile]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-15_18-06-30.chisel.all/spatial-lang/logs/Chisel/Fixme/SPMV_ELL/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-16_12-18-33.chisel.all/spatial-lang/logs/Chisel/Fixme/SPMV_ELL/make.log  
 
 
 ***
@@ -142,16 +142,20 @@ Chisel.Fixme.SPMV_ELL: Fail [Backend Compile]
 
 Spatial commit
 ```
-commit 55cda850fc14efb4730eacc07c6679552d399af6
+commit 5e40a2ce7386b92317283d3be8782d36afb32d4f
+Merge: 321b408 6cd726f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Oct 15 18:06:01 2017 -0700
+Date:   Mon Oct 16 12:18:27 2017 -0700
 
-    compresse copied thingies
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	README.md
-M	argon
+commit 6cd726f9707e60965be70101aa2aac07d3ce2efb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Oct 16 12:17:56 2017 -0700
+
+    fix bug with retime mapping not mapping correctly
+
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
@@ -192,4 +196,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-15_18-06-30 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 55cda | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-16_12-18-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 5e40a | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
