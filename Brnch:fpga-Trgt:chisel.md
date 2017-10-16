@@ -1,5 +1,5 @@
 
-Time elapsed: 19 minutes, 43 seconds
+Time elapsed: 38 minutes, 33 seconds
 
 Flags: --multifile=5 --synth
 
@@ -71,13 +71,14 @@ Chisel.Dense.DotProduct: **Pass**
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: **Pass**  
+Chisel.Dense.GDA: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: Fail [Backend Compile]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-15_18-06-09.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-16_12-18-13.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
@@ -124,7 +125,7 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_ELL: Fail [Backend Compile]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-15_18-06-09.chisel.all/spatial-lang/logs/Chisel/Fixme/SPMV_ELL/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-16_12-18-13.chisel.all/spatial-lang/logs/Chisel/Fixme/SPMV_ELL/make.log  
 
 
 ***
@@ -142,16 +143,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Backend Compile]
 
 Spatial commit
 ```
-commit 55cda850fc14efb4730eacc07c6679552d399af6
+commit 6cd726f9707e60965be70101aa2aac07d3ce2efb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Oct 15 18:06:01 2017 -0700
+Date:   Mon Oct 16 12:17:56 2017 -0700
 
-    compresse copied thingies
+    fix bug with retime mapping not mapping correctly
 
-M	README.md
-M	argon
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
@@ -192,4 +190,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-15_18-06-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 55cda | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-16_12-18-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 6cd72 | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
