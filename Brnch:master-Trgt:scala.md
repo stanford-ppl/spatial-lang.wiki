@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 25 seconds
+Time elapsed: 16 minutes, 15 seconds
 
 Flags: --sim
 
@@ -133,17 +133,20 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 55cda850fc14efb4730eacc07c6679552d399af6
+commit 0b72ddfb87a5e0179d46594efe2277e81d4b2adf
+Merge: 5e40a2c d287980
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Oct 15 18:06:01 2017 -0700
+Date:   Mon Oct 16 12:49:08 2017 -0700
 
-    compresse copied thingies
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	README.md
-M	argon
+commit d2879803b62c637fd5d877070fcc0b8ee85cfb8f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Oct 16 12:48:51 2017 -0700
+
+    fix jpeg bug with _copied compressed signal quoting in stream pipes
+
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -183,4 +186,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-15_18-26-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 55cda | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-16_12-51-03 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 0b72d | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
