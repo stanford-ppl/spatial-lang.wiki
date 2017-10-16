@@ -1,5 +1,5 @@
 
-Time elapsed: 38 minutes, 33 seconds
+Time elapsed: 19 minutes, 16 seconds
 
 Flags: --multifile=5 --synth
 
@@ -71,14 +71,11 @@ Chisel.Dense.DotProduct: **Pass**
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.JPEG_Decompress: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-16_12-18-13.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
+Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
@@ -123,9 +120,8 @@ Chisel.Fixme.SPMV_CRS: Fail [Execution]
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_ELL: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-10-16_12-18-13.chisel.all/spatial-lang/logs/Chisel/Fixme/SPMV_ELL/make.log  
+Chisel.Fixme.SPMV_ELL: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 
 
 ***
@@ -143,14 +139,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Backend Compile]
 
 Spatial commit
 ```
-commit 6cd726f9707e60965be70101aa2aac07d3ce2efb
+commit d2879803b62c637fd5d877070fcc0b8ee85cfb8f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 16 12:17:56 2017 -0700
+Date:   Mon Oct 16 12:48:51 2017 -0700
 
-    fix bug with retime mapping not mapping correctly
+    fix jpeg bug with _copied compressed signal quoting in stream pipes
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -190,4 +185,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-16_12-18-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 6cd72 | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-16_12-48-55 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- d2879 | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
