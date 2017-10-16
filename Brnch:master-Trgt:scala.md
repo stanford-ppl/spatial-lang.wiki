@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 42 seconds
+Time elapsed: 15 minutes, 25 seconds
 
 Flags: --sim
 
@@ -133,39 +133,28 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 86621f87ecb9017d6601358ce29c50c4fdd63215
+commit 55cda850fc14efb4730eacc07c6679552d399af6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 14 17:08:11 2017 -0700
+Date:   Sun Oct 15 18:06:01 2017 -0700
 
-    add controllers to compression. it was tricky so expecting errors. Also add some zcu102 intergertion
+    compresse copied thingies
 
+M	README.md
 M	argon
-M	bin/ezgit.sh
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/CommonMain.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 9b227bc284eaa7851bb035537ed540c3358447f3
+commit fff257a673d505dfd4d3d476446ba7722897d556
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 14 17:07:02 2017 -0700
+Date:   Sun Oct 15 18:05:41 2017 -0700
 
-    add controllers to compression
+    compress copied thingies
 
 M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -194,4 +183,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-14_21-44-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 86621 | Argon- 9b227 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-15_18-26-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 55cda | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
