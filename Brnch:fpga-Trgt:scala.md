@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 13 seconds
+Time elapsed: 15 minutes, 41 seconds
 
 Flags: --sim
 
@@ -31,7 +31,9 @@ Scala.Unit.FixPtMem: **Pass**
 Scala.Unit.FloatBasics: **Pass**  
 Scala.Unit.InOutArg: **Pass**  
 Scala.Unit.LaneMaskPar: **Pass**  
-Scala.Unit.LUTTest: **Pass**  
+Scala.Unit.LUTTest: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-fpga.2017-10-18_08-22-55.scala.all/spatial-lang/logs/Scala/Unit/LUTTest/make.log  
 Scala.Unit.MaskedWrite: **Pass**  
 Scala.Unit.Memcpy2D: **Pass**  
 Scala.Unit.MemTest1D: **Pass**  
@@ -133,11 +135,11 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 17ac84dbb9c168181ef635be9e805bb1dc9661b3
+commit a6fbb43cefdab969c0bd2b858ecaa5a997f5a050
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 17 23:02:21 2017 -0700
+Date:   Wed Oct 18 08:22:50 2017 -0700
 
-    dumb mistake
+    fix duuumb mistake
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
@@ -179,4 +181,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-17_23-02-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 17ac8 | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-18_08-22-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- a6fbb | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
