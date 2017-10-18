@@ -1,5 +1,5 @@
 
-Time elapsed: 44 minutes, 19 seconds
+Time elapsed: 33 minutes, 2 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -139,31 +139,39 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 6c5468cd56a9af645ce91c4d417315eaf6351905
-Merge: a42d9b6 17ac84d
+commit 030961803f11f7e268a9e0f39ae98e9a76ff10fd
+Merge: a428cfd b0d8bc6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 17 23:02:38 2017 -0700
+Date:   Wed Oct 18 09:49:55 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 17ac84dbb9c168181ef635be9e805bb1dc9661b3
+commit b0d8bc6f1346ca818476189eb91636b57117f203
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 17 23:02:21 2017 -0700
+Date:   Wed Oct 18 09:48:39 2017 -0700
 
-    dumb mistake
+    fool me once...
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+
+commit 8457bb029c7ba5eef9db5b523bcf647753960a74
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Oct 18 09:34:53 2017 -0700
+
+    safer scrape
+
+M	spatial/core/resources/chiselgen/app-level/scrape.sh
 ```
 
 Argon commit
 ```
-commit fff257a673d505dfd4d3d476446ba7722897d556
+commit 47e0a559e396193e086ff7479c5ba5f74a3d8952
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Oct 15 18:05:41 2017 -0700
+Date:   Wed Oct 18 09:01:22 2017 -0700
 
-    compress copied thingies
+    add regression scrapies
 
-M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -179,11 +187,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 2b9916e3a13c6ad04bd530c97d59b53479ae4eb8
+commit 656c3f10ed433ebca0cb269db91329f60cb6e08d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 23:36:12 2017 -0700
+Date:   Wed Oct 18 09:04:20 2017 -0700
 
-    move backprop to fixme
+    update reg for zynq
 
 M	src/Regression.scala
 ```
@@ -192,4 +200,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-18_08-46-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 6c546 | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-18_09-51-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 03096 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 656c3
