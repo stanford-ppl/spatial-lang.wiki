@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 55 seconds
+Time elapsed: 11 minutes, 10 seconds
 
 Flags: --sim
 
@@ -133,30 +133,20 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit a42d9b6a478553653a2e649e395d6ea7daabb94c
-Merge: a0c91d2 612899b
+commit 6c5468cd56a9af645ce91c4d417315eaf6351905
+Merge: a42d9b6 17ac84d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 17 22:13:31 2017 -0700
+Date:   Tue Oct 17 23:02:38 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 612899b498428f04d6852e0acbddc544a3252d63
+commit 17ac84dbb9c168181ef635be9e805bb1dc9661b3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 17 22:13:11 2017 -0700
+Date:   Tue Oct 17 23:02:21 2017 -0700
 
-    cheapify ctr calcs
+    dumb mistake
 
-M	spatial/core/resources/chiselgen/template-level/fringeXSIM/Makefile
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 2818642cf61e6f0869b092968da6a1197fbd9260
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 16 22:09:36 2017 -0700
-
-    xsim closer to worknig
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeXSIM/sim.cpp
 ```
 
 Argon commit
@@ -196,4 +186,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-17_22-16-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- a42d9 | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-17_23-12-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 6c546 | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
