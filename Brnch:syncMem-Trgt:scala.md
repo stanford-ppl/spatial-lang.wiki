@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 33 seconds
+Time elapsed: 15 minutes, 55 seconds
 
 Flags: --sim
 
@@ -133,20 +133,30 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 0b72ddfb87a5e0179d46594efe2277e81d4b2adf
-Merge: 5e40a2c d287980
+commit a42d9b6a478553653a2e649e395d6ea7daabb94c
+Merge: a0c91d2 612899b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 16 12:49:08 2017 -0700
+Date:   Tue Oct 17 22:13:31 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit d2879803b62c637fd5d877070fcc0b8ee85cfb8f
+commit 612899b498428f04d6852e0acbddc544a3252d63
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 16 12:48:51 2017 -0700
+Date:   Tue Oct 17 22:13:11 2017 -0700
 
-    fix jpeg bug with _copied compressed signal quoting in stream pipes
+    cheapify ctr calcs
 
+M	spatial/core/resources/chiselgen/template-level/fringeXSIM/Makefile
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+
+commit 2818642cf61e6f0869b092968da6a1197fbd9260
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Oct 16 22:09:36 2017 -0700
+
+    xsim closer to worknig
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeXSIM/sim.cpp
 ```
 
 Argon commit
@@ -186,4 +196,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-16_12-50-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 0b72d | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-17_22-16-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- a42d9 | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
