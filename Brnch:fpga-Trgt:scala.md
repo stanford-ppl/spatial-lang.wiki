@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 41 seconds
+Time elapsed: 11 minutes, 21 seconds
 
 Flags: --sim
 
@@ -31,9 +31,7 @@ Scala.Unit.FixPtMem: **Pass**
 Scala.Unit.FloatBasics: **Pass**  
 Scala.Unit.InOutArg: **Pass**  
 Scala.Unit.LaneMaskPar: **Pass**  
-Scala.Unit.LUTTest: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-fpga.2017-10-18_08-22-55.scala.all/spatial-lang/logs/Scala/Unit/LUTTest/make.log  
+Scala.Unit.LUTTest: **Pass**  
 Scala.Unit.MaskedWrite: **Pass**  
 Scala.Unit.Memcpy2D: **Pass**  
 Scala.Unit.MemTest1D: **Pass**  
@@ -135,24 +133,24 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit a6fbb43cefdab969c0bd2b858ecaa5a997f5a050
+commit b0d8bc6f1346ca818476189eb91636b57117f203
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 08:22:50 2017 -0700
+Date:   Wed Oct 18 09:48:39 2017 -0700
 
-    fix duuumb mistake
+    fool me once...
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
 ```
-commit fff257a673d505dfd4d3d476446ba7722897d556
+commit 47e0a559e396193e086ff7479c5ba5f74a3d8952
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Oct 15 18:05:41 2017 -0700
+Date:   Wed Oct 18 09:01:22 2017 -0700
 
-    compress copied thingies
+    add regression scrapies
 
-M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -168,11 +166,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 2b9916e3a13c6ad04bd530c97d59b53479ae4eb8
+commit 656c3f10ed433ebca0cb269db91329f60cb6e08d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 23:36:12 2017 -0700
+Date:   Wed Oct 18 09:04:20 2017 -0700
 
-    move backprop to fixme
+    update reg for zynq
 
 M	src/Regression.scala
 ```
@@ -181,4 +179,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-18_08-22-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- a6fbb | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-18_09-49-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- b0d8b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 656c3
