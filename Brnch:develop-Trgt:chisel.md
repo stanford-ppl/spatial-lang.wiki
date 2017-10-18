@@ -1,5 +1,5 @@
 
-Time elapsed: 30 minutes, 25 seconds
+Time elapsed: 20 minutes, 5 seconds
 
 Flags: --multifile=5 --synth
 
@@ -63,9 +63,7 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: **Pass**  
-Chisel.Dense.BTC: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-18_08-23-15.chisel.all/spatial-lang/logs/Chisel/Dense/BTC/make.log  
+Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
@@ -76,38 +74,26 @@ Chisel.Dense.FFT_Transpose: **Pass**
 Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
-Chisel.Dense.Gibbs_Ising2D: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-18_08-23-15.chisel.all/spatial-lang/logs/Chisel/Dense/Gibbs_Ising2D/make.log  
+Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-18_08-23-15.chisel.all/spatial-lang/logs/Chisel/Dense/MD_Grid/make.log  
+Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.NW: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-18_08-23-15.chisel.all/spatial-lang/logs/Chisel/Dense/NW/make.log  
+Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
-Chisel.Dense.SHA1: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-18_08-23-15.chisel.all/spatial-lang/logs/Chisel/Dense/SHA1/make.log  
+Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-18_08-23-15.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Merge/make.log  
+Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SW: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-18_08-23-15.chisel.all/spatial-lang/logs/Chisel/Dense/SW/make.log  
+Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
@@ -124,9 +110,8 @@ Chisel.Sparse.PageRank_Bulk: **Pass**
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.GatherStore: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.KMP: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-10-18_08-23-15.chisel.all/spatial-lang/logs/Chisel/Fixme/KMP/make.log  
+Chisel.Fixme.KMP: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.PageRank: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.ScatterGather: Fail [Execution]  
@@ -154,31 +139,39 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit d8d7eb4dedf7eed3c4bd83240f327e613ba9a833
-Merge: 6c5468c a6fbb43
+commit 030961803f11f7e268a9e0f39ae98e9a76ff10fd
+Merge: a428cfd b0d8bc6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 08:23:10 2017 -0700
+Date:   Wed Oct 18 09:49:55 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a6fbb43cefdab969c0bd2b858ecaa5a997f5a050
+commit b0d8bc6f1346ca818476189eb91636b57117f203
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 08:22:50 2017 -0700
+Date:   Wed Oct 18 09:48:39 2017 -0700
 
-    fix duuumb mistake
+    fool me once...
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+
+commit 8457bb029c7ba5eef9db5b523bcf647753960a74
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Oct 18 09:34:53 2017 -0700
+
+    safer scrape
+
+M	spatial/core/resources/chiselgen/app-level/scrape.sh
 ```
 
 Argon commit
 ```
-commit fff257a673d505dfd4d3d476446ba7722897d556
+commit 47e0a559e396193e086ff7479c5ba5f74a3d8952
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Oct 15 18:05:41 2017 -0700
+Date:   Wed Oct 18 09:01:22 2017 -0700
 
-    compress copied thingies
+    add regression scrapies
 
-M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -194,11 +187,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 2b9916e3a13c6ad04bd530c97d59b53479ae4eb8
+commit 656c3f10ed433ebca0cb269db91329f60cb6e08d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 11 23:36:12 2017 -0700
+Date:   Wed Oct 18 09:04:20 2017 -0700
 
-    move backprop to fixme
+    update reg for zynq
 
 M	src/Regression.scala
 ```
@@ -207,4 +200,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-18_08-23-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- d8d7e | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-18_09-50-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 03096 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 656c3
