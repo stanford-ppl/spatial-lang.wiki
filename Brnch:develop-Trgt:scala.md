@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 38 seconds
+Time elapsed: 15 minutes, 48 seconds
 
 Flags: --sim
 
@@ -133,18 +133,18 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 6c5468cd56a9af645ce91c4d417315eaf6351905
-Merge: a42d9b6 17ac84d
+commit d8d7eb4dedf7eed3c4bd83240f327e613ba9a833
+Merge: 6c5468c a6fbb43
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 17 23:02:38 2017 -0700
+Date:   Wed Oct 18 08:23:10 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 17ac84dbb9c168181ef635be9e805bb1dc9661b3
+commit a6fbb43cefdab969c0bd2b858ecaa5a997f5a050
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 17 23:02:21 2017 -0700
+Date:   Wed Oct 18 08:22:50 2017 -0700
 
-    dumb mistake
+    fix duuumb mistake
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
@@ -186,4 +186,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-17_23-02-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 6c546 | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
+Creation Time- 2017-10-18_08-23-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- d8d7e | Argon- fff25 | Virtualized- 1a5ad | Spatial-apps- 2b991
