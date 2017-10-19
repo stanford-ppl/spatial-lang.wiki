@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 39 seconds
+Time elapsed: 15 minutes, 52 seconds
 
 Flags: --sim
 
@@ -133,28 +133,29 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 030961803f11f7e268a9e0f39ae98e9a76ff10fd
-Merge: a428cfd b0d8bc6
+commit 2db4ce6093a033a5f8bfeda11540e4c60ad2d2e9
+Merge: 0309618 7aa95a7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:49:55 2017 -0700
+Date:   Wed Oct 18 14:02:39 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit b0d8bc6f1346ca818476189eb91636b57117f203
+commit 7aa95a7e709c3bec9b4b5172898ffff9d809a34f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:48:39 2017 -0700
+Date:   Wed Oct 18 12:56:48 2017 -0700
 
-    fool me once...
+    add foreground env var to makefile for aws afi
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps
+M	spatial/core/resources/chiselgen/app-level/Makefile
 
-commit 8457bb029c7ba5eef9db5b523bcf647753960a74
+commit 0bfd2d8565c750e90e2c73b4d5433da32edce4bd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:34:53 2017 -0700
+Date:   Wed Oct 18 11:57:12 2017 -0700
 
-    safer scrape
+    increase zynq timeout in reg
 
-M	spatial/core/resources/chiselgen/app-level/scrape.sh
+M	apps
 ```
 
 Argon commit
@@ -181,11 +182,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 656c3f10ed433ebca0cb269db91329f60cb6e08d
+commit 76d979c929b1f2c918a127ad6b0a3bc8f5f66d82
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:04:20 2017 -0700
+Date:   Wed Oct 18 12:56:29 2017 -0700
 
-    update reg for zynq
+    fix reg for zynq
 
 M	src/Regression.scala
 ```
@@ -194,4 +195,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-18_09-50-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 03096 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 656c3
+Creation Time- 2017-10-18_17-09-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 2db4c | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 76d97
