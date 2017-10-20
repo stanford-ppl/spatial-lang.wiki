@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 39 seconds
+Time elapsed: 15 minutes, 42 seconds
 
 Flags: --sim
 
@@ -179,4 +179,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-19_22-44-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-20_11-10-03 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
