@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 53 seconds
+Time elapsed: 31 minutes, 42 seconds
 
 Flags: --multifile=5 --synth
 
@@ -185,4 +185,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-20_11-09-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-20_14-45-18 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
