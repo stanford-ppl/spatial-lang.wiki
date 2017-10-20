@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 27 seconds
+Time elapsed: 20 minutes, 53 seconds
 
 Flags: --multifile=5 --synth
 
@@ -33,8 +33,7 @@ Chisel.Unit.InOutArg: **Pass**
 Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
-Chisel.Unit.Memcpy2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
 Chisel.Unit.MixedIOTest: **Pass**  
@@ -186,4 +185,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-19_22-42-57 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-20_11-09-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
