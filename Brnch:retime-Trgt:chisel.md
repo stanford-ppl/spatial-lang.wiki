@@ -1,5 +1,5 @@
 
-Time elapsed: 43 minutes, 43 seconds
+Time elapsed: 31 minutes, 56 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -62,8 +62,7 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 ### Dense
 
 Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
@@ -91,8 +90,7 @@ Chisel.Dense.SHA1: **Pass**
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
-Chisel.Dense.Sort_Radix: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
@@ -187,4 +185,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-19_22-44-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-20_11-10-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
