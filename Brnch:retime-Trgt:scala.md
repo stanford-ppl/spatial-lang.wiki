@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 52 seconds
+Time elapsed: 12 minutes, 39 seconds
 
 Flags: --sim
 
@@ -133,27 +133,11 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 2db4ce6093a033a5f8bfeda11540e4c60ad2d2e9
-Merge: 0309618 7aa95a7
+commit f3f2b9573f12cb43a1f52bda5101ccd72a392a7a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 14:02:39 2017 -0700
+Date:   Thu Oct 19 22:42:24 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 7aa95a7e709c3bec9b4b5172898ffff9d809a34f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 12:56:48 2017 -0700
-
-    add foreground env var to makefile for aws afi
-
-M	apps
-M	spatial/core/resources/chiselgen/app-level/Makefile
-
-commit 0bfd2d8565c750e90e2c73b4d5433da32edce4bd
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 11:57:12 2017 -0700
-
-    increase zynq timeout in reg
+    make 32 bit types for fft apps
 
 M	apps
 ```
@@ -182,17 +166,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 76d979c929b1f2c918a127ad6b0a3bc8f5f66d82
+commit cbca900f71214a2a2b5abf61adc85c8582d5fddf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 12:56:29 2017 -0700
+Date:   Thu Oct 19 22:42:13 2017 -0700
 
-    fix reg for zynq
+    make 32 bit thingies for FFT apps
 
-M	src/Regression.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-18_17-09-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 2db4c | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 76d97
+Creation Time- 2017-10-19_22-44-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
