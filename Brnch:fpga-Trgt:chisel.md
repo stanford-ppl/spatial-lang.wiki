@@ -1,5 +1,5 @@
 
-Time elapsed: 30 minutes, 39 seconds
+Time elapsed: 20 minutes, 5 seconds
 
 Flags: --multifile=5 --synth
 
@@ -139,13 +139,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit b0d8bc6f1346ca818476189eb91636b57117f203
+commit f3f2b9573f12cb43a1f52bda5101ccd72a392a7a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:48:39 2017 -0700
+Date:   Thu Oct 19 22:42:24 2017 -0700
 
-    fool me once...
+    make 32 bit types for fft apps
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps
 ```
 
 Argon commit
@@ -172,17 +172,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 656c3f10ed433ebca0cb269db91329f60cb6e08d
+commit cbca900f71214a2a2b5abf61adc85c8582d5fddf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:04:20 2017 -0700
+Date:   Thu Oct 19 22:42:13 2017 -0700
 
-    update reg for zynq
+    make 32 bit thingies for FFT apps
 
-M	src/Regression.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-18_09-49-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- b0d8b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 656c3
+Creation Time- 2017-10-19_22-42-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
