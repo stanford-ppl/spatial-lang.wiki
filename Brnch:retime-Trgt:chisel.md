@@ -1,5 +1,5 @@
 
-Time elapsed: 31 minutes, 56 seconds
+Time elapsed: 23 minutes, 14 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -139,13 +139,18 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit f3f2b9573f12cb43a1f52bda5101ccd72a392a7a
+commit 12ffbb7f9873be2b9345a92871e2a6085344cd80
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 19 22:42:24 2017 -0700
+Date:   Fri Oct 20 14:44:59 2017 -0700
 
-    make 32 bit types for fft apps
+    cheapify NBufCtrs and extend latency of div
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -185,4 +190,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-20_11-10-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-20_14-45-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 12ffb | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
