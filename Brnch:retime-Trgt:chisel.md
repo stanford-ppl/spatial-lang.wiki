@@ -1,5 +1,5 @@
 
-Time elapsed: 23 minutes, 14 seconds
+Time elapsed: 24 minutes, 12 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -190,4 +190,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-20_14-45-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 12ffb | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-20_14-47-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 12ffb | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
