@@ -1,5 +1,5 @@
 
-Time elapsed: 30 minutes, 19 seconds
+Time elapsed: 20 minutes, 18 seconds
 
 Flags: --multifile=5 --synth
 
@@ -26,7 +26,9 @@ Chisel.Unit.FifoLoadSRAMStore: **Pass**
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: **Pass**  
+Chisel.Unit.FixPtInOutArg: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.NullPointerException  
+↳&nbsp;&nbsp;&nbsp;&nbsp;null  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
@@ -103,7 +105,9 @@ Chisel.Dense.Viterbi: **Pass**
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.PageRank_Bulk: **Pass**  
+Chisel.Sparse.PageRank_Bulk: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.NullPointerException  
+↳&nbsp;&nbsp;&nbsp;&nbsp;null  
 
 ### Fixme
 
@@ -111,7 +115,7 @@ Chisel.Fixme.Backprop: **Pass**
 Chisel.Fixme.GatherStore: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.PageRank: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.ScatterGather: Fail [Execution]  
@@ -139,13 +143,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit f3f2b9573f12cb43a1f52bda5101ccd72a392a7a
+commit 4288851e8bf240672054724ef8bf9459437c47b2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 19 22:42:24 2017 -0700
+Date:   Sat Oct 21 15:12:37 2017 -0700
 
-    make 32 bit types for fft apps
+    romev println
 
-M	apps
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -185,4 +189,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-21_14-24-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-21_15-13-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 42888 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
