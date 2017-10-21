@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 30 seconds
+Time elapsed: 15 minutes, 45 seconds
 
 Flags: --sim
 
@@ -133,13 +133,18 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit f3f2b9573f12cb43a1f52bda5101ccd72a392a7a
+commit 12ffbb7f9873be2b9345a92871e2a6085344cd80
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 19 22:42:24 2017 -0700
+Date:   Fri Oct 20 14:44:59 2017 -0700
 
-    make 32 bit types for fft apps
+    cheapify NBufCtrs and extend latency of div
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -179,4 +184,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-19_22-49-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-20_14-47-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 12ffb | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
