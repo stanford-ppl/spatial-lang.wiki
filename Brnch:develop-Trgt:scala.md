@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 29 seconds
+Time elapsed: 11 minutes, 53 seconds
 
 Flags: --sim
 
@@ -26,7 +26,9 @@ Scala.Unit.FifoLoadSRAMStore: **Pass**
 Scala.Unit.FifoLoadStore: **Pass**  
 Scala.Unit.FifoPushPop: **Pass**  
 Scala.Unit.FifoStackFSM: **Pass**  
-Scala.Unit.FixPtInOutArg: **Pass**  
+Scala.Unit.FixPtInOutArg: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.NullPointerException  
+↳&nbsp;&nbsp;&nbsp;&nbsp;null  
 Scala.Unit.FixPtMem: **Pass**  
 Scala.Unit.FloatBasics: **Pass**  
 Scala.Unit.InOutArg: **Pass**  
@@ -103,7 +105,9 @@ Scala.Dense.Viterbi: **Pass**
 
 Scala.Sparse.BFS_Bulk: **Pass**  
 Scala.Sparse.BFS_Queue: **Pass**  
-Scala.Sparse.PageRank_Bulk: **Pass**  
+Scala.Sparse.PageRank_Bulk: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.NullPointerException  
+↳&nbsp;&nbsp;&nbsp;&nbsp;null  
 
 ### Fixme
 
@@ -133,13 +137,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit f3f2b9573f12cb43a1f52bda5101ccd72a392a7a
+commit 4288851e8bf240672054724ef8bf9459437c47b2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 19 22:42:24 2017 -0700
+Date:   Sat Oct 21 15:12:37 2017 -0700
 
-    make 32 bit types for fft apps
+    romev println
 
-M	apps
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -179,4 +183,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-21_14-24-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- f3f2b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-21_15-13-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 42888 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
