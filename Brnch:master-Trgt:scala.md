@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 12 seconds
+Time elapsed: 15 minutes, 43 seconds
 
 Flags: --sim
 
@@ -133,28 +133,18 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 030961803f11f7e268a9e0f39ae98e9a76ff10fd
-Merge: a428cfd b0d8bc6
+commit 12ffbb7f9873be2b9345a92871e2a6085344cd80
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:49:55 2017 -0700
+Date:   Fri Oct 20 14:44:59 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    cheapify NBufCtrs and extend latency of div
 
-commit b0d8bc6f1346ca818476189eb91636b57117f203
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:48:39 2017 -0700
-
-    fool me once...
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 8457bb029c7ba5eef9db5b523bcf647753960a74
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:34:53 2017 -0700
-
-    safer scrape
-
-M	spatial/core/resources/chiselgen/app-level/scrape.sh
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -181,17 +171,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 656c3f10ed433ebca0cb269db91329f60cb6e08d
+commit cbca900f71214a2a2b5abf61adc85c8582d5fddf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:04:20 2017 -0700
+Date:   Thu Oct 19 22:42:13 2017 -0700
 
-    update reg for zynq
+    make 32 bit thingies for FFT apps
 
-M	src/Regression.scala
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-18_09-52-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 03096 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 656c3
+Creation Time- 2017-10-20_14-48-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 12ffb | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
