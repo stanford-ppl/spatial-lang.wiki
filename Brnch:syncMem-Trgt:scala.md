@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 28 seconds
+Time elapsed: 16 minutes, 8 seconds
 
 Flags: --sim
 
@@ -133,13 +133,14 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit ee33bf048dfa93e180d0d2fda813e28bdde11832
+commit ddf66b19217ff5af821678930912bf63e8165896
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 21 19:16:50 2017 -0700
+Date:   Sat Oct 21 22:12:15 2017 -0700
 
-    fix null ptr
+    fix bug with fixconvert
 
-M	spatial/core/src/spatial/models/xilinx/ZynqLatencyModel.scala
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
 ```
 
 Argon commit
@@ -179,4 +180,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-21_19-19-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- ee33b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-21_22-14-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- ddf66 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
