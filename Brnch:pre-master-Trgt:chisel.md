@@ -1,5 +1,5 @@
 
-Time elapsed: 30 minutes, 32 seconds
+Time elapsed: 20 minutes, 10 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -26,9 +26,7 @@ Chisel.Unit.FifoLoadSRAMStore: **Pass**
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.NullPointerException  
-↳&nbsp;&nbsp;&nbsp;&nbsp;null  
+Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
@@ -105,9 +103,7 @@ Chisel.Dense.Viterbi: **Pass**
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.PageRank_Bulk: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.NullPointerException  
-↳&nbsp;&nbsp;&nbsp;&nbsp;null  
+Chisel.Sparse.PageRank_Bulk: **Pass**  
 
 ### Fixme
 
@@ -143,13 +139,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 4288851e8bf240672054724ef8bf9459437c47b2
+commit ee33bf048dfa93e180d0d2fda813e28bdde11832
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 21 15:12:37 2017 -0700
+Date:   Sat Oct 21 19:16:50 2017 -0700
 
-    romev println
+    fix null ptr
 
-M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/models/xilinx/ZynqLatencyModel.scala
 ```
 
 Argon commit
@@ -189,4 +185,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-21_15-15-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 42888 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-21_20-58-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- ee33b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
