@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 30 seconds
+Time elapsed: 12 minutes, 49 seconds
 
 Flags: --sim
 
@@ -26,9 +26,7 @@ Scala.Unit.FifoLoadSRAMStore: **Pass**
 Scala.Unit.FifoLoadStore: **Pass**  
 Scala.Unit.FifoPushPop: **Pass**  
 Scala.Unit.FifoStackFSM: **Pass**  
-Scala.Unit.FixPtInOutArg: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.NullPointerException  
-↳&nbsp;&nbsp;&nbsp;&nbsp;null  
+Scala.Unit.FixPtInOutArg: **Pass**  
 Scala.Unit.FixPtMem: **Pass**  
 Scala.Unit.FloatBasics: **Pass**  
 Scala.Unit.InOutArg: **Pass**  
@@ -105,9 +103,7 @@ Scala.Dense.Viterbi: **Pass**
 
 Scala.Sparse.BFS_Bulk: **Pass**  
 Scala.Sparse.BFS_Queue: **Pass**  
-Scala.Sparse.PageRank_Bulk: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.NullPointerException  
-↳&nbsp;&nbsp;&nbsp;&nbsp;null  
+Scala.Sparse.PageRank_Bulk: **Pass**  
 
 ### Fixme
 
@@ -137,13 +133,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 4288851e8bf240672054724ef8bf9459437c47b2
+commit ee33bf048dfa93e180d0d2fda813e28bdde11832
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 21 15:12:37 2017 -0700
+Date:   Sat Oct 21 19:16:50 2017 -0700
 
-    romev println
+    fix null ptr
 
-M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/models/xilinx/ZynqLatencyModel.scala
 ```
 
 Argon commit
@@ -183,4 +179,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-21_15-14-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 42888 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-21_19-17-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ee33b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
