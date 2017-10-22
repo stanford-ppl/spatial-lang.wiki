@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 22 seconds
+Time elapsed: 20 minutes, 44 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -34,18 +34,15 @@ Chisel.Unit.LaneMaskPar: **Pass**
 Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
-Chisel.Unit.MemTest1D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Unit.MemTest2D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.MemTest1D: **Pass**  
+Chisel.Unit.MemTest2D: **Pass**  
 Chisel.Unit.MixedIOTest: **Pass**  
 Chisel.Unit.MultiplexedWriteTest: **Pass**  
 Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
-Chisel.Unit.SequentialWrites: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
 Chisel.Unit.SimpleMemReduce: **Pass**  
 Chisel.Unit.SimpleReduce: **Pass**  
@@ -66,11 +63,9 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: **Pass**  
-Chisel.Dense.BTC: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -112,8 +107,7 @@ Chisel.Dense.Stencil3D: Fail [Validation]
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
-Chisel.Dense.TRSM: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 
@@ -131,7 +125,7 @@ Chisel.Fixme.GatherStore: Fail [Execution]
 Chisel.Fixme.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.ScatterGather: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_CRS: Fail [Execution]  
@@ -157,13 +151,14 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit ee33bf048dfa93e180d0d2fda813e28bdde11832
+commit ddf66b19217ff5af821678930912bf63e8165896
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 21 19:16:50 2017 -0700
+Date:   Sat Oct 21 22:12:15 2017 -0700
 
-    fix null ptr
+    fix bug with fixconvert
 
-M	spatial/core/src/spatial/models/xilinx/ZynqLatencyModel.scala
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
 ```
 
 Argon commit
@@ -203,4 +198,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-21_19-17-34 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ee33b | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-21_22-13-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ddf66 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
