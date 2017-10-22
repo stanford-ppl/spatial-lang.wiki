@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 36 seconds
+Time elapsed: 15 minutes, 56 seconds
 
 Flags: --sim
 
@@ -133,14 +133,15 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit ce3bcf0d0099cd87e1529ed27c891b92dc8a1196
+commit a004513032fa2c94fb0382142c742cc6731db6b8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 21 22:36:12 2017 -0700
+Date:   Sun Oct 22 12:40:04 2017 -0700
 
-    set latency parameters from codegen yay!
+    add ultrascale model
 
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	bin/synth_regression.sh
+A	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
 ```
 
 Argon commit
@@ -180,4 +181,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-22_00-23-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- ce3bc | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-22_12-40-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- a0045 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
