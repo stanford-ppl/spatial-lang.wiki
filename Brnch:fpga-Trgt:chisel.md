@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 44 seconds
+Time elapsed: 29 minutes, 47 seconds
 
 Flags: --multifile=5 --synth
 
@@ -11,200 +11,94 @@ Results
 ### Unit
 
 Chisel.Unit.ArbitraryLambda: **Pass**  
-Chisel.Unit.BasicCondFSM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.BasicFSM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.BlockReduce1D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.BlockReduce2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.BubbledWriteTest: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.ChangingCtrMax: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.CompactingFifo: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.CtrlEnable: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Unit.BasicCondFSM: **Pass**  
+Chisel.Unit.BasicFSM: **Pass**  
+Chisel.Unit.BlockReduce1D: **Pass**  
+Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.BubbledWriteTest: **Pass**  
+Chisel.Unit.ChangingCtrMax: **Pass**  
+Chisel.Unit.CompactingFifo: **Pass**  
+Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.DotProductFSM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.FifoLoadSRAMStore: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Unit.DiagBanking: **Pass**  
+Chisel.Unit.DotProductFSM: **Pass**  
+Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
 Chisel.Unit.FixPtInOutArg: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.NullPointerException  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;null  
-Chisel.Unit.FixPtMem: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
-Chisel.Unit.LaneMaskPar: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
-Chisel.Unit.MaskedWrite: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.Memcpy2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.MemTest1D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.MemTest2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.MixedIOTest: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.MultiplexedWriteTest: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.MultiWriteBuffer: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Unit.MaskedWrite: **Pass**  
+Chisel.Unit.Memcpy2D: **Pass**  
+Chisel.Unit.MemTest1D: **Pass**  
+Chisel.Unit.MemTest2D: **Pass**  
+Chisel.Unit.MixedIOTest: **Pass**  
+Chisel.Unit.MultiplexedWriteTest: **Pass**  
+Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
-Chisel.Unit.OHM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
-Chisel.Unit.SequentialWrites: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.SimpleFold: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.SimpleMemReduce: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Unit.SequentialWrites: **Pass**  
+Chisel.Unit.SimpleFold: **Pass**  
+Chisel.Unit.SimpleMemReduce: **Pass**  
 Chisel.Unit.SimpleReduce: **Pass**  
-Chisel.Unit.SimpleSequential: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.SimpleTileLoadStore: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.SpecialMath: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.SSV1D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.SSV2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Unit.SimpleSequential: **Pass**  
+Chisel.Unit.SimpleTileLoadStore: **Pass**  
+Chisel.Unit.SpecialMath: **Pass**  
+Chisel.Unit.SSV1D: **Pass**  
+Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
-Chisel.Unit.Tensor3D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.Tensor4D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.Tensor5D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Unit.Tensor3D: **Pass**  
+Chisel.Unit.Tensor4D: **Pass**  
+Chisel.Unit.Tensor5D: **Pass**  
 Chisel.Unit.UnalignedFifoLoad: **Pass**  
-Chisel.Unit.UnalignedLd: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Unit.UniqueParallelLoad: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Unit.UnalignedLd: **Pass**  
+Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
 Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.BTC: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.Convolution_FPGA: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.Convolutions: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.Differentiator: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.DotProduct: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.EdgeDetector: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Dense.BasicBLAS: **Pass**  
+Chisel.Dense.BTC: **Pass**  
+Chisel.Dense.Convolution_FPGA: **Pass**  
+Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Differentiator: **Pass**  
+Chisel.Dense.DotProduct: **Pass**  
+Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
-Chisel.Dense.Gibbs_Ising2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.MatMult_inner: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.MatMult_outer: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Dense.MatMult_inner: **Pass**  
+Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.SGD: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.SGD_minibatch: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Dense.OuterProduct: **Pass**  
+Chisel.Dense.SGD_minibatch: **Pass**  
+Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.Sobel: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
+Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
-Chisel.Dense.SYRK_col: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.TPCHQ6: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Dense.TRSM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Dense.SYRK_col: **Pass**  
+Chisel.Dense.TPCHQ6: **Pass**  
+Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
@@ -218,22 +112,18 @@ Chisel.Sparse.PageRank_Bulk: Fail [Spatial Compile]
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
-Chisel.Fixme.GatherStore: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Fixme.GatherStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.PageRank: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
-Chisel.Fixme.ScatterGather: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Fixme.PageRank: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+Chisel.Fixme.ScatterGather: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_CRS: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_DumbPack: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: 1-syncMem  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: 1-syncMem  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_ELL: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 
@@ -253,26 +143,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 10d7752622b1d447de5caf81b44675503c89815d
+commit 4288851e8bf240672054724ef8bf9459437c47b2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 21 14:23:31 2017 -0700
+Date:   Sat Oct 21 15:12:37 2017 -0700
 
-    csv-ify latency stuff. Not pretty but it works
+    romev println
 
-A	spatial/core/resources/models/StratixVLatency.csv
-A	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/codegen/pirgen/PIRHackyLatencyAnalyzer.scala
-M	spatial/core/src/spatial/codegen/pirgen/PlasticineLatencyModel.scala
-A	spatial/core/src/spatial/models/LatencyMap.scala
 M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/models/altera/StratixVAreaModel.scala
-M	spatial/core/src/spatial/models/altera/StratixVLatencyModel.scala
-M	spatial/core/src/spatial/models/package.scala
-M	spatial/core/src/spatial/models/xilinx/UltraScalePlusLatencyModel.scala
-M	spatial/core/src/spatial/models/xilinx/ZynqLatencyModel.scala
-M	spatial/core/src/spatial/targets/AlteraDevice.scala
-M	spatial/core/src/spatial/targets/FPGATarget.scala
-M	spatial/core/src/spatial/targets/XilinxDevice.scala
 ```
 
 Argon commit
@@ -312,4 +189,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-10-21_14-56-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 10d77 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-21_15-12-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 42888 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
