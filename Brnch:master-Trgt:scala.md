@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 43 seconds
+Time elapsed: 15 minutes, 26 seconds
 
 Flags: --sim
 
@@ -133,29 +133,38 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 12ffbb7f9873be2b9345a92871e2a6085344cd80
+commit bc456ed0587eb3ffc81160942a9e3b5655069774
+Merge: 2164f05 d9981db
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 20 14:44:59 2017 -0700
+Date:   Sun Oct 22 23:20:59 2017 -0700
 
-    cheapify NBufCtrs and extend latency of div
+    Merge remote-tracking branch 'origin/pre-master'
 
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
+commit d9981db4980e231716ecc6a736cf4acf6542e5d0
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Oct 22 23:04:20 2017 -0700
+
+    add transferChannel metadata for fringe channel allocation.
+
+M	bin/tid.py
+M	spatial/core/src/spatial/Spatial.scala
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
+M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
+M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
+M	spatial/core/src/spatial/utils.scala
 ```
 
 Argon commit
 ```
-commit 47e0a559e396193e086ff7479c5ba5f74a3d8952
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:01:22 2017 -0700
+commit 9405435cc9e85072577cd0b7c5a9765653d52342
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Sat Oct 21 02:56:36 2017 -0700
 
-    add regression scrapies
+    Create LICENSE
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+A	LICENSE
 ```
 
 Virtualized commit
@@ -171,17 +180,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit cbca900f71214a2a2b5abf61adc85c8582d5fddf
+commit 4bd1c21c89073b75b98b57e0efb79d5add7ac357
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 19 22:42:13 2017 -0700
+Date:   Sun Oct 22 13:43:52 2017 -0700
 
-    make 32 bit thingies for FFT apps
+    update regresison
 
-M	src/MachSuite.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-20_14-48-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 12ffb | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-22_23-21-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- bc456 | Argon- 94054 | Virtualized- 1a5ad | Spatial-apps- 4bd1c
