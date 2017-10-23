@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 43 seconds
+Time elapsed: 40 minutes, 38 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -83,7 +83,8 @@ Chisel.Dense.MatMult_outer: **Pass**
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: **Pass**  
+Chisel.Dense.OuterProduct: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
@@ -139,15 +140,20 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit a004513032fa2c94fb0382142c742cc6731db6b8
+commit d9981db4980e231716ecc6a736cf4acf6542e5d0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Oct 22 12:40:04 2017 -0700
+Date:   Sun Oct 22 23:04:20 2017 -0700
 
-    add ultrascale model
+    add transferChannel metadata for fringe channel allocation.
 
-M	bin/synth_regression.sh
-A	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	bin/tid.py
+M	spatial/core/src/spatial/Spatial.scala
 M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
+M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
+M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
+M	spatial/core/src/spatial/utils.scala
 ```
 
 Argon commit
@@ -174,17 +180,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit cbca900f71214a2a2b5abf61adc85c8582d5fddf
+commit 4bd1c21c89073b75b98b57e0efb79d5add7ac357
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 19 22:42:13 2017 -0700
+Date:   Sun Oct 22 13:43:52 2017 -0700
 
-    make 32 bit thingies for FFT apps
+    update regresison
 
-M	src/MachSuite.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-22_13-01-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- a0045 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-22_23-18-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- d9981 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 4bd1c
