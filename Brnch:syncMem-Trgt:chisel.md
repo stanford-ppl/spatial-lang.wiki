@@ -1,5 +1,5 @@
 
-Time elapsed: 44 minutes, 20 seconds
+Time elapsed: 44 minutes, 34 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -139,20 +139,18 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit d9981db4980e231716ecc6a736cf4acf6542e5d0
+commit 85e8fc1cb71434e6612183a1157a04107e7ca9f4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Oct 22 23:04:20 2017 -0700
+Date:   Mon Oct 23 23:58:41 2017 -0700
 
-    add transferChannel metadata for fringe channel allocation.
+    add stuff discovered from zcu development to zcu make flow and make linebuffers safe if lca becomes sequential
 
-M	bin/tid.py
-M	spatial/core/src/spatial/Spatial.scala
-M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/convert_bitstream
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
 M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
-M	spatial/core/src/spatial/utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -192,4 +190,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-22_23-07-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- d9981 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 4bd1c
+Creation Time- 2017-10-24_00-00-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 85e8f | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 4bd1c
