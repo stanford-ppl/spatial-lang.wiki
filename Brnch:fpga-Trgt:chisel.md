@@ -1,7 +1,6 @@
 
-Time elapsed: 20 minutes, 38 seconds
+Time elapsed: 4 minutes, 17 seconds
 
-Flags: --multifile=5 --synth
 
 Results
 -------
@@ -10,118 +9,15 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: **Pass**  
-Chisel.Unit.BasicCondFSM: **Pass**  
-Chisel.Unit.BasicFSM: **Pass**  
-Chisel.Unit.BlockReduce1D: **Pass**  
-Chisel.Unit.BlockReduce2D: **Pass**  
-Chisel.Unit.BubbledWriteTest: **Pass**  
-Chisel.Unit.ChangingCtrMax: **Pass**  
-Chisel.Unit.CompactingFifo: **Pass**  
-Chisel.Unit.CtrlEnable: **Pass**  
-Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: **Pass**  
-Chisel.Unit.DotProductFSM: **Pass**  
-Chisel.Unit.FifoLoadSRAMStore: **Pass**  
-Chisel.Unit.FifoLoadStore: **Pass**  
-Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: **Pass**  
-Chisel.Unit.FixPtMem: **Pass**  
-Chisel.Unit.FloatBasics: **Pass**  
-Chisel.Unit.InOutArg: **Pass**  
-Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LUTTest: **Pass**  
-Chisel.Unit.MaskedWrite: **Pass**  
-Chisel.Unit.Memcpy2D: **Pass**  
-Chisel.Unit.MemTest1D: **Pass**  
-Chisel.Unit.MemTest2D: **Pass**  
-Chisel.Unit.MixedIOTest: **Pass**  
-Chisel.Unit.MultiplexedWriteTest: **Pass**  
-Chisel.Unit.MultiWriteBuffer: **Pass**  
-Chisel.Unit.Niter: **Pass**  
-Chisel.Unit.OHM: **Pass**  
-Chisel.Unit.ParFifoLoad: **Pass**  
-Chisel.Unit.SequentialWrites: **Pass**  
-Chisel.Unit.SimpleFold: **Pass**  
-Chisel.Unit.SimpleMemReduce: **Pass**  
-Chisel.Unit.SimpleReduce: **Pass**  
-Chisel.Unit.SimpleSequential: **Pass**  
-Chisel.Unit.SimpleTileLoadStore: **Pass**  
-Chisel.Unit.SpecialMath: **Pass**  
-Chisel.Unit.SSV1D: **Pass**  
-Chisel.Unit.SSV2D: **Pass**  
-Chisel.Unit.StackLoadStore: **Pass**  
-Chisel.Unit.Tensor3D: **Pass**  
-Chisel.Unit.Tensor4D: **Pass**  
-Chisel.Unit.Tensor5D: **Pass**  
-Chisel.Unit.UnalignedFifoLoad: **Pass**  
-Chisel.Unit.UnalignedLd: **Pass**  
-Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
-Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: **Pass**  
-Chisel.Dense.BTC: **Pass**  
-Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: **Pass**  
-Chisel.Dense.Differentiator: **Pass**  
-Chisel.Dense.DotProduct: **Pass**  
-Chisel.Dense.EdgeDetector: **Pass**  
-Chisel.Dense.FFT_Strided: **Pass**  
-Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: **Pass**  
-Chisel.Dense.GEMM_NCubed: **Pass**  
-Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.JPEG_Decompress: **Pass**  
-Chisel.Dense.JPEG_Markers: **Pass**  
-Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.MatMult_inner: **Pass**  
-Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: **Pass**  
-Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: **Pass**  
-Chisel.Dense.SGD_minibatch: **Pass**  
-Chisel.Dense.SGD: **Pass**  
-Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: **Pass**  
-Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: **Pass**  
-Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SW: **Pass**  
-Chisel.Dense.SYRK_col: **Pass**  
-Chisel.Dense.TPCHQ6: **Pass**  
-Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
-Chisel.Sparse.BFS_Bulk: **Pass**  
-Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.PageRank_Bulk: **Pass**  
 
 ### Fixme
 
-Chisel.Fixme.Backprop: **Pass**  
-Chisel.Fixme.GatherStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.ScatterGather: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_ELL: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 
 
 ***
@@ -139,18 +35,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 85e8fc1cb71434e6612183a1157a04107e7ca9f4
+commit fecdf395052b9606a382e9b97a355094b46164ca
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 23 23:58:41 2017 -0700
+Date:   Tue Oct 24 16:27:53 2017 -0700
 
-    add stuff discovered from zcu development to zcu make flow and make linebuffers safe if lca becomes sequential
+    update reg for things that only affect synth
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/convert_bitstream
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
-M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	apps
 ```
 
 Argon commit
@@ -177,17 +68,24 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 4bd1c21c89073b75b98b57e0efb79d5add7ac357
+commit 00b230f49692981a1a71fcccbec66e40d0f91ae7
+Merge: 27ca0a2 0feffc3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Oct 22 13:43:52 2017 -0700
+Date:   Tue Oct 24 16:24:28 2017 -0700
 
-    update regresison
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
 
-M	src/Regression.scala
+commit 0feffc3fe3751b2ad9cd21a4f78bfb5d5b3b5b5e
+Author: Yaqi Zhang <hsbzyq@gmail.com>
+Date:   Tue Oct 24 15:21:22 2017 -0700
+
+    add ignore on mac restore file
+
+M	.gitignore
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-23_23-59-18 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 85e8f | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 4bd1c
+Creation Time- 2017-10-24_16-27-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- fecdf | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 00b23
