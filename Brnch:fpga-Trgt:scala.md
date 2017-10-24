@@ -1,5 +1,5 @@
 
-Time elapsed: 5 minutes, 23 seconds
+Time elapsed: 5 minutes, 54 seconds
 
 
 Results
@@ -88,4 +88,4 @@ M	.gitignore
 
 
 
-Creation Time- 2017-10-24_16-27-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- fecdf | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 00b23
+Creation Time- 2017-10-24_16-52-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- fecdf | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 00b23
