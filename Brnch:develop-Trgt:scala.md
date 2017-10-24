@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 16 seconds
+Time elapsed: 15 minutes, 56 seconds
 
 Flags: --sim
 
@@ -133,13 +133,17 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit ce3bcf0d0099cd87e1529ed27c891b92dc8a1196
+commit 85e8fc1cb71434e6612183a1157a04107e7ca9f4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 21 22:36:12 2017 -0700
+Date:   Mon Oct 23 23:58:41 2017 -0700
 
-    set latency parameters from codegen yay!
+    add stuff discovered from zcu development to zcu make flow and make linebuffers safe if lca becomes sequential
 
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/convert_bitstream
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
@@ -167,17 +171,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit cbca900f71214a2a2b5abf61adc85c8582d5fddf
+commit 4bd1c21c89073b75b98b57e0efb79d5add7ac357
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 19 22:42:13 2017 -0700
+Date:   Sun Oct 22 13:43:52 2017 -0700
 
-    make 32 bit thingies for FFT apps
+    update regresison
 
-M	src/MachSuite.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-22_00-23-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- ce3bc | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-23_23-59-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 85e8f | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 4bd1c
