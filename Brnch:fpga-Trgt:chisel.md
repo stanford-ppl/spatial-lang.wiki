@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 2 seconds
+Time elapsed: 20 minutes, 38 seconds
 
 Flags: --multifile=5 --synth
 
@@ -139,14 +139,18 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit ddf66b19217ff5af821678930912bf63e8165896
+commit 85e8fc1cb71434e6612183a1157a04107e7ca9f4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Oct 21 22:12:15 2017 -0700
+Date:   Mon Oct 23 23:58:41 2017 -0700
 
-    fix bug with fixconvert
+    add stuff discovered from zcu development to zcu make flow and make linebuffers safe if lca becomes sequential
 
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/convert_bitstream
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+M	spatial/core/src/spatial/analysis/StreamAnalyzer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -173,17 +177,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit cbca900f71214a2a2b5abf61adc85c8582d5fddf
+commit 4bd1c21c89073b75b98b57e0efb79d5add7ac357
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 19 22:42:13 2017 -0700
+Date:   Sun Oct 22 13:43:52 2017 -0700
 
-    make 32 bit thingies for FFT apps
+    update regresison
 
-M	src/MachSuite.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-10-21_22-12-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- ddf66 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- cbca9
+Creation Time- 2017-10-23_23-59-18 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 85e8f | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 4bd1c
