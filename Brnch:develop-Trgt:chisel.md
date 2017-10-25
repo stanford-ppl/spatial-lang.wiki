@@ -1,5 +1,5 @@
 
-Time elapsed: 4 minutes, 45 seconds
+Time elapsed: 5 minutes, 38 seconds
 
 Flags: --multifile=5 --synth
 
@@ -36,45 +36,20 @@ Results
 
 Spatial commit
 ```
-commit 4c2cf2b90a7565a3762697c6a9e470b1202d8674
-Merge: 6166c21 5c06618
+commit f66c0313cdb52002bc9263422fa942b5f5a46d0d
+Merge: cc1d847 6accc77
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 18:50:33 2017 -0700
+Date:   Wed Oct 25 00:37:09 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 5c06618b354825f53ce42a6846b434e1a5165577
+commit 6accc779c0935b6c9fa0ea976800f74f86effd63
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 18:50:23 2017 -0700
+Date:   Wed Oct 25 00:36:48 2017 -0700
 
-    increase zynq freq
+    fix template bug
 
-M	bin/synth_regression.sh
-
-commit 5d74af4ba602c1fb31f4730fc0f7b11955f7558e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 16:53:53 2017 -0700
-
-    fix tyop
-
-M	apps
-
-commit fecdf395052b9606a382e9b97a355094b46164ca
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 16:27:53 2017 -0700
-
-    update reg for things that only affect synth
-
-M	apps
-
-commit 6e3882268554e1b1a9314353bb8693f897b3202c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 16:27:35 2017 -0700
-
-    update synth reg
-
-M	bin/synth_launcher.sh
-M	bin/tid.py
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -114,4 +89,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-24_18-50-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 4c2cf | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-25_00-37-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- f66c0 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 12647
