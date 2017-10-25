@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 26 seconds
+Time elapsed: 16 minutes, 9 seconds
 
 Flags: --sim
 
@@ -133,13 +133,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 5d74af4ba602c1fb31f4730fc0f7b11955f7558e
+commit 6accc779c0935b6c9fa0ea976800f74f86effd63
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 16:53:53 2017 -0700
+Date:   Wed Oct 25 00:36:48 2017 -0700
 
-    fix tyop
+    fix template bug
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -179,4 +179,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-24_16-58-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 5d74a | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-25_00-36-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 6accc | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 12647
