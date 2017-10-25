@@ -1,5 +1,5 @@
 
-Time elapsed: 4 minutes, 47 seconds
+Time elapsed: 4 minutes, 52 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -36,31 +36,27 @@ Results
 
 Spatial commit
 ```
-commit f66c0313cdb52002bc9263422fa942b5f5a46d0d
-Merge: cc1d847 6accc77
+commit ef8489132d77db49eaef43855e0eb62d103b5121
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 00:37:09 2017 -0700
+Date:   Wed Oct 25 15:08:40 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    fix files_list
 
-commit 6accc779c0935b6c9fa0ea976800f74f86effd63
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 00:36:48 2017 -0700
-
-    fix template bug
-
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	argon
+M	bin/synth_launcher.sh
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
 ```
 
 Argon commit
 ```
-commit 47e0a559e396193e086ff7479c5ba5f74a3d8952
+commit 05cb4c801af7f59fa299aa9cdf2bf95954700b2f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:01:22 2017 -0700
+Date:   Wed Oct 25 15:08:09 2017 -0700
 
-    add regression scrapies
+    fix sys exit -> bug
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/FileDependencies.scala
 ```
 
 Virtualized commit
@@ -89,4 +85,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-25_00-37-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- f66c0 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-25_15-12-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ef848 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
