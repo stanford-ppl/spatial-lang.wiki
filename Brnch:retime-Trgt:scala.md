@@ -1,5 +1,5 @@
 
-Time elapsed: 4 minutes, 39 seconds
+Time elapsed: 4 minutes, 43 seconds
 
 Flags: --sim
 
@@ -36,18 +36,18 @@ Results
 
 Spatial commit
 ```
-commit cc1d8474607654fa196eef409c864c5c3c7ec631
-Merge: 4c2cf2b 670eda4
+commit f66c0313cdb52002bc9263422fa942b5f5a46d0d
+Merge: cc1d847 6accc77
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 23:07:11 2017 -0700
+Date:   Wed Oct 25 00:37:09 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 670eda49d894a2490744eaaddbd255e0907aff4e
+commit 6accc779c0935b6c9fa0ea976800f74f86effd63
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 23:06:53 2017 -0700
+Date:   Wed Oct 25 00:36:48 2017 -0700
 
-    flag to disable debug signals in sram templates added.  Env variable RUNNING_REGRESSION 1 or 0
+    fix template bug
 
 M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
@@ -89,4 +89,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-24_23-08-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- cc1d8 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-25_00-37-38 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- f66c0 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 12647
