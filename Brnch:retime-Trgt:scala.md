@@ -1,5 +1,5 @@
 
-Time elapsed: 5 minutes, 30 seconds
+Time elapsed: 4 minutes, 39 seconds
 
 Flags: --sim
 
@@ -36,45 +36,20 @@ Results
 
 Spatial commit
 ```
-commit 4c2cf2b90a7565a3762697c6a9e470b1202d8674
-Merge: 6166c21 5c06618
+commit cc1d8474607654fa196eef409c864c5c3c7ec631
+Merge: 4c2cf2b 670eda4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 18:50:33 2017 -0700
+Date:   Tue Oct 24 23:07:11 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 5c06618b354825f53ce42a6846b434e1a5165577
+commit 670eda49d894a2490744eaaddbd255e0907aff4e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 18:50:23 2017 -0700
+Date:   Tue Oct 24 23:06:53 2017 -0700
 
-    increase zynq freq
+    flag to disable debug signals in sram templates added.  Env variable RUNNING_REGRESSION 1 or 0
 
-M	bin/synth_regression.sh
-
-commit 5d74af4ba602c1fb31f4730fc0f7b11955f7558e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 16:53:53 2017 -0700
-
-    fix tyop
-
-M	apps
-
-commit fecdf395052b9606a382e9b97a355094b46164ca
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 16:27:53 2017 -0700
-
-    update reg for things that only affect synth
-
-M	apps
-
-commit 6e3882268554e1b1a9314353bb8693f897b3202c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 16:27:35 2017 -0700
-
-    update synth reg
-
-M	bin/synth_launcher.sh
-M	bin/tid.py
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -114,4 +89,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-24_18-50-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 4c2cf | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-24_23-08-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- cc1d8 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 12647
