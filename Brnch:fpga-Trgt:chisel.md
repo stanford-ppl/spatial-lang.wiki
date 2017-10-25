@@ -1,5 +1,5 @@
 
-Time elapsed: 4 minutes, 34 seconds
+Time elapsed: 5 minutes, 20 seconds
 
 Flags: --multifile=5 --synth
 
@@ -85,4 +85,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-25_15-09-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- ef848 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-25_15-31-37 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- ef848 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
