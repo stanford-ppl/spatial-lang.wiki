@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 25 seconds
+Time elapsed: 21 minutes, 21 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -139,13 +139,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit b1708ef1ef5386c0ab0989ddd2b0561346dee14a
+commit 1bba6f6acb6557b3261c34584679bb850c993b20
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 15:54:06 2017 -0700
+Date:   Wed Oct 25 23:02:10 2017 -0700
 
-    change freq back to 125 until I figure out how to get reset system freq to be ok with higher freq
+    use getreotimend instead of chisel reg in sram syncmem reg option
 
-M	bin/synth_regression.sh
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -185,4 +185,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-25_17-21-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- b1708 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-25_23-05-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 1bba6 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
