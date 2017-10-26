@@ -1,5 +1,5 @@
 
-Time elapsed: 31 minutes, 36 seconds
+Time elapsed: 30 minutes, 16 seconds
 
 Flags: --multifile=5 --synth
 
@@ -139,20 +139,32 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit ccfb1fa0ac907064bfcfe7ee33a6cce3e483a9e5
-Merge: 9970529 b1708ef
+commit a28c6abd18dbc713022acf6f5a1f45e29df6f006
+Merge: dc2ae77 1bba6f6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 17:21:34 2017 -0700
+Date:   Wed Oct 25 23:05:36 2017 -0700
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit b1708ef1ef5386c0ab0989ddd2b0561346dee14a
+commit 1bba6f6acb6557b3261c34584679bb850c993b20
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 15:54:06 2017 -0700
+Date:   Wed Oct 25 23:02:10 2017 -0700
 
-    change freq back to 125 until I figure out how to get reset system freq to be ok with higher freq
+    use getreotimend instead of chisel reg in sram syncmem reg option
 
-M	bin/synth_regression.sh
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+
+commit 067c4941fb4210dae0b64fa13b9c7e7bee7aa59f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Oct 25 23:01:25 2017 -0700
+
+    add threshholding for tiny srams, hopefully it fixes some timing issues
+
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -199,4 +211,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-25_17-21-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- ccfb1 | Argon- fafd6 | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-25_23-05-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- a28c6 | Argon- fafd6 | Virtualized- 1a5ad | Spatial-apps- 12647
