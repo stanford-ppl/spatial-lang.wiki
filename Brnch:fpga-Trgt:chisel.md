@@ -1,5 +1,5 @@
 
-Time elapsed: 39 minutes, 33 seconds
+Time elapsed: 20 minutes, 48 seconds
 
 Flags: --multifile=5 --synth
 
@@ -72,8 +72,7 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -140,13 +139,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit b1708ef1ef5386c0ab0989ddd2b0561346dee14a
+commit 1bba6f6acb6557b3261c34584679bb850c993b20
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 15:54:06 2017 -0700
+Date:   Wed Oct 25 23:02:10 2017 -0700
 
-    change freq back to 125 until I figure out how to get reset system freq to be ok with higher freq
+    use getreotimend instead of chisel reg in sram syncmem reg option
 
-M	bin/synth_regression.sh
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -186,4 +185,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-25_17-17-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- b1708 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-25_23-02-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 1bba6 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
