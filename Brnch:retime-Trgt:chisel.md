@@ -1,5 +1,5 @@
 
-Time elapsed: 33 minutes, 43 seconds
+Time elapsed: 21 minutes, 19 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -185,4 +185,4 @@ M	src/Regression.scala
 
 
 
-
+Creation Time- 2017-10-25_17-19-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- b1708 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
