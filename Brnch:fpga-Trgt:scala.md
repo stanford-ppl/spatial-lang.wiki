@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 24 seconds
+Time elapsed: 26 minutes, 36 seconds
 
 Flags: --sim
 
@@ -133,16 +133,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit ef8489132d77db49eaef43855e0eb62d103b5121
+commit b1708ef1ef5386c0ab0989ddd2b0561346dee14a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 15:08:40 2017 -0700
+Date:   Wed Oct 25 15:54:06 2017 -0700
 
-    fix files_list
+    change freq back to 125 until I figure out how to get reset system freq to be ok with higher freq
 
-M	argon
-M	bin/synth_launcher.sh
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
+M	bin/synth_regression.sh
 ```
 
 Argon commit
@@ -182,4 +179,4 @@ M	src/Regression.scala
 
 
 
-
+Creation Time- 2017-10-25_17-17-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- b1708 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
