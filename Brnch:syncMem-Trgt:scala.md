@@ -1,5 +1,5 @@
 
-Time elapsed: 5 minutes, 43 seconds
+Time elapsed: 15 minutes, 53 seconds
 
 Flags: --sim
 
@@ -10,15 +10,112 @@ Results
 
 ### Unit
 
+Scala.Unit.ArbitraryLambda: **Pass**  
+Scala.Unit.BasicCondFSM: **Pass**  
+Scala.Unit.BasicFSM: **Pass**  
+Scala.Unit.BlockReduce1D: **Pass**  
+Scala.Unit.BlockReduce2D: **Pass**  
+Scala.Unit.BubbledWriteTest: **Pass**  
+Scala.Unit.ChangingCtrMax: **Pass**  
+Scala.Unit.CompactingFifo: **Pass**  
+Scala.Unit.CtrlEnable: **Pass**  
+Scala.Unit.DeviceMemcpy: **Pass**  
+Scala.Unit.DiagBanking: **Pass**  
+Scala.Unit.DotProductFSM: **Pass**  
+Scala.Unit.FifoLoadSRAMStore: **Pass**  
+Scala.Unit.FifoLoadStore: **Pass**  
+Scala.Unit.FifoPushPop: **Pass**  
+Scala.Unit.FifoStackFSM: **Pass**  
+Scala.Unit.FixPtInOutArg: **Pass**  
+Scala.Unit.FixPtMem: **Pass**  
+Scala.Unit.FloatBasics: **Pass**  
+Scala.Unit.InOutArg: **Pass**  
+Scala.Unit.LaneMaskPar: **Pass**  
+Scala.Unit.LUTTest: **Pass**  
+Scala.Unit.MaskedWrite: **Pass**  
+Scala.Unit.Memcpy2D: **Pass**  
+Scala.Unit.MemTest1D: **Pass**  
+Scala.Unit.MemTest2D: **Pass**  
+Scala.Unit.MixedIOTest: **Pass**  
+Scala.Unit.MultiplexedWriteTest: **Pass**  
+Scala.Unit.MultiWriteBuffer: **Pass**  
+Scala.Unit.Niter: **Pass**  
+Scala.Unit.OHM: **Pass**  
+Scala.Unit.ParFifoLoad: **Pass**  
+Scala.Unit.SequentialWrites: **Pass**  
+Scala.Unit.SimpleFold: **Pass**  
+Scala.Unit.SimpleMemReduce: **Pass**  
+Scala.Unit.SimpleReduce: **Pass**  
+Scala.Unit.SimpleSequential: **Pass**  
+Scala.Unit.SimpleTileLoadStore: **Pass**  
+Scala.Unit.SpecialMath: **Pass**  
+Scala.Unit.SSV1D: **Pass**  
+Scala.Unit.SSV2D: **Pass**  
+Scala.Unit.StackLoadStore: **Pass**  
+Scala.Unit.Tensor3D: **Pass**  
+Scala.Unit.Tensor4D: **Pass**  
+Scala.Unit.Tensor5D: **Pass**  
+Scala.Unit.UnalignedFifoLoad: **Pass**  
+Scala.Unit.UnalignedLd: **Pass**  
+Scala.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
+Scala.Dense.AES: **Pass**  
+Scala.Dense.BasicBLAS: **Pass**  
+Scala.Dense.BTC: **Pass**  
+Scala.Dense.Convolution_FPGA: **Pass**  
+Scala.Dense.Convolutions: **Pass**  
+Scala.Dense.Differentiator: **Pass**  
+Scala.Dense.DotProduct: **Pass**  
+Scala.Dense.EdgeDetector: **Pass**  
+Scala.Dense.FFT_Strided: **Pass**  
+Scala.Dense.FFT_Transpose: **Pass**  
+Scala.Dense.GDA: **Pass**  
+Scala.Dense.GEMM_Blocked: **Pass**  
+Scala.Dense.GEMM_NCubed: **Pass**  
+Scala.Dense.Gibbs_Ising2D: **Pass**  
+Scala.Dense.JPEG_Decompress: **Pass**  
+Scala.Dense.JPEG_Markers: **Pass**  
+Scala.Dense.Kmeans: **Pass**  
+Scala.Dense.MatMult_inner: **Pass**  
+Scala.Dense.MatMult_outer: **Pass**  
+Scala.Dense.MD_Grid: **Pass**  
+Scala.Dense.MD_KNN: **Pass**  
+Scala.Dense.NW: **Pass**  
+Scala.Dense.OuterProduct: **Pass**  
+Scala.Dense.SGD_minibatch: **Pass**  
+Scala.Dense.SGD: **Pass**  
+Scala.Dense.SHA1: **Pass**  
+Scala.Dense.SimpleRowStridedConv: **Pass**  
+Scala.Dense.Sobel: **Pass**  
+Scala.Dense.Sort_Merge: **Pass**  
+Scala.Dense.Sort_Radix: **Pass**  
+Scala.Dense.Stencil2D: **Pass**  
+Scala.Dense.Stencil3D: **Pass**  
+Scala.Dense.SW: **Pass**  
+Scala.Dense.SYRK_col: **Pass**  
+Scala.Dense.TPCHQ6: **Pass**  
+Scala.Dense.TRSM: **Pass**  
+Scala.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
+Scala.Sparse.BFS_Bulk: **Pass**  
+Scala.Sparse.BFS_Queue: **Pass**  
+Scala.Sparse.PageRank_Bulk: **Pass**  
 
 ### Fixme
 
+Scala.Fixme.Backprop: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Fixme.GatherStore: **Pass**  
+Scala.Fixme.KMP: **Pass**  
+Scala.Fixme.PageRank: **Pass**  
+Scala.Fixme.ScatterGather: **Pass**  
+Scala.Fixme.SPMV_CRS: **Pass**  
+Scala.Fixme.SPMV_DumbPack: **Pass**  
+Scala.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -36,31 +133,24 @@ Results
 
 Spatial commit
 ```
-commit f66c0313cdb52002bc9263422fa942b5f5a46d0d
-Merge: cc1d847 6accc77
+commit b1708ef1ef5386c0ab0989ddd2b0561346dee14a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 00:37:09 2017 -0700
+Date:   Wed Oct 25 15:54:06 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    change freq back to 125 until I figure out how to get reset system freq to be ok with higher freq
 
-commit 6accc779c0935b6c9fa0ea976800f74f86effd63
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 00:36:48 2017 -0700
-
-    fix template bug
-
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	bin/synth_regression.sh
 ```
 
 Argon commit
 ```
-commit 47e0a559e396193e086ff7479c5ba5f74a3d8952
+commit 05cb4c801af7f59fa299aa9cdf2bf95954700b2f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 18 09:01:22 2017 -0700
+Date:   Wed Oct 25 15:08:09 2017 -0700
 
-    add regression scrapies
+    fix sys exit -> bug
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/FileDependencies.scala
 ```
 
 Virtualized commit
@@ -89,4 +179,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-25_00-38-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- f66c0 | Argon- 47e0a | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-25_17-20-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- b1708 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
