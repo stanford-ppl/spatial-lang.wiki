@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 58 seconds
+Time elapsed: 15 minutes, 47 seconds
 
 Flags: --sim
 
@@ -73,7 +73,9 @@ Scala.Dense.FFT_Strided: **Pass**
 Scala.Dense.FFT_Transpose: **Pass**  
 Scala.Dense.GDA: **Pass**  
 Scala.Dense.GEMM_Blocked: **Pass**  
-Scala.Dense.GEMM_NCubed: **Pass**  
+Scala.Dense.GEMM_NCubed: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-fpga.2017-10-26_16-56-10.scala.all/spatial-lang/logs/Scala/Dense/GEMM_NCubed/make.log  
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
@@ -133,13 +135,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 1bba6f6acb6557b3261c34584679bb850c993b20
+commit 6febef1cfec53788ae62f7d6537cfdbb150e6a9b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 23:02:10 2017 -0700
+Date:   Thu Oct 26 16:56:05 2017 -0700
 
-    use getreotimend instead of chisel reg in sram syncmem reg option
+    update apps
 
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	apps
 ```
 
 Argon commit
@@ -166,11 +168,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 12647fe2a07685dfb35d756cd4c620faca6af91c
+commit f8946232092bf9dfa7c3281c94c1e1b0da66a8bd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 16:53:44 2017 -0700
+Date:   Thu Oct 26 16:55:55 2017 -0700
 
-    fix typo
+    make regression catch new error
 
 M	src/Regression.scala
 ```
@@ -179,4 +181,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-25_23-02-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 1bba6 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-26_16-56-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 6febe | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- f8946
