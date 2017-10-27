@@ -1,5 +1,5 @@
 
-Time elapsed: 36 minutes, 44 seconds
+Time elapsed: 35 minutes, 3 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -97,7 +97,8 @@ Chisel.Dense.SW: **Pass**
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: **Pass**  
+Chisel.Dense.Viterbi: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 
 ### Sparse
 
@@ -113,7 +114,8 @@ Chisel.Fixme.GatherStore: Fail [Execution]
 Chisel.Fixme.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-syncMem.2017-10-27_15-36-44.chisel.all/spatial-lang/logs/Chisel/Fixme/PageRank/make.log  
 Chisel.Fixme.ScatterGather: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_CRS: Fail [Execution]  
@@ -139,13 +141,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 10a2a97e1ccc7c7fdea1272d73e3acef148c3f67
+commit 32084f36c394c5fa443d65fd51708563c6005b0c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 17:02:08 2017 -0700
+Date:   Fri Oct 27 15:35:54 2017 -0700
 
-     try to break critical path in retimewrapper
+    auto merge
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps
 ```
 
 Argon commit
@@ -172,11 +174,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f8946232092bf9dfa7c3281c94c1e1b0da66a8bd
+commit 479e973df710c4c89769b61ea5fef9c0a062e7d7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 16:55:55 2017 -0700
+Date:   Fri Oct 27 15:23:03 2017 -0700
 
-    make regression catch new error
+    increase zynq timeout
 
 M	src/Regression.scala
 ```
@@ -185,4 +187,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-26_17-04-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 10a2a | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- f8946
+Creation Time- 2017-10-27_15-36-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 32084 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 479e9
