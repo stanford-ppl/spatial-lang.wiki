@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 58 seconds
+Time elapsed: 12 minutes, 45 seconds
 
 Flags: --sim
 
@@ -133,13 +133,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 1bba6f6acb6557b3261c34584679bb850c993b20
+commit 10a2a97e1ccc7c7fdea1272d73e3acef148c3f67
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 23:02:10 2017 -0700
+Date:   Thu Oct 26 17:02:08 2017 -0700
 
-    use getreotimend instead of chisel reg in sram syncmem reg option
+     try to break critical path in retimewrapper
 
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -166,11 +166,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 12647fe2a07685dfb35d756cd4c620faca6af91c
+commit f8946232092bf9dfa7c3281c94c1e1b0da66a8bd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 16:53:44 2017 -0700
+Date:   Thu Oct 26 16:55:55 2017 -0700
 
-    fix typo
+    make regression catch new error
 
 M	src/Regression.scala
 ```
@@ -179,4 +179,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-25_23-04-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 1bba6 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-26_17-04-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 10a2a | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- f8946
