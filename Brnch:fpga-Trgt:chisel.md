@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 31 seconds
+Time elapsed: 36 minutes, 0 seconds
 
 Flags: --multifile=5 --synth
 
@@ -139,13 +139,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 6febef1cfec53788ae62f7d6537cfdbb150e6a9b
+commit 10a2a97e1ccc7c7fdea1272d73e3acef148c3f67
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 16:56:05 2017 -0700
+Date:   Thu Oct 26 17:02:08 2017 -0700
 
-    update apps
+     try to break critical path in retimewrapper
 
-M	apps
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -185,4 +185,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-26_16-56-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 6febe | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- f8946
+Creation Time- 2017-10-26_17-02-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 10a2a | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- f8946
