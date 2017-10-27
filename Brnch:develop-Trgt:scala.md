@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 22 seconds
+Time elapsed: 16 minutes, 7 seconds
 
 Flags: --sim
 
@@ -133,13 +133,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 10a2a97e1ccc7c7fdea1272d73e3acef148c3f67
+commit 32084f36c394c5fa443d65fd51708563c6005b0c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 17:02:08 2017 -0700
+Date:   Fri Oct 27 15:35:54 2017 -0700
 
-     try to break critical path in retimewrapper
+    auto merge
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps
 ```
 
 Argon commit
@@ -166,11 +166,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f8946232092bf9dfa7c3281c94c1e1b0da66a8bd
+commit 479e973df710c4c89769b61ea5fef9c0a062e7d7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 16:55:55 2017 -0700
+Date:   Fri Oct 27 15:23:03 2017 -0700
 
-    make regression catch new error
+    increase zynq timeout
 
 M	src/Regression.scala
 ```
@@ -179,4 +179,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-26_17-02-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 10a2a | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- f8946
+Creation Time- 2017-10-27_15-35-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 32084 | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- 479e9
