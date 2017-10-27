@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 28 seconds
+Time elapsed: 12 minutes, 20 seconds
 
 Flags: --sim
 
@@ -133,32 +133,28 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit a28c6abd18dbc713022acf6f5a1f45e29df6f006
-Merge: dc2ae77 1bba6f6
+commit 3936a519c5febf69a732c4dfbb41468dd5b20607
+Merge: 1173b26 10a2a97
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 23:05:36 2017 -0700
+Date:   Thu Oct 26 17:05:28 2017 -0700
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 1bba6f6acb6557b3261c34584679bb850c993b20
+commit 10a2a97e1ccc7c7fdea1272d73e3acef148c3f67
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 23:02:10 2017 -0700
+Date:   Thu Oct 26 17:02:08 2017 -0700
 
-    use getreotimend instead of chisel reg in sram syncmem reg option
+     try to break critical path in retimewrapper
 
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 
-commit 067c4941fb4210dae0b64fa13b9c7e7bee7aa59f
+commit 6febef1cfec53788ae62f7d6537cfdbb150e6a9b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 23:01:25 2017 -0700
+Date:   Thu Oct 26 16:56:05 2017 -0700
 
-    add threshholding for tiny srams, hopefully it fixes some timing issues
+    update apps
 
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	apps
 ```
 
 Argon commit
@@ -192,11 +188,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 12647fe2a07685dfb35d756cd4c620faca6af91c
+commit f8946232092bf9dfa7c3281c94c1e1b0da66a8bd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 24 16:53:44 2017 -0700
+Date:   Thu Oct 26 16:55:55 2017 -0700
 
-    fix typo
+    make regression catch new error
 
 M	src/Regression.scala
 ```
@@ -205,4 +201,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-25_23-05-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- a28c6 | Argon- fafd6 | Virtualized- 1a5ad | Spatial-apps- 12647
+Creation Time- 2017-10-26_17-05-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 3936a | Argon- fafd6 | Virtualized- 1a5ad | Spatial-apps- f8946
