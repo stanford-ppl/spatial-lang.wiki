@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 47 seconds
+Time elapsed: 23 minutes, 55 seconds
 
 Flags: --sim
 
@@ -73,9 +73,7 @@ Scala.Dense.FFT_Strided: **Pass**
 Scala.Dense.FFT_Transpose: **Pass**  
 Scala.Dense.GDA: **Pass**  
 Scala.Dense.GEMM_Blocked: **Pass**  
-Scala.Dense.GEMM_NCubed: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-fpga.2017-10-26_16-56-10.scala.all/spatial-lang/logs/Scala/Dense/GEMM_NCubed/make.log  
+Scala.Dense.GEMM_NCubed: **Pass**  
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
@@ -135,13 +133,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 6febef1cfec53788ae62f7d6537cfdbb150e6a9b
+commit 10a2a97e1ccc7c7fdea1272d73e3acef148c3f67
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 16:56:05 2017 -0700
+Date:   Thu Oct 26 17:02:08 2017 -0700
 
-    update apps
+     try to break critical path in retimewrapper
 
-M	apps
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -181,4 +179,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-26_16-56-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 6febe | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- f8946
+Creation Time- 2017-10-26_17-02-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 10a2a | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- f8946
