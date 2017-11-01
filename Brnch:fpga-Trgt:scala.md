@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 49 seconds
+Time elapsed: 15 minutes, 59 seconds
 
 Flags: --sim
 
@@ -133,13 +133,15 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 21b216465e9d25354fc2842c7428b1a71539e283
+commit afa23f6d0737f34037c997f0c3ad5a43d3fe93f9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 30 12:06:06 2017 -0700
+Date:   Wed Nov 1 10:38:55 2017 -0700
 
-     add apps, not sure what is new
+    fix numiter missing delays and change things for zynq
 
-M	apps
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -179,4 +181,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-30_12-06-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 21b21 | Argon- afc25 | Virtualized- 1a5ad | Spatial-apps- 479e9
+Creation Time- 2017-11-01_10-39-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- afa23 | Argon- afc25 | Virtualized- 1a5ad | Spatial-apps- 479e9
