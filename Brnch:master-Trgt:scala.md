@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 20 seconds
+Time elapsed: 15 minutes, 24 seconds
 
 Flags: --sim
 
@@ -133,46 +133,62 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 3936a519c5febf69a732c4dfbb41468dd5b20607
-Merge: 1173b26 10a2a97
+commit 3101da45e81e6649b6af47312eade15e83cc26bd
+Merge: 694fc76 c06847b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 17:05:28 2017 -0700
+Date:   Wed Nov 1 10:42:45 2017 -0700
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 10a2a97e1ccc7c7fdea1272d73e3acef148c3f67
+commit c06847bd5b6c7d3336779bca63329e1018bfceb4
+Merge: ed8fd30 afa23f6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 17:02:08 2017 -0700
+Date:   Wed Nov 1 10:39:19 2017 -0700
 
-     try to break critical path in retimewrapper
+    Merge remote-tracking branch 'origin/fpga' into develop
 
+commit afa23f6d0737f34037c997f0c3ad5a43d3fe93f9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 1 10:38:55 2017 -0700
+
+    fix numiter missing delays and change things for zynq
+
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 
-commit 6febef1cfec53788ae62f7d6537cfdbb150e6a9b
+commit ed8fd3097f12a9f823c5af0c6484c21228949a7c
+Merge: 32084f3 34417b6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 16:56:05 2017 -0700
+Date:   Fri Oct 27 21:28:13 2017 -0700
 
-    update apps
-
-M	apps
+    Merge remote-tracking branch 'origin/fpga' into develop
 ```
 
 Argon commit
 ```
-commit fafd68fac49129c558aba4628f06b84364b03aad
-Merge: 9405435 05cb4c8
+commit 5269b480f2b83a9e5605c5d54a807a955194e252
+Merge: fafd68f afc25d3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 15:15:07 2017 -0700
+Date:   Mon Oct 30 12:06:23 2017 -0700
 
-    Merge remote-tracking branch 'origin/pre-master'
+    Merge remote-tracking branch 'origin/fpga'
 
-commit 05cb4c801af7f59fa299aa9cdf2bf95954700b2f
+commit afc25d36650f8cd46c43ad800e0e1b487c25f629
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 15:08:09 2017 -0700
+Date:   Mon Oct 30 12:05:02 2017 -0700
 
-    fix sys exit -> bug
+    fix zcu bug
 
-M	core/src/argon/codegen/FileDependencies.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit 7117088d0309baa75848ebfa14c07e25919c4d4c
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Sun Oct 29 18:16:36 2017 -0700
+
+    zcu integration
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -188,11 +204,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f8946232092bf9dfa7c3281c94c1e1b0da66a8bd
+commit 479e973df710c4c89769b61ea5fef9c0a062e7d7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 16:55:55 2017 -0700
+Date:   Fri Oct 27 15:23:03 2017 -0700
 
-    make regression catch new error
+    increase zynq timeout
 
 M	src/Regression.scala
 ```
@@ -201,4 +217,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-26_17-05-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 3936a | Argon- fafd6 | Virtualized- 1a5ad | Spatial-apps- f8946
+Creation Time- 2017-11-01_10-42-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 3101d | Argon- 5269b | Virtualized- 1a5ad | Spatial-apps- 479e9
