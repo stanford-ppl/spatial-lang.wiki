@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 45 seconds
+Time elapsed: 15 minutes, 50 seconds
 
 Flags: --sim
 
@@ -133,24 +133,104 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 10a2a97e1ccc7c7fdea1272d73e3acef148c3f67
+commit c06847bd5b6c7d3336779bca63329e1018bfceb4
+Merge: ed8fd30 afa23f6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 17:02:08 2017 -0700
+Date:   Wed Nov 1 10:39:19 2017 -0700
 
-     try to break critical path in retimewrapper
+    Merge remote-tracking branch 'origin/fpga' into develop
 
+commit afa23f6d0737f34037c997f0c3ad5a43d3fe93f9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 1 10:38:55 2017 -0700
+
+    fix numiter missing delays and change things for zynq
+
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+
+commit 681c88002f5ccdb9e7f0e6ee4d2d914ae58bd82a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Oct 31 13:54:05 2017 -0700
+
+    fix tdelta bug for synth regression
+
+M	bin/tid.py
+
+commit 9f58fbcd2cf5568e29894ee1a0b06cdfbfaa958d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Oct 31 13:33:54 2017 -0700
+
+    fix hanging zcu issue because axi bridge was not created in FringeZynq.scala
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+
+commit e70480a5b7e99202a48164b98e5f1e84aeb133cd
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Oct 31 12:23:08 2017 -0700
+
+    make zynq synth faster
+
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+
+commit d3d7af64013204a4600c391d17fcf66f00a302c6
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Oct 30 14:08:32 2017 -0700
+
+    fix issues
+
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+
+commit 21b216465e9d25354fc2842c7428b1a71539e283
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Oct 30 12:06:06 2017 -0700
+
+     add apps, not sure what is new
+
+M	apps
+
+commit 5aa1b24abc52b5fc4e39657a06bea22c3c8641a9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Oct 30 12:05:32 2017 -0700
+
+    zcu development and fix retime_released not actually breaking critical path
+
+M	argon
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+
+commit 3271612ab9d05d1bcec9ab0c694483dc0e69315b
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Sun Oct 29 18:16:56 2017 -0700
+
+    zcu integration
+
+M	argon
+M	spatial/core/resources/chiselgen/app-level/Makefile
+A	spatial/core/resources/chiselgen/app-level/zcu.mk
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+
+commit c6e02dd70cbcb4b00d955ddca6dd2e1dab2f8b41
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Oct 27 23:44:48 2017 -0700
+
+    dumb mistake
+
+M	bin/tid.py
 ```
 
 Argon commit
 ```
-commit 05cb4c801af7f59fa299aa9cdf2bf95954700b2f
+commit afc25d36650f8cd46c43ad800e0e1b487c25f629
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Oct 25 15:08:09 2017 -0700
+Date:   Mon Oct 30 12:05:02 2017 -0700
 
-    fix sys exit -> bug
+    fix zcu bug
 
-M	core/src/argon/codegen/FileDependencies.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -166,11 +246,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f8946232092bf9dfa7c3281c94c1e1b0da66a8bd
+commit 479e973df710c4c89769b61ea5fef9c0a062e7d7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Oct 26 16:55:55 2017 -0700
+Date:   Fri Oct 27 15:23:03 2017 -0700
 
-    make regression catch new error
+    increase zynq timeout
 
 M	src/Regression.scala
 ```
@@ -179,4 +259,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-10-26_17-04-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 10a2a | Argon- 05cb4 | Virtualized- 1a5ad | Spatial-apps- f8946
+Creation Time- 2017-11-01_10-41-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- c0684 | Argon- afc25 | Virtualized- 1a5ad | Spatial-apps- 479e9
