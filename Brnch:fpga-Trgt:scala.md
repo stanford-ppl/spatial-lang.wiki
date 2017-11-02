@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 31 seconds
+Time elapsed: 16 minutes, 49 seconds
 
 Flags: --sim
 
@@ -133,13 +133,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 534d65b48b671752b09a9aff207101e3bc82cac5
+commit 3df6a17b76e2d478b3536a196753e8609d3c758d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 2 12:56:31 2017 -0700
+Date:   Thu Nov 2 12:58:55 2017 -0700
 
-    whoops forgot that mul, div, mod latencies are already embedded in the ops
+    update resources
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/resources/files_list
 ```
 
 Argon commit
@@ -179,4 +179,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-11-02_12-57-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 534d6 | Argon- 4b046 | Virtualized- 1a5ad | Spatial-apps- 479e9
+Creation Time- 2017-11-02_13-03-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 3df6a | Argon- 4b046 | Virtualized- 1a5ad | Spatial-apps- 479e9
