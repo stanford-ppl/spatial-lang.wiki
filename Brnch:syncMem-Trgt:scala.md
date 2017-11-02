@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 50 seconds
+Time elapsed: 11 minutes, 30 seconds
 
 Flags: --sim
 
@@ -133,102 +133,29 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit c06847bd5b6c7d3336779bca63329e1018bfceb4
-Merge: ed8fd30 afa23f6
+commit 4f116265fcd079de99dc8d076dbc90023f5f92b7
+Merge: b870f34 3df6a17
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 1 10:39:19 2017 -0700
+Date:   Thu Nov 2 12:59:13 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit afa23f6d0737f34037c997f0c3ad5a43d3fe93f9
+commit 3df6a17b76e2d478b3536a196753e8609d3c758d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 1 10:38:55 2017 -0700
+Date:   Thu Nov 2 12:58:55 2017 -0700
 
-    fix numiter missing delays and change things for zynq
+    update resources
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 681c88002f5ccdb9e7f0e6ee4d2d914ae58bd82a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 31 13:54:05 2017 -0700
-
-    fix tdelta bug for synth regression
-
-M	bin/tid.py
-
-commit 9f58fbcd2cf5568e29894ee1a0b06cdfbfaa958d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 31 13:33:54 2017 -0700
-
-    fix hanging zcu issue because axi bridge was not created in FringeZynq.scala
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-
-commit e70480a5b7e99202a48164b98e5f1e84aeb133cd
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Oct 31 12:23:08 2017 -0700
-
-    make zynq synth faster
-
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
-
-commit d3d7af64013204a4600c391d17fcf66f00a302c6
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 30 14:08:32 2017 -0700
-
-    fix issues
-
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
-
-commit 21b216465e9d25354fc2842c7428b1a71539e283
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 30 12:06:06 2017 -0700
-
-     add apps, not sure what is new
-
-M	apps
-
-commit 5aa1b24abc52b5fc4e39657a06bea22c3c8641a9
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 30 12:05:32 2017 -0700
-
-    zcu development and fix retime_released not actually breaking critical path
-
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 3271612ab9d05d1bcec9ab0c694483dc0e69315b
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Sun Oct 29 18:16:56 2017 -0700
-
-    zcu integration
-
-M	argon
-M	spatial/core/resources/chiselgen/app-level/Makefile
-A	spatial/core/resources/chiselgen/app-level/zcu.mk
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-
-commit c6e02dd70cbcb4b00d955ddca6dd2e1dab2f8b41
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 27 23:44:48 2017 -0700
-
-    dumb mistake
-
-M	bin/tid.py
+M	spatial/core/resources/files_list
 ```
 
 Argon commit
 ```
-commit afc25d36650f8cd46c43ad800e0e1b487c25f629
+commit 4b0464ad490972d817f31fa64c8456933e160865
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 30 12:05:02 2017 -0700
+Date:   Wed Nov 1 15:55:20 2017 -0700
 
-    fix zcu bug
+    git trubbles
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
@@ -259,4 +186,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-11-01_10-41-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- c0684 | Argon- afc25 | Virtualized- 1a5ad | Spatial-apps- 479e9
+Creation Time- 2017-11-02_13-05-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 4f116 | Argon- 4b046 | Virtualized- 1a5ad | Spatial-apps- 479e9
