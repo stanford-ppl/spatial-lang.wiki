@@ -1,5 +1,5 @@
 
-Time elapsed: 30 minutes, 29 seconds
+Time elapsed: 19 minutes, 52 seconds
 
 Flags: --multifile=5 --synth
 
@@ -139,60 +139,143 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 3101da45e81e6649b6af47312eade15e83cc26bd
-Merge: 694fc76 c06847b
+commit 2d6ed37519da39d67a245742b5a23e938cf53de6
+Merge: 3101da4 4f11626
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 1 10:42:45 2017 -0700
+Date:   Thu Nov 2 15:20:15 2017 -0700
 
-    Merge remote-tracking branch 'origin/pre-master'
+    merge
 
-commit c06847bd5b6c7d3336779bca63329e1018bfceb4
-Merge: ed8fd30 afa23f6
+commit 4f116265fcd079de99dc8d076dbc90023f5f92b7
+Merge: b870f34 3df6a17
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 1 10:39:19 2017 -0700
+Date:   Thu Nov 2 12:59:13 2017 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit afa23f6d0737f34037c997f0c3ad5a43d3fe93f9
+commit 3df6a17b76e2d478b3536a196753e8609d3c758d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 1 10:38:55 2017 -0700
+Date:   Thu Nov 2 12:58:55 2017 -0700
 
-    fix numiter missing delays and change things for zynq
+    update resources
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/files_list
+
+commit b870f34173382c79e0ee9decbf65fb9d9afe9763
+Merge: c06847b 534d65b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Nov 2 12:57:55 2017 -0700
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 534d65b48b671752b09a9aff207101e3bc82cac5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Nov 2 12:56:31 2017 -0700
+
+    whoops forgot that mul, div, mod latencies are already embedded in the ops
+
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 
-commit ed8fd3097f12a9f823c5af0c6484c21228949a7c
-Merge: 32084f3 34417b6
+commit 068b9379fb1edca2dc9d0066d0c5f28768d9ceb6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 27 21:28:13 2017 -0700
+Date:   Thu Nov 2 12:27:13 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    make utils delays 0 if retime is off
+
+M	bin/tid.py
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+
+commit 45c5dbde537527c7dd78d036191cac523c42c6ec
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 1 23:32:05 2017 -0700
+
+    lower timeout and safer regfile enable checks
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+
+commit 678c158b10a64a95d3eb5a6366f179b5547a007c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 1 23:03:44 2017 -0700
+
+    do beter timeout
+
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+
+commit 7b4693b1f6c0643929a06103295d50ffffbd3818
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 1 23:00:49 2017 -0700
+
+    add zyn timeout
+
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+
+commit c7a07be01736a0c8dbe9384845cc58099aef3ee3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 1 19:14:12 2017 -0700
+
+    make both backends 32 bit addr
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+
+commit 8092454f11ee900508fd9b76d9ca45cd65f1437a
+Merge: ead21bf e585b60
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 1 15:56:16 2017 -0700
+
+    Merge branch 'fpga' of github.com:stanford-ppl/spatial-lang into fpga
+
+commit ead21bfa819aa53c9d7230bce313e4c985718cf1
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 1 15:56:10 2017 -0700
+
+    argon trubble, 40 bit cu change
+
+M	argon
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+
+commit e585b606a89aea5f17dfaa22287cfa225f28c4fd
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Wed Nov 1 13:50:16 2017 -0700
+
+    fix aws parsing and add zcu in fringeglobals
+
+M	spatial/core/resources/chiselgen/app-level/scrape.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
+
+commit c49fd0ffaebcb1266a33664835d3d41f22cff0b2
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Wed Nov 1 12:56:15 2017 -0700
+
+    fix bigIP set for zcu
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
 ```
 
 Argon commit
 ```
-commit 5269b480f2b83a9e5605c5d54a807a955194e252
-Merge: fafd68f afc25d3
+commit 0cd8d8ddebaac3977d5e970865d99ad9b562d4aa
+Merge: 5269b48 4b0464a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 30 12:06:23 2017 -0700
+Date:   Thu Nov 2 15:19:49 2017 -0700
 
-    Merge remote-tracking branch 'origin/fpga'
+    Merge remote-tracking branch 'origin/pre-master'
 
-commit afc25d36650f8cd46c43ad800e0e1b487c25f629
+commit 4b0464ad490972d817f31fa64c8456933e160865
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 30 12:05:02 2017 -0700
+Date:   Wed Nov 1 15:55:20 2017 -0700
 
-    fix zcu bug
+    git trubbles
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 
-commit 7117088d0309baa75848ebfa14c07e25919c4d4c
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Sun Oct 29 18:16:36 2017 -0700
+commit 3beedbd451226158a9ceea50ed2feb2cad3c7370
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 1 15:54:33 2017 -0700
 
-    zcu integration
+    Revert "fix zcu bug"
+    
+    This reverts commit afc25d36650f8cd46c43ad800e0e1b487c25f629.
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
@@ -223,4 +306,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-11-01_10-42-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 3101d | Argon- 5269b | Virtualized- 1a5ad | Spatial-apps- 479e9
+Creation Time- 2017-11-02_15-20-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 2d6ed | Argon- 0cd8d | Virtualized- 1a5ad | Spatial-apps- 479e9
