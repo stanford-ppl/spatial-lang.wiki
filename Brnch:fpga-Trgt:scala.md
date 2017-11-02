@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 59 seconds
+Time elapsed: 16 minutes, 31 seconds
 
 Flags: --sim
 
@@ -133,24 +133,22 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit afa23f6d0737f34037c997f0c3ad5a43d3fe93f9
+commit 534d65b48b671752b09a9aff207101e3bc82cac5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 1 10:38:55 2017 -0700
+Date:   Thu Nov 2 12:56:31 2017 -0700
 
-    fix numiter missing delays and change things for zynq
+    whoops forgot that mul, div, mod latencies are already embedded in the ops
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
 ```
-commit afc25d36650f8cd46c43ad800e0e1b487c25f629
+commit 4b0464ad490972d817f31fa64c8456933e160865
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Oct 30 12:05:02 2017 -0700
+Date:   Wed Nov 1 15:55:20 2017 -0700
 
-    fix zcu bug
+    git trubbles
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
@@ -181,4 +179,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-11-01_10-39-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- afa23 | Argon- afc25 | Virtualized- 1a5ad | Spatial-apps- 479e9
+Creation Time- 2017-11-02_12-57-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 534d6 | Argon- 4b046 | Virtualized- 1a5ad | Spatial-apps- 479e9
