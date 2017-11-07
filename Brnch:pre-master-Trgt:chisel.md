@@ -1,5 +1,5 @@
 
-Time elapsed: 35 minutes, 4 seconds
+Time elapsed: 31 minutes, 14 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -139,31 +139,31 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 4f116265fcd079de99dc8d076dbc90023f5f92b7
-Merge: b870f34 3df6a17
+commit f584a274e4e01d10bbab86956362d4f32ec0a076
+Merge: cf2afd8 a66efa5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 2 12:59:13 2017 -0700
+Date:   Mon Nov 6 19:15:45 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 3df6a17b76e2d478b3536a196753e8609d3c758d
+commit a66efa5b508eb06532bf93ccce7b5718327649c1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 2 12:58:55 2017 -0700
+Date:   Mon Nov 6 19:14:33 2017 -0800
 
-    update resources
+    fix dumb makefile typo
 
-M	spatial/core/resources/files_list
+M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
 ```
-commit 4b0464ad490972d817f31fa64c8456933e160865
+commit b7a2a81dd07bcafc2ae1f0c23ceaffe1cb6a5ec1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 1 15:55:20 2017 -0700
+Date:   Mon Nov 6 18:36:41 2017 -0800
 
-    git trubbles
+    add mem channel to streaminfo
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -192,4 +192,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-11-02_13-08-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 4f116 | Argon- 4b046 | Virtualized- 1a5ad | Spatial-apps- 479e9
+Creation Time- 2017-11-06_19-16-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- f584a | Argon- b7a2a | Virtualized- 1a5ad | Spatial-apps- 479e9
