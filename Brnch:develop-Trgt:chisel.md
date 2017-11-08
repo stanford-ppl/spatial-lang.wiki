@@ -1,5 +1,5 @@
 
-Time elapsed: 22 minutes, 23 seconds
+Time elapsed: 30 minutes, 25 seconds
 
 Flags: --multifile=5 --synth
 
@@ -90,8 +90,7 @@ Chisel.Dense.SHA1: **Pass**
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
-Chisel.Dense.Sort_Radix: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
@@ -140,75 +139,21 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit c795e09e57e5c8af38741233a73143b7c66d3b52
-Merge: f584a27 a6080e2
+commit e52499ecb1e9856c0b54cf3cfc1a136d313acc28
+Merge: b8b03a5 eb6677d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 20:30:01 2017 -0800
+Date:   Wed Nov 8 14:39:45 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a6080e26416241e49951c29e3f6c5189762763c3
+commit eb6677da4ed3b6347d53a64be0e7d6cb1eb754a0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 20:29:02 2017 -0800
+Date:   Wed Nov 8 14:39:08 2017 -0800
 
-    add note to treegen
-
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-
-commit 3a7b801270d9994f800b5d32f19bd4676738ac43
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 20:28:28 2017 -0800
-
-    add note to treegen
-
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-
-commit 9f3ce1673a6c6f68a22eb0d9ff9e9dce6554e21e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 19:47:40 2017 -0800
-
-    add slice to wrong target..
-
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
-
-commit a71440989f9886e1b727022ebb18edc49838e877
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 19:14:23 2017 -0800
-
-    treegen update, slice register for retime on zynq, config printer, merge update
-
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/src/spatial/SpatialConfig.scala
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/transform/PipeMergerTransformer.scala
-
-commit 0d20277491244b1b00a85f225d626819c2c07901
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 17:00:01 2017 -0800
-
-    insert axi slice to meet timing
-
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-
-commit 3c186205012e11ae03811927f61e776cc0a141e9
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 15:38:07 2017 -0800
-
-    add gold ot sort
+    fix sort radix and lower regression mem
 
 M	apps
-
-commit c576866ddf6c69a9f7aeff2c59089f8ed42228d1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 15:25:16 2017 -0800
-
-    portablify reg apps
-
-M	apps
+M	bin/synth_launcher.sh
 ```
 
 Argon commit
@@ -236,17 +181,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 969f94a6f51546445d41cb44e1503648890b9e12
+commit 6239232d32da8406b63d285251384876b6742f47
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 15:38:00 2017 -0800
+Date:   Wed Nov 8 14:38:41 2017 -0800
 
-    add gold to sort
+    fix sort radix check
 
-A	data/sort/sort_gold.csv
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-07_20-30-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- c795e | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 969f9
+Creation Time- 2017-11-08_14-39-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- e5249 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 62392
