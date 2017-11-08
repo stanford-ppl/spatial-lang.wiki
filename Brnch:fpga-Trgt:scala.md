@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 0 seconds
+Time elapsed: 18 minutes, 38 seconds
 
 Flags: --sim
 
@@ -68,9 +68,7 @@ Scala.Dense.Convolution_FPGA: **Pass**
 Scala.Dense.Convolutions: **Pass**  
 Scala.Dense.Differentiator: **Pass**  
 Scala.Dense.DotProduct: **Pass**  
-Scala.Dense.EdgeDetector: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-11-07_20-29-45.scala.all/spatial-lang/logs/Scala/Dense/EdgeDetector/make.log  
+Scala.Dense.EdgeDetector: **Pass**  
 Scala.Dense.FFT_Strided: **Pass**  
 Scala.Dense.FFT_Transpose: **Pass**  
 Scala.Dense.GDA: **Pass**  
@@ -183,4 +181,4 @@ A	data/sort/sort_gold.csv
 
 
 
-Creation Time- 2017-11-07_20-29-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- a6080 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 969f9
+Creation Time- 2017-11-07_20-29-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- a6080 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 969f9
