@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 11 seconds
+Time elapsed: 12 minutes, 10 seconds
 
 Flags: --sim
 
@@ -90,7 +90,8 @@ Scala.Dense.SHA1: **Pass**
 Scala.Dense.SimpleRowStridedConv: **Pass**  
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
-Scala.Dense.Sort_Radix: **Pass**  
+Scala.Dense.Sort_Radix: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SW: **Pass**  
@@ -133,138 +134,87 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit cf2afd8e768946dad6e232382a8a41a40e4d84b4
-Merge: 4f11626 c935f06
+commit c795e09e57e5c8af38741233a73143b7c66d3b52
+Merge: f584a27 a6080e2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 6 18:37:29 2017 -0800
+Date:   Tue Nov 7 20:30:01 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit c935f068e7dcb83f2f43b04b582eb2fe975109b0
+commit a6080e26416241e49951c29e3f6c5189762763c3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 6 18:37:08 2017 -0800
+Date:   Tue Nov 7 20:29:02 2017 -0800
 
-    add mem stream to stream info
+    add note to treegen
+
+M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+
+commit 3a7b801270d9994f800b5d32f19bd4676738ac43
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Nov 7 20:28:28 2017 -0800
+
+    add note to treegen
+
+M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+
+commit 9f3ce1673a6c6f68a22eb0d9ff9e9dce6554e21e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Nov 7 19:47:40 2017 -0800
+
+    add slice to wrong target..
+
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+
+commit a71440989f9886e1b727022ebb18edc49838e877
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Nov 7 19:14:23 2017 -0800
+
+    treegen update, slice register for retime on zynq, config printer, merge update
 
 M	argon
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-
-commit 08a5888bfdb69bb2dbc9ba4887ea8c380dee7f2c
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Mon Nov 6 16:59:37 2017 -0800
-
-    working towards dram channel allocation
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-
-commit d8489833798c134929f42d7731ba31cdbd55263b
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Mon Nov 6 14:17:04 2017 -0800
-
-    fix memory channel and args for zcu
-
-M	spatial/core/resources/chiselgen/app-level/Makefile
 M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
 M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+M	spatial/core/src/spatial/SpatialConfig.scala
+M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/transform/PipeMergerTransformer.scala
 
-commit b30c0132a3e2f4da37dbd7bc0a5b3f676b921c70
+commit 0d20277491244b1b00a85f225d626819c2c07901
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Nov 5 18:43:09 2017 -0800
+Date:   Tue Nov 7 17:00:01 2017 -0800
 
-    fix zcu inoutarg
-
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-
-commit d546b0827fefd6d8fd650ea5f46c52b843d15368
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Nov 4 18:07:16 2017 -0700
-
-    bus interface width changes
-
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-
-commit 141717e137aadb6c402decaa26ff5e6b66c074d3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 3 16:49:31 2017 -0700
-
-    swap params for bridge..
-
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/AXI4LiteToRFBridgeVerilog.v
-
-commit ae800d5ef26cefae55a222cf2e790334be311a53
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 3 16:21:00 2017 -0700
-
-    fix bd auto bug
+    insert axi slice to meet timing
 
 M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
 
-commit 6684d6605b17d7ce9bb26ec6e41846ddce0d4e22
+commit 3c186205012e11ae03811927f61e776cc0a141e9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 3 16:18:43 2017 -0700
+Date:   Tue Nov 7 15:38:07 2017 -0800
 
-    make 64b zcu
+    add gold ot sort
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	apps
 
-commit ee1722f640570494e72cb4c9db71ff006ca54f72
-Merge: 4d6e717 835f518
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Fri Nov 3 16:14:00 2017 -0700
-
-    Merge branch 'fpga' of github.com:stanford-ppl/spatial-lang into fpga
-
-commit 4d6e7179bf329ac27dcf83c5c74b3109e3843c5f
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Fri Nov 3 16:13:47 2017 -0700
-
-    updates
-
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-
-commit 835f518897bfb08ef382de9a2f4e7dac1c373229
+commit c576866ddf6c69a9f7aeff2c59089f8ed42228d1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 3 10:41:40 2017 -0700
+Date:   Tue Nov 7 15:25:16 2017 -0800
 
-    add pipe merger initial file and fix frozen chisel verison
+    portablify reg apps
 
-M	spatial/core/resources/chiselgen/app-level/build.sbt
-M	spatial/core/src/spatial/Spatial.scala
-A	spatial/core/src/spatial/transform/PipeMergerTransformer.scala
-
-commit 49fe39714ee4acef3ab53bcd79f6026386e65f58
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 2 18:04:15 2017 -0700
-
-    lock chisel version and fix mag bridge issue causing hang
-
-M	spatial/core/resources/chiselgen/app-level/build.sbt
-M	spatial/core/resources/chiselgen/template-level/build.sbt
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	apps
 ```
 
 Argon commit
 ```
-commit b7a2a81dd07bcafc2ae1f0c23ceaffe1cb6a5ec1
+commit e9811d4673ceec583d1636b9b2d896cb8a971523
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 6 18:36:41 2017 -0800
+Date:   Tue Nov 7 19:13:22 2017 -0800
 
-    add mem channel to streaminfo
+    add printer
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/core/Config.scala
 ```
 
 Virtualized commit
@@ -280,17 +230,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 479e973df710c4c89769b61ea5fef9c0a062e7d7
+commit 969f94a6f51546445d41cb44e1503648890b9e12
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 27 15:23:03 2017 -0700
+Date:   Tue Nov 7 15:38:00 2017 -0800
 
-    increase zynq timeout
+    add gold to sort
 
-M	src/Regression.scala
+A	data/sort/sort_gold.csv
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-06_18-37-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- cf2af | Argon- b7a2a | Virtualized- 1a5ad | Spatial-apps- 479e9
+Creation Time- 2017-11-07_20-30-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- c795e | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 969f9
