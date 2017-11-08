@@ -1,5 +1,5 @@
 
-Time elapsed: 32 minutes, 48 seconds
+Time elapsed: 21 minutes, 10 seconds
 
 Flags: --multifile=5 --synth
 
@@ -140,13 +140,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit a6080e26416241e49951c29e3f6c5189762763c3
+commit 55e5654a112bde4a6cc4a44c0c142459c3cd6329
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 20:29:02 2017 -0800
+Date:   Wed Nov 8 12:22:45 2017 -0800
 
-    add note to treegen
+    turn fringe ff into retime to break critical path in mm outer hopefully
 
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FF.scala
 ```
 
 Argon commit
@@ -187,4 +187,4 @@ A	data/sort/sort_gold.csv
 
 
 
-Creation Time- 2017-11-07_20-29-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- a6080 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 969f9
+Creation Time- 2017-11-08_12-22-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 55e56 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 969f9
