@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 46 seconds
+Time elapsed: 12 minutes, 24 seconds
 
 Flags: --sim
 
@@ -90,8 +90,7 @@ Scala.Dense.SHA1: **Pass**
 Scala.Dense.SimpleRowStridedConv: **Pass**  
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
-Scala.Dense.Sort_Radix: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.Sort_Radix: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SW: **Pass**  
@@ -134,20 +133,21 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit b8b03a5b7c37f43a79919dd873264ecfb3bb9a71
-Merge: c795e09 55e5654
+commit e52499ecb1e9856c0b54cf3cfc1a136d313acc28
+Merge: b8b03a5 eb6677d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 8 12:23:05 2017 -0800
+Date:   Wed Nov 8 14:39:45 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 55e5654a112bde4a6cc4a44c0c142459c3cd6329
+commit eb6677da4ed3b6347d53a64be0e7d6cb1eb754a0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 8 12:22:45 2017 -0800
+Date:   Wed Nov 8 14:39:08 2017 -0800
 
-    turn fringe ff into retime to break critical path in mm outer hopefully
+    fix sort radix and lower regression mem
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FF.scala
+M	apps
+M	bin/synth_launcher.sh
 ```
 
 Argon commit
@@ -175,17 +175,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 969f94a6f51546445d41cb44e1503648890b9e12
+commit 6239232d32da8406b63d285251384876b6742f47
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 15:38:00 2017 -0800
+Date:   Wed Nov 8 14:38:41 2017 -0800
 
-    add gold to sort
+    fix sort radix check
 
-A	data/sort/sort_gold.csv
+M	src/MachSuite.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-08_12-23-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- b8b03 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 969f9
+Creation Time- 2017-11-08_14-41-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- e5249 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 62392
