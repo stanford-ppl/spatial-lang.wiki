@@ -1,5 +1,5 @@
 
-Time elapsed: 19 minutes, 43 seconds
+Time elapsed: 37 minutes, 32 seconds
 
 Flags: --multifile=5 --synth
 
@@ -89,7 +89,8 @@ Chisel.Dense.SGD: **Pass**
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: **Pass**  
+Chisel.Dense.Sort_Merge: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: TopHost.cpp:82: void Application(int, std::vector<std::basic_string<char> >*): Assertion \`x2408_file.good() && "File filename does not exist"' failed.  
 Chisel.Dense.Sort_Radix: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Stencil2D: **Pass**  
@@ -140,11 +141,11 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 3c186205012e11ae03811927f61e776cc0a141e9
+commit c576866ddf6c69a9f7aeff2c59089f8ed42228d1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 15:38:07 2017 -0800
+Date:   Tue Nov 7 15:25:16 2017 -0800
 
-    add gold ot sort
+    portablify reg apps
 
 M	apps
 ```
@@ -173,17 +174,67 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 969f94a6f51546445d41cb44e1503648890b9e12
+commit 29bab2bb3313d291315926454e3a4a07aa0dac88
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 15:38:00 2017 -0800
+Date:   Tue Nov 7 15:23:57 2017 -0800
 
-    add gold to sort
+    move data to apps repo
 
-A	data/sort/sort_gold.csv
+A	data/MD/grid_dvec.csv
+A	data/MD/grid_gold.csv
+A	data/MD/knn_gold.csv
+A	data/MD/knn_interactions.csv
+A	data/MD/knn_x.csv
+A	data/MD/knn_x_gold.csv
+A	data/MD/knn_y.csv
+A	data/MD/knn_y_gold.csv
+A	data/MD/knn_z.csv
+A	data/MD/knn_z_gold.csv
+A	data/SPMV/crs_cols.csv
+A	data/SPMV/crs_gold.csv
+A	data/SPMV/crs_rowid.csv
+A	data/SPMV/crs_values.csv
+A	data/SPMV/crs_vec.csv
+A	data/SPMV/ell_cols.csv
+A	data/SPMV/ell_gold.csv
+A	data/SPMV/ell_values.csv
+A	data/SPMV/ell_vec.csv
+A	data/backprop/backprop_bias1.csv
+A	data/backprop/backprop_bias1_gold.csv
+A	data/backprop/backprop_bias2.csv
+A	data/backprop/backprop_bias2_gold.csv
+A	data/backprop/backprop_bias3_gold.csv
+A	data/backprop/backprop_dir
+A	data/backprop/backprop_training_data.csv
+A	data/backprop/backprop_training_targets.csv
+A	data/backprop/backprop_weights1.csv
+A	data/backprop/backprop_weights1_gold.csv
+A	data/backprop/backprop_weights2.csv
+A	data/backprop/backprop_weights2_gold.csv
+A	data/backprop/backprop_weights3.csv
+A	data/backprop/backprop_weights3_gold.csv
+A	data/bfs/bfs_edges.csv
+A	data/bfs/bfs_nodes.csv
+A	data/fft/fft_strided_img.csv
+A	data/fft/fft_strided_img_gold.csv
+A	data/fft/fft_strided_real.csv
+A	data/fft/fft_strided_real_gold.csv
+A	data/fft/fft_strided_twidimg.csv
+A	data/fft/fft_strided_twidreal.csv
+A	data/fft/fft_transpose_x.csv
+A	data/fft/fft_transpose_x_gold.csv
+A	data/fft/fft_transpose_y.csv
+A	data/fft/fft_transpose_y_gold.csv
+A	data/gemm/gemm_a.csv
+A	data/gemm/gemm_b.csv
+A	data/gemm/gemm_gold.csv
+A	data/sort/sort_data.csv
+M	src/MachSuite.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-07_15-38-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 3c186 | Argon- b7a2a | Virtualized- 1a5ad | Spatial-apps- 969f9
+Creation Time- 2017-11-07_15-25-34 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- c5768 | Argon- b7a2a | Virtualized- 1a5ad | Spatial-apps- 29bab
