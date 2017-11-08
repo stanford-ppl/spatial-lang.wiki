@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 38 seconds
+Time elapsed: 12 minutes, 46 seconds
 
 Flags: --sim
 
@@ -90,7 +90,8 @@ Scala.Dense.SHA1: **Pass**
 Scala.Dense.SimpleRowStridedConv: **Pass**  
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
-Scala.Dense.Sort_Radix: **Pass**  
+Scala.Dense.Sort_Radix: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SW: **Pass**  
@@ -133,31 +134,32 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit f584a274e4e01d10bbab86956362d4f32ec0a076
-Merge: cf2afd8 a66efa5
+commit b8b03a5b7c37f43a79919dd873264ecfb3bb9a71
+Merge: c795e09 55e5654
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 6 19:15:45 2017 -0800
+Date:   Wed Nov 8 12:23:05 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a66efa5b508eb06532bf93ccce7b5718327649c1
+commit 55e5654a112bde4a6cc4a44c0c142459c3cd6329
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 6 19:14:33 2017 -0800
+Date:   Wed Nov 8 12:22:45 2017 -0800
 
-    fix dumb makefile typo
+    turn fringe ff into retime to break critical path in mm outer hopefully
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FF.scala
 ```
 
 Argon commit
 ```
-commit b7a2a81dd07bcafc2ae1f0c23ceaffe1cb6a5ec1
+commit e9811d4673ceec583d1636b9b2d896cb8a971523
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 6 18:36:41 2017 -0800
+Date:   Tue Nov 7 19:13:22 2017 -0800
 
-    add mem channel to streaminfo
+    add printer
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/core/Config.scala
 ```
 
 Virtualized commit
@@ -173,17 +175,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 479e973df710c4c89769b61ea5fef9c0a062e7d7
+commit 969f94a6f51546445d41cb44e1503648890b9e12
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 27 15:23:03 2017 -0700
+Date:   Tue Nov 7 15:38:00 2017 -0800
 
-    increase zynq timeout
+    add gold to sort
 
-M	src/Regression.scala
+A	data/sort/sort_gold.csv
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-06_19-16-03 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- f584a | Argon- b7a2a | Virtualized- 1a5ad | Spatial-apps- 479e9
+Creation Time- 2017-11-08_12-23-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- b8b03 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 969f9
