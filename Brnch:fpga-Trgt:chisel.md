@@ -1,5 +1,5 @@
 
-Time elapsed: 26 minutes, 43 seconds
+Time elapsed: 19 minutes, 43 seconds
 
 Flags: --multifile=5 --synth
 
@@ -90,7 +90,8 @@ Chisel.Dense.SHA1: **Pass**
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
-Chisel.Dense.Sort_Radix: **Pass**  
+Chisel.Dense.Sort_Radix: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
@@ -139,18 +140,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit c935f068e7dcb83f2f43b04b582eb2fe975109b0
+commit 3c186205012e11ae03811927f61e776cc0a141e9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 6 18:37:08 2017 -0800
+Date:   Tue Nov 7 15:38:07 2017 -0800
 
-    add mem stream to stream info
+    add gold ot sort
 
-M	argon
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	apps
 ```
 
 Argon commit
@@ -177,17 +173,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 479e973df710c4c89769b61ea5fef9c0a062e7d7
+commit 969f94a6f51546445d41cb44e1503648890b9e12
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 27 15:23:03 2017 -0700
+Date:   Tue Nov 7 15:38:00 2017 -0800
 
-    increase zynq timeout
+    add gold to sort
 
-M	src/Regression.scala
+A	data/sort/sort_gold.csv
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-06_18-37-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- c935f | Argon- b7a2a | Virtualized- 1a5ad | Spatial-apps- 479e9
+Creation Time- 2017-11-07_15-38-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 3c186 | Argon- b7a2a | Virtualized- 1a5ad | Spatial-apps- 969f9
