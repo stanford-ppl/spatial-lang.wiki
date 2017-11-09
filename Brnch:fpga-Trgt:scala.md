@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 48 seconds
+Time elapsed: 34 minutes, 51 seconds
 
 Flags: --sim
 
@@ -133,14 +133,16 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit eb6677da4ed3b6347d53a64be0e7d6cb1eb754a0
+commit ae069fda88006b598dc1cd7187d12c72aefe84c4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 8 14:39:08 2017 -0800
+Date:   Thu Nov 9 00:45:45 2017 -0800
 
-    fix sort radix and lower regression mem
+    updates
 
-M	apps
-M	bin/synth_launcher.sh
+M	bin/synth_regression.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/src/spatial/stdlib/Convolution.scala
 ```
 
 Argon commit
@@ -181,4 +183,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-11-08_14-39-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- eb667 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 62392
+Creation Time- 2017-11-09_00-51-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- ae069 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 62392
