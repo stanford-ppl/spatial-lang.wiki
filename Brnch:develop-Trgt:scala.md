@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 13 seconds
+Time elapsed: 22 minutes, 17 seconds
 
 Flags: --sim
 
@@ -133,21 +133,23 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit e52499ecb1e9856c0b54cf3cfc1a136d313acc28
-Merge: b8b03a5 eb6677d
+commit 9339ac047fafe6f76744bd402e268609c4560714
+Merge: e52499e ae069fd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 8 14:39:45 2017 -0800
+Date:   Thu Nov 9 00:51:58 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit eb6677da4ed3b6347d53a64be0e7d6cb1eb754a0
+commit ae069fda88006b598dc1cd7187d12c72aefe84c4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 8 14:39:08 2017 -0800
+Date:   Thu Nov 9 00:45:45 2017 -0800
 
-    fix sort radix and lower regression mem
+    updates
 
-M	apps
-M	bin/synth_launcher.sh
+M	bin/synth_regression.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/src/spatial/stdlib/Convolution.scala
 ```
 
 Argon commit
@@ -188,4 +190,4 @@ M	src/MachSuite.scala
 
 
 
-Creation Time- 2017-11-08_14-39-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- e5249 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 62392
+Creation Time- 2017-11-09_00-52-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 9339a | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 62392
