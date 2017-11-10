@@ -1,5 +1,5 @@
 
-Time elapsed: 48 minutes, 56 seconds
+Time elapsed: 23 minutes, 11 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -20,8 +20,7 @@ Chisel.Unit.ChangingCtrMax: **Pass**
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Unit.DiagBanking: **Pass**  
 Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
@@ -66,8 +65,7 @@ Chisel.Dense.AES: **Pass**
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -75,8 +73,7 @@ Chisel.Dense.FFT_Strided: **Pass**
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
-Chisel.Dense.GEMM_NCubed: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
@@ -142,32 +139,20 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit fe967336e0b6c1114f7d5c63f6ca3bf71f1f316c
-Merge: 9339ac0 63ab937
+commit 0fa550a740c2b1c2ffa3711873e95dee91f4e6df
+Merge: ea226f5 a269e46
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 9 23:09:35 2017 -0800
+Date:   Fri Nov 10 11:04:07 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 63ab937c4fa80a6ca4df6e131074fcffa3cf7802
+commit a269e46ef32f67d602a7785cee2c00e43ab1bffa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 9 23:09:17 2017 -0800
+Date:   Fri Nov 10 11:03:48 2017 -0800
 
-    add retime registers to break routing critical path to srams, maybe need to set it to 3 instead of 2 though in models. Fix bug with some apps reporting straight 0s on fpga (was overflow in the _trivial computation). Remove useless parallel in convoultion stdlib.
+    remove parallel to fix conv
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	spatial/core/src/spatial/stdlib/Convolution.scala
-M	spatial/core/src/spatial/transform/PipeMergerTransformer.scala
 ```
 
 Argon commit
@@ -208,4 +193,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-09_23-11-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- fe967 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
+Creation Time- 2017-11-10_11-04-30 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 0fa55 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
