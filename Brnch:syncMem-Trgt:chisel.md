@@ -1,5 +1,5 @@
 
-Time elapsed: 37 minutes, 44 seconds
+Time elapsed: 48 minutes, 35 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -65,7 +65,8 @@ Chisel.Dense.AES: **Pass**
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Convolutions: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -111,7 +112,7 @@ Chisel.Fixme.Backprop: **Pass**
 Chisel.Fixme.GatherStore: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.PageRank: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.ScatterGather: Fail [Execution]  
@@ -139,31 +140,44 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit f584a274e4e01d10bbab86956362d4f32ec0a076
-Merge: cf2afd8 a66efa5
+commit fe967336e0b6c1114f7d5c63f6ca3bf71f1f316c
+Merge: 9339ac0 63ab937
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 6 19:15:45 2017 -0800
+Date:   Thu Nov 9 23:09:35 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a66efa5b508eb06532bf93ccce7b5718327649c1
+commit 63ab937c4fa80a6ca4df6e131074fcffa3cf7802
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 6 19:14:33 2017 -0800
+Date:   Thu Nov 9 23:09:17 2017 -0800
 
-    fix dumb makefile typo
+    add retime registers to break routing critical path to srams, maybe need to set it to 3 instead of 2 though in models. Fix bug with some apps reporting straight 0s on fpga (was overflow in the _trivial computation). Remove useless parallel in convoultion stdlib.
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
+M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/stdlib/Convolution.scala
+M	spatial/core/src/spatial/transform/PipeMergerTransformer.scala
 ```
 
 Argon commit
 ```
-commit b7a2a81dd07bcafc2ae1f0c23ceaffe1cb6a5ec1
+commit e9811d4673ceec583d1636b9b2d896cb8a971523
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 6 18:36:41 2017 -0800
+Date:   Tue Nov 7 19:13:22 2017 -0800
 
-    add mem channel to streaminfo
+    add printer
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/core/Config.scala
 ```
 
 Virtualized commit
@@ -179,17 +193,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 479e973df710c4c89769b61ea5fef9c0a062e7d7
+commit c992e17dbad1ae23e78d09175ee7ec2db7ab4d37
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Oct 27 15:23:03 2017 -0700
+Date:   Thu Nov 9 23:07:14 2017 -0800
 
-    increase zynq timeout
+    nothing really changed
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-06_19-16-25 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- f584a | Argon- b7a2a | Virtualized- 1a5ad | Spatial-apps- 479e9
+Creation Time- 2017-11-09_23-11-57 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- fe967 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
