@@ -1,5 +1,5 @@
 
-Time elapsed: 26 minutes, 27 seconds
+Time elapsed: 48 minutes, 56 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -20,7 +20,8 @@ Chisel.Unit.ChangingCtrMax: **Pass**
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: **Pass**  
+Chisel.Unit.DiagBanking: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
@@ -65,7 +66,8 @@ Chisel.Dense.AES: **Pass**
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Convolutions: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -73,7 +75,8 @@ Chisel.Dense.FFT_Strided: **Pass**
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
-Chisel.Dense.GEMM_NCubed: **Pass**  
+Chisel.Dense.GEMM_NCubed: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
@@ -111,7 +114,7 @@ Chisel.Fixme.Backprop: **Pass**
 Chisel.Fixme.GatherStore: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.PageRank: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.ScatterGather: Fail [Execution]  
@@ -139,21 +142,32 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit e52499ecb1e9856c0b54cf3cfc1a136d313acc28
-Merge: b8b03a5 eb6677d
+commit fe967336e0b6c1114f7d5c63f6ca3bf71f1f316c
+Merge: 9339ac0 63ab937
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 8 14:39:45 2017 -0800
+Date:   Thu Nov 9 23:09:35 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit eb6677da4ed3b6347d53a64be0e7d6cb1eb754a0
+commit 63ab937c4fa80a6ca4df6e131074fcffa3cf7802
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 8 14:39:08 2017 -0800
+Date:   Thu Nov 9 23:09:17 2017 -0800
 
-    fix sort radix and lower regression mem
+    add retime registers to break routing critical path to srams, maybe need to set it to 3 instead of 2 though in models. Fix bug with some apps reporting straight 0s on fpga (was overflow in the _trivial computation). Remove useless parallel in convoultion stdlib.
 
 M	apps
-M	bin/synth_launcher.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/stdlib/Convolution.scala
+M	spatial/core/src/spatial/transform/PipeMergerTransformer.scala
 ```
 
 Argon commit
@@ -181,17 +195,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6239232d32da8406b63d285251384876b6742f47
+commit c992e17dbad1ae23e78d09175ee7ec2db7ab4d37
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 8 14:38:41 2017 -0800
+Date:   Thu Nov 9 23:07:14 2017 -0800
 
-    fix sort radix check
+    nothing really changed
 
-M	src/MachSuite.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-08_14-41-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- e5249 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 62392
+Creation Time- 2017-11-09_23-11-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- fe967 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
