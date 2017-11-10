@@ -1,5 +1,5 @@
 
-Time elapsed: 22 minutes, 17 seconds
+Time elapsed: 16 minutes, 46 seconds
 
 Flags: --sim
 
@@ -65,7 +65,8 @@ Scala.Dense.AES: **Pass**
 Scala.Dense.BasicBLAS: **Pass**  
 Scala.Dense.BTC: **Pass**  
 Scala.Dense.Convolution_FPGA: **Pass**  
-Scala.Dense.Convolutions: **Pass**  
+Scala.Dense.Convolutions: Indeterminate  
+↳&nbsp;&nbsp;Cause: Application did not report validation result.  
 Scala.Dense.Differentiator: **Pass**  
 Scala.Dense.DotProduct: **Pass**  
 Scala.Dense.EdgeDetector: **Pass**  
@@ -133,23 +134,32 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 9339ac047fafe6f76744bd402e268609c4560714
-Merge: e52499e ae069fd
+commit fe967336e0b6c1114f7d5c63f6ca3bf71f1f316c
+Merge: 9339ac0 63ab937
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 9 00:51:58 2017 -0800
+Date:   Thu Nov 9 23:09:35 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit ae069fda88006b598dc1cd7187d12c72aefe84c4
+commit 63ab937c4fa80a6ca4df6e131074fcffa3cf7802
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 9 00:45:45 2017 -0800
+Date:   Thu Nov 9 23:09:17 2017 -0800
 
-    updates
+    add retime registers to break routing critical path to srams, maybe need to set it to 3 instead of 2 though in models. Fix bug with some apps reporting straight 0s on fpga (was overflow in the _trivial computation). Remove useless parallel in convoultion stdlib.
 
-M	bin/synth_regression.sh
+M	apps
 M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	spatial/core/src/spatial/stdlib/Convolution.scala
+M	spatial/core/src/spatial/transform/PipeMergerTransformer.scala
 ```
 
 Argon commit
@@ -177,17 +187,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6239232d32da8406b63d285251384876b6742f47
+commit c992e17dbad1ae23e78d09175ee7ec2db7ab4d37
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 8 14:38:41 2017 -0800
+Date:   Thu Nov 9 23:07:14 2017 -0800
 
-    fix sort radix check
+    nothing really changed
 
-M	src/MachSuite.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-09_00-52-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 9339a | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 62392
+Creation Time- 2017-11-09_23-09-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- fe967 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
