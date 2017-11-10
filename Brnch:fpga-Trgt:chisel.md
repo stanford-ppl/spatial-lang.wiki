@@ -1,5 +1,5 @@
 
-Time elapsed: 32 minutes, 50 seconds
+Time elapsed: 20 minutes, 42 seconds
 
 Flags: --multifile=5 --synth
 
@@ -65,8 +65,7 @@ Chisel.Dense.AES: **Pass**
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -140,14 +139,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 6da319a8c255b053bbbcebe070cb18b864e5d92f
+commit a269e46ef32f67d602a7785cee2c00e43ab1bffa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 10 00:40:12 2017 -0800
+Date:   Fri Nov 10 11:03:48 2017 -0800
 
-    fix nonretimed apps and templates by not forcing sram retime of the output
+    remove parallel to fix conv
 
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/stdlib/Convolution.scala
 ```
 
 Argon commit
@@ -188,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-10_00-40-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 6da31 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
+Creation Time- 2017-11-10_11-03-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- a269e | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
