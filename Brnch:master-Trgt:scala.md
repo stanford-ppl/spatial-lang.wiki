@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 43 seconds
+Time elapsed: 16 minutes, 30 seconds
 
 Flags: --sim
 
@@ -65,7 +65,8 @@ Scala.Dense.AES: **Pass**
 Scala.Dense.BasicBLAS: **Pass**  
 Scala.Dense.BTC: **Pass**  
 Scala.Dense.Convolution_FPGA: **Pass**  
-Scala.Dense.Convolutions: **Pass**  
+Scala.Dense.Convolutions: Indeterminate  
+↳&nbsp;&nbsp;Cause: Application did not report validation result.  
 Scala.Dense.Differentiator: **Pass**  
 Scala.Dense.DotProduct: **Pass**  
 Scala.Dense.EdgeDetector: **Pass**  
@@ -90,8 +91,7 @@ Scala.Dense.SHA1: **Pass**
 Scala.Dense.SimpleRowStridedConv: **Pass**  
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
-Scala.Dense.Sort_Radix: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.Sort_Radix: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SW: **Pass**  
@@ -134,27 +134,46 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 728934e3d729306e7a41c086da550b77b48fbd43
-Merge: dfddd10 a714409
+commit eafd4092485e55910d493e1a741d564ac9754f71
+Merge: f9dffb3 fe96733
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 19:16:36 2017 -0800
+Date:   Thu Nov 9 23:12:43 2017 -0800
 
-    manual
+    Merge remote-tracking branch 'origin/pre-master'
 
-commit a71440989f9886e1b727022ebb18edc49838e877
+commit fe967336e0b6c1114f7d5c63f6ca3bf71f1f316c
+Merge: 9339ac0 63ab937
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 19:14:23 2017 -0800
+Date:   Thu Nov 9 23:09:35 2017 -0800
 
-    treegen update, slice register for retime on zynq, config printer, merge update
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/src/spatial/SpatialConfig.scala
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+commit 63ab937c4fa80a6ca4df6e131074fcffa3cf7802
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Nov 9 23:09:17 2017 -0800
+
+    add retime registers to break routing critical path to srams, maybe need to set it to 3 instead of 2 though in models. Fix bug with some apps reporting straight 0s on fpga (was overflow in the _trivial computation). Remove useless parallel in convoultion stdlib.
+
+M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/stdlib/Convolution.scala
 M	spatial/core/src/spatial/transform/PipeMergerTransformer.scala
+
+commit 9339ac047fafe6f76744bd402e268609c4560714
+Merge: e52499e ae069fd
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Nov 9 00:51:58 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
 ```
 
 Argon commit
@@ -189,17 +208,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 969f94a6f51546445d41cb44e1503648890b9e12
+commit c992e17dbad1ae23e78d09175ee7ec2db7ab4d37
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 15:38:00 2017 -0800
+Date:   Thu Nov 9 23:07:14 2017 -0800
 
-    add gold to sort
+    nothing really changed
 
-A	data/sort/sort_gold.csv
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-07_19-16-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 72893 | Argon- 133f6 | Virtualized- 1a5ad | Spatial-apps- 969f9
+Creation Time- 2017-11-09_23-12-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- eafd4 | Argon- 133f6 | Virtualized- 1a5ad | Spatial-apps- c992e
