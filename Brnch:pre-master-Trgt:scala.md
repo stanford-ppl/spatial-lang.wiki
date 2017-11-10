@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 25 seconds
+Time elapsed: 12 minutes, 39 seconds
 
 Flags: --sim
 
@@ -65,8 +65,7 @@ Scala.Dense.AES: **Pass**
 Scala.Dense.BasicBLAS: **Pass**  
 Scala.Dense.BTC: **Pass**  
 Scala.Dense.Convolution_FPGA: **Pass**  
-Scala.Dense.Convolutions: Indeterminate  
-↳&nbsp;&nbsp;Cause: Application did not report validation result.  
+Scala.Dense.Convolutions: **Pass**  
 Scala.Dense.Differentiator: **Pass**  
 Scala.Dense.DotProduct: **Pass**  
 Scala.Dense.EdgeDetector: **Pass**  
@@ -134,21 +133,20 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit ea226f51344b74863879491a44f955f82ff41a52
-Merge: e4935af 6da319a
+commit 0fa550a740c2b1c2ffa3711873e95dee91f4e6df
+Merge: ea226f5 a269e46
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 10 00:41:01 2017 -0800
+Date:   Fri Nov 10 11:04:07 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 6da319a8c255b053bbbcebe070cb18b864e5d92f
+commit a269e46ef32f67d602a7785cee2c00e43ab1bffa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 10 00:40:12 2017 -0800
+Date:   Fri Nov 10 11:03:48 2017 -0800
 
-    fix nonretimed apps and templates by not forcing sram retime of the output
+    remove parallel to fix conv
 
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/stdlib/Convolution.scala
 ```
 
 Argon commit
@@ -189,4 +187,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-10_00-42-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- ea226 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
+Creation Time- 2017-11-10_11-27-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 0fa55 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
