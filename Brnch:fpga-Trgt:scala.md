@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 41 seconds
+Time elapsed: 12 minutes, 47 seconds
 
 Flags: --sim
 
@@ -134,25 +134,14 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 63ab937c4fa80a6ca4df6e131074fcffa3cf7802
+commit 6da319a8c255b053bbbcebe070cb18b864e5d92f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 9 23:09:17 2017 -0800
+Date:   Fri Nov 10 00:40:12 2017 -0800
 
-    add retime registers to break routing critical path to srams, maybe need to set it to 3 instead of 2 though in models. Fix bug with some apps reporting straight 0s on fpga (was overflow in the _trivial computation). Remove useless parallel in convoultion stdlib.
+    fix nonretimed apps and templates by not forcing sram retime of the output
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/stdlib/Convolution.scala
-M	spatial/core/src/spatial/transform/PipeMergerTransformer.scala
 ```
 
 Argon commit
@@ -193,4 +182,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-09_23-09-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 63ab9 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
+Creation Time- 2017-11-10_00-40-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 6da31 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
