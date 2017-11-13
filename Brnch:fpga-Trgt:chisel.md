@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 42 seconds
+Time elapsed: 38 minutes, 20 seconds
 
 Flags: --multifile=5 --synth
 
@@ -71,7 +71,8 @@ Chisel.Dense.DotProduct: **Pass**
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: **Pass**  
+Chisel.Dense.GDA: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
@@ -139,13 +140,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit a269e46ef32f67d602a7785cee2c00e43ab1bffa
+commit 2f7e1f46e83ef63f02fd684e0cde123c660bd087
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 10 11:03:48 2017 -0800
+Date:   Mon Nov 13 13:26:30 2017 -0800
 
-    remove parallel to fix conv
+    add app updates
 
-M	spatial/core/src/spatial/stdlib/Convolution.scala
+M	apps
 ```
 
 Argon commit
@@ -173,12 +174,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c992e17dbad1ae23e78d09175ee7ec2db7ab4d37
+commit 163e9700184b0f87ca8098304bd7422ef33610d6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 9 23:07:14 2017 -0800
+Date:   Mon Nov 13 13:14:49 2017 -0800
 
-    nothing really changed
+    add changes
 
+M	src/Classics.scala
 M	src/UnitTests.scala
 ```
 
@@ -186,4 +188,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-10_11-03-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- a269e | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
+Creation Time- 2017-11-13_13-26-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 2f7e1 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 163e9
