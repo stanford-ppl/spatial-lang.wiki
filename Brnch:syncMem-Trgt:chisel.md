@@ -1,5 +1,5 @@
 
-Time elapsed: 38 minutes, 2 seconds
+Time elapsed: 47 minutes, 23 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -65,9 +65,7 @@ Chisel.Dense.AES: **Pass**
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-11-10_11-08-08.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/make.log  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -141,32 +139,31 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 0fa550a740c2b1c2ffa3711873e95dee91f4e6df
-Merge: ea226f5 a269e46
+commit 3df978fe75cad5797465d69e178df57458b962cd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 10 11:04:07 2017 -0800
+Date:   Fri Nov 17 13:14:02 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    auto merge
 
-commit a269e46ef32f67d602a7785cee2c00e43ab1bffa
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 10 11:03:48 2017 -0800
-
-    remove parallel to fix conv
-
-M	spatial/core/src/spatial/stdlib/Convolution.scala
+M	argon
 ```
 
 Argon commit
 ```
-commit e9811d4673ceec583d1636b9b2d896cb8a971523
+commit 7d0dc4dcaba1891c300b33ac9b626b7e43090e8c
+Merge: 5af8cc1 a5edf13
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 19:13:22 2017 -0800
+Date:   Fri Nov 17 13:13:56 2017 -0800
 
-    add printer
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit a5edf13edce6e1190b251d408afa91bc932746fb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Nov 17 13:11:13 2017 -0800
+
+    changes after deadline
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	core/src/argon/core/Config.scala
 ```
 
 Virtualized commit
@@ -182,12 +179,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c992e17dbad1ae23e78d09175ee7ec2db7ab4d37
+commit 163e9700184b0f87ca8098304bd7422ef33610d6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 9 23:07:14 2017 -0800
+Date:   Mon Nov 13 13:14:49 2017 -0800
 
-    nothing really changed
+    add changes
 
+M	src/Classics.scala
 M	src/UnitTests.scala
 ```
 
@@ -195,4 +193,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-10_11-08-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 0fa55 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- c992e
+Creation Time- 2017-11-17_13-15-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 3df97 | Argon- 7d0dc | Virtualized- 1a5ad | Spatial-apps- 163e9
