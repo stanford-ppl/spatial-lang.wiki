@@ -1,5 +1,5 @@
 
-Time elapsed: 35 minutes, 33 seconds
+Time elapsed: 32 minutes, 19 seconds
 
 Flags: --multifile=5 --synth
 
@@ -139,25 +139,31 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 2f7e1f46e83ef63f02fd684e0cde123c660bd087
+commit 3df978fe75cad5797465d69e178df57458b962cd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 13 13:26:30 2017 -0800
+Date:   Fri Nov 17 13:14:02 2017 -0800
 
-    add app updates
+    auto merge
 
-M	apps
+M	argon
 ```
 
 Argon commit
 ```
-commit e9811d4673ceec583d1636b9b2d896cb8a971523
+commit 7d0dc4dcaba1891c300b33ac9b626b7e43090e8c
+Merge: 5af8cc1 a5edf13
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 19:13:22 2017 -0800
+Date:   Fri Nov 17 13:13:56 2017 -0800
 
-    add printer
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit a5edf13edce6e1190b251d408afa91bc932746fb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Nov 17 13:11:13 2017 -0800
+
+    changes after deadline
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	core/src/argon/core/Config.scala
 ```
 
 Virtualized commit
@@ -187,4 +193,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-13_13-26-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 2f7e1 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 163e9
+Creation Time- 2017-11-17_13-14-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 3df97 | Argon- 7d0dc | Virtualized- 1a5ad | Spatial-apps- 163e9
