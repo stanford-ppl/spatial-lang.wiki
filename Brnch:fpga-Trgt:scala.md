@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 14 seconds
+Time elapsed: 16 minutes, 6 seconds
 
 Flags: --sim
 
@@ -133,25 +133,24 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 2f7e1f46e83ef63f02fd684e0cde123c660bd087
+commit fc0e388f1a9acd866a44489016f9055167a40fa4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 13 13:26:30 2017 -0800
+Date:   Fri Nov 17 13:12:20 2017 -0800
 
-    add app updates
+    update afster pldi deadline. Looking for broken things
 
-M	apps
+M	argon
 ```
 
 Argon commit
 ```
-commit e9811d4673ceec583d1636b9b2d896cb8a971523
+commit a5edf13edce6e1190b251d408afa91bc932746fb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 19:13:22 2017 -0800
+Date:   Fri Nov 17 13:11:13 2017 -0800
 
-    add printer
+    changes after deadline
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	core/src/argon/core/Config.scala
 ```
 
 Virtualized commit
@@ -181,4 +180,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-13_13-26-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 2f7e1 | Argon- e9811 | Virtualized- 1a5ad | Spatial-apps- 163e9
+Creation Time- 2017-11-17_13-12-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- fc0e3 | Argon- a5edf | Virtualized- 1a5ad | Spatial-apps- 163e9
