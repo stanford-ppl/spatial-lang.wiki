@@ -1,5 +1,5 @@
 
-Time elapsed: 30 minutes, 18 seconds
+Time elapsed: 20 minutes, 41 seconds
 
 Flags: --multifile=5 --synth
 
@@ -139,27 +139,7 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 72695cb7899647c38aea9ee2a93127e2fb3f5caf
-Merge: aa7e6da 0fa550a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 10 11:28:08 2017 -0800
 
-    Merge remote-tracking branch 'origin/pre-master'
-
-commit 0fa550a740c2b1c2ffa3711873e95dee91f4e6df
-Merge: ea226f5 a269e46
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 10 11:04:07 2017 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit a269e46ef32f67d602a7785cee2c00e43ab1bffa
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 10 11:03:48 2017 -0800
-
-    remove parallel to fix conv
-
-M	spatial/core/src/spatial/stdlib/Convolution.scala
 ```
 
 Argon commit
@@ -207,4 +187,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-10_11-28-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 72695 | Argon- 133f6 | Virtualized- 1a5ad | Spatial-apps- c992e
+Creation Time- 2017-11-20_17-25-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 4e5ba | Argon- 9edf3 | Virtualized- 1a5ad | Spatial-apps- 163e9
