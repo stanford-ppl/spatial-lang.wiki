@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 4 seconds
+Time elapsed: 17 minutes, 15 seconds
 
 Flags: --sim
 
@@ -133,31 +133,88 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 3df978fe75cad5797465d69e178df57458b962cd
+commit 8971b9473d116e954f08ada916898e43988e2cdb
+Merge: 3df978f 0db74db
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 17 13:14:02 2017 -0800
+Date:   Wed Nov 22 09:50:37 2017 -0800
 
-    auto merge
+    automerge
+
+commit 0db74db956c99a027dbb68b1bbf8ae43b4159e39
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 22 09:08:31 2017 -0800
+
+    minor changes to reg
+
+M	spatial/core/resources/chiselgen/app-level/report.py
+M	spatial/core/resources/chiselgen/app-level/scrape.sh
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+
+commit de1a57b833b2ff530ce183a803208161b5969cdc
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Tue Nov 21 14:57:53 2017 -0800
+
+    udpate regression scala
+
+M	apps
+
+commit 8cd7ee1ed60f102c929689d99c14266417eb0cd7
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Tue Nov 21 14:52:21 2017 -0800
+
+    add runtime regression to zynq
 
 M	argon
+A	spatial/core/resources/chiselgen/app-level/report.py
+M	spatial/core/resources/chiselgen/app-level/scrape.py
+M	spatial/core/resources/chiselgen/app-level/scrape.sh
+
+commit 383e3ff819c5f6a3c3f0b2737326bd2a7778842e
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Fri Nov 17 15:03:50 2017 -0800
+
+     fix booboo, forgot to overwrite 99M in zcu
+
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+
+commit 3178a74039fa2bf65ab9d49c874508cb1dbe4e47
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Fri Nov 17 14:50:55 2017 -0800
+
+    fix zcu things, programmatic clock rates, scrape zcu
+
+M	spatial/core/resources/chiselgen/app-level/scrape.py
+M	spatial/core/resources/chiselgen/app-level/scrape.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
 ```
 
 Argon commit
 ```
-commit 7d0dc4dcaba1891c300b33ac9b626b7e43090e8c
-Merge: 5af8cc1 a5edf13
+commit b2630a9b244d959ebaaca57e54da94a5139c6951
+Merge: 7d0dc4d 0f76530
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 17 13:13:56 2017 -0800
+Date:   Wed Nov 22 09:49:26 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a5edf13edce6e1190b251d408afa91bc932746fb
+commit 0f7653097837ef9ec8acab888b2a815f7e5518af
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Tue Nov 21 14:51:20 2017 -0800
+
+    add report.py for zynq regression
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit bcf7bcfdbe9b37a6583e8a31c99949fc56c237b9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 17 13:11:13 2017 -0800
+Date:   Mon Nov 20 22:30:28 2017 -0800
 
-    changes after deadline
+    string impl
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenString.scala
 ```
 
 Virtualized commit
@@ -173,18 +230,31 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 163e9700184b0f87ca8098304bd7422ef33610d6
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 13 13:14:49 2017 -0800
+commit 292dbe595de39aee69190be57c333982de5d76f5
+Merge: 2e196f1 d8c8817
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Tue Nov 21 14:57:28 2017 -0800
 
-    add changes
+    Merge branch 'regression' of https://github.com/stanford-ppl/spatial-apps into regression
 
-M	src/Classics.scala
-M	src/UnitTests.scala
+commit d8c8817a948c65b4a385dd5650caa8195662c6d6
+Merge: 8c676b2 163e970
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Nov 13 18:35:58 2017 -0800
+
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+
+commit 8c676b2e30c240ad4fad0eddf61fab871ca02fa1
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Nov 13 18:35:54 2017 -0800
+
+    Banking tests
+
+A	src/BankingTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-17_13-16-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 3df97 | Argon- 7d0dc | Virtualized- 1a5ad | Spatial-apps- 163e9
+Creation Time- 2017-11-22_09-53-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 8971b | Argon- b2630 | Virtualized- 1a5ad | Spatial-apps- 292db
