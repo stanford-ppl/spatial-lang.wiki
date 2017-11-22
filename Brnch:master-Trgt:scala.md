@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 40 seconds
+Time elapsed: 16 minutes, 22 seconds
 
 Flags: --sim
 
@@ -133,26 +133,24 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
+commit 06508df6a3f4bb284b9e419a9ea11e9b7d9e4a17
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 22 09:48:54 2017 -0800
 
+    update argon
+
+M	argon
 ```
 
 Argon commit
 ```
-commit 133f6da832aaee4bcbeb8cddeb60f506fae87d54
-Merge: d65dab0 e9811d4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 19:14:28 2017 -0800
+commit 0f7653097837ef9ec8acab888b2a815f7e5518af
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Tue Nov 21 14:51:20 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga'
+    add report.py for zynq regression
 
-commit e9811d4673ceec583d1636b9b2d896cb8a971523
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 7 19:13:22 2017 -0800
-
-    add printer
-
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-M	core/src/argon/core/Config.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -168,17 +166,31 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c992e17dbad1ae23e78d09175ee7ec2db7ab4d37
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Nov 9 23:07:14 2017 -0800
+commit 292dbe595de39aee69190be57c333982de5d76f5
+Merge: 2e196f1 d8c8817
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Tue Nov 21 14:57:28 2017 -0800
 
-    nothing really changed
+    Merge branch 'regression' of https://github.com/stanford-ppl/spatial-apps into regression
 
-M	src/UnitTests.scala
+commit d8c8817a948c65b4a385dd5650caa8195662c6d6
+Merge: 8c676b2 163e970
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Nov 13 18:35:58 2017 -0800
+
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+
+commit 8c676b2e30c240ad4fad0eddf61fab871ca02fa1
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Nov 13 18:35:54 2017 -0800
+
+    Banking tests
+
+A	src/BankingTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-20_17-25-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 4e5ba | Argon- 9edf3 | Virtualized- 1a5ad | Spatial-apps- 163e9
+Creation Time- 2017-11-22_09-48-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 06508 | Argon- 0f765 | Virtualized- 1a5ad | Spatial-apps- 292db
