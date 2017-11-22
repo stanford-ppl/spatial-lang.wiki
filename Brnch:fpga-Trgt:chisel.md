@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 0 seconds
+Time elapsed: 21 minutes, 20 seconds
 
 Flags: --multifile=5 --synth
 
@@ -111,7 +111,7 @@ Chisel.Fixme.Backprop: **Pass**
 Chisel.Fixme.GatherStore: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.PageRank: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.ScatterGather: Fail [Execution]  
@@ -139,24 +139,24 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit fc0e388f1a9acd866a44489016f9055167a40fa4
+commit f1574b93d48db207b44cdc7a9decf4e15e6e3251
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 17 13:12:20 2017 -0800
+Date:   Wed Nov 22 12:40:28 2017 -0800
 
-    update afster pldi deadline. Looking for broken things
+    dang missing ampersand screwed up regression on zynq
 
-M	argon
+M	spatial/core/resources/chiselgen/app-level/scrape.sh
 ```
 
 Argon commit
 ```
-commit a5edf13edce6e1190b251d408afa91bc932746fb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Nov 17 13:11:13 2017 -0800
+commit 0f7653097837ef9ec8acab888b2a815f7e5518af
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Tue Nov 21 14:51:20 2017 -0800
 
-    changes after deadline
+    add report.py for zynq regression
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -172,18 +172,31 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 163e9700184b0f87ca8098304bd7422ef33610d6
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 13 13:14:49 2017 -0800
+commit 292dbe595de39aee69190be57c333982de5d76f5
+Merge: 2e196f1 d8c8817
+Author: Matt Feldman <matt@pilot.ai>
+Date:   Tue Nov 21 14:57:28 2017 -0800
 
-    add changes
+    Merge branch 'regression' of https://github.com/stanford-ppl/spatial-apps into regression
 
-M	src/Classics.scala
-M	src/UnitTests.scala
+commit d8c8817a948c65b4a385dd5650caa8195662c6d6
+Merge: 8c676b2 163e970
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Nov 13 18:35:58 2017 -0800
+
+    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+
+commit 8c676b2e30c240ad4fad0eddf61fab871ca02fa1
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Mon Nov 13 18:35:54 2017 -0800
+
+    Banking tests
+
+A	src/BankingTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-17_13-12-25 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- fc0e3 | Argon- a5edf | Virtualized- 1a5ad | Spatial-apps- 163e9
+Creation Time- 2017-11-22_12-40-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f1574 | Argon- 0f765 | Virtualized- 1a5ad | Spatial-apps- 292db
