@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 14 seconds
+Time elapsed: 15 minutes, 43 seconds
 
 Flags: --sim
 
@@ -103,19 +103,19 @@ Scala.Dense.Viterbi: **Pass**
 
 Scala.Sparse.BFS_Bulk: **Pass**  
 Scala.Sparse.BFS_Queue: **Pass**  
+Scala.Sparse.GatherStore: **Pass**  
 Scala.Sparse.PageRank_Bulk: **Pass**  
+Scala.Sparse.PageRank: **Pass**  
+Scala.Sparse.ScatterGather: **Pass**  
+Scala.Sparse.SPMV_CRS: **Pass**  
+Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.GatherStore: **Pass**  
 Scala.Fixme.KMP: **Pass**  
-Scala.Fixme.PageRank: **Pass**  
-Scala.Fixme.ScatterGather: **Pass**  
-Scala.Fixme.SPMV_CRS: **Pass**  
 Scala.Fixme.SPMV_DumbPack: **Pass**  
-Scala.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -133,24 +133,25 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit f1574b93d48db207b44cdc7a9decf4e15e6e3251
+commit e5c1acef50f71d2c9f93c515a35413ab0ee390d2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 22 12:40:28 2017 -0800
+Date:   Sun Nov 26 14:41:28 2017 -0800
 
-    dang missing ampersand screwed up regression on zynq
+    update apps and files after scatgat merge
 
-M	spatial/core/resources/chiselgen/app-level/scrape.sh
+M	apps
+M	spatial/core/resources/files_list
 ```
 
 Argon commit
 ```
-commit 0f7653097837ef9ec8acab888b2a815f7e5518af
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Tue Nov 21 14:51:20 2017 -0800
+commit 16f6540f965a4aa4ca5495960d7ca7629663707b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Nov 25 22:05:24 2017 -0800
 
-    add report.py for zynq regression
+    fix to scattergather with no streams
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -166,31 +167,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 292dbe595de39aee69190be57c333982de5d76f5
-Merge: 2e196f1 d8c8817
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Tue Nov 21 14:57:28 2017 -0800
+commit 53177dd501d15773654b0ad7ceed66e39ed76930
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Nov 26 14:35:20 2017 -0800
 
-    Merge branch 'regression' of https://github.com/stanford-ppl/spatial-apps into regression
+    bring sparse apps back into regression, attempted to recreate bug #246 in unit test but realized it is only a bug when the numcols of the dram is not burst aligned
 
-commit d8c8817a948c65b4a385dd5650caa8195662c6d6
-Merge: 8c676b2 163e970
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Nov 13 18:35:58 2017 -0800
-
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
-
-commit 8c676b2e30c240ad4fad0eddf61fab871ca02fa1
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Nov 13 18:35:54 2017 -0800
-
-    Banking tests
-
-A	src/BankingTests.scala
+M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-22_12-40-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- f1574 | Argon- 0f765 | Virtualized- 1a5ad | Spatial-apps- 292db
+Creation Time- 2017-11-26_14-41-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e5c1a | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
