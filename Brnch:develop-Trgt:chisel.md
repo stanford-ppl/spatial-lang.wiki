@@ -1,5 +1,5 @@
 
-Time elapsed: 47 minutes, 49 seconds
+Time elapsed: 59 minutes, 20 seconds
 
 Flags: --multifile=5 --synth
 
@@ -103,20 +103,20 @@ Chisel.Dense.Viterbi: **Pass**
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
+Chisel.Sparse.GatherStore: **Pass**  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
+Chisel.Sparse.PageRank: **Pass**  
+Chisel.Sparse.ScatterGather: **Pass**  
+Chisel.Sparse.SPMV_CRS: **Pass**  
+Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
-Chisel.Fixme.GatherStore: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
-Chisel.Fixme.PageRank: **Pass**  
-Chisel.Fixme.ScatterGather: **Pass**  
-Chisel.Fixme.SPMV_CRS: **Pass**  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
-Chisel.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -134,52 +134,14 @@ Chisel.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 479b950230c6c71005723c4fb900e4d87245eb64
-Merge: 2f71f75 b70e228
+commit e5c1acef50f71d2c9f93c515a35413ab0ee390d2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Nov 25 22:06:47 2017 -0800
+Date:   Sun Nov 26 14:41:28 2017 -0800
 
-    Merge branch 'matthewvilim-scattergather' into develop
+    update apps and files after scatgat merge
 
-commit b70e2285df9803da5164060c077209ade78bf349
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Nov 25 22:05:42 2017 -0800
-
-    updated argon
-
-M	argon
-
-commit 9b0b640108e6d53935d1623648300a0034d0bab2
-Author: Matthew Vilim <mvilim@stanford.edu>
-Date:   Thu Nov 23 18:37:11 2017 -0800
-
-    Added scatter/gather support in Fringe
-
-M	argon
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-D	spatial/core/resources/chiselgen/template-level/fringeHW/CoalescingCache.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Crossbar.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FF.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
-D	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiterWidthConvert.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOCore.scala
-A	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOWidthConvert.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-A	spatial/core/resources/chiselgen/template-level/fringeHW/GatherBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
-A	spatial/core/resources/chiselgen/template-level/fringeHW/ScatterBuffer.scala
-D	spatial/core/resources/chiselgen/template-level/fringeHW/WidthConverterFIFO.scala
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	apps
 M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
@@ -206,31 +168,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 292dbe595de39aee69190be57c333982de5d76f5
-Merge: 2e196f1 d8c8817
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Tue Nov 21 14:57:28 2017 -0800
+commit 53177dd501d15773654b0ad7ceed66e39ed76930
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Nov 26 14:35:20 2017 -0800
 
-    Merge branch 'regression' of https://github.com/stanford-ppl/spatial-apps into regression
+    bring sparse apps back into regression, attempted to recreate bug #246 in unit test but realized it is only a bug when the numcols of the dram is not burst aligned
 
-commit d8c8817a948c65b4a385dd5650caa8195662c6d6
-Merge: 8c676b2 163e970
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Nov 13 18:35:58 2017 -0800
-
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
-
-commit 8c676b2e30c240ad4fad0eddf61fab871ca02fa1
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Nov 13 18:35:54 2017 -0800
-
-    Banking tests
-
-A	src/BankingTests.scala
+M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-25_22-07-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 479b9 | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 292db
+Creation Time- 2017-11-26_14-41-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- e5c1a | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
