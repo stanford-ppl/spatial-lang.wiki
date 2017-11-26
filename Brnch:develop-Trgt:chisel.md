@@ -1,5 +1,5 @@
 
-Time elapsed: 32 minutes, 59 seconds
+Time elapsed: 47 minutes, 49 seconds
 
 Flags: --multifile=5 --synth
 
@@ -108,20 +108,15 @@ Chisel.Sparse.PageRank_Bulk: **Pass**
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
-Chisel.Fixme.GatherStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+Chisel.Fixme.GatherStore: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.ScatterGather: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+Chisel.Fixme.PageRank: **Pass**  
+Chisel.Fixme.ScatterGather: **Pass**  
+Chisel.Fixme.SPMV_CRS: **Pass**  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_ELL: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -139,54 +134,63 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 54d2c3d8c0f545a3cc2ec697d9817fac29876cb4
-Merge: 8971b94 f1574b9
+commit 479b950230c6c71005723c4fb900e4d87245eb64
+Merge: 2f71f75 b70e228
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 22 12:41:01 2017 -0800
+Date:   Sat Nov 25 22:06:47 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    Merge branch 'matthewvilim-scattergather' into develop
 
-commit f1574b93d48db207b44cdc7a9decf4e15e6e3251
+commit b70e2285df9803da5164060c077209ade78bf349
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 22 12:40:28 2017 -0800
+Date:   Sat Nov 25 22:05:42 2017 -0800
 
-    dang missing ampersand screwed up regression on zynq
+    updated argon
 
-M	spatial/core/resources/chiselgen/app-level/scrape.sh
+M	argon
 
-commit 2e6f16e3163661a01c7ff5da0ad3abcab55002d8
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 22 10:12:47 2017 -0800
+commit 9b0b640108e6d53935d1623648300a0034d0bab2
+Author: Matthew Vilim <mvilim@stanford.edu>
+Date:   Thu Nov 23 18:37:11 2017 -0800
 
-     add bootgen to path
+    Added scatter/gather support in Fringe
 
-M	bin/synth_regression.sh
+M	argon
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+D	spatial/core/resources/chiselgen/template-level/fringeHW/CoalescingCache.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Crossbar.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FF.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
+D	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiterWidthConvert.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOCore.scala
+A	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOWidthConvert.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+A	spatial/core/resources/chiselgen/template-level/fringeHW/GatherBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
+A	spatial/core/resources/chiselgen/template-level/fringeHW/ScatterBuffer.scala
+D	spatial/core/resources/chiselgen/template-level/fringeHW/WidthConverterFIFO.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
 ```
-commit b2630a9b244d959ebaaca57e54da94a5139c6951
-Merge: 7d0dc4d 0f76530
+commit 16f6540f965a4aa4ca5495960d7ca7629663707b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 22 09:49:26 2017 -0800
+Date:   Sat Nov 25 22:05:24 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    fix to scattergather with no streams
 
-commit 0f7653097837ef9ec8acab888b2a815f7e5518af
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Tue Nov 21 14:51:20 2017 -0800
-
-    add report.py for zynq regression
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit bcf7bcfdbe9b37a6583e8a31c99949fc56c237b9
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 20 22:30:28 2017 -0800
-
-    string impl
-
-M	core/src/argon/codegen/chiselgen/ChiselGenString.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -229,4 +233,4 @@ A	src/BankingTests.scala
 
 
 
-Creation Time- 2017-11-22_12-41-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 54d2c | Argon- b2630 | Virtualized- 1a5ad | Spatial-apps- 292db
+Creation Time- 2017-11-25_22-07-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 479b9 | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 292db
