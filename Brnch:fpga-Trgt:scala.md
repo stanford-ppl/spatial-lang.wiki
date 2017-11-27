@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 41 seconds
+Time elapsed: 15 minutes, 26 seconds
 
 Flags: --sim
 
@@ -181,4 +181,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-26_14-42-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- e5c1a | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
+Creation Time- 2017-11-26_14-42-38 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e5c1a | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
