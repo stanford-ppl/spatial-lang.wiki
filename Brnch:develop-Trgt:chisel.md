@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 20 seconds
+Time elapsed: 49 minutes, 25 seconds
 
 Flags: --multifile=5 --synth
 
@@ -81,7 +81,9 @@ Chisel.Dense.Kmeans: **Pass**
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
-Chisel.Dense.MD_KNN: **Pass**  
+Chisel.Dense.MD_KNN: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-11-26_14-44-09.chisel.all/spatial-lang/logs/Chisel/Dense/MD_KNN/make.log  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
@@ -182,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-26_14-41-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- e5c1a | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
+Creation Time- 2017-11-26_14-44-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- e5c1a | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
