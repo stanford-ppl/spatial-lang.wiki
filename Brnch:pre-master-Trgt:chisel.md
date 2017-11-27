@@ -1,5 +1,5 @@
 
-Time elapsed: 34 minutes, 19 seconds
+Time elapsed: 21 minutes, 43 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -103,24 +103,24 @@ Chisel.Dense.Viterbi: **Pass**
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
+Chisel.Sparse.GatherStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
+Chisel.Sparse.PageRank: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+Chisel.Sparse.ScatterGather: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+Chisel.Sparse.SPMV_CRS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+Chisel.Sparse.SPMV_ELL: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
-Chisel.Fixme.GatherStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.ScatterGather: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_ELL: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 
 
@@ -139,62 +139,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 8971b9473d116e954f08ada916898e43988e2cdb
-Merge: 3df978f 0db74db
+commit 828722b0d670e4632c72fcf62d6737d2eff66a7f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 22 09:50:37 2017 -0800
+Date:   Sun Nov 26 14:45:38 2017 -0800
 
-    automerge
-
-commit 0db74db956c99a027dbb68b1bbf8ae43b4159e39
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 22 09:08:31 2017 -0800
-
-    minor changes to reg
-
-M	spatial/core/resources/chiselgen/app-level/report.py
-M	spatial/core/resources/chiselgen/app-level/scrape.sh
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-
-commit de1a57b833b2ff530ce183a803208161b5969cdc
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Tue Nov 21 14:57:53 2017 -0800
-
-    udpate regression scala
+    auto merge
 
 M	apps
-
-commit 8cd7ee1ed60f102c929689d99c14266417eb0cd7
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Tue Nov 21 14:52:21 2017 -0800
-
-    add runtime regression to zynq
-
-M	argon
-A	spatial/core/resources/chiselgen/app-level/report.py
-M	spatial/core/resources/chiselgen/app-level/scrape.py
-M	spatial/core/resources/chiselgen/app-level/scrape.sh
-
-commit 383e3ff819c5f6a3c3f0b2737326bd2a7778842e
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Fri Nov 17 15:03:50 2017 -0800
-
-     fix booboo, forgot to overwrite 99M in zcu
-
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
-
-commit 3178a74039fa2bf65ab9d49c874508cb1dbe4e47
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Fri Nov 17 14:50:55 2017 -0800
-
-    fix zcu things, programmatic clock rates, scrape zcu
-
-M	spatial/core/resources/chiselgen/app-level/scrape.py
-M	spatial/core/resources/chiselgen/app-level/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
 ```
 
 Argon commit
@@ -236,31 +187,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 292dbe595de39aee69190be57c333982de5d76f5
-Merge: 2e196f1 d8c8817
-Author: Matt Feldman <matt@pilot.ai>
-Date:   Tue Nov 21 14:57:28 2017 -0800
+commit 53177dd501d15773654b0ad7ceed66e39ed76930
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Nov 26 14:35:20 2017 -0800
 
-    Merge branch 'regression' of https://github.com/stanford-ppl/spatial-apps into regression
+    bring sparse apps back into regression, attempted to recreate bug #246 in unit test but realized it is only a bug when the numcols of the dram is not burst aligned
 
-commit d8c8817a948c65b4a385dd5650caa8195662c6d6
-Merge: 8c676b2 163e970
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Nov 13 18:35:58 2017 -0800
-
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
-
-commit 8c676b2e30c240ad4fad0eddf61fab871ca02fa1
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Nov 13 18:35:54 2017 -0800
-
-    Banking tests
-
-A	src/BankingTests.scala
+M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-22_09-53-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 8971b | Argon- b2630 | Virtualized- 1a5ad | Spatial-apps- 292db
+Creation Time- 2017-11-26_14-45-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 82872 | Argon- b2630 | Virtualized- 1a5ad | Spatial-apps- 53177
