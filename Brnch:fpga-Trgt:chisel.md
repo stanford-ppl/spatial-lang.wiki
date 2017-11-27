@@ -1,5 +1,5 @@
 
-Time elapsed: 50 minutes, 19 seconds
+Time elapsed: 49 minutes, 17 seconds
 
 Flags: --multifile=5 --synth
 
@@ -72,7 +72,8 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: **Pass**  
+Chisel.Dense.GEMM_Blocked: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -88,13 +89,11 @@ Chisel.Dense.SGD_minibatch: **Pass**
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
-Chisel.Dense.Sobel: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
@@ -116,7 +115,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -136,16 +135,15 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 9fc57d18412966055ca5e34a9a702219b1a75955
+commit ce8ef9ed71e48607c96f7f736b6d50fc6cac2c44
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Nov 26 21:59:18 2017 -0800
+Date:   Mon Nov 27 11:25:10 2017 -0800
 
-    squeeze more performance out of sequential and metapipes, awaiting regression. Shoudl compare runtimes in this commit and previous commit, and also some commit way back in the day when things like rstCtr were set to 3 or something to see if this really hepls
+    tighten up buffer swap logic to fix sobel and stencil3d where there was a metapipe stage with a switchcase whose else was empty and the done/enable came at teh same time and broke the swap logic
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
+M	apps
 M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -172,13 +170,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 53177dd501d15773654b0ad7ceed66e39ed76930
+commit 59dbccdd6cd4775d2b3cd349bc5de0f24cae7c38
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Nov 26 14:35:20 2017 -0800
+Date:   Mon Nov 27 11:24:34 2017 -0800
 
-    bring sparse apps back into regression, attempted to recreate bug #246 in unit test but realized it is only a bug when the numcols of the dram is not burst aligned
+    make souble faster and add untracked test for debugging efficiency
 
-M	src/Regression.scala
+M	src/Classics.scala
 M	src/UnitTests.scala
 ```
 
@@ -186,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-26_21-59-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 9fc57 | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
+Creation Time- 2017-11-27_11-25-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- ce8ef | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 59dbc
