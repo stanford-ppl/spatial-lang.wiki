@@ -1,5 +1,5 @@
 
-Time elapsed: 49 minutes, 31 seconds
+Time elapsed: 49 minutes, 17 seconds
 
 Flags: --multifile=5 --synth
 
@@ -114,7 +114,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -182,4 +182,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-26_14-41-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- e5c1a | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
+Creation Time- 2017-11-26_14-42-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- e5c1a | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
