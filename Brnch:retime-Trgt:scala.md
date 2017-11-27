@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 27 seconds
+Time elapsed: 12 minutes, 15 seconds
 
 Flags: --sim
 
@@ -133,14 +133,15 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit e5c1acef50f71d2c9f93c515a35413ab0ee390d2
+commit ce8ef9ed71e48607c96f7f736b6d50fc6cac2c44
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Nov 26 14:41:28 2017 -0800
+Date:   Mon Nov 27 11:25:10 2017 -0800
 
-    update apps and files after scatgat merge
+    tighten up buffer swap logic to fix sobel and stencil3d where there was a metapipe stage with a switchcase whose else was empty and the done/enable came at teh same time and broke the swap logic
 
 M	apps
-M	spatial/core/resources/files_list
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
 ```
 
 Argon commit
@@ -167,13 +168,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 53177dd501d15773654b0ad7ceed66e39ed76930
+commit 59dbccdd6cd4775d2b3cd349bc5de0f24cae7c38
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Nov 26 14:35:20 2017 -0800
+Date:   Mon Nov 27 11:24:34 2017 -0800
 
-    bring sparse apps back into regression, attempted to recreate bug #246 in unit test but realized it is only a bug when the numcols of the dram is not burst aligned
+    make souble faster and add untracked test for debugging efficiency
 
-M	src/Regression.scala
+M	src/Classics.scala
 M	src/UnitTests.scala
 ```
 
@@ -181,4 +182,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-26_14-45-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- e5c1a | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
+Creation Time- 2017-11-27_11-27-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ce8ef | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 59dbc
