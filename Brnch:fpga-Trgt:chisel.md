@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 3 seconds
+Time elapsed: 50 minutes, 19 seconds
 
 Flags: --multifile=5 --synth
 
@@ -88,11 +88,13 @@ Chisel.Dense.SGD_minibatch: **Pass**
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
-Chisel.Dense.Sobel: **Pass**  
+Chisel.Dense.Sobel: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: **Pass**  
+Chisel.Dense.Stencil3D: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
@@ -134,14 +136,16 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit e5c1acef50f71d2c9f93c515a35413ab0ee390d2
+commit 9fc57d18412966055ca5e34a9a702219b1a75955
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Nov 26 14:41:28 2017 -0800
+Date:   Sun Nov 26 21:59:18 2017 -0800
 
-    update apps and files after scatgat merge
+    squeeze more performance out of sequential and metapipes, awaiting regression. Shoudl compare runtimes in this commit and previous commit, and also some commit way back in the day when things like rstCtr were set to 3 or something to see if this really hepls
 
-M	apps
-M	spatial/core/resources/files_list
+M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -182,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-26_14-42-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e5c1a | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
+Creation Time- 2017-11-26_21-59-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 9fc57 | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 53177
