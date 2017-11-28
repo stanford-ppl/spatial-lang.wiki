@@ -1,5 +1,5 @@
 
-Time elapsed: 49 minutes, 17 seconds
+Time elapsed: 49 minutes, 35 seconds
 
 Flags: --multifile=5 --synth
 
@@ -72,8 +72,7 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -115,7 +114,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -135,15 +134,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit ce8ef9ed71e48607c96f7f736b6d50fc6cac2c44
+commit d4941bbf6148fad0611084768046518f5f5f2d5f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 27 11:25:10 2017 -0800
+Date:   Mon Nov 27 16:31:56 2017 -0800
 
-    tighten up buffer swap logic to fix sobel and stencil3d where there was a metapipe stage with a switchcase whose else was empty and the done/enable came at teh same time and broke the swap logic
+    fix zynq bug
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
 ```
 
 Argon commit
@@ -184,4 +181,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-27_11-25-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- ce8ef | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 59dbc
+Creation Time- 2017-11-27_17-52-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- d4941 | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 59dbc
