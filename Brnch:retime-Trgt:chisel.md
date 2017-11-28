@@ -1,5 +1,5 @@
 
-Time elapsed: 50 minutes, 27 seconds
+Time elapsed: 49 minutes, 32 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -31,9 +31,7 @@ Chisel.Unit.FixPtMem: **Pass**
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LUTTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-11-27_11-27-27.chisel.all/spatial-lang/logs/Chisel/Unit/LUTTest/make.log  
+Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
@@ -138,15 +136,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit ce8ef9ed71e48607c96f7f736b6d50fc6cac2c44
+commit d4941bbf6148fad0611084768046518f5f5f2d5f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 27 11:25:10 2017 -0800
+Date:   Mon Nov 27 16:31:56 2017 -0800
 
-    tighten up buffer swap logic to fix sobel and stencil3d where there was a metapipe stage with a switchcase whose else was empty and the done/enable came at teh same time and broke the swap logic
+    fix zynq bug
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
 ```
 
 Argon commit
@@ -187,4 +183,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-27_11-27-27 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ce8ef | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 59dbc
+Creation Time- 2017-11-27_20-25-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- d4941 | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 59dbc
