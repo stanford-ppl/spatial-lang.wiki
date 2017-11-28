@@ -1,5 +1,5 @@
 
-Time elapsed: 3 minutes, 59 seconds
+Time elapsed: 3 minutes, 53 seconds
 
 
 Results
@@ -81,4 +81,4 @@ A	LICENSE
 
 
 
-Creation Time- 2017-11-28_08-51-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 48225 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 769ad
+Creation Time- 2017-11-28_10-21-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 48225 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 769ad
