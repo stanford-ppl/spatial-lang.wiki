@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 18 seconds
+Time elapsed: 15 minutes, 41 seconds
 
 Flags: --sim
 
@@ -133,24 +133,33 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit d4941bbf6148fad0611084768046518f5f5f2d5f
+commit 05983a57f93761895ffe9d61ed3386f313a84d8c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 27 16:31:56 2017 -0800
+Date:   Tue Nov 28 08:51:08 2017 -0800
 
-    fix zynq bug
+    move par nodes to more logical files. Add statistics printers
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
+M	argon
+M	spatial/core/resources/chiselgen/app-level/Makefile
+A	spatial/core/resources/chiselgen/app-level/stats.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 16f6540f965a4aa4ca5495960d7ca7629663707b
+commit 641b85cbcf2c69e15398fd8edb2e9a16e152e67c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Nov 25 22:05:24 2017 -0800
+Date:   Tue Nov 28 07:54:04 2017 -0800
 
-    fix to scattergather with no streams
+    add stats tracker.  Need to move scripts to their own folder soon
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -180,4 +189,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-27_17-52-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- d4941 | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 59dbc
+Creation Time- 2017-11-28_08-51-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 05983 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 59dbc
