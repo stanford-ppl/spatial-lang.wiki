@@ -1,5 +1,5 @@
 
-Time elapsed: 4 minutes, 5 seconds
+Time elapsed: 4 minutes, 11 seconds
 
 
 Results
@@ -35,13 +35,20 @@ Results
 
 Spatial commit
 ```
-commit 4822570e7555274377ba4f7daefab8e0661301ba
+commit bcf180cb515ea0100468598c70be8a8721e702e6
+Merge: 4822570 b1af043
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 08:51:29 2017 -0800
+Date:   Tue Nov 28 13:11:51 2017 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	apps
+commit b1af0432d8f9b1ecf79a32a250635d6c6673054c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Nov 28 13:10:58 2017 -0800
+
+    fix empty stats bug
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -81,4 +88,4 @@ A	LICENSE
 
 
 
-Creation Time- 2017-11-28_10-21-34 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 48225 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 769ad
+Creation Time- 2017-11-28_13-11-55 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- bcf18 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 769ad
