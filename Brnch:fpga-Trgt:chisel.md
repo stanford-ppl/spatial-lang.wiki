@@ -1,5 +1,5 @@
 
-Time elapsed: 49 minutes, 35 seconds
+Time elapsed: 48 minutes, 41 seconds
 
 Flags: --multifile=5 --synth
 
@@ -19,16 +19,22 @@ Chisel.Unit.BubbledWriteTest: **Pass**
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
-Chisel.Unit.DeviceMemcpy: **Pass**  
+Chisel.Unit.DeviceMemcpy: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.UnsupportedOperationException: empty.max  
+↳&nbsp;&nbsp;&nbsp;&nbsp;empty.max  
 Chisel.Unit.DiagBanking: **Pass**  
 Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: **Pass**  
+Chisel.Unit.FixPtInOutArg: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.UnsupportedOperationException: empty.max  
+↳&nbsp;&nbsp;&nbsp;&nbsp;empty.max  
 Chisel.Unit.FixPtMem: **Pass**  
-Chisel.Unit.FloatBasics: **Pass**  
+Chisel.Unit.FloatBasics: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.UnsupportedOperationException: empty.max  
+↳&nbsp;&nbsp;&nbsp;&nbsp;empty.max  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
@@ -114,7 +120,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -134,24 +140,33 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit d4941bbf6148fad0611084768046518f5f5f2d5f
+commit 05983a57f93761895ffe9d61ed3386f313a84d8c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 27 16:31:56 2017 -0800
+Date:   Tue Nov 28 08:51:08 2017 -0800
 
-    fix zynq bug
+    move par nodes to more logical files. Add statistics printers
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
+M	argon
+M	spatial/core/resources/chiselgen/app-level/Makefile
+A	spatial/core/resources/chiselgen/app-level/stats.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
 ```
-commit 16f6540f965a4aa4ca5495960d7ca7629663707b
+commit 641b85cbcf2c69e15398fd8edb2e9a16e152e67c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Nov 25 22:05:24 2017 -0800
+Date:   Tue Nov 28 07:54:04 2017 -0800
 
-    fix to scattergather with no streams
+    add stats tracker.  Need to move scripts to their own folder soon
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -181,4 +196,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-27_17-52-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- d4941 | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 59dbc
+Creation Time- 2017-11-28_08-51-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 05983 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 59dbc
