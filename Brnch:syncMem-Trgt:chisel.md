@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 59 seconds
+Time elapsed: 66 minutes, 26 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -136,15 +136,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit ce8ef9ed71e48607c96f7f736b6d50fc6cac2c44
+commit d4941bbf6148fad0611084768046518f5f5f2d5f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 27 11:25:10 2017 -0800
+Date:   Mon Nov 27 16:31:56 2017 -0800
 
-    tighten up buffer swap logic to fix sobel and stencil3d where there was a metapipe stage with a switchcase whose else was empty and the done/enable came at teh same time and broke the swap logic
+    fix zynq bug
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
 ```
 
 Argon commit
@@ -185,4 +183,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-27_11-27-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- ce8ef | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 59dbc
+Creation Time- 2017-11-27_20-41-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- d4941 | Argon- 16f65 | Virtualized- 1a5ad | Spatial-apps- 59dbc
