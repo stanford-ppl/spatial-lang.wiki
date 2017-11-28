@@ -1,5 +1,5 @@
 
-Time elapsed: 26 minutes, 40 seconds
+Time elapsed: 49 minutes, 34 seconds
 
 Flags: --multifile=5 --synth
 
@@ -19,22 +19,16 @@ Chisel.Unit.BubbledWriteTest: **Pass**
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
-Chisel.Unit.DeviceMemcpy: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.UnsupportedOperationException: empty.max  
-↳&nbsp;&nbsp;&nbsp;&nbsp;empty.max  
+Chisel.Unit.DeviceMemcpy: **Pass**  
 Chisel.Unit.DiagBanking: **Pass**  
 Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.UnsupportedOperationException: empty.max  
-↳&nbsp;&nbsp;&nbsp;&nbsp;empty.max  
+Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
-Chisel.Unit.FloatBasics: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.UnsupportedOperationException: empty.max  
-↳&nbsp;&nbsp;&nbsp;&nbsp;empty.max  
+Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
@@ -121,8 +115,8 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_DumbPack: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
 
 ***
@@ -140,22 +134,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Validation]
 
 Spatial commit
 ```
-commit 05983a57f93761895ffe9d61ed3386f313a84d8c
+commit b1af0432d8f9b1ecf79a32a250635d6c6673054c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 08:51:08 2017 -0800
+Date:   Tue Nov 28 13:10:58 2017 -0800
 
-    move par nodes to more logical files. Add statistics printers
+    fix empty stats bug
 
-M	argon
-M	spatial/core/resources/chiselgen/app-level/Makefile
-A	spatial/core/resources/chiselgen/app-level/stats.sh
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -196,4 +181,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-28_10-21-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 05983 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 59dbc
+Creation Time- 2017-11-28_13-11-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- b1af0 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 59dbc
