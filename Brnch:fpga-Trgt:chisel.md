@@ -1,5 +1,5 @@
 
-Time elapsed: 49 minutes, 34 seconds
+Time elapsed: 36 minutes, 29 seconds
 
 Flags: --multifile=5 --synth
 
@@ -29,6 +29,7 @@ Chisel.Unit.FifoStackFSM: **Pass**
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
+Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
@@ -114,9 +115,9 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+Chisel.Fixme.SPMV_DumbPack: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 
 
 ***
@@ -134,13 +135,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit b1af0432d8f9b1ecf79a32a250635d6c6673054c
+commit 8e05448609d62f0ff4ebd06022b9a0695290cadb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 13:10:58 2017 -0800
+Date:   Wed Nov 29 10:05:06 2017 -0800
 
-    fix empty stats bug
+    fix spmv_crs retimed
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps
 ```
 
 Argon commit
@@ -167,13 +168,14 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 59dbccdd6cd4775d2b3cd349bc5de0f24cae7c38
+commit db60d18000e29fe9ddeb7c0620e59dbc334d1111
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 27 11:24:34 2017 -0800
+Date:   Wed Nov 29 10:04:53 2017 -0800
 
-    make souble faster and add untracked test for debugging efficiency
+    update bug #244 test, temp fix to spmv_crs to bypass this bug
 
-M	src/Classics.scala
+M	src/MachSuite.scala
+M	src/Regression.scala
 M	src/UnitTests.scala
 ```
 
@@ -181,4 +183,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-28_13-11-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- b1af0 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 59dbc
+Creation Time- 2017-11-29_10-05-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 8e054 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
