@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 50 seconds
+Time elapsed: 51 minutes, 16 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -29,6 +29,7 @@ Chisel.Unit.FifoStackFSM: **Pass**
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
+Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
@@ -134,75 +135,27 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 8d08ab7b24f3cff8fd04071d56a40501fe4127cd
-Merge: 27766fa bf8172a
+commit 479e18c7ee071a3669728b4a32f3e9595037836c
+Merge: 8d08ab7 c0acfe6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 17:49:36 2017 -0800
+Date:   Wed Nov 29 10:08:24 2017 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit bf8172acf200a96dcfb3abd46df80bd98930f91b
-Merge: bcf180c cec010f
+commit c0acfe62080ede9db966c1d482a03ad781718ebb
+Merge: bf8172a 8e05448
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 17:36:07 2017 -0800
+Date:   Wed Nov 29 10:05:30 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit cec010f6511c6516b308c97eb53c34b63b8ee8ea
+commit 8e05448609d62f0ff4ebd06022b9a0695290cadb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 17:35:58 2017 -0800
+Date:   Wed Nov 29 10:05:06 2017 -0800
 
-    update apps
+    fix spmv_crs retimed
 
 M	apps
-
-commit bcf180cb515ea0100468598c70be8a8721e702e6
-Merge: 4822570 b1af043
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 13:11:51 2017 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit b1af0432d8f9b1ecf79a32a250635d6c6673054c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 13:10:58 2017 -0800
-
-    fix empty stats bug
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 4822570e7555274377ba4f7daefab8e0661301ba
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 08:51:29 2017 -0800
-
-    auto merge
-
-M	apps
-
-commit 05983a57f93761895ffe9d61ed3386f313a84d8c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 08:51:08 2017 -0800
-
-    move par nodes to more logical files. Add statistics printers
-
-M	argon
-M	spatial/core/resources/chiselgen/app-level/Makefile
-A	spatial/core/resources/chiselgen/app-level/stats.sh
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit d4941bbf6148fad0611084768046518f5f5f2d5f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 27 16:31:56 2017 -0800
-
-    fix zynq bug
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
 ```
 
 Argon commit
@@ -229,17 +182,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 769ad91fa2407b8a74baed995b458899e0b889c7
+commit db60d18000e29fe9ddeb7c0620e59dbc334d1111
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 08:40:05 2017 -0800
+Date:   Wed Nov 29 10:04:53 2017 -0800
 
-    add stats scraper to regression
+    update bug #244 test, temp fix to spmv_crs to bypass this bug
 
+M	src/MachSuite.scala
 M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-28_17-49-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 8d08a | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 769ad
+Creation Time- 2017-11-29_10-08-28 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 479e1 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
