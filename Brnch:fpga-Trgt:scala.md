@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 58 seconds
+Time elapsed: 15 minutes, 50 seconds
 
 Flags: --sim
 
@@ -29,6 +29,7 @@ Scala.Unit.FifoStackFSM: **Pass**
 Scala.Unit.FixPtInOutArg: **Pass**  
 Scala.Unit.FixPtMem: **Pass**  
 Scala.Unit.FloatBasics: **Pass**  
+Scala.Unit.IndirectLoad: **Pass**  
 Scala.Unit.InOutArg: **Pass**  
 Scala.Unit.LaneMaskPar: **Pass**  
 Scala.Unit.LUTTest: **Pass**  
@@ -133,13 +134,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit b1af0432d8f9b1ecf79a32a250635d6c6673054c
+commit 8e05448609d62f0ff4ebd06022b9a0695290cadb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 13:10:58 2017 -0800
+Date:   Wed Nov 29 10:05:06 2017 -0800
 
-    fix empty stats bug
+    fix spmv_crs retimed
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	apps
 ```
 
 Argon commit
@@ -166,13 +167,14 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 59dbccdd6cd4775d2b3cd349bc5de0f24cae7c38
+commit db60d18000e29fe9ddeb7c0620e59dbc334d1111
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Nov 27 11:24:34 2017 -0800
+Date:   Wed Nov 29 10:04:53 2017 -0800
 
-    make souble faster and add untracked test for debugging efficiency
+    update bug #244 test, temp fix to spmv_crs to bypass this bug
 
-M	src/Classics.scala
+M	src/MachSuite.scala
+M	src/Regression.scala
 M	src/UnitTests.scala
 ```
 
@@ -180,4 +182,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-28_13-11-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- b1af0 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 59dbc
+Creation Time- 2017-11-29_10-05-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 8e054 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
