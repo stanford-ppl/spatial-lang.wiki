@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 23 seconds
+Time elapsed: 49 minutes, 49 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -29,6 +29,7 @@ Chisel.Unit.FifoStackFSM: **Pass**
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
+Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
@@ -107,8 +108,7 @@ Chisel.Sparse.GatherStore: **Pass**
 Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: **Pass**  
 Chisel.Sparse.ScatterGather: **Pass**  
-Chisel.Sparse.SPMV_CRS: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Sparse.SPMV_CRS: **Pass**  
 Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
@@ -135,18 +135,18 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit bf8172acf200a96dcfb3abd46df80bd98930f91b
-Merge: bcf180c cec010f
+commit c0acfe62080ede9db966c1d482a03ad781718ebb
+Merge: bf8172a 8e05448
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 17:36:07 2017 -0800
+Date:   Wed Nov 29 10:05:30 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit cec010f6511c6516b308c97eb53c34b63b8ee8ea
+commit 8e05448609d62f0ff4ebd06022b9a0695290cadb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 17:35:58 2017 -0800
+Date:   Wed Nov 29 10:05:06 2017 -0800
 
-    update apps
+    fix spmv_crs retimed
 
 M	apps
 ```
@@ -175,17 +175,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 769ad91fa2407b8a74baed995b458899e0b889c7
+commit db60d18000e29fe9ddeb7c0620e59dbc334d1111
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 08:40:05 2017 -0800
+Date:   Wed Nov 29 10:04:53 2017 -0800
 
-    add stats scraper to regression
+    update bug #244 test, temp fix to spmv_crs to bypass this bug
 
+M	src/MachSuite.scala
 M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-11-28_17-36-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- bf817 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- 769ad
+Creation Time- 2017-11-29_10-06-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- c0acf | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
