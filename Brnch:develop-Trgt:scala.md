@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 49 seconds
+Time elapsed: 15 minutes, 35 seconds
 
 Flags: --sim
 
@@ -134,20 +134,20 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit c0acfe62080ede9db966c1d482a03ad781718ebb
-Merge: bf8172a 8e05448
+commit f9a3cc2002f55a14b411ca800eee55ed2e3b7756
+Merge: c0acfe6 32d53ad
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 10:05:30 2017 -0800
+Date:   Wed Nov 29 15:35:46 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 8e05448609d62f0ff4ebd06022b9a0695290cadb
+commit 32d53adec03599a667c46de73549e00d56563b5c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 10:05:06 2017 -0800
+Date:   Wed Nov 29 15:35:26 2017 -0800
 
-    fix spmv_crs retimed
+    shave cycle from beginnign
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
 ```
 
 Argon commit
@@ -189,4 +189,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-29_10-05-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- c0acf | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-11-29_15-35-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- f9a3c | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
