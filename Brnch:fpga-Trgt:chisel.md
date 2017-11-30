@@ -1,5 +1,5 @@
 
-Time elapsed: 36 minutes, 29 seconds
+Time elapsed: 63 minutes, 3 seconds
 
 Flags: --multifile=5 --synth
 
@@ -116,8 +116,8 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_DumbPack: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
 
 ***
@@ -135,13 +135,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Validation]
 
 Spatial commit
 ```
-commit 8e05448609d62f0ff4ebd06022b9a0695290cadb
+commit 32d53adec03599a667c46de73549e00d56563b5c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 10:05:06 2017 -0800
+Date:   Wed Nov 29 15:35:26 2017 -0800
 
-    fix spmv_crs retimed
+    shave cycle from beginnign
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
 ```
 
 Argon commit
@@ -183,4 +183,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-29_10-05-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 8e054 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-11-29_15-35-30 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 32d53 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
