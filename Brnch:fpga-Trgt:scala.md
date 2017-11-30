@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 50 seconds
+Time elapsed: 16 minutes, 49 seconds
 
 Flags: --sim
 
@@ -134,13 +134,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 8e05448609d62f0ff4ebd06022b9a0695290cadb
+commit 32d53adec03599a667c46de73549e00d56563b5c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 10:05:06 2017 -0800
+Date:   Wed Nov 29 15:35:26 2017 -0800
 
-    fix spmv_crs retimed
+    shave cycle from beginnign
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
 ```
 
 Argon commit
@@ -182,4 +182,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-29_10-05-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 8e054 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-11-29_15-35-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 32d53 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
