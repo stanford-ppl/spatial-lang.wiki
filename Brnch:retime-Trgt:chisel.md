@@ -1,5 +1,5 @@
 
-Time elapsed: 49 minutes, 49 seconds
+Time elapsed: 62 minutes, 23 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -62,9 +62,11 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: **Pass**  
+Chisel.Dense.AES: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.BasicBLAS: **Pass**  
-Chisel.Dense.BTC: **Pass**  
+Chisel.Dense.BTC: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
@@ -81,16 +83,19 @@ Chisel.Dense.JPEG_Markers: **Pass**
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: **Pass**  
+Chisel.Dense.MD_Grid: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
-Chisel.Dense.SHA1: **Pass**  
+Chisel.Dense.SHA1: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: **Pass**  
+Chisel.Dense.Sort_Merge: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
@@ -115,7 +120,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -135,20 +140,20 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit c0acfe62080ede9db966c1d482a03ad781718ebb
-Merge: bf8172a 8e05448
+commit f9a3cc2002f55a14b411ca800eee55ed2e3b7756
+Merge: c0acfe6 32d53ad
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 10:05:30 2017 -0800
+Date:   Wed Nov 29 15:35:46 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 8e05448609d62f0ff4ebd06022b9a0695290cadb
+commit 32d53adec03599a667c46de73549e00d56563b5c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 10:05:06 2017 -0800
+Date:   Wed Nov 29 15:35:26 2017 -0800
 
-    fix spmv_crs retimed
+    shave cycle from beginnign
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
 ```
 
 Argon commit
@@ -190,4 +195,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-11-29_10-06-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- c0acf | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-11-29_15-36-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- f9a3c | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
