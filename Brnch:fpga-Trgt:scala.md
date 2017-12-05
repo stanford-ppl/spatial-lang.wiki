@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 42 seconds
+Time elapsed: 15 minutes, 10 seconds
 
 Flags: --sim
 
@@ -134,14 +134,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 7def440550b5920fee90b0ef25097ecf5739d19b
+commit c2c8c7e563adfe506a61e0a600a33284d7365aaa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 22:04:41 2017 -0800
+Date:   Tue Dec 5 10:12:14 2017 -0800
 
-    fix md grid (innerpipe rst output was not wired to innerpipe rst input) and stencil3d (regfile missing new nbuf logic)
+    fix ctr_inc and rst both being on for innerpipes
 
 M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 ```
 
 Argon commit
@@ -205,4 +204,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-04_22-04-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 7def4 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-05_10-12-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- c2c8c | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
