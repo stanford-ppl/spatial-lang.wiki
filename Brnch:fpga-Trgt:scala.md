@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 10 seconds
+Time elapsed: 13 minutes, 32 seconds
 
 Flags: --sim
 
@@ -134,13 +134,15 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit c2c8c7e563adfe506a61e0a600a33284d7365aaa
+commit c774489e0302c6a6ee7f85a4268d14fb1b5fb7ca
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 10:12:14 2017 -0800
+Date:   Tue Dec 5 14:17:54 2017 -0800
 
-    fix ctr_inc and rst both being on for innerpipes
+    fix retime bug with reset not getting retimed with the parent controller on unspecialized reductions
 
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -204,4 +206,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-05_10-12-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- c2c8c | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-05_14-18-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- c7744 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
