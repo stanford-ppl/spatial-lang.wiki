@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 35 seconds
+Time elapsed: 17 minutes, 0 seconds
 
 Flags: --sim
 
@@ -134,13 +134,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit acb94df24ecb9fb7df6503246033aeac8418bd73
+commit c3cdb73e1d5c825fe922d0cc536b5d1d219e43ca
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 15:15:53 2017 -0800
+Date:   Mon Dec 4 18:38:54 2017 -0800
 
-     possibly fixed all innerpipe bugs
+    fix new bug with tightened templates about sram buffer swapping. Will probably need to do the same for other nbufs?
 
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -204,4 +204,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-04_15-15-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- acb94 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-04_18-38-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- c3cdb | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
