@@ -1,5 +1,5 @@
 
-Time elapsed: 62 minutes, 9 seconds
+Time elapsed: 59 minutes, 15 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -135,31 +135,68 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 479e18c7ee071a3669728b4a32f3e9595037836c
-Merge: 8d08ab7 c0acfe6
+commit b24a9efcf6c45cdd1fbc48b6a7e16efd6a63daa2
+Merge: 79b3ae9 162c2c7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 10:08:24 2017 -0800
-
-    Merge remote-tracking branch 'origin/syncMem' into pre-master
-
-commit c0acfe62080ede9db966c1d482a03ad781718ebb
-Merge: bf8172a 8e05448
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 10:05:30 2017 -0800
+Date:   Tue Dec 5 10:49:06 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 8e05448609d62f0ff4ebd06022b9a0695290cadb
+commit 162c2c719e0672cfde8a740f6d947b2373b6c780
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 10:05:06 2017 -0800
+Date:   Tue Dec 5 10:48:57 2017 -0800
 
-    fix spmv_crs retimed
+    add stats printers for app properties to help debug
 
-M	apps
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+
+commit c2c8c7e563adfe506a61e0a600a33284d7365aaa
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 5 10:12:14 2017 -0800
+
+    fix ctr_inc and rst both being on for innerpipes
+
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+
+commit 7def440550b5920fee90b0ef25097ecf5739d19b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 4 22:04:41 2017 -0800
+
+    fix md grid (innerpipe rst output was not wired to innerpipe rst input) and stencil3d (regfile missing new nbuf logic)
+
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+
+commit 4bf9a9999bf256c9c6fe05a9639353a2ed12c284
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 4 19:33:29 2017 -0800
+
+    fix bug with parallel ignoring masks and make ff nbuf consintent
+
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
+
+commit c3cdb73e1d5c825fe922d0cc536b5d1d219e43ca
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 4 18:38:54 2017 -0800
+
+    fix new bug with tightened templates about sram buffer swapping. Will probably need to do the same for other nbufs?
+
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
 ```
+commit b792179d486cfbe5d475ede5c3226cdd32d0eed5
+Merge: 3bb3cbf 641b85c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 29 15:00:15 2017 -0800
+
+    Merge remote-tracking branch 'origin/pre-master'
+
 commit 641b85cbcf2c69e15398fd8edb2e9a16e152e67c
 Author: Matthew Feldman <mattfel@stanford.edu>
 Date:   Tue Nov 28 07:54:04 2017 -0800
@@ -167,6 +204,21 @@ Date:   Tue Nov 28 07:54:04 2017 -0800
     add stats tracker.  Need to move scripts to their own folder soon
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit 16f6540f965a4aa4ca5495960d7ca7629663707b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Nov 25 22:05:24 2017 -0800
+
+    fix to scattergather with no streams
+
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+
+commit b2630a9b244d959ebaaca57e54da94a5139c6951
+Merge: 7d0dc4d 0f76530
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Nov 22 09:49:26 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
 ```
 
 Virtualized commit
@@ -197,4 +249,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-04_10-34-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 479e1 | Argon- 641b8 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-05_10-50-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- b24a9 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
