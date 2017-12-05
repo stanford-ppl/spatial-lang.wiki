@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 51 seconds
+Time elapsed: 16 minutes, 35 seconds
 
 Flags: --sim
 
@@ -134,11 +134,11 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 8a30611644ec66e0ffba9c9364f718240846caed
+commit acb94df24ecb9fb7df6503246033aeac8418bd73
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 14:15:14 2017 -0800
+Date:   Mon Dec 4 15:15:53 2017 -0800
 
-     fix non-retimed combinational loop with innerpipe reset change
+     possibly fixed all innerpipe bugs
 
 M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
 ```
@@ -204,4 +204,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-04_14-16-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 8a306 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-04_15-15-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- acb94 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
