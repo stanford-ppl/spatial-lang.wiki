@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 56 seconds
+Time elapsed: 15 minutes, 42 seconds
 
 Flags: --sim
 
@@ -134,14 +134,14 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 4bf9a9999bf256c9c6fe05a9639353a2ed12c284
+commit 7def440550b5920fee90b0ef25097ecf5739d19b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 19:33:29 2017 -0800
+Date:   Mon Dec 4 22:04:41 2017 -0800
 
-    fix bug with parallel ignoring masks and make ff nbuf consintent
+    fix md grid (innerpipe rst output was not wired to innerpipe rst input) and stencil3d (regfile missing new nbuf logic)
 
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 ```
 
 Argon commit
@@ -205,4 +205,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-04_19-33-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 4bf9a | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-04_22-04-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 7def4 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
