@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 0 seconds
+Time elapsed: 15 minutes, 56 seconds
 
 Flags: --sim
 
@@ -134,13 +134,14 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit c3cdb73e1d5c825fe922d0cc536b5d1d219e43ca
+commit 4bf9a9999bf256c9c6fe05a9639353a2ed12c284
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 18:38:54 2017 -0800
+Date:   Mon Dec 4 19:33:29 2017 -0800
 
-    fix new bug with tightened templates about sram buffer swapping. Will probably need to do the same for other nbufs?
+    fix bug with parallel ignoring masks and make ff nbuf consintent
 
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
 ```
 
 Argon commit
@@ -204,4 +205,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-04_18-38-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- c3cdb | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-04_19-33-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 4bf9a | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
