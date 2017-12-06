@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 41 seconds
+Time elapsed: 15 minutes, 25 seconds
 
 Flags: --sim
 
@@ -134,21 +134,19 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 956141ed3c5a37032106a9be9c7604d9cf23dfeb
-Merge: b24a9ef c774489
+commit ec3dc06e95e80f91b9df623b715b009a9aee3086
+Merge: 956141e e0fb687
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 14:18:21 2017 -0800
+Date:   Wed Dec 6 00:20:25 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit c774489e0302c6a6ee7f85a4268d14fb1b5fb7ca
+commit e0fb687cc590bbdcf4922b3bcc06da803de9960a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 14:17:54 2017 -0800
+Date:   Wed Dec 6 00:20:06 2017 -0800
 
-    fix retime bug with reset not getting retimed with the parent controller on unspecialized reductions
+    fix swapping of the new retime signal I added. Sorry everyone
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
@@ -213,4 +211,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-05_18-56-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 95614 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-06_00-20-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- ec3dc | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
