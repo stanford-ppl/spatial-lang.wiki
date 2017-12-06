@@ -1,5 +1,5 @@
 
-Time elapsed: 57 minutes, 7 seconds
+Time elapsed: 61 minutes, 21 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -73,7 +73,8 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: **Pass**  
+Chisel.Dense.GEMM_Blocked: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -118,8 +119,8 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_DumbPack: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
 
 ***
@@ -137,21 +138,19 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Validation]
 
 Spatial commit
 ```
-commit 956141ed3c5a37032106a9be9c7604d9cf23dfeb
-Merge: b24a9ef c774489
+commit ec3dc06e95e80f91b9df623b715b009a9aee3086
+Merge: 956141e e0fb687
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 14:18:21 2017 -0800
+Date:   Wed Dec 6 00:20:25 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit c774489e0302c6a6ee7f85a4268d14fb1b5fb7ca
+commit e0fb687cc590bbdcf4922b3bcc06da803de9960a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 14:17:54 2017 -0800
+Date:   Wed Dec 6 00:20:06 2017 -0800
 
-    fix retime bug with reset not getting retimed with the parent controller on unspecialized reductions
+    fix swapping of the new retime signal I added. Sorry everyone
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
@@ -216,4 +215,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-05_17-09-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 95614 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-06_00-21-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- ec3dc | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
