@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 35 seconds
+Time elapsed: 52 minutes, 35 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -10,9 +10,7 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-retime.2017-12-05_16-33-45.chisel.all/spatial-lang/logs/Chisel/Unit/ArbitraryLambda/make.log  
+Chisel.Unit.ArbitraryLambda: **Pass**  
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
@@ -72,9 +70,7 @@ Chisel.Dense.Convolutions: **Pass**
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
-Chisel.Dense.FFT_Strided: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-retime.2017-12-05_16-33-45.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Strided/make.log  
+Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
@@ -85,12 +81,10 @@ Chisel.Dense.JPEG_Markers: **Pass**
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-retime.2017-12-05_16-33-45.chisel.all/spatial-lang/logs/Chisel/Dense/MD_Grid/make.log  
-Chisel.Dense.MD_KNN: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-retime.2017-12-05_16-33-45.chisel.all/spatial-lang/logs/Chisel/Dense/MD_KNN/make.log  
+Chisel.Dense.MD_Grid: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.MD_KNN: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
@@ -106,9 +100,7 @@ Chisel.Dense.SW: **Pass**
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-retime.2017-12-05_16-33-45.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/make.log  
+Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
@@ -145,21 +137,19 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 956141ed3c5a37032106a9be9c7604d9cf23dfeb
-Merge: b24a9ef c774489
+commit ec3dc06e95e80f91b9df623b715b009a9aee3086
+Merge: 956141e e0fb687
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 14:18:21 2017 -0800
+Date:   Wed Dec 6 00:20:25 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit c774489e0302c6a6ee7f85a4268d14fb1b5fb7ca
+commit e0fb687cc590bbdcf4922b3bcc06da803de9960a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 14:17:54 2017 -0800
+Date:   Wed Dec 6 00:20:06 2017 -0800
 
-    fix retime bug with reset not getting retimed with the parent controller on unspecialized reductions
+    fix swapping of the new retime signal I added. Sorry everyone
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
@@ -224,4 +214,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-05_16-33-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 95614 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-06_00-20-47 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ec3dc | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
