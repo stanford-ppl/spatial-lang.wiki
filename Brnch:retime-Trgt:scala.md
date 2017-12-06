@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 1 seconds
+Time elapsed: 15 minutes, 29 seconds
 
 Flags: --sim
 
@@ -134,20 +134,20 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit ec3dc06e95e80f91b9df623b715b009a9aee3086
-Merge: 956141e e0fb687
+commit 18869a8e3cf362d255d476bd1cef5892053aa595
+Merge: ec3dc06 a34e5df
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 00:20:25 2017 -0800
+Date:   Wed Dec 6 13:05:21 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit e0fb687cc590bbdcf4922b3bcc06da803de9960a
+commit a34e5dffcee227436f7d91cd3f2d66ca724e0299
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 00:20:06 2017 -0800
+Date:   Wed Dec 6 10:34:14 2017 -0800
 
-    fix swapping of the new retime signal I added. Sorry everyone
+    disable both reset and enable simultaneously on FF to fix mdgrid and mdknn
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
 ```
 
 Argon commit
@@ -211,4 +211,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-06_10-46-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ec3dc | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-06_13-05-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 18869 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
