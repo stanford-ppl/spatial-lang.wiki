@@ -1,5 +1,5 @@
 
-Time elapsed: 52 minutes, 51 seconds
+Time elapsed: 52 minutes, 26 seconds
 
 Flags: --multifile=5 --synth
 
@@ -115,7 +115,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -135,13 +135,7 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit e0fb687cc590bbdcf4922b3bcc06da803de9960a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 00:20:06 2017 -0800
 
-    fix swapping of the new retime signal I added. Sorry everyone
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -205,4 +199,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-06_00-20-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- e0fb6 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-06_10-46-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- a34e5 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
