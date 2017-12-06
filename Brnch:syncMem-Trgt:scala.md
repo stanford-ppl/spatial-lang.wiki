@@ -211,4 +211,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-06_00-21-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- ec3dc | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-06_10-46-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- ec3dc | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
