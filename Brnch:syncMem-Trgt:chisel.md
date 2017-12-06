@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 39 seconds
+Time elapsed: 57 minutes, 7 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -118,8 +118,8 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
-Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Fixme.SPMV_DumbPack: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 
 
 ***
@@ -216,4 +216,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-05_14-19-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 95614 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-05_17-09-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 95614 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
