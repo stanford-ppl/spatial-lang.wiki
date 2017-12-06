@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 20 seconds
+Time elapsed: 15 minutes, 28 seconds
 
 Flags: --sim
 
@@ -134,14 +134,12 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit c774489e0302c6a6ee7f85a4268d14fb1b5fb7ca
+commit e0fb687cc590bbdcf4922b3bcc06da803de9960a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 14:17:54 2017 -0800
+Date:   Wed Dec 6 00:20:06 2017 -0800
 
-    fix retime bug with reset not getting retimed with the parent controller on unspecialized reductions
+    fix swapping of the new retime signal I added. Sorry everyone
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
@@ -206,4 +204,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-05_22-37-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- c7744 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-06_00-20-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e0fb6 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
