@@ -1,5 +1,5 @@
 
-Time elapsed: 52 minutes, 35 seconds
+Time elapsed: 54 minutes, 3 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -214,4 +214,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-06_00-20-47 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ec3dc | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-06_10-46-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ec3dc | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
