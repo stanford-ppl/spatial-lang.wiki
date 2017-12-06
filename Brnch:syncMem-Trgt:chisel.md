@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 21 seconds
+Time elapsed: 60 minutes, 36 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -73,8 +73,7 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -118,7 +117,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -215,4 +214,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-06_00-21-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- ec3dc | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-06_10-46-57 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- ec3dc | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
