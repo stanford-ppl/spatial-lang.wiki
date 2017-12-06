@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 58 seconds
+Time elapsed: 51 minutes, 44 seconds
 
 Flags: --multifile=5 --synth
 
@@ -12,7 +12,7 @@ Results
 
 Chisel.Unit.ArbitraryLambda: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-05_18-55-57.chisel.all/spatial-lang/logs/Chisel/Unit/ArbitraryLambda/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-05_22-37-53.chisel.all/spatial-lang/logs/Chisel/Unit/ArbitraryLambda/make.log  
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
@@ -65,8 +65,7 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 ### Dense
 
 Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
@@ -75,7 +74,7 @@ Chisel.Dense.DotProduct: **Pass**
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-05_18-55-57.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Strided/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-05_22-37-53.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Strided/make.log  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
@@ -88,13 +87,12 @@ Chisel.Dense.MatMult_inner: **Pass**
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-05_18-55-57.chisel.all/spatial-lang/logs/Chisel/Dense/MD_Grid/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-05_22-37-53.chisel.all/spatial-lang/logs/Chisel/Dense/MD_Grid/make.log  
 Chisel.Dense.MD_KNN: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-05_18-55-57.chisel.all/spatial-lang/logs/Chisel/Dense/MD_KNN/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-05_22-37-53.chisel.all/spatial-lang/logs/Chisel/Dense/MD_KNN/make.log  
 Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
@@ -110,7 +108,7 @@ Chisel.Dense.TPCHQ6: **Pass**
 Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-05_18-55-57.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-05_22-37-53.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/make.log  
 
 ### Sparse
 
@@ -219,4 +217,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-05_18-55-57 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- c7744 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-05_22-37-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- c7744 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
