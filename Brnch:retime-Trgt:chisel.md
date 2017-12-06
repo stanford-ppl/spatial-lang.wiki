@@ -1,5 +1,5 @@
 
-Time elapsed: 54 minutes, 3 seconds
+Time elapsed: 59 minutes, 53 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -81,12 +81,11 @@ Chisel.Dense.JPEG_Markers: **Pass**
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.MD_KNN: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.MD_Grid: **Pass**  
+Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: **Pass**  
+Chisel.Dense.OuterProduct: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
@@ -117,7 +116,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -137,20 +136,20 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit ec3dc06e95e80f91b9df623b715b009a9aee3086
-Merge: 956141e e0fb687
+commit 18869a8e3cf362d255d476bd1cef5892053aa595
+Merge: ec3dc06 a34e5df
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 00:20:25 2017 -0800
+Date:   Wed Dec 6 13:05:21 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit e0fb687cc590bbdcf4922b3bcc06da803de9960a
+commit a34e5dffcee227436f7d91cd3f2d66ca724e0299
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 00:20:06 2017 -0800
+Date:   Wed Dec 6 10:34:14 2017 -0800
 
-    fix swapping of the new retime signal I added. Sorry everyone
+    disable both reset and enable simultaneously on FF to fix mdgrid and mdknn
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
 ```
 
 Argon commit
@@ -214,4 +213,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-06_10-46-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ec3dc | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-06_13-05-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 18869 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
