@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 7 seconds
+Time elapsed: 59 minutes, 46 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -10,8 +10,9 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.ArbitraryLambda: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-retime.2017-12-05_15-13-05.chisel.all/spatial-lang/logs/Chisel/Unit/ArbitraryLambda/make.log  
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
@@ -71,7 +72,9 @@ Chisel.Dense.Convolutions: **Pass**
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
-Chisel.Dense.FFT_Strided: **Pass**  
+Chisel.Dense.FFT_Strided: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-retime.2017-12-05_15-13-05.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Strided/make.log  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
@@ -82,10 +85,12 @@ Chisel.Dense.JPEG_Markers: **Pass**
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.MD_KNN: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.MD_Grid: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-retime.2017-12-05_15-13-05.chisel.all/spatial-lang/logs/Chisel/Dense/MD_Grid/make.log  
+Chisel.Dense.MD_KNN: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-retime.2017-12-05_15-13-05.chisel.all/spatial-lang/logs/Chisel/Dense/MD_KNN/make.log  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
@@ -101,8 +106,9 @@ Chisel.Dense.SW: **Pass**
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Viterbi: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-retime.2017-12-05_15-13-05.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/make.log  
 
 ### Sparse
 
@@ -139,57 +145,22 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit b24a9efcf6c45cdd1fbc48b6a7e16efd6a63daa2
-Merge: 79b3ae9 162c2c7
+commit 956141ed3c5a37032106a9be9c7604d9cf23dfeb
+Merge: b24a9ef c774489
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 10:49:06 2017 -0800
+Date:   Tue Dec 5 14:18:21 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 162c2c719e0672cfde8a740f6d947b2373b6c780
+commit c774489e0302c6a6ee7f85a4268d14fb1b5fb7ca
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 10:48:57 2017 -0800
+Date:   Tue Dec 5 14:17:54 2017 -0800
 
-    add stats printers for app properties to help debug
+    fix retime bug with reset not getting retimed with the parent controller on unspecialized reductions
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit c2c8c7e563adfe506a61e0a600a33284d7365aaa
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 10:12:14 2017 -0800
-
-    fix ctr_inc and rst both being on for innerpipes
-
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-
-commit 7def440550b5920fee90b0ef25097ecf5739d19b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 22:04:41 2017 -0800
-
-    fix md grid (innerpipe rst output was not wired to innerpipe rst input) and stencil3d (regfile missing new nbuf logic)
-
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-
-commit 4bf9a9999bf256c9c6fe05a9639353a2ed12c284
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 19:33:29 2017 -0800
-
-    fix bug with parallel ignoring masks and make ff nbuf consintent
-
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-
-commit c3cdb73e1d5c825fe922d0cc536b5d1d219e43ca
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 18:38:54 2017 -0800
-
-    fix new bug with tightened templates about sram buffer swapping. Will probably need to do the same for other nbufs?
-
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -253,4 +224,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-05_10-49-32 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- b24a9 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-05_15-13-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 95614 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
