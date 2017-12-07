@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 28 seconds
+Time elapsed: 15 minutes, 25 seconds
 
 Flags: --sim
 
@@ -134,57 +134,20 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit b24a9efcf6c45cdd1fbc48b6a7e16efd6a63daa2
-Merge: 79b3ae9 162c2c7
+commit 18869a8e3cf362d255d476bd1cef5892053aa595
+Merge: ec3dc06 a34e5df
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 10:49:06 2017 -0800
+Date:   Wed Dec 6 13:05:21 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 162c2c719e0672cfde8a740f6d947b2373b6c780
+commit a34e5dffcee227436f7d91cd3f2d66ca724e0299
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 10:48:57 2017 -0800
+Date:   Wed Dec 6 10:34:14 2017 -0800
 
-    add stats printers for app properties to help debug
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit c2c8c7e563adfe506a61e0a600a33284d7365aaa
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 10:12:14 2017 -0800
-
-    fix ctr_inc and rst both being on for innerpipes
-
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-
-commit 7def440550b5920fee90b0ef25097ecf5739d19b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 22:04:41 2017 -0800
-
-    fix md grid (innerpipe rst output was not wired to innerpipe rst input) and stencil3d (regfile missing new nbuf logic)
-
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-
-commit 4bf9a9999bf256c9c6fe05a9639353a2ed12c284
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 19:33:29 2017 -0800
-
-    fix bug with parallel ignoring masks and make ff nbuf consintent
+    disable both reset and enable simultaneously on FF to fix mdgrid and mdknn
 
 M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-
-commit c3cdb73e1d5c825fe922d0cc536b5d1d219e43ca
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 18:38:54 2017 -0800
-
-    fix new bug with tightened templates about sram buffer swapping. Will probably need to do the same for other nbufs?
-
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -248,4 +211,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-05_10-50-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- b24a9 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
+Creation Time- 2017-12-06_13-06-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 18869 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- db60d
