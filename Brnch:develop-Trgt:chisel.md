@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 16 seconds
+Time elapsed: 52 minutes, 21 seconds
 
 Flags: --multifile=5 --synth
 
@@ -78,17 +78,13 @@ Chisel.Dense.GEMM_Blocked: **Pass**
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
-Chisel.Dense.JPEG_Markers: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-06_16-41-27.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Markers/make.log  
+Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.NW: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-06_16-41-27.chisel.all/spatial-lang/logs/Chisel/Dense/NW/make.log  
+Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
@@ -99,9 +95,7 @@ Chisel.Dense.Sort_Merge: **Pass**
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SW: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-06_16-41-27.chisel.all/spatial-lang/logs/Chisel/Dense/SW/make.log  
+Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
@@ -122,8 +116,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-06_16-41-27.chisel.all/spatial-lang/logs/Chisel/Fixme/KMP/make.log  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -143,26 +136,21 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit dfc050064eb947c6aff116fde6a210e4867888f1
-Merge: 18869a8 09bd82c
+commit 97c04adf1ce1e4dacfe1cbd859967af693268db4
+Merge: dfc0500 bcfaaf6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 16:41:21 2017 -0800
+Date:   Wed Dec 6 18:33:08 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 09bd82cb0426b80fa27285ead538c73b07e7444c
+commit bcfaaf68789fcec3275ab5c905043c0efb2e0017
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 16:41:04 2017 -0800
+Date:   Wed Dec 6 18:32:51 2017 -0800
 
-    change banking on mag cmdfifo to try to save fringe area, fix sort_radix bug and md bugs simultaneously with something kind of hacky but is kind of correct since 1 bit regs are used in logic paths so we need to break combinational loops without retiming, and add strided dram load
+    fix sw and nw bug with reg reset causing comb loop
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/lang/DRAMTransfers.scala
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-M	spatial/core/src/spatial/nodes/DRAMTransfers.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -791,4 +779,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-06_16-41-27 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- dfc05 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-06_18-33-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 97c04 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
