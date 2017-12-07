@@ -1,5 +1,5 @@
 
-Time elapsed: 60 minutes, 21 seconds
+Time elapsed: 54 minutes, 40 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -82,8 +82,10 @@ Chisel.Dense.JPEG_Markers: **Pass**
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: **Pass**  
-Chisel.Dense.MD_KNN: **Pass**  
+Chisel.Dense.MD_Grid: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.MD_KNN: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
@@ -136,26 +138,21 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit dfc050064eb947c6aff116fde6a210e4867888f1
-Merge: 18869a8 09bd82c
+commit 97c04adf1ce1e4dacfe1cbd859967af693268db4
+Merge: dfc0500 bcfaaf6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 16:41:21 2017 -0800
+Date:   Wed Dec 6 18:33:08 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 09bd82cb0426b80fa27285ead538c73b07e7444c
+commit bcfaaf68789fcec3275ab5c905043c0efb2e0017
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 16:41:04 2017 -0800
+Date:   Wed Dec 6 18:32:51 2017 -0800
 
-    change banking on mag cmdfifo to try to save fringe area, fix sort_radix bug and md bugs simultaneously with something kind of hacky but is kind of correct since 1 bit regs are used in logic paths so we need to break combinational loops without retiming, and add strided dram load
+    fix sw and nw bug with reg reset causing comb loop
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/lang/DRAMTransfers.scala
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-M	spatial/core/src/spatial/nodes/DRAMTransfers.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 ```
 
 Argon commit
@@ -784,4 +781,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-06_16-42-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- dfc05 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-06_18-33-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 97c04 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
