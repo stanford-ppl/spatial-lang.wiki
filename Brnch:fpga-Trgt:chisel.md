@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 15 seconds
+Time elapsed: 52 minutes, 17 seconds
 
 Flags: --multifile=5 --synth
 
@@ -136,14 +136,14 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit bcfaaf68789fcec3275ab5c905043c0efb2e0017
+commit 3740a5841f7c0cb610491e73637391313b00408d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 18:32:51 2017 -0800
+Date:   Thu Dec 7 10:52:50 2017 -0800
 
-    fix sw and nw bug with reg reset causing comb loop
+    fix MD apps because accum reset was delayed one cycle too many
 
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -772,4 +772,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-06_18-32-55 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- bcfaa | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-07_10-52-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 3740a | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
