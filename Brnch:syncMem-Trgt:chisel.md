@@ -1,5 +1,5 @@
 
-Time elapsed: 54 minutes, 40 seconds
+Time elapsed: 63 minutes, 0 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -82,10 +82,8 @@ Chisel.Dense.JPEG_Markers: **Pass**
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.MD_KNN: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.MD_Grid: **Pass**  
+Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
@@ -138,21 +136,21 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 97c04adf1ce1e4dacfe1cbd859967af693268db4
-Merge: dfc0500 bcfaaf6
+commit 5c5b7b4d08299b010d601bd260ce2b18f8056ac5
+Merge: 97c04ad 3740a58
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 18:33:08 2017 -0800
+Date:   Thu Dec 7 10:53:08 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit bcfaaf68789fcec3275ab5c905043c0efb2e0017
+commit 3740a5841f7c0cb610491e73637391313b00408d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 18:32:51 2017 -0800
+Date:   Thu Dec 7 10:52:50 2017 -0800
 
-    fix sw and nw bug with reg reset causing comb loop
+    fix MD apps because accum reset was delayed one cycle too many
 
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -781,4 +779,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-06_18-33-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 97c04 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-07_10-58-18 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 5c5b7 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
