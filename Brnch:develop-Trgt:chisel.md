@@ -1,5 +1,5 @@
 
-Time elapsed: 52 minutes, 21 seconds
+Time elapsed: 58 minutes, 0 seconds
 
 Flags: --multifile=5 --synth
 
@@ -116,7 +116,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -136,21 +136,21 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 97c04adf1ce1e4dacfe1cbd859967af693268db4
-Merge: dfc0500 bcfaaf6
+commit 5c5b7b4d08299b010d601bd260ce2b18f8056ac5
+Merge: 97c04ad 3740a58
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 18:33:08 2017 -0800
+Date:   Thu Dec 7 10:53:08 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit bcfaaf68789fcec3275ab5c905043c0efb2e0017
+commit 3740a5841f7c0cb610491e73637391313b00408d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 18:32:51 2017 -0800
+Date:   Thu Dec 7 10:52:50 2017 -0800
 
-    fix sw and nw bug with reg reset causing comb loop
+    fix MD apps because accum reset was delayed one cycle too many
 
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -779,4 +779,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-06_18-33-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 97c04 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-07_10-53-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 5c5b7 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
