@@ -1,5 +1,5 @@
 
-Time elapsed: 57 minutes, 36 seconds
+Time elapsed: 53 minutes, 9 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -63,9 +63,7 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
@@ -73,18 +71,12 @@ Chisel.Dense.Convolutions: **Pass**
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
-Chisel.Dense.FFT_Strided: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
-Chisel.Dense.FFT_Transpose: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Chisel.Dense.FFT_Strided: **Pass**  
+Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
-Chisel.Dense.Gibbs_Ising2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
@@ -106,9 +98,7 @@ Chisel.Dense.Stencil3D: **Pass**
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
-Chisel.Dense.TRSM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
@@ -126,7 +116,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -146,21 +136,20 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 36f670f32395bd33b9af659d221161177262ab46
-Merge: b11e04a 51d3215
+commit 9ce31543e2f373a73696216aba0a4bc47a23ab04
+Merge: 36f670f cc197de
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 8 22:47:13 2017 -0800
+Date:   Sat Dec 9 09:16:39 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 51d32158b2671e3f286979121a370908938ba1cb
+commit cc197deea984e06b156d6101c9190368f113f5fb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 8 22:46:53 2017 -0800
+Date:   Sat Dec 9 09:16:19 2017 -0800
 
-    fix fifo and filo with new partial retime
+    fix fixmul reduction crash
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -767,4 +756,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-08_22-48-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 36f67 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-09_09-17-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 9ce31 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
