@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 43 seconds
+Time elapsed: 56 minutes, 57 seconds
 
 Flags: --multifile=5 --synth
 
@@ -25,9 +25,7 @@ Chisel.Unit.DotProductFSM: **Pass**
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-08_20-57-31.chisel.all/spatial-lang/logs/Chisel/Unit/FifoStackFSM/make.log  
+Chisel.Unit.FifoStackFSM: **Pass**  
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
@@ -54,9 +52,7 @@ Chisel.Unit.SimpleTileLoadStore: **Pass**
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
-Chisel.Unit.StackLoadStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-08_20-57-31.chisel.all/spatial-lang/logs/Chisel/Unit/StackLoadStore/make.log  
+Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: **Pass**  
 Chisel.Unit.Tensor4D: **Pass**  
@@ -103,9 +99,7 @@ Chisel.Dense.SGD: **Pass**
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-08_20-57-31.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Merge/make.log  
+Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
@@ -122,12 +116,8 @@ Chisel.Dense.Viterbi: **Pass**
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
 Chisel.Sparse.GatherStore: **Pass**  
-Chisel.Sparse.PageRank_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-08_20-57-31.chisel.all/spatial-lang/logs/Chisel/Sparse/PageRank_Bulk/make.log  
-Chisel.Sparse.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-08_20-57-31.chisel.all/spatial-lang/logs/Chisel/Sparse/PageRank/make.log  
+Chisel.Sparse.PageRank_Bulk: **Pass**  
+Chisel.Sparse.PageRank: **Pass**  
 Chisel.Sparse.ScatterGather: **Pass**  
 Chisel.Sparse.SPMV_CRS: **Pass**  
 Chisel.Sparse.SPMV_ELL: **Pass**  
@@ -156,49 +146,21 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit b11e04ae56031904991acc9f7e8425e2a6327b78
-Merge: 5c5b7b4 e75ce0a
+commit 36f670f32395bd33b9af659d221161177262ab46
+Merge: b11e04a 51d3215
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 8 20:57:27 2017 -0800
+Date:   Fri Dec 8 22:47:13 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit e75ce0a3eb6a8d0fc3ef76b78101eaf36e2f71a4
+commit 51d32158b2671e3f286979121a370908938ba1cb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 8 20:41:03 2017 -0800
+Date:   Fri Dec 8 22:46:53 2017 -0800
 
-    implement partial retime registers.  Need to see if regression validates and how much this improves latencies
+    fix fifo and filo with new partial retime
 
-M	argon
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/analysis/AreaAnalyzer.scala
-M	spatial/core/src/spatial/analysis/InitiationAnalyzer.scala
-M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRHackyLatencyAnalyzer.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRHackyModelingTraversal.scala
-M	spatial/core/src/spatial/codegen/pirgen/PlasticineLatencyModel.scala
-M	spatial/core/src/spatial/dse/DSEThread.scala
-M	spatial/core/src/spatial/lang/control/Foreach.scala
-M	spatial/core/src/spatial/lang/control/MemReduce.scala
-M	spatial/core/src/spatial/lang/control/Reduce.scala
-M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/models/altera/StratixVLatencyModel.scala
-M	spatial/core/src/spatial/models/package.scala
-M	spatial/core/src/spatial/models/xilinx/ZynqLatencyModel.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
 ```
 
 Argon commit
@@ -805,4 +767,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-08_20-57-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- b11e0 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-08_22-47-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 36f67 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
