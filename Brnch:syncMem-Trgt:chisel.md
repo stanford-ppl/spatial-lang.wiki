@@ -1,5 +1,5 @@
 
-Time elapsed: 63 minutes, 0 seconds
+Time elapsed: 60 minutes, 29 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -10,24 +10,30 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: **Pass**  
+Chisel.Unit.ArbitraryLambda: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
-Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.BlockReduce2D: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: **Pass**  
+Chisel.Unit.DiagBanking: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: **Pass**  
+Chisel.Unit.FifoStackFSM: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-12-08_20-58-56.chisel.all/spatial-lang/logs/Chisel/Unit/FifoStackFSM/make.log  
 Chisel.Unit.FixPtInOutArg: **Pass**  
-Chisel.Unit.FixPtMem: **Pass**  
+Chisel.Unit.FixPtMem: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
@@ -36,7 +42,8 @@ Chisel.Unit.LUTTest: **Pass**
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
-Chisel.Unit.MemTest2D: **Pass**  
+Chisel.Unit.MemTest2D: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.MixedIOTest: **Pass**  
 Chisel.Unit.MultiplexedWriteTest: **Pass**  
 Chisel.Unit.MultiWriteBuffer: **Pass**  
@@ -52,7 +59,9 @@ Chisel.Unit.SimpleTileLoadStore: **Pass**
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
-Chisel.Unit.StackLoadStore: **Pass**  
+Chisel.Unit.StackLoadStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-12-08_20-58-56.chisel.all/spatial-lang/logs/Chisel/Unit/StackLoadStore/make.log  
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: **Pass**  
 Chisel.Unit.Tensor4D: **Pass**  
@@ -63,60 +72,91 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: **Pass**  
+Chisel.Dense.AES: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
 Chisel.Dense.BasicBLAS: **Pass**  
-Chisel.Dense.BTC: **Pass**  
+Chisel.Dense.BTC: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Convolutions: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Differentiator: **Pass**  
-Chisel.Dense.DotProduct: **Pass**  
+Chisel.Dense.DotProduct: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.EdgeDetector: **Pass**  
-Chisel.Dense.FFT_Strided: **Pass**  
-Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: **Pass**  
+Chisel.Dense.FFT_Strided: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Chisel.Dense.FFT_Transpose: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Chisel.Dense.GDA: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
-Chisel.Dense.Gibbs_Ising2D: **Pass**  
+Chisel.Dense.Gibbs_Ising2D: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
-Chisel.Dense.Kmeans: **Pass**  
+Chisel.Dense.Kmeans: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.MatMult_inner: **Pass**  
-Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: **Pass**  
+Chisel.Dense.MatMult_outer: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.MD_Grid: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
-Chisel.Dense.SHA1: **Pass**  
+Chisel.Dense.SHA1: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: **Pass**  
-Chisel.Dense.Sort_Radix: **Pass**  
+Chisel.Dense.Sort_Merge: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-12-08_20-58-56.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Merge/make.log  
+Chisel.Dense.Sort_Radix: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
-Chisel.Dense.TPCHQ6: **Pass**  
-Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: **Pass**  
+Chisel.Dense.TPCHQ6: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.TRSM: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Chisel.Dense.Viterbi: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 
 ### Sparse
 
-Chisel.Sparse.BFS_Bulk: **Pass**  
+Chisel.Sparse.BFS_Bulk: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.GatherStore: **Pass**  
-Chisel.Sparse.PageRank_Bulk: **Pass**  
-Chisel.Sparse.PageRank: **Pass**  
+Chisel.Sparse.GatherStore: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Sparse.PageRank_Bulk: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-12-08_20-58-56.chisel.all/spatial-lang/logs/Chisel/Sparse/PageRank_Bulk/make.log  
+Chisel.Sparse.PageRank: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-12-08_20-58-56.chisel.all/spatial-lang/logs/Chisel/Sparse/PageRank/make.log  
 Chisel.Sparse.ScatterGather: **Pass**  
-Chisel.Sparse.SPMV_CRS: **Pass**  
-Chisel.Sparse.SPMV_ELL: **Pass**  
+Chisel.Sparse.SPMV_CRS: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Sparse.SPMV_ELL: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -136,54 +176,60 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 5c5b7b4d08299b010d601bd260ce2b18f8056ac5
-Merge: 97c04ad 3740a58
+commit b11e04ae56031904991acc9f7e8425e2a6327b78
+Merge: 5c5b7b4 e75ce0a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 7 10:53:08 2017 -0800
+Date:   Fri Dec 8 20:57:27 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 3740a5841f7c0cb610491e73637391313b00408d
+commit e75ce0a3eb6a8d0fc3ef76b78101eaf36e2f71a4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 7 10:52:50 2017 -0800
+Date:   Fri Dec 8 20:41:03 2017 -0800
 
-    fix MD apps because accum reset was delayed one cycle too many
+    implement partial retime registers.  Need to see if regression validates and how much this improves latencies
 
+M	argon
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/src/spatial/analysis/AreaAnalyzer.scala
+M	spatial/core/src/spatial/analysis/InitiationAnalyzer.scala
+M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRHackyLatencyAnalyzer.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRHackyModelingTraversal.scala
+M	spatial/core/src/spatial/codegen/pirgen/PlasticineLatencyModel.scala
+M	spatial/core/src/spatial/dse/DSEThread.scala
+M	spatial/core/src/spatial/lang/control/Foreach.scala
+M	spatial/core/src/spatial/lang/control/MemReduce.scala
+M	spatial/core/src/spatial/lang/control/Reduce.scala
+M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/models/altera/StratixVLatencyModel.scala
+M	spatial/core/src/spatial/models/package.scala
+M	spatial/core/src/spatial/models/xilinx/ZynqLatencyModel.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
 ```
-commit b792179d486cfbe5d475ede5c3226cdd32d0eed5
-Merge: 3bb3cbf 641b85c
+commit 7d828c0ad79809f5dbdeb339a97f2ae85d9989d4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 15:00:15 2017 -0800
+Date:   Fri Dec 8 20:39:32 2017 -0800
 
-    Merge remote-tracking branch 'origin/pre-master'
+    add quote for Double
 
-commit 641b85cbcf2c69e15398fd8edb2e9a16e152e67c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 07:54:04 2017 -0800
-
-    add stats tracker.  Need to move scripts to their own folder soon
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit 16f6540f965a4aa4ca5495960d7ca7629663707b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Nov 25 22:05:24 2017 -0800
-
-    fix to scattergather with no streams
-
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-
-commit b2630a9b244d959ebaaca57e54da94a5139c6951
-Merge: 7d0dc4d 0f76530
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 22 09:49:26 2017 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
+M	core/src/argon/codegen/Codegen.scala
 ```
 
 Virtualized commit
@@ -779,4 +825,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-07_10-58-18 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 5c5b7 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-08_20-58-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- b11e0 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
