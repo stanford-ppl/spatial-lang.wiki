@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 39 seconds
+Time elapsed: 11 minutes, 47 seconds
 
 Flags: --sim
 
@@ -759,4 +759,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-08_22-46-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 51d32 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-09_00-26-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 51d32 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
