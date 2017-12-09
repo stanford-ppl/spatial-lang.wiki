@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 43 seconds
+Time elapsed: 13 minutes, 11 seconds
 
 Flags: --sim
 
@@ -63,7 +63,9 @@ Scala.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Scala.Dense.AES: **Pass**  
+Scala.Dense.AES: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
 Scala.Dense.BasicBLAS: **Pass**  
 Scala.Dense.BTC: **Pass**  
 Scala.Dense.Convolution_FPGA: **Pass**  
@@ -71,12 +73,18 @@ Scala.Dense.Convolutions: **Pass**
 Scala.Dense.Differentiator: **Pass**  
 Scala.Dense.DotProduct: **Pass**  
 Scala.Dense.EdgeDetector: **Pass**  
-Scala.Dense.FFT_Strided: **Pass**  
-Scala.Dense.FFT_Transpose: **Pass**  
+Scala.Dense.FFT_Strided: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Scala.Dense.FFT_Transpose: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
 Scala.Dense.GDA: **Pass**  
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
-Scala.Dense.Gibbs_Ising2D: **Pass**  
+Scala.Dense.Gibbs_Ising2D: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
@@ -98,7 +106,9 @@ Scala.Dense.Stencil3D: **Pass**
 Scala.Dense.SW: **Pass**  
 Scala.Dense.SYRK_col: **Pass**  
 Scala.Dense.TPCHQ6: **Pass**  
-Scala.Dense.TRSM: **Pass**  
+Scala.Dense.TRSM: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
 Scala.Dense.Viterbi: **Pass**  
 
 ### Sparse
@@ -135,54 +145,60 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 5c5b7b4d08299b010d601bd260ce2b18f8056ac5
-Merge: 97c04ad 3740a58
+commit b11e04ae56031904991acc9f7e8425e2a6327b78
+Merge: 5c5b7b4 e75ce0a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 7 10:53:08 2017 -0800
+Date:   Fri Dec 8 20:57:27 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 3740a5841f7c0cb610491e73637391313b00408d
+commit e75ce0a3eb6a8d0fc3ef76b78101eaf36e2f71a4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 7 10:52:50 2017 -0800
+Date:   Fri Dec 8 20:41:03 2017 -0800
 
-    fix MD apps because accum reset was delayed one cycle too many
+    implement partial retime registers.  Need to see if regression validates and how much this improves latencies
 
+M	argon
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/src/spatial/analysis/AreaAnalyzer.scala
+M	spatial/core/src/spatial/analysis/InitiationAnalyzer.scala
+M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRHackyLatencyAnalyzer.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRHackyModelingTraversal.scala
+M	spatial/core/src/spatial/codegen/pirgen/PlasticineLatencyModel.scala
+M	spatial/core/src/spatial/dse/DSEThread.scala
+M	spatial/core/src/spatial/lang/control/Foreach.scala
+M	spatial/core/src/spatial/lang/control/MemReduce.scala
+M	spatial/core/src/spatial/lang/control/Reduce.scala
+M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/models/altera/StratixVLatencyModel.scala
+M	spatial/core/src/spatial/models/package.scala
+M	spatial/core/src/spatial/models/xilinx/ZynqLatencyModel.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
 ```
-commit b792179d486cfbe5d475ede5c3226cdd32d0eed5
-Merge: 3bb3cbf 641b85c
+commit 7d828c0ad79809f5dbdeb339a97f2ae85d9989d4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 15:00:15 2017 -0800
+Date:   Fri Dec 8 20:39:32 2017 -0800
 
-    Merge remote-tracking branch 'origin/pre-master'
+    add quote for Double
 
-commit 641b85cbcf2c69e15398fd8edb2e9a16e152e67c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 07:54:04 2017 -0800
-
-    add stats tracker.  Need to move scripts to their own folder soon
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit 16f6540f965a4aa4ca5495960d7ca7629663707b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Nov 25 22:05:24 2017 -0800
-
-    fix to scattergather with no streams
-
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-
-commit b2630a9b244d959ebaaca57e54da94a5139c6951
-Merge: 7d0dc4d 0f76530
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 22 09:49:26 2017 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
+M	core/src/argon/codegen/Codegen.scala
 ```
 
 Virtualized commit
@@ -778,4 +794,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-07_14-28-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 5c5b7 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-08_21-00-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- b11e0 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
