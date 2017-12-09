@@ -1,5 +1,5 @@
 
-Time elapsed: 11 minutes, 47 seconds
+Time elapsed: 15 minutes, 41 seconds
 
 Flags: --sim
 
@@ -63,9 +63,7 @@ Scala.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Scala.Dense.AES: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Scala.Dense.AES: **Pass**  
 Scala.Dense.BasicBLAS: **Pass**  
 Scala.Dense.BTC: **Pass**  
 Scala.Dense.Convolution_FPGA: **Pass**  
@@ -73,18 +71,12 @@ Scala.Dense.Convolutions: **Pass**
 Scala.Dense.Differentiator: **Pass**  
 Scala.Dense.DotProduct: **Pass**  
 Scala.Dense.EdgeDetector: **Pass**  
-Scala.Dense.FFT_Strided: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
-Scala.Dense.FFT_Transpose: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Scala.Dense.FFT_Strided: **Pass**  
+Scala.Dense.FFT_Transpose: **Pass**  
 Scala.Dense.GDA: **Pass**  
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
-Scala.Dense.Gibbs_Ising2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
@@ -106,9 +98,7 @@ Scala.Dense.Stencil3D: **Pass**
 Scala.Dense.SW: **Pass**  
 Scala.Dense.SYRK_col: **Pass**  
 Scala.Dense.TPCHQ6: **Pass**  
-Scala.Dense.TRSM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: b  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
+Scala.Dense.TRSM: **Pass**  
 Scala.Dense.Viterbi: **Pass**  
 
 ### Sparse
@@ -145,14 +135,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 51d32158b2671e3f286979121a370908938ba1cb
+commit cc197deea984e06b156d6101c9190368f113f5fb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 8 22:46:53 2017 -0800
+Date:   Sat Dec 9 09:16:19 2017 -0800
 
-    fix fifo and filo with new partial retime
+    fix fixmul reduction crash
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -759,4 +748,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-09_00-26-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 51d32 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-09_09-16-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- cc197 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
