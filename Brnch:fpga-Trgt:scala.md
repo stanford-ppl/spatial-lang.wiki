@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 14 seconds
+Time elapsed: 15 minutes, 39 seconds
 
 Flags: --sim
 
@@ -87,8 +87,7 @@ Scala.Dense.Gibbs_Ising2D: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: b  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -146,42 +145,14 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit e75ce0a3eb6a8d0fc3ef76b78101eaf36e2f71a4
+commit 51d32158b2671e3f286979121a370908938ba1cb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 8 20:41:03 2017 -0800
+Date:   Fri Dec 8 22:46:53 2017 -0800
 
-    implement partial retime registers.  Need to see if regression validates and how much this improves latencies
+    fix fifo and filo with new partial retime
 
-M	argon
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/analysis/AreaAnalyzer.scala
-M	spatial/core/src/spatial/analysis/InitiationAnalyzer.scala
-M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRHackyLatencyAnalyzer.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRHackyModelingTraversal.scala
-M	spatial/core/src/spatial/codegen/pirgen/PlasticineLatencyModel.scala
-M	spatial/core/src/spatial/dse/DSEThread.scala
-M	spatial/core/src/spatial/lang/control/Foreach.scala
-M	spatial/core/src/spatial/lang/control/MemReduce.scala
-M	spatial/core/src/spatial/lang/control/Reduce.scala
-M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/models/altera/StratixVLatencyModel.scala
-M	spatial/core/src/spatial/models/package.scala
-M	spatial/core/src/spatial/models/xilinx/ZynqLatencyModel.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
 ```
 
 Argon commit
@@ -788,4 +759,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-08_20-56-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e75ce | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-08_22-46-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 51d32 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
