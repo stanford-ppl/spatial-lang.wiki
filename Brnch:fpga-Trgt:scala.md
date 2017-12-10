@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 41 seconds
+Time elapsed: 15 minutes, 27 seconds
 
 Flags: --sim
 
@@ -135,13 +135,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit cc197deea984e06b156d6101c9190368f113f5fb
+commit 862faf39e740f8f9306d3a5fc19468013313d770
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 9 09:16:19 2017 -0800
+Date:   Sat Dec 9 16:23:24 2017 -0800
 
-    fix fixmul reduction crash
+    fix retime bug where latency was rounded down too early in the computation
 
-M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
@@ -748,4 +748,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-09_09-16-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- cc197 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-09_16-23-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 862fa | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
