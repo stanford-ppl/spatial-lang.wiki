@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 20 seconds
+Time elapsed: 51 minutes, 52 seconds
 
 Flags: --multifile=5 --synth
 
@@ -52,8 +52,7 @@ Chisel.Unit.SimpleTileLoadStore: **Pass**
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
-Chisel.Unit.StackLoadStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: **Pass**  
 Chisel.Unit.Tensor4D: **Pass**  
@@ -74,8 +73,7 @@ Chisel.Dense.DotProduct: **Pass**
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
@@ -138,13 +136,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit cc197deea984e06b156d6101c9190368f113f5fb
+commit 862faf39e740f8f9306d3a5fc19468013313d770
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 9 09:16:19 2017 -0800
+Date:   Sat Dec 9 16:23:24 2017 -0800
 
-    fix fixmul reduction crash
+    fix retime bug where latency was rounded down too early in the computation
 
-M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
@@ -751,4 +749,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-09_09-16-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- cc197 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-09_16-23-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 862fa | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
