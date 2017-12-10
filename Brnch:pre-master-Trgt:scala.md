@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 35 seconds
+Time elapsed: 14 minutes, 20 seconds
 
 Flags: --sim
 
@@ -135,20 +135,20 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 9ce31543e2f373a73696216aba0a4bc47a23ab04
-Merge: 36f670f cc197de
+commit ad48726a4782ef96be2c2b0e4fa02472ae5a0479
+Merge: 9ce3154 862faf3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 9 09:16:39 2017 -0800
+Date:   Sat Dec 9 16:23:42 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit cc197deea984e06b156d6101c9190368f113f5fb
+commit 862faf39e740f8f9306d3a5fc19468013313d770
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 9 09:16:19 2017 -0800
+Date:   Sat Dec 9 16:23:24 2017 -0800
 
-    fix fixmul reduction crash
+    fix retime bug where latency was rounded down too early in the computation
 
-M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
@@ -755,4 +755,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-09_09-17-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 9ce31 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-09_16-24-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- ad487 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
