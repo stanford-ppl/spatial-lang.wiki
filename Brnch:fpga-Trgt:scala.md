@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 48 seconds
+Time elapsed: 15 minutes, 44 seconds
 
 Flags: --sim
 
@@ -79,7 +79,8 @@ Scala.Dense.GEMM_NCubed: **Pass**
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: **Pass**  
+Scala.Dense.Kmeans: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -135,6 +136,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
+commit b06ac0b7692d0a613c592de24f6f50947610a7ff
+Merge: ad48726 fee7ee4
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Dec 10 18:54:42 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
 commit fee7ee4357062c430223b5dbee8feb08d92ef17f
 Author: Matthew Feldman <mattfel@stanford.edu>
 Date:   Sun Dec 10 18:54:11 2017 -0800
@@ -755,4 +763,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-10_18-54-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- fee7e | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_00-35-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- b06ac | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
