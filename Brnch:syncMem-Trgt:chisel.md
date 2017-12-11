@@ -1,5 +1,5 @@
 
-Time elapsed: 42 minutes, 22 seconds
+Time elapsed: 41 minutes, 32 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -27,8 +27,7 @@ Chisel.Unit.FifoLoadStore: **Pass**
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
 Chisel.Unit.FixPtInOutArg: **Pass**  
-Chisel.Unit.FixPtMem: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.IndirectLoad: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
@@ -146,7 +145,7 @@ Chisel.Fixme.Backprop: **Pass**
 Chisel.Fixme.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 
 
 ***
@@ -164,31 +163,38 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit ad48726a4782ef96be2c2b0e4fa02472ae5a0479
-Merge: 9ce3154 862faf3
+commit b06ac0b7692d0a613c592de24f6f50947610a7ff
+Merge: ad48726 fee7ee4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 9 16:23:42 2017 -0800
+Date:   Sun Dec 10 18:54:42 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 862faf39e740f8f9306d3a5fc19468013313d770
+commit fee7ee4357062c430223b5dbee8feb08d92ef17f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 9 16:23:24 2017 -0800
+Date:   Sun Dec 10 18:54:11 2017 -0800
 
-    fix retime bug where latency was rounded down too early in the computation
+    update arithmetic to be aware of latency
 
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
 ```
 
 Argon commit
 ```
-commit 7d828c0ad79809f5dbdeb339a97f2ae85d9989d4
+commit 83a809bacb5bed4bcc5d1ed42fc562cbe5fce54f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 8 20:39:32 2017 -0800
+Date:   Sun Dec 10 18:53:32 2017 -0800
 
-    add quote for Double
+    move some math functions to spatial because they need to be aware of retime
 
-M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -784,4 +790,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-09_16-24-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- ad487 | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_00-36-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- b06ac | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
