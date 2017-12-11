@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 8 seconds
+Time elapsed: 58 minutes, 3 seconds
 
 Flags: --multifile=5 --synth
 
@@ -116,7 +116,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -136,6 +136,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
+commit b06ac0b7692d0a613c592de24f6f50947610a7ff
+Merge: ad48726 fee7ee4
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Dec 10 18:54:42 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
 commit fee7ee4357062c430223b5dbee8feb08d92ef17f
 Author: Matthew Feldman <mattfel@stanford.edu>
 Date:   Sun Dec 10 18:54:11 2017 -0800
@@ -756,4 +763,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-10_18-54-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- fee7e | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_00-35-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- b06ac | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
