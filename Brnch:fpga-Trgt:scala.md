@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 27 seconds
+Time elapsed: 16 minutes, 48 seconds
 
 Flags: --sim
 
@@ -135,24 +135,31 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 862faf39e740f8f9306d3a5fc19468013313d770
+commit fee7ee4357062c430223b5dbee8feb08d92ef17f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 9 16:23:24 2017 -0800
+Date:   Sun Dec 10 18:54:11 2017 -0800
 
-    fix retime bug where latency was rounded down too early in the computation
+    update arithmetic to be aware of latency
 
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
 ```
 
 Argon commit
 ```
-commit 7d828c0ad79809f5dbdeb339a97f2ae85d9989d4
+commit 83a809bacb5bed4bcc5d1ed42fc562cbe5fce54f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 8 20:39:32 2017 -0800
+Date:   Sun Dec 10 18:53:32 2017 -0800
 
-    add quote for Double
+    move some math functions to spatial because they need to be aware of retime
 
-M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Virtualized commit
@@ -748,4 +755,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-09_16-23-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 862fa | Argon- 7d828 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-10_18-54-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- fee7e | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
