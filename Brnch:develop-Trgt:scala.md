@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 13 seconds
+Time elapsed: 17 minutes, 13 seconds
 
 Flags: --sim
 
@@ -135,18 +135,18 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 8bc2deaec69d14623816a17939e8825dc66a523b
-Merge: 5664987 bb87427
+commit 303c58437abeb751d07c8ee62d511a13ebf742b9
+Merge: 8bc2dea 033e35e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 18:52:34 2017 -0800
+Date:   Mon Dec 11 22:29:31 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit bb87427b01516109a695063ae60027665628b858
+commit 033e35eb334ed2ea8b5b25393fcf9847e0f8a3fd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 18:52:26 2017 -0800
+Date:   Mon Dec 11 22:29:13 2017 -0800
 
-    turn off the para-retime when retiming disabled..
+    fix para-retime thingZ
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
@@ -762,4 +762,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-11_18-52-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 8bc2d | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_22-29-37 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 303c5 | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
