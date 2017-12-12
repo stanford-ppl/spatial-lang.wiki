@@ -1,5 +1,5 @@
 
-Time elapsed: 34 minutes, 21 seconds
+Time elapsed: 42 minutes, 10 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -20,19 +20,25 @@ Chisel.Unit.ChangingCtrMax: **Pass**
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: **Pass**  
-Chisel.Unit.DotProductFSM: **Pass**  
+Chisel.Unit.DiagBanking: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.DotProductFSM: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: **Pass**  
+Chisel.Unit.FifoStackFSM: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x3920 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x3920 not yet handled in partial retiming  
+Chisel.Unit.FixPtInOutArg: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.IndirectLoad: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.InOutArg: **Pass**  
-Chisel.Unit.LaneMaskPar: **Pass**  
+Chisel.Unit.LaneMaskPar: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
@@ -40,17 +46,20 @@ Chisel.Unit.MemTest1D: **Pass**
 Chisel.Unit.MemTest2D: **Pass**  
 Chisel.Unit.MixedIOTest: **Pass**  
 Chisel.Unit.MultiplexedWriteTest: **Pass**  
-Chisel.Unit.MultiWriteBuffer: **Pass**  
+Chisel.Unit.MultiWriteBuffer: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
-Chisel.Unit.ParFifoLoad: Fail [Validation]  
+Chisel.Unit.ParFifoLoad: **Pass**  
+Chisel.Unit.SequentialWrites: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
 Chisel.Unit.SimpleMemReduce: **Pass**  
-Chisel.Unit.SimpleReduce: **Pass**  
+Chisel.Unit.SimpleReduce: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.SimpleSequential: **Pass**  
-Chisel.Unit.SimpleTileLoadStore: **Pass**  
+Chisel.Unit.SimpleTileLoadStore: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
@@ -62,7 +71,8 @@ Chisel.Unit.Tensor5D: **Pass**
 Chisel.Unit.UnalignedFifoLoad: **Pass**  
 Chisel.Unit.UnalignedLd: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Unit.UniqueParallelLoad: **Pass**  
+Chisel.Unit.UniqueParallelLoad: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 
 ### Dense
 
@@ -76,12 +86,15 @@ Chisel.Dense.Convolution_FPGA: Fail [Validation]
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Convolutions: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.Differentiator: **Pass**  
+Chisel.Dense.Differentiator: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.DotProduct: **Pass**  
-Chisel.Dense.EdgeDetector: **Pass**  
+Chisel.Dense.EdgeDetector: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.FFT_Strided: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.FFT_Transpose: **Pass**  
+Chisel.Dense.FFT_Transpose: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.GDA: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.GEMM_Blocked: Fail [Validation]  
@@ -89,19 +102,23 @@ Chisel.Dense.GEMM_Blocked: Fail [Validation]
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.JPEG_Decompress: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.JPEG_Markers: **Pass**  
+Chisel.Dense.JPEG_Decompress: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x33566 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x33566 not yet handled in partial retiming  
+Chisel.Dense.JPEG_Markers: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x22475 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x22475 not yet handled in partial retiming  
 Chisel.Dense.Kmeans: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.MD_Grid: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.MD_KNN: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.NW: **Pass**  
+Chisel.Dense.MD_Grid: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+Chisel.Dense.MD_KNN: **Pass**  
+Chisel.Dense.NW: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x10450 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x10450 not yet handled in partial retiming  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
@@ -110,11 +127,14 @@ Chisel.Dense.SHA1: Fail [Validation]
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
-Chisel.Dense.Sort_Radix: **Pass**  
+Chisel.Dense.Sort_Radix: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Stencil2D: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SW: **Pass**  
+Chisel.Dense.SW: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x10975 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x10975 not yet handled in partial retiming  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
@@ -130,7 +150,7 @@ Chisel.Sparse.BFS_Queue: Fail [Validation]
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Sparse.GatherStore: **Pass**  
 Chisel.Sparse.PageRank_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Sparse.PageRank: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Sparse.ScatterGather: **Pass**  
@@ -141,10 +161,9 @@ Chisel.Sparse.SPMV_ELL: Fail [Execution]
 
 ### Fixme
 
-Chisel.Fixme.Backprop: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 
@@ -164,38 +183,45 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit b06ac0b7692d0a613c592de24f6f50947610a7ff
-Merge: ad48726 fee7ee4
+commit 56649879bcb0b96b58e6a2c44f26896c30310d7e
+Merge: ff8804e f09b369
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:54:42 2017 -0800
+Date:   Mon Dec 11 18:50:14 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit fee7ee4357062c430223b5dbee8feb08d92ef17f
+commit f09b369dc8a7a93edd4a7d16859b48bdda561de3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:54:11 2017 -0800
+Date:   Mon Dec 11 18:49:55 2017 -0800
 
-    update arithmetic to be aware of latency
+    fix the para-retiming along standard signals to match the enable coming into the node.  Let's see how many things this breaks :D
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
 ```
-commit 83a809bacb5bed4bcc5d1ed42fc562cbe5fce54f
+commit 7dfde62d7b21165e8cd0f9e0a725900aa2effd77
+Merge: 92f8697 7ff5fd0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:53:32 2017 -0800
+Date:   Mon Dec 11 17:32:41 2017 -0800
 
-    move some math functions to spatial because they need to be aware of retime
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+commit 7ff5fd0af9907623c07e72f896cc05fdcee5805d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 11 17:32:14 2017 -0800
+
+    add fringeASIC to dependencies
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -791,4 +817,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-11_00-36-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- b06ac | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_18-50-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 56649 | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
