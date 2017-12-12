@@ -1,5 +1,5 @@
 
-Time elapsed: 57 minutes, 1 seconds
+Time elapsed: 54 minutes, 25 seconds
 
 Flags: --multifile=5 --synth
 
@@ -84,7 +84,9 @@ Chisel.Dense.MatMult_inner: **Pass**
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.NW: **Pass**  
+Chisel.Dense.NW: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x9327 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x9327 not yet handled in partial retiming  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
@@ -95,7 +97,9 @@ Chisel.Dense.Sort_Merge: **Pass**
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SW: **Pass**  
+Chisel.Dense.SW: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x9797 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x9797 not yet handled in partial retiming  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
@@ -116,7 +120,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -136,27 +140,24 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 6a720bed4ae5d0ffdec6137df93b5f65b17a96eb
+commit 033e35eb334ed2ea8b5b25393fcf9847e0f8a3fd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 17:20:00 2017 -0800
+Date:   Mon Dec 11 22:29:13 2017 -0800
 
-    fix double loss of precision screwing up retiming
+    fix para-retime thingZ
 
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
 ```
-commit 83a809bacb5bed4bcc5d1ed42fc562cbe5fce54f
+commit 7ff5fd0af9907623c07e72f896cc05fdcee5805d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:53:32 2017 -0800
+Date:   Mon Dec 11 17:32:14 2017 -0800
 
-    move some math functions to spatial because they need to be aware of retime
+    add fringeASIC to dependencies
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -752,4 +753,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-11_17-20-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 6a720 | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_22-29-18 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 033e3 | Argon- 7ff5f | Virtualized- 1a5ad | Spatial-apps- f7fdd
