@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 57 seconds
+Time elapsed: 15 minutes, 27 seconds
 
 Flags: --sim
 
@@ -135,20 +135,19 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit ecff828703c7f32b797642ad8d7784df53a5d795
-Merge: cff71ef 5f70356
+commit 9360c57129bea6c6ffc4207d2150cae09a165661
+Merge: ecff828 98b19d7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 13:49:19 2017 -0800
+Date:   Tue Dec 12 14:21:41 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 5f70356092ef203c9bffa661dc484c3af358dabc
+commit 98b19d7e79b837cf3255755576e267d30ec077ab
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 13:48:49 2017 -0800
+Date:   Tue Dec 12 14:21:31 2017 -0800
 
-    fix partial retime hopefully by rounding up instead of down when injecting regs
+    logic for partial retime pipeline injection was wrong.  Fixed but some apps still failing
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
@@ -763,4 +762,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-12_13-49-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ecff8 | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-12_14-21-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 9360c | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
