@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 12 seconds
+Time elapsed: 52 minutes, 44 seconds
 
 Flags: --multifile=5 --synth
 
@@ -73,7 +73,8 @@ Chisel.Dense.BTC: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x18944 not yet handled in partial retiming  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x18944 not yet handled in partial retiming  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Convolutions: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -150,27 +151,20 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 56649879bcb0b96b58e6a2c44f26896c30310d7e
-Merge: ff8804e f09b369
+commit 8bc2deaec69d14623816a17939e8825dc66a523b
+Merge: 5664987 bb87427
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 18:50:14 2017 -0800
+Date:   Mon Dec 11 18:52:34 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit f09b369dc8a7a93edd4a7d16859b48bdda561de3
+commit bb87427b01516109a695063ae60027665628b858
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 18:49:55 2017 -0800
+Date:   Mon Dec 11 18:52:26 2017 -0800
 
-    fix the para-retiming along standard signals to match the enable coming into the node.  Let's see how many things this breaks :D
+    turn off the para-retime when retiming disabled..
 
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
@@ -784,4 +778,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-11_18-50-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 56649 | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_18-52-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 8bc2d | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
