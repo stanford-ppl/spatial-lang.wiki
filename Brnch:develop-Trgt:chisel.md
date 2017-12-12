@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 6 seconds
+Time elapsed: 54 minutes, 27 seconds
 
 Flags: --multifile=5 --synth
 
@@ -84,9 +84,7 @@ Chisel.Dense.MatMult_inner: **Pass**
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.NW: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x9327 not yet handled in partial retiming  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x9327 not yet handled in partial retiming  
+Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
@@ -97,9 +95,7 @@ Chisel.Dense.Sort_Merge: **Pass**
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SW: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x9797 not yet handled in partial retiming  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x9797 not yet handled in partial retiming  
+Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
@@ -140,18 +136,18 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 303c58437abeb751d07c8ee62d511a13ebf742b9
-Merge: 8bc2dea 033e35e
+commit cff71ef3bd5a8d2fff312221ec32d76f5543070d
+Merge: 303c584 1a96cf5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 22:29:31 2017 -0800
+Date:   Tue Dec 12 13:12:10 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 033e35eb334ed2ea8b5b25393fcf9847e0f8a3fd
+commit 1a96cf57c309354626725a95e59746b09de0107b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 22:29:13 2017 -0800
+Date:   Tue Dec 12 13:11:58 2017 -0800
 
-    fix para-retime thingZ
+    fix nw sw
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
@@ -767,4 +763,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-11_22-29-37 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 303c5 | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-12_13-12-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- cff71 | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
