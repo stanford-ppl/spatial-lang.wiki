@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 57 seconds
+Time elapsed: 16 minutes, 53 seconds
 
 Flags: --sim
 
@@ -135,38 +135,45 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit b06ac0b7692d0a613c592de24f6f50947610a7ff
-Merge: ad48726 fee7ee4
+commit 56649879bcb0b96b58e6a2c44f26896c30310d7e
+Merge: ff8804e f09b369
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:54:42 2017 -0800
+Date:   Mon Dec 11 18:50:14 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit fee7ee4357062c430223b5dbee8feb08d92ef17f
+commit f09b369dc8a7a93edd4a7d16859b48bdda561de3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:54:11 2017 -0800
+Date:   Mon Dec 11 18:49:55 2017 -0800
 
-    update arithmetic to be aware of latency
+    fix the para-retiming along standard signals to match the enable coming into the node.  Let's see how many things this breaks :D
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
 ```
-commit 83a809bacb5bed4bcc5d1ed42fc562cbe5fce54f
+commit 7dfde62d7b21165e8cd0f9e0a725900aa2effd77
+Merge: 92f8697 7ff5fd0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:53:32 2017 -0800
+Date:   Mon Dec 11 17:32:41 2017 -0800
 
-    move some math functions to spatial because they need to be aware of retime
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+commit 7ff5fd0af9907623c07e72f896cc05fdcee5805d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 11 17:32:14 2017 -0800
+
+    add fringeASIC to dependencies
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -762,4 +769,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-11_00-36-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- b06ac | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_18-50-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 56649 | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
