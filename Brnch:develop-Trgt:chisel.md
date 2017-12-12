@@ -1,5 +1,5 @@
 
-Time elapsed: 54 minutes, 5 seconds
+Time elapsed: 53 minutes, 12 seconds
 
 Flags: --multifile=5 --synth
 
@@ -25,7 +25,9 @@ Chisel.Unit.DotProductFSM: **Pass**
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: **Pass**  
+Chisel.Unit.FifoStackFSM: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x3681 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x3681 not yet handled in partial retiming  
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
@@ -63,9 +65,13 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: **Pass**  
+Chisel.Dense.AES: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x8174 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x8174 not yet handled in partial retiming  
 Chisel.Dense.BasicBLAS: **Pass**  
-Chisel.Dense.BTC: **Pass**  
+Chisel.Dense.BTC: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x18944 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x18944 not yet handled in partial retiming  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
@@ -77,14 +83,20 @@ Chisel.Dense.GDA: **Pass**
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.JPEG_Decompress: **Pass**  
-Chisel.Dense.JPEG_Markers: **Pass**  
+Chisel.Dense.JPEG_Decompress: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x31281 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x31281 not yet handled in partial retiming  
+Chisel.Dense.JPEG_Markers: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x20971 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x20971 not yet handled in partial retiming  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.NW: **Pass**  
+Chisel.Dense.NW: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x9327 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x9327 not yet handled in partial retiming  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
@@ -95,7 +107,9 @@ Chisel.Dense.Sort_Merge: **Pass**
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SW: **Pass**  
+Chisel.Dense.SW: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x9797 not yet handled in partial retiming  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x9797 not yet handled in partial retiming  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
@@ -136,38 +150,45 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit b06ac0b7692d0a613c592de24f6f50947610a7ff
-Merge: ad48726 fee7ee4
+commit 56649879bcb0b96b58e6a2c44f26896c30310d7e
+Merge: ff8804e f09b369
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:54:42 2017 -0800
+Date:   Mon Dec 11 18:50:14 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit fee7ee4357062c430223b5dbee8feb08d92ef17f
+commit f09b369dc8a7a93edd4a7d16859b48bdda561de3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:54:11 2017 -0800
+Date:   Mon Dec 11 18:49:55 2017 -0800
 
-    update arithmetic to be aware of latency
+    fix the para-retiming along standard signals to match the enable coming into the node.  Let's see how many things this breaks :D
 
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
 ```
-commit 83a809bacb5bed4bcc5d1ed42fc562cbe5fce54f
+commit 7dfde62d7b21165e8cd0f9e0a725900aa2effd77
+Merge: 92f8697 7ff5fd0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:53:32 2017 -0800
+Date:   Mon Dec 11 17:32:41 2017 -0800
 
-    move some math functions to spatial because they need to be aware of retime
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+commit 7ff5fd0af9907623c07e72f896cc05fdcee5805d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 11 17:32:14 2017 -0800
+
+    add fringeASIC to dependencies
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -763,4 +784,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-11_00-36-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- b06ac | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_18-50-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 56649 | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
