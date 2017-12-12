@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 44 seconds
+Time elapsed: 17 minutes, 49 seconds
 
 Flags: --sim
 
@@ -79,8 +79,7 @@ Scala.Dense.GEMM_NCubed: **Pass**
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -136,27 +135,16 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit b06ac0b7692d0a613c592de24f6f50947610a7ff
-Merge: ad48726 fee7ee4
+commit 6a720bed4ae5d0ffdec6137df93b5f65b17a96eb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:54:42 2017 -0800
+Date:   Mon Dec 11 17:20:00 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    fix double loss of precision screwing up retiming
 
-commit fee7ee4357062c430223b5dbee8feb08d92ef17f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:54:11 2017 -0800
-
-    update arithmetic to be aware of latency
-
-M	argon
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/resources/models/StratixVLatency.csv
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
@@ -763,4 +751,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-11_00-35-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- b06ac | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_17-20-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 6a720 | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
