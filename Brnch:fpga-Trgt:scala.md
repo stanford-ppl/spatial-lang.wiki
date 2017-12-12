@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 49 seconds
+Time elapsed: 16 minutes, 13 seconds
 
 Flags: --sim
 
@@ -135,27 +135,24 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 6a720bed4ae5d0ffdec6137df93b5f65b17a96eb
+commit 033e35eb334ed2ea8b5b25393fcf9847e0f8a3fd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 17:20:00 2017 -0800
+Date:   Mon Dec 11 22:29:13 2017 -0800
 
-    fix double loss of precision screwing up retiming
+    fix para-retime thingZ
 
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
 ```
-commit 83a809bacb5bed4bcc5d1ed42fc562cbe5fce54f
+commit 7ff5fd0af9907623c07e72f896cc05fdcee5805d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 10 18:53:32 2017 -0800
+Date:   Mon Dec 11 17:32:14 2017 -0800
 
-    move some math functions to spatial because they need to be aware of retime
+    add fringeASIC to dependencies
 
-M	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -751,4 +748,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-11_17-20-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 6a720 | Argon- 83a80 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_22-29-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 033e3 | Argon- 7ff5f | Virtualized- 1a5ad | Spatial-apps- f7fdd
