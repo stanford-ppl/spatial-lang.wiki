@@ -1,5 +1,5 @@
 
-Time elapsed: 42 minutes, 10 seconds
+Time elapsed: 42 minutes, 18 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -150,7 +150,7 @@ Chisel.Sparse.BFS_Queue: Fail [Validation]
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Sparse.GatherStore: **Pass**  
 Chisel.Sparse.PageRank_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Sparse.PageRank: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Sparse.ScatterGather: **Pass**  
@@ -163,7 +163,7 @@ Chisel.Sparse.SPMV_ELL: Fail [Execution]
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 
@@ -183,27 +183,20 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 56649879bcb0b96b58e6a2c44f26896c30310d7e
-Merge: ff8804e f09b369
+commit 8bc2deaec69d14623816a17939e8825dc66a523b
+Merge: 5664987 bb87427
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 18:50:14 2017 -0800
+Date:   Mon Dec 11 18:52:34 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit f09b369dc8a7a93edd4a7d16859b48bdda561de3
+commit bb87427b01516109a695063ae60027665628b858
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 18:49:55 2017 -0800
+Date:   Mon Dec 11 18:52:26 2017 -0800
 
-    fix the para-retiming along standard signals to match the enable coming into the node.  Let's see how many things this breaks :D
+    turn off the para-retime when retiming disabled..
 
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
@@ -817,4 +810,4 @@ A	src/StreamInOutMult.scala
 
 
 
-Creation Time- 2017-12-11_18-50-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 56649 | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-11_18-53-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 8bc2d | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
