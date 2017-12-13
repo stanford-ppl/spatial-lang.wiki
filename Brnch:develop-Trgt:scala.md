@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 51 seconds
+Time elapsed: 16 minutes, 34 seconds
 
 Flags: --sim
 
@@ -135,11 +135,11 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 43af9fd75457140bd2728f7641d94baea4c85cbf
+commit 5946dea6a755aa746131834dcf7531a87ff1cdb3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 20:47:25 2017 -0800
+Date:   Tue Dec 12 22:51:59 2017 -0800
 
-    fix dumb mistake with tid path
+    forgot to pop up a directory..
 
 M	bin/regression_functions.sh
 ```
@@ -196,4 +196,4 @@ M	src/Regression.scala
 
 
 
-
+Creation Time- 2017-12-12_22-52-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 5946d | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
