@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 37 seconds
+Time elapsed: 17 minutes, 33 seconds
 
 Flags: --sim
 
@@ -135,28 +135,22 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 1d6134ef2782b844a72b565cc44fb991b659dee5
+commit 2862244b88364a4a2d9e3c3cbd202e7b8ce074f3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 17:55:08 2017 -0800
+Date:   Tue Dec 12 18:51:59 2017 -0800
 
-    add performance tracking to regression
+    ... bash being silly in regression
 
-M	apps
-M	argon
 M	bin/regression_functions.sh
-M	bin/tid.py
-A	spatial/core/resources/chiselgen/app-level/regression_report.py
-A	spatial/core/resources/chiselgen/app-level/regression_run.sh
-M	spatial/core/resources/chiselgen/app-level/scrape.py
 ```
 
 Argon commit
 ```
-commit 14c0a89b0dd8c896113760d06d812e6b8a8db9c2
+commit 4348e43dc750e14382089309b6e59fe86a7e525b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 17:54:20 2017 -0800
+Date:   Tue Dec 12 18:16:08 2017 -0800
 
-    add regression performance filesz
+    rever asic dep
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
@@ -187,4 +181,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-12_17-55-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 1d613 | Argon- 14c0a | Virtualized- 1a5ad | Spatial-apps- d3ef4
+Creation Time- 2017-12-12_18-52-03 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 28622 | Argon- 4348e | Virtualized- 1a5ad | Spatial-apps- d3ef4
