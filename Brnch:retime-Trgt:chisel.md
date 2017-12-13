@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 49 seconds
+Time elapsed: 60 minutes, 0 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -10,123 +10,302 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: **Pass**  
-Chisel.Unit.BasicCondFSM: **Pass**  
-Chisel.Unit.BasicFSM: **Pass**  
-Chisel.Unit.BlockReduce1D: **Pass**  
-Chisel.Unit.BlockReduce2D: **Pass**  
-Chisel.Unit.BubbledWriteTest: **Pass**  
-Chisel.Unit.ChangingCtrMax: **Pass**  
-Chisel.Unit.CompactingFifo: **Pass**  
-Chisel.Unit.CtrlEnable: **Pass**  
-Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: **Pass**  
-Chisel.Unit.DotProductFSM: **Pass**  
-Chisel.Unit.FifoLoadSRAMStore: **Pass**  
-Chisel.Unit.FifoLoadStore: **Pass**  
-Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: **Pass**  
-Chisel.Unit.FixPtMem: **Pass**  
-Chisel.Unit.FloatBasics: **Pass**  
-Chisel.Unit.IndirectLoad: **Pass**  
-Chisel.Unit.InOutArg: **Pass**  
-Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LUTTest: **Pass**  
-Chisel.Unit.MaskedWrite: **Pass**  
-Chisel.Unit.Memcpy2D: **Pass**  
-Chisel.Unit.MemTest1D: **Pass**  
-Chisel.Unit.MemTest2D: **Pass**  
-Chisel.Unit.MixedIOTest: **Pass**  
-Chisel.Unit.MultiplexedWriteTest: **Pass**  
-Chisel.Unit.MultiWriteBuffer: **Pass**  
-Chisel.Unit.Niter: **Pass**  
-Chisel.Unit.OHM: **Pass**  
-Chisel.Unit.ParFifoLoad: **Pass**  
-Chisel.Unit.SequentialWrites: **Pass**  
-Chisel.Unit.SimpleFold: **Pass**  
-Chisel.Unit.SimpleMemReduce: **Pass**  
-Chisel.Unit.SimpleReduce: **Pass**  
-Chisel.Unit.SimpleSequential: **Pass**  
-Chisel.Unit.SimpleTileLoadStore: **Pass**  
-Chisel.Unit.SpecialMath: **Pass**  
-Chisel.Unit.SSV1D: **Pass**  
-Chisel.Unit.SSV2D: **Pass**  
-Chisel.Unit.StackLoadStore: **Pass**  
-Chisel.Unit.StridedLoad: **Pass**  
-Chisel.Unit.Tensor3D: **Pass**  
-Chisel.Unit.Tensor4D: **Pass**  
-Chisel.Unit.Tensor5D: **Pass**  
-Chisel.Unit.UnalignedFifoLoad: **Pass**  
-Chisel.Unit.UnalignedLd: **Pass**  
-Chisel.Unit.UniqueParallelLoad: **Pass**  
+Chisel.Unit.ArbitraryLambda: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/ArbitraryLambda/run.log  
+Chisel.Unit.BasicCondFSM: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/BasicCondFSM/run.log  
+Chisel.Unit.BasicFSM: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/BasicFSM/run.log  
+Chisel.Unit.BlockReduce1D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/BlockReduce1D/run.log  
+Chisel.Unit.BlockReduce2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/BlockReduce2D/run.log  
+Chisel.Unit.BubbledWriteTest: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/BubbledWriteTest/run.log  
+Chisel.Unit.ChangingCtrMax: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/ChangingCtrMax/run.log  
+Chisel.Unit.CompactingFifo: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/CompactingFifo/run.log  
+Chisel.Unit.CtrlEnable: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/CtrlEnable/run.log  
+Chisel.Unit.DeviceMemcpy: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/DeviceMemcpy/run.log  
+Chisel.Unit.DiagBanking: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/DiagBanking/run.log  
+Chisel.Unit.DotProductFSM: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/DotProductFSM/run.log  
+Chisel.Unit.FifoLoadSRAMStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/FifoLoadSRAMStore/run.log  
+Chisel.Unit.FifoLoadStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/FifoLoadStore/run.log  
+Chisel.Unit.FifoPushPop: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/FifoPushPop/run.log  
+Chisel.Unit.FifoStackFSM: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/FifoStackFSM/run.log  
+Chisel.Unit.FixPtInOutArg: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtInOutArg/run.log  
+Chisel.Unit.FixPtMem: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtMem/run.log  
+Chisel.Unit.FloatBasics: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/FloatBasics/run.log  
+Chisel.Unit.IndirectLoad: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/IndirectLoad/run.log  
+Chisel.Unit.InOutArg: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/InOutArg/run.log  
+Chisel.Unit.LaneMaskPar: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/LaneMaskPar/run.log  
+Chisel.Unit.LUTTest: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/LUTTest/run.log  
+Chisel.Unit.MaskedWrite: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/MaskedWrite/run.log  
+Chisel.Unit.Memcpy2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/Memcpy2D/run.log  
+Chisel.Unit.MemTest1D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/MemTest1D/run.log  
+Chisel.Unit.MemTest2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/MemTest2D/run.log  
+Chisel.Unit.MixedIOTest: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/MixedIOTest/run.log  
+Chisel.Unit.MultiplexedWriteTest: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/MultiplexedWriteTest/run.log  
+Chisel.Unit.MultiWriteBuffer: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/MultiWriteBuffer/run.log  
+Chisel.Unit.Niter: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/Niter/run.log  
+Chisel.Unit.OHM: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/OHM/run.log  
+Chisel.Unit.ParFifoLoad: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/ParFifoLoad/run.log  
+Chisel.Unit.SequentialWrites: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/SequentialWrites/run.log  
+Chisel.Unit.SimpleFold: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleFold/run.log  
+Chisel.Unit.SimpleMemReduce: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleMemReduce/run.log  
+Chisel.Unit.SimpleReduce: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleReduce/run.log  
+Chisel.Unit.SimpleSequential: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleSequential/run.log  
+Chisel.Unit.SimpleTileLoadStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleTileLoadStore/run.log  
+Chisel.Unit.SpecialMath: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/SpecialMath/run.log  
+Chisel.Unit.SSV1D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/SSV1D/run.log  
+Chisel.Unit.SSV2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/SSV2D/run.log  
+Chisel.Unit.StackLoadStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/StackLoadStore/run.log  
+Chisel.Unit.StridedLoad: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/StridedLoad/run.log  
+Chisel.Unit.Tensor3D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/Tensor3D/run.log  
+Chisel.Unit.Tensor4D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/Tensor4D/run.log  
+Chisel.Unit.Tensor5D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/Tensor5D/run.log  
+Chisel.Unit.UnalignedFifoLoad: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedFifoLoad/run.log  
+Chisel.Unit.UnalignedLd: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedLd/run.log  
+Chisel.Unit.UniqueParallelLoad: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Unit/UniqueParallelLoad/run.log  
 
 ### Dense
 
-Chisel.Dense.AES: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.BasicBLAS: **Pass**  
-Chisel.Dense.BTC: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: **Pass**  
-Chisel.Dense.Differentiator: **Pass**  
-Chisel.Dense.DotProduct: **Pass**  
-Chisel.Dense.EdgeDetector: **Pass**  
-Chisel.Dense.FFT_Strided: **Pass**  
-Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: **Pass**  
-Chisel.Dense.GEMM_NCubed: **Pass**  
-Chisel.Dense.Gibbs_Ising2D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.JPEG_Decompress: **Pass**  
-Chisel.Dense.JPEG_Markers: **Pass**  
-Chisel.Dense.Kmeans: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.MatMult_inner: **Pass**  
-Chisel.Dense.MatMult_outer: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.MD_Grid: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: **Pass**  
-Chisel.Dense.SGD_minibatch: **Pass**  
-Chisel.Dense.SGD: **Pass**  
-Chisel.Dense.SHA1: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.SimpleRowStridedConv: **Pass**  
-Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: **Pass**  
-Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SW: **Pass**  
-Chisel.Dense.SYRK_col: **Pass**  
-Chisel.Dense.TPCHQ6: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.AES: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/AES/run.log  
+Chisel.Dense.BasicBLAS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/BasicBLAS/run.log  
+Chisel.Dense.BTC: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/BTC/run.log  
+Chisel.Dense.Convolution_FPGA: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/Convolution_FPGA/run.log  
+Chisel.Dense.Convolutions: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/run.log  
+Chisel.Dense.Differentiator: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/Differentiator/run.log  
+Chisel.Dense.DotProduct: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/DotProduct/run.log  
+Chisel.Dense.EdgeDetector: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/EdgeDetector/run.log  
+Chisel.Dense.FFT_Strided: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Strided/run.log  
+Chisel.Dense.FFT_Transpose: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Transpose/run.log  
+Chisel.Dense.GDA: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/GDA/run.log  
+Chisel.Dense.GEMM_Blocked: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/GEMM_Blocked/run.log  
+Chisel.Dense.GEMM_NCubed: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/GEMM_NCubed/run.log  
+Chisel.Dense.Gibbs_Ising2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/Gibbs_Ising2D/run.log  
+Chisel.Dense.JPEG_Decompress: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/run.log  
+Chisel.Dense.JPEG_Markers: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Markers/run.log  
+Chisel.Dense.Kmeans: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/Kmeans/run.log  
+Chisel.Dense.MatMult_inner: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/MatMult_inner/run.log  
+Chisel.Dense.MatMult_outer: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/MatMult_outer/run.log  
+Chisel.Dense.MD_Grid: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/MD_Grid/run.log  
+Chisel.Dense.MD_KNN: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/MD_KNN/run.log  
+Chisel.Dense.NW: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/NW/run.log  
+Chisel.Dense.OuterProduct: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/OuterProduct/run.log  
+Chisel.Dense.SGD: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/SGD/run.log  
+Chisel.Dense.SGD_minibatch: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/SGD_minibatch/run.log  
+Chisel.Dense.SHA1: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/SHA1/run.log  
+Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/run.log  
+Chisel.Dense.Sobel: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/Sobel/run.log  
+Chisel.Dense.Sort_Merge: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Merge/run.log  
+Chisel.Dense.Sort_Radix: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Radix/run.log  
+Chisel.Dense.Stencil2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil2D/run.log  
+Chisel.Dense.Stencil3D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil3D/run.log  
+Chisel.Dense.SW: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/SW/run.log  
+Chisel.Dense.SYRK_col: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/SYRK_col/run.log  
+Chisel.Dense.TPCHQ6: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/TPCHQ6/run.log  
+Chisel.Dense.TRSM: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/TRSM/run.log  
+Chisel.Dense.Viterbi: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/run.log  
 
 ### Sparse
 
-Chisel.Sparse.BFS_Bulk: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.GatherStore: **Pass**  
+Chisel.Sparse.BFS_Bulk: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Sparse/BFS_Bulk/run.log  
+Chisel.Sparse.BFS_Queue: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Sparse/BFS_Queue/run.log  
+Chisel.Sparse.GatherStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Sparse/GatherStore/run.log  
 Chisel.Sparse.PageRank_Bulk: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Sparse.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
-Chisel.Sparse.ScatterGather: **Pass**  
-Chisel.Sparse.SPMV_CRS: **Pass**  
-Chisel.Sparse.SPMV_ELL: **Pass**  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Sparse/PageRank/run.log  
+Chisel.Sparse.ScatterGather: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Sparse/ScatterGather/run.log  
+Chisel.Sparse.SPMV_CRS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Sparse/SPMV_CRS/run.log  
+Chisel.Sparse.SPMV_ELL: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Sparse/SPMV_ELL/run.log  
 
 ### Fixme
 
-Chisel.Fixme.Backprop: **Pass**  
+Chisel.Fixme.Backprop: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-12_22-52-40.chisel.all/spatial-lang/logs/Chisel/Fixme/Backprop/run.log  
 Chisel.Fixme.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
@@ -137,7 +316,7 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 
 
-## [Pretty History Log](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/Pretty_Hist_Branch_retime_Backend_chisel.csv) 
+## [Performance Results](https://docs.google.com/spreadsheets/d/16KFAJlH9K1KuPYJXkyNyLPEHcKmZTRCMCaGZv1gz7Ko) 
 
 
 # Pass Comments:
@@ -148,36 +327,37 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 9360c57129bea6c6ffc4207d2150cae09a165661
-Merge: ecff828 98b19d7
+commit 5946dea6a755aa746131834dcf7531a87ff1cdb3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 14:21:41 2017 -0800
+Date:   Tue Dec 12 22:51:59 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    forgot to pop up a directory..
 
-commit 98b19d7e79b837cf3255755576e267d30ec077ab
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 14:21:31 2017 -0800
-
-    logic for partial retime pipeline injection was wrong.  Fixed but some apps still failing
-
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
-commit 7dfde62d7b21165e8cd0f9e0a725900aa2effd77
-Merge: 92f8697 7ff5fd0
+commit 51a2f49a3a1ba4d0a37350057ffc8231f50e3929
+Merge: 7dfde62 4348e43
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 17:32:41 2017 -0800
+Date:   Tue Dec 12 20:33:35 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 7ff5fd0af9907623c07e72f896cc05fdcee5805d
+commit 4348e43dc750e14382089309b6e59fe86a7e525b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 11 17:32:14 2017 -0800
+Date:   Tue Dec 12 18:16:08 2017 -0800
 
-    add fringeASIC to dependencies
+    rever asic dep
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit 14c0a89b0dd8c896113760d06d812e6b8a8db9c2
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 17:54:20 2017 -0800
+
+    add regression performance filesz
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
@@ -195,584 +375,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f7fdd50e1b4ce2164434bc9f2bd3e5afbd77da1d
-Merge: 14a2be6 3854ec0
+commit d3ef4bfaeaa0be7e1fcfc0669b40e22f01298152
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 16:39:43 2017 -0800
+Date:   Tue Dec 12 17:54:01 2017 -0800
 
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+    make regression track performance
 
-commit 3854ec001634149b37b93e807a2ae899e0f0f3eb
-Merge: db60d18 c936ac7
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Nov 29 15:06:10 2017 -0800
-
-    Merge commit 'c936ac7' into regression
-
-commit c936ac79c769b3394f27fe8eab787818bf88f47f
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Nov 15 12:54:32 2017 -0800
-
-    Modified size bounds
-
-M	src/Classics.scala
-M	src/MatMults.scala
-
-commit 61a49fd35081dfc06feb230ea3bdcb9c6ad9b50e
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Nov 15 00:03:40 2017 -0800
-
-    Added bounds to DSE apps
-
-M	src/Classics.scala
-M	src/MatMults.scala
-
-commit 44de422b0ab0d20886416434038729fb29925338
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Nov 14 05:09:30 2017 -0800
-
-    update targets
-
-M	src/Classics.scala
-M	src/MatMults.scala
-M	src/Products.scala
-
-commit d28bb5367d48dbb9d8b98b472848f8af35766b2f
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Nov 14 03:23:38 2017 -0800
-
-    Removed particle filter stuff since it's not used for paper anyway
-
-D	src/MiniParticleFilter.scala
-D	src/RaoBlackParticleFilter.scala
-D	src/StreamInOutAdd.scala
-
-commit ca4e1d03ea2c3ceb3fd6a521d19a86fa596d7369
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Nov 14 02:45:36 2017 -0800
-
-    ..
-
-M	src/CHStone.scala
-M	src/MachSuite.scala
-M	src/UnitTests.scala
-
-commit 8c3d24140bb8b1e2defbc3a8adb0e710c6ee11ea
-Merge: b45e0c1 d8c8817
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Nov 13 18:47:13 2017 -0800
-
-    Merge regression
-
-commit b45e0c1a556429890a3149bf778c7da67d51b705
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Aug 10 21:47:15 2017 -0700
-
-    dse stuff
-
-M	src/UnitTests.scala
-
-commit 943e898b1f4ab24085251e3100e74c95c1599360
-Merge: 35d41ca 7282ecd
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Jul 24 16:28:25 2017 -0700
-
-    Merge remote-tracking branch 'origin/ruben' into compile
-
-commit 7282ecd8bb106ada724b3c910f9dfe037ab65024
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 24 16:22:52 2017 -0700
-
-    merge with develop
-
-M	src/RaoBlackParticleFilter.scala
-
-commit d7c6277eb9cc632289b4d3e9c302826801f6b615
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 24 16:21:17 2017 -0700
-
-    merge with develop
-
-D	src/ParticleFilter.scala
-
-commit 35d41ca75785b5e76f935f8e3ecb7b8ddbcce851
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Jul 24 16:18:11 2017 -0700
-
-    small change to default BlackScholes params
-
-M	src/BlackScholes.scala
-
-commit 52e31ffa36dd01dd8ed514d8346985c7f79b1442
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 24 02:59:17 2017 -0700
-
-    interpreter version seem ok
-
-M	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit cb72d41a7b74de7304327b7c90af1de97e74a3aa
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 23 22:22:04 2017 -0700
-
-    30% ALM
-
-M	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit 60e6536c935332bcbff32b6e70f2f3c5913597da
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 23 15:46:21 2017 -0700
-
-    FixPt
-
-M	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit bb4cbf328587353b07e168dd7175443d77a9b2b8
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 17:08:41 2017 -0700
-
-    Before FixPt conversion
-
-M	src/MiniParticleFilter.scala
-
-commit 15ece22805ebaf227025c3fefa24252eff414fac
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 16:28:00 2017 -0700
-
-    fixed offset issues
-
-M	src/MiniParticleFilter.scala
-
-commit e98c3cfec7b4407f670a5f3c25ab3530b5a3fd86
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 16:18:13 2017 -0700
-
-    Mini Particle Filter
-
-A	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit 192d70ec545bc6025200cc5d6cecc375627b74b8
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 03:44:06 2017 -0700
-
-    RBPF
-
-M	src/ParticleFilter.scala
-A	src/RaoBlackParticleFilter.scala
-M	src/StreamInOutAdd.scala
-
-commit 5346c02c445e826ae1d22acf405837f00da05055
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 00:29:54 2017 -0700
-
-    Add .buffer annotation to memories that are n-buffered writes
-
-M	src/UnitTests.scala
-
-commit f4a0c67644f6e22a0920375015e4f79698b8d0f7
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 23:57:01 2017 -0700
-
-    update tile size in dot product
-
-M	src/Products.scala
-
-commit a23f00f09ae97ffc0f868f7f9d2365076c36c6d3
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 21:05:44 2017 -0700
-
-    Fix products parameters
-
-M	src/Products.scala
-
-commit 080891c6cd73f7e816091214d6fd457dafe1cbfb
-Merge: 209cbe6 89c9404
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 14:15:04 2017 -0700
-
-    merge
-
-commit 89c940436ace0fae81945672726c696bb3a82407
-Merge: dc89ca6 99f4ed7
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 14:12:03 2017 -0700
-
-    merge
-
-commit dc89ca626cde48b7e019ac541f324a7a2d8639a1
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 14:10:43 2017 -0700
-
-    add .gitignore
-
-A	.gitignore
-
-commit 99f4ed7612342acd9bacd01e53ffac5aa63e84f7
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 11:42:36 2017 -0700
-
-    StreamInOut fix
-
-M	src/StreamInOutAdd.scala
-
-commit 5b7010bbda1b148b0a5d17103af5685019764dc7
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 11:01:24 2017 -0700
-
-    clean up
-
-M	build.sbt
-M	src/CHStone.scala
-M	src/FIRFilter.scala
-M	src/MachSuite.scala
-
-commit 36bb2a3db5ac78863fc7c48d43a6fbb296a1c14a
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:58:41 2017 -0700
-
-    cleanup
-
-M	src/StreamInOutAdd.scala
-
-commit 211dd816c42ebb9c5ba48225f6a171bbbfdd8344
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:51:28 2017 -0700
-
-    clean up
-
-D	gen/StreamInOutMult/controller_tree.html
-M	resources/application.conf
-D	src/Interpreter.scala
-A	src/StreamInOutAdd.scala
-D	src/StreamInOutMult.scala
-
-commit 3efc4eac7ade5f890d421670e1bc4d1d511167ca
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:34:45 2017 -0700
-
-    rm SpatialDebug
-
-M	.gitignore
-D	src/SpatialDebug.scala
-
-commit 645a5bbd7ff2e947e31328f6393bf9af3f68ca0c
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:25:12 2017 -0700
-
-    SpatialDebug
-
-M	src/ParticleFilter.scala
-A	src/SpatialDebug.scala
-
-commit 209cbe6ec18f1458fbdc5bbb8abd5a396dc3aa8b
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 19 18:01:47 2017 -0700
-
-    update ranges for products
-
-M	src/Products.scala
-
-commit cff943fa07fec4e74432613fb7972d354f4016e7
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 19 17:01:14 2017 -0700
-
-    .
-
-M	src/Products.scala
-
-commit a298283eae83fa4c10955e06131717db18632350
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Wed Jul 19 16:14:08 2017 -0700
-
-    scala-flow
-
-M	src/CHStone.scala
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit 36c41198e9912795239cfb42b30621c7e2bb787e
-Merge: 93cca32 7e63753
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 19 15:19:20 2017 -0700
-
-    Merge
-
-commit 7e63753d92603a2740924d0c172f8b3ed6f090b9
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 19 15:16:36 2017 -0700
-
-    Update BlackScholes tile size
-
-M	src/BlackScholes.scala
-
-commit ff534a6ab64b1cbd5533eafc56c16cd5edf2060c
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 19 00:24:30 2017 -0700
-
-    Minor update to BlackScholes
-
-M	src/ArgInOut.scala
-M	src/BlackScholes.scala
-
-commit 1a5b76e16e50cbb1d47e1087c6f6145b0883a70d
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jul 18 13:55:33 2017 -0700
-
-    Updates to old apps
-
-M	src/Rasters.scala
-M	src/SILIComm.scala
-M	src/UnitTests.scala
-M	src/Videos.scala
-
-commit 5452a7751e1d422df6421f424247229c91cbd13d
-Merge: 5cf8922 57cf75e
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 20:05:25 2017 -0700
-
-    merge:
-
-commit 5cf8922b92608ad7f8585126a0c94b287614115d
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 20:03:48 2017 -0700
-
-    before scheduling focus
-
-M	src/ParticleFilter.scala
-
-commit 9ce56aea898431294f8b0068b6ec82bb5fc20495
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 19:43:41 2017 -0700
-
-    fixed logLike
-
-M	src/ParticleFilter.scala
-
-commit 5b5a23a5da6af5e1e95081909c52c0f3b4a81c19
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 16:47:42 2017 -0700
-
-    Interpreter done ?
-
-M	src/ParticleFilter.scala
-
-commit 67d34321c9bc8da3f93cc2b51212b85fa0ad112d
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 02:06:25 2017 -0700
-
-    In2
-
-M	src/ParticleFilter.scala
-
-commit 54605873d4fe85c00144618870311805581fbc3b
-Merge: b967aba 7653ac3
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 15:01:32 2017 -0700
-
-    Merge branch 'interpreter' of https://github.com/stanford-ppl/spatial-apps into interpreter
-
-commit b967abaf84c33fbf62df12dbf5b09a009e1e5c22
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 15:01:30 2017 -0700
-
-    exp fix
-
-M	src/ParticleFilter.scala
-
-commit 7653ac38291cdf5c7626185cce38d8c6b2b6c90e
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Jul 16 14:57:06 2017 -0700
-
-    Workaround for parallel writes to RegFile not working yet
-
-M	src/ParticleFilter.scala
-
-commit f4d9f761c5582f71b51e70bdca35b9f5bfe47caf
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 14:31:17 2017 -0700
-
-    Pipe waiting for concurrent analyzer fixed
-
-M	src/ParticleFilter.scala
-
-commit d0071a4964155430d7862b9dd1f24ea618f01ce2
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 14:25:11 2017 -0700
-
-    RegFile version
-
-M	src/ParticleFilter.scala
-
-commit 0a6459d2b3275faa8496bb9bb8ea5be71453c7b2
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 18:34:06 2017 -0700
-
-    done
-
-M	src/ParticleFilter.scala
-
-commit 66aac8161c450f38ccb0199fd3ec5ab61de873cd
-Merge: f1566f9 87ce6ba
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 16:53:57 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into interpreter
-
-commit f1566f9e54087b0ef53e050ad1dec767514f16bc
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 16:45:20 2017 -0700
-
-    all except normW, normPDF and resampling
-
-M	src/ParticleFilter.scala
-
-commit 202c20ba81fd4b931614f7c2773b0964d0cb3844
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 15:13:37 2017 -0700
-
-    app done
-
-M	src/ParticleFilter.scala
-
-commit 6572adb662238ae23637f3e10698e6ec5a3f0ff6
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Fri Jul 14 12:56:12 2017 -0700
-
-    verbosity and pf
-
-M	src/ParticleFilter.scala
-
-commit 133d98edcce98f2bcb2160b9cb6850d7c20e32d0
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 13 23:38:33 2017 -0700
-
-    before peek node
-
-M	src/ParticleFilter.scala
-
-commit 57cf75eb99464dff5dd0831dc40828cbb7a9955d
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 15:13:47 2017 -0700
-
-    Uncommented code in Bug162
-
-M	src/CHStone.scala
-
-commit d9bda08118f57f3e9790e7cdf8616d0e61ddb948
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 13 11:52:29 2017 -0700
-
-    PF progress
-
-M	src/ParticleFilter.scala
-
-commit 0516ad4395103fdbf6d6f6a3fc2cfa8ca54db020
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 13 00:44:36 2017 -0700
-
-    FSM
-
-A	.gitignore
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit dd814599ebbd4270eb37d9ea51c8f82e9f96f2dc
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Wed Jul 12 21:36:31 2017 -0700
-
-    ParticleFilter
-
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit 0938c35e4dd936b73bd6dd8b8a2e9afb95554667
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 12 14:18:49 2017 -0700
-
-    update .gitignore
-
-M	.gitignore
-
-commit 4d0455f57eecf15b4ac491f1d6bd19e8934513e3
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 12 14:06:55 2017 -0700
-
-    Added .gitignore
-
-A	.gitignore
-
-commit 93cca3290e91685b9bb5dd1af86376936a223e27
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jul 11 22:43:38 2017 -0700
-
-    Improvements to area model, bug fixes with change from Boolean to Int in Ctrl.
-
-M	src/CHStone.scala
-
-commit 7e1452064b280eae557b7083e746447913471a6e
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Tue Jul 11 22:01:00 2017 -0700
-
-    breakpoint
-
-M	src/ParticleFilter.scala
-
-commit 690884fc5c65678c2909f105d6e515b32665311e
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Tue Jul 11 19:44:44 2017 -0700
-
-    colors
-
-M	resources/application.conf
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-M	src/StreamInOutMult.scala
-
-commit 2951e01a3842f1244c4d4d1697a608239c0d7f20
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 10 17:42:59 2017 -0700
-
-    const struct
-
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit ac17c427794656ba3639df7c3ebe8c5075ed853c
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 8 17:37:37 2017 -0700
-
-    apps interpreter
-
-A	src/Interpreter.scala
-A	src/ParticleFilter.scala
-M	src/StreamInOutMult.scala
-
-commit 84d07bf416d73322647fdf1906fcefef31b21b22
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 8 12:31:22 2017 -0700
-
-    call interpreter from outisde
-
-M	src/StreamInOutMult.scala
-
-commit 1f371fac881417cb034961e4811b3962c1bc6c14
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 8 10:38:42 2017 -0700
-
-    Stream
-
-M	build.sbt
-A	gen/StreamInOutMult/controller_tree.html
-M	src/FIRFilter.scala
-A	src/StreamInOutMult.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-12_14-21-55 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 9360c | Argon- 7dfde | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-12_22-52-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 5946d | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
