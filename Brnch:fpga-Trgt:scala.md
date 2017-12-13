@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 33 seconds
+Time elapsed: 16 minutes, 58 seconds
 
 Flags: --sim
 
@@ -135,22 +135,37 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 2862244b88364a4a2d9e3c3cbd202e7b8ce074f3
+commit 5946dea6a755aa746131834dcf7531a87ff1cdb3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 18:51:59 2017 -0800
+Date:   Tue Dec 12 22:51:59 2017 -0800
 
-    ... bash being silly in regression
+    forgot to pop up a directory..
 
 M	bin/regression_functions.sh
 ```
 
 Argon commit
 ```
+commit 51a2f49a3a1ba4d0a37350057ffc8231f50e3929
+Merge: 7dfde62 4348e43
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 20:33:35 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
 commit 4348e43dc750e14382089309b6e59fe86a7e525b
 Author: Matthew Feldman <mattfel@stanford.edu>
 Date:   Tue Dec 12 18:16:08 2017 -0800
 
     rever asic dep
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit 14c0a89b0dd8c896113760d06d812e6b8a8db9c2
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 17:54:20 2017 -0800
+
+    add regression performance filesz
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
@@ -181,4 +196,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-12_18-52-03 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 28622 | Argon- 4348e | Virtualized- 1a5ad | Spatial-apps- d3ef4
+Creation Time- 2017-12-12_22-52-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 5946d | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
