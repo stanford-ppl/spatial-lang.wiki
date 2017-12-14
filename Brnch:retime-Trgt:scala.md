@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 4 seconds
+Time elapsed: 20 minutes, 22 seconds
 
 Flags: --sim
 
@@ -135,13 +135,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 5946dea6a755aa746131834dcf7531a87ff1cdb3
+commit 0e6e6486bbcb819a41bb727c2042a49ebf20cd6b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 22:51:59 2017 -0800
+Date:   Wed Dec 13 16:38:50 2017 -0800
 
-    forgot to pop up a directory..
+    I think regression is finalyl fixed. Add status report
 
-M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/app-level/regression_report.py
 ```
 
 Argon commit
@@ -196,4 +196,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-12_22-52-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 5946d | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
+Creation Time- 2017-12-13_16-39-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 0e6e6 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
