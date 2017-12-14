@@ -1,5 +1,5 @@
 
-Time elapsed: 70 minutes, 16 seconds
+Time elapsed: 70 minutes, 22 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -28,7 +28,9 @@ Chisel.Unit.FifoPushPop: **Pass**
 Chisel.Unit.FifoStackFSM: **Pass**  
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
-Chisel.Unit.FloatBasics: **Pass**  
+Chisel.Unit.FloatBasics: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2017-12-13_21-21-32.chisel.all/spatial-lang/logs/Chisel/Unit/FloatBasics/run.log  
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
@@ -64,7 +66,8 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 ### Dense
 
 Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: **Pass**  
+Chisel.Dense.BasicBLAS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
@@ -197,4 +200,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-13_17-52-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 9f2b8 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
+Creation Time- 2017-12-13_21-21-32 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 9f2b8 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
