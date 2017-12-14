@@ -1,5 +1,5 @@
 
-Time elapsed: 14 minutes, 2 seconds
+Time elapsed: 17 minutes, 53 seconds
 
 Flags: --sim
 
@@ -135,13 +135,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit cc8922c3f64ef98a62ef850f9bb97bfd96f9d596
+commit 281467bac9e52b9c887bdb38f77d4b2e0fd9c97e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 13 15:43:20 2017 -0800
+Date:   Wed Dec 13 14:49:54 2017 -0800
 
-    properly search for app existing in regression speardsheet
+    ugly relative path for regression tid finding
 
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/regression_run.sh
 ```
 
 Argon commit
@@ -196,4 +196,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-13_15-43-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- cc892 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
+Creation Time- 2017-12-13_14-50-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 28146 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
