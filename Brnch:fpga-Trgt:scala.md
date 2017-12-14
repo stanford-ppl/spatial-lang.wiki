@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 53 seconds
+Time elapsed: 21 minutes, 0 seconds
 
 Flags: --sim
 
@@ -135,13 +135,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 281467bac9e52b9c887bdb38f77d4b2e0fd9c97e
+commit 9f2b87f3bfa5f9fcab863ddc949b56a7a6a2d17f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 13 14:49:54 2017 -0800
+Date:   Wed Dec 13 17:29:33 2017 -0800
 
-    ugly relative path for regression tid finding
+    try to break up new resetter critical path in some apps
 
-M	spatial/core/resources/chiselgen/app-level/regression_run.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -196,4 +196,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-13_14-50-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 28146 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
+Creation Time- 2017-12-13_17-29-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 9f2b8 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
