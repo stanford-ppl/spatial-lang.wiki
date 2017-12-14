@@ -1,5 +1,5 @@
 
-Time elapsed: 19 minutes, 52 seconds
+Time elapsed: 19 minutes, 59 seconds
 
 Flags: --sim
 
@@ -96,7 +96,9 @@ Scala.Dense.Sort_Radix: **Pass**
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SW: **Pass**  
-Scala.Dense.SYRK_col: **Pass**  
+Scala.Dense.SYRK_col: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2017-12-13_21-21-32.scala.all/spatial-lang/logs/Scala/Dense/SYRK_col/make.log  
 Scala.Dense.TPCHQ6: **Pass**  
 Scala.Dense.TRSM: **Pass**  
 Scala.Dense.Viterbi: **Pass**  
@@ -196,4 +198,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-13_17-52-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 9f2b8 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
+Creation Time- 2017-12-13_21-21-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 9f2b8 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
