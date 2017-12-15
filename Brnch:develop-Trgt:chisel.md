@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 12 seconds
+Time elapsed: 65 minutes, 59 seconds
 
 Flags: --multifile=5 --synth
 
@@ -43,6 +43,7 @@ Chisel.Unit.MultiWriteBuffer: **Pass**
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
+Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
 Chisel.Unit.SimpleMemReduce: **Pass**  
@@ -136,12 +137,22 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 9f2b87f3bfa5f9fcab863ddc949b56a7a6a2d17f
+commit b9a6c066f138e30264f791c9bbf120df0a3b7c80
+Merge: ef9291f c2858a8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 13 17:29:33 2017 -0800
+Date:   Thu Dec 14 15:58:55 2017 -0800
 
-    try to break up new resetter critical path in some apps
+    Merge remote-tracking branch 'origin/fpga' into develop
 
+commit c2858a8be2a2261bbec42b11bd12a12964626cdf
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Dec 14 15:58:37 2017 -0800
+
+    fix JPEG by looking through retime node when matching up delayed bound syms in enable logic and fix bug #251 by including LocalReadStatus and LocalAccess nodes to cycle checker.  Had to override fixptmem optimization in a way that is probably dangerous and not elegent though
+
+M	apps
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
@@ -184,17 +195,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit d3ef4bfaeaa0be7e1fcfc0669b40e22f01298152
+commit 7be432ed53b51ac4c9321248b3e1c0c645dd8ae8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 17:54:01 2017 -0800
+Date:   Thu Dec 14 15:57:01 2017 -0800
 
-    make regression track performance
+    add unit test for bug #251
 
 M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-13_17-29-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 9f2b8 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
+Creation Time- 2017-12-14_15-59-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- b9a6c | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
