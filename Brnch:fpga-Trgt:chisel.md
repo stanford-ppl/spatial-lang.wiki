@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 1 seconds
+Time elapsed: 73 minutes, 21 seconds
 
 Flags: --multifile=5 --synth
 
@@ -137,16 +137,19 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit c2858a8be2a2261bbec42b11bd12a12964626cdf
+commit b689171a6a11398bc6353bbe41e7673f538fe384
+Merge: 60fe08a d03e9c3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 15:58:37 2017 -0800
+Date:   Thu Dec 14 20:47:37 2017 -0800
 
-    fix JPEG by looking through retime node when matching up delayed bound syms in enable logic and fix bug #251 by including LocalReadStatus and LocalAccess nodes to cycle checker.  Had to override fixptmem optimization in a way that is probably dangerous and not elegent though
+    Merge remote-tracking branch 'origin/develop' into fpga
 
-M	apps
-M	bin/regression_functions.sh
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+commit d03e9c39366e401859616d6daab4fb7eeed8d4f1
+Merge: b9a6c06 d1a1df4
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Dec 14 20:47:01 2017 -0800
+
+    Merge branch 'scattergather' of https://github.com/matthewvilim/spatial-lang into develop
 ```
 
 Argon commit
@@ -202,4 +205,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-14_15-58-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- c2858 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
+Creation Time- 2017-12-14_20-47-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- b6891 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
