@@ -1,5 +1,5 @@
 
-Time elapsed: 60 minutes, 10 seconds
+Time elapsed: 68 minutes, 44 seconds
 
 Flags: --multifile=5 --synth
 
@@ -43,6 +43,7 @@ Chisel.Unit.MultiWriteBuffer: **Pass**
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
+Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
 Chisel.Unit.SimpleMemReduce: **Pass**  
@@ -64,7 +65,8 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 ### Dense
 
 Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: **Pass**  
+Chisel.Dense.BasicBLAS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
@@ -116,7 +118,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -125,7 +127,7 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 
 
-## [Pretty History Log](https://raw.githubusercontent.com/wiki/stanford-ppl/spatial-lang/Pretty_Hist_Branch_master_Backend_chisel.csv) 
+## [Performance Results](https://docs.google.com/spreadsheets/d/1eAVNnz2170dgAiSywvYeeip6c4Yw6MrPTXxYkJYbHWo) 
 
 
 # Pass Comments:
@@ -136,257 +138,499 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 7cf54f93f7c36aea73c1e02d332fcfdb0f79cfd0
-Merge: 5f82e72 5c5b7b4
+commit 99c90a2ec042a1a53de671ca424ee101e04d7def
+Merge: 7cf54f9 b9a6c06
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 7 14:29:06 2017 -0800
+Date:   Thu Dec 14 20:43:29 2017 -0800
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 5c5b7b4d08299b010d601bd260ce2b18f8056ac5
-Merge: 97c04ad 3740a58
+commit b9a6c066f138e30264f791c9bbf120df0a3b7c80
+Merge: ef9291f c2858a8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 7 10:53:08 2017 -0800
+Date:   Thu Dec 14 15:58:55 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 3740a5841f7c0cb610491e73637391313b00408d
+commit c2858a8be2a2261bbec42b11bd12a12964626cdf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 7 10:52:50 2017 -0800
+Date:   Thu Dec 14 15:58:37 2017 -0800
 
-    fix MD apps because accum reset was delayed one cycle too many
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit 97c04adf1ce1e4dacfe1cbd859967af693268db4
-Merge: dfc0500 bcfaaf6
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 18:33:08 2017 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit bcfaaf68789fcec3275ab5c905043c0efb2e0017
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 18:32:51 2017 -0800
-
-    fix sw and nw bug with reg reset causing comb loop
-
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-
-commit dfc050064eb947c6aff116fde6a210e4867888f1
-Merge: 18869a8 09bd82c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 16:41:21 2017 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 09bd82cb0426b80fa27285ead538c73b07e7444c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 16:41:04 2017 -0800
-
-    change banking on mag cmdfifo to try to save fringe area, fix sort_radix bug and md bugs simultaneously with something kind of hacky but is kind of correct since 1 bit regs are used in logic paths so we need to break combinational loops without retiming, and add strided dram load
+    fix JPEG by looking through retime node when matching up delayed bound syms in enable logic and fix bug #251 by including LocalReadStatus and LocalAccess nodes to cycle checker.  Had to override fixptmem optimization in a way that is probably dangerous and not elegent though
 
 M	apps
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/lang/DRAMTransfers.scala
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-M	spatial/core/src/spatial/nodes/DRAMTransfers.scala
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 
-commit 18869a8e3cf362d255d476bd1cef5892053aa595
-Merge: ec3dc06 a34e5df
+commit ef9291f37c81ba9c0bdc31b1700d077fe13c901d
+Author: Raghu Prabhakar <raghup17@gmail.com>
+Date:   Thu Dec 14 11:07:35 2017 -0800
+
+    Designware IP library path fix. Also add back in.txt creation in Makefile
+
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Makefile
+
+commit 9f2b87f3bfa5f9fcab863ddc949b56a7a6a2d17f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 13:05:21 2017 -0800
+Date:   Wed Dec 13 17:29:33 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit a34e5dffcee227436f7d91cd3f2d66ca724e0299
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 10:34:14 2017 -0800
-
-    disable both reset and enable simultaneously on FF to fix mdgrid and mdknn
-
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-
-commit ec3dc06e95e80f91b9df623b715b009a9aee3086
-Merge: 956141e e0fb687
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 00:20:25 2017 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit e0fb687cc590bbdcf4922b3bcc06da803de9960a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 00:20:06 2017 -0800
-
-    fix swapping of the new retime signal I added. Sorry everyone
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit 956141ed3c5a37032106a9be9c7604d9cf23dfeb
-Merge: b24a9ef c774489
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 14:18:21 2017 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit c774489e0302c6a6ee7f85a4268d14fb1b5fb7ca
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 14:17:54 2017 -0800
-
-    fix retime bug with reset not getting retimed with the parent controller on unspecialized reductions
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit b24a9efcf6c45cdd1fbc48b6a7e16efd6a63daa2
-Merge: 79b3ae9 162c2c7
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 10:49:06 2017 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 162c2c719e0672cfde8a740f6d947b2373b6c780
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 10:48:57 2017 -0800
-
-    add stats printers for app properties to help debug
+    try to break up new resetter critical path in some apps
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+
+commit 0e6e6486bbcb819a41bb727c2042a49ebf20cd6b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Dec 13 16:38:50 2017 -0800
+
+    I think regression is finalyl fixed. Add status report
+
+M	spatial/core/resources/chiselgen/app-level/regression_report.py
+
+commit cc8922c3f64ef98a62ef850f9bb97bfd96f9d596
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Dec 13 15:43:20 2017 -0800
+
+    properly search for app existing in regression speardsheet
+
+M	spatial/core/resources/chiselgen/app-level/regression_report.py
+
+commit 281467bac9e52b9c887bdb38f77d4b2e0fd9c97e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Dec 13 14:49:54 2017 -0800
+
+    ugly relative path for regression tid finding
+
+M	spatial/core/resources/chiselgen/app-level/regression_run.sh
+
+commit 0dc5d4143992f33e817faa190345a2a772545048
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Dec 13 11:48:05 2017 -0800
+
+    debugging regression perf still
+
+M	spatial/core/resources/chiselgen/app-level/regression_report.py
+
+commit 5946dea6a755aa746131834dcf7531a87ff1cdb3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 22:51:59 2017 -0800
+
+    forgot to pop up a directory..
+
+M	bin/regression_functions.sh
+
+commit aa34a34b75d58de89ba0b0dbb276821539f955bd
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 22:42:19 2017 -0800
+
+    fix regression maybe????
+
+M	bin/regression_functions.sh
+
+commit e169681b9fa7999cb234778d92454d97b6ce262b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 22:22:57 2017 -0800
+
+    fix regression again and try to debug
+
+M	bin/regression_functions.sh
+M	spatial/core/resources/chiselgen/app-level/regression_report.py
+
+commit 43af9fd75457140bd2728f7641d94baea4c85cbf
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 20:47:25 2017 -0800
+
+    fix dumb mistake with tid path
+
+M	bin/regression_functions.sh
+
+commit 0fa2891a77cfc181d7e17ca9abd125362b6fc5d9
+Merge: 9360c57 5a5c645
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 20:33:49 2017 -0800
+
+    auto merge
+
+commit 5a5c645a93534bb84bec76581d8f852a25aa91e8
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 20:33:20 2017 -0800
+
+    finalyl found silent crash in regression and fixed it. Env variable wasn't set
+
+M	bin/regression_functions.sh
+
+commit 214024bdc0fc3c4bde221852546d42077aa5e249
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 20:10:21 2017 -0800
+
+    naughty tricky python failing quietly still
+
+M	bin/regression_functions.sh
+
+commit 03ffe208d899788eff6fcf7631b611ec4849b12b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 20:06:46 2017 -0800
+
+    another subtle but important fix to partial retiming, turns out delay insertion math is associative, i.e. (0.5 + 10.2) - (10.2) != (10.2) - (10.2 - 0.5) when casting to nearest whole reg
+
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit b3d6e484f2250f188aa0c79cf8a42f7a0fb1b619
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 20:05:13 2017 -0800
+
+    trying to debug perf regression further, python3 script is silently failing
+
+M	bin/regression_functions.sh
+
+commit 2862244b88364a4a2d9e3c3cbd202e7b8ce074f3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 18:51:59 2017 -0800
+
+    ... bash being silly in regression
+
+M	bin/regression_functions.sh
+
+commit b3d4a33826bf62f4c09b3dd13111f1034ee663ac
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 18:38:33 2017 -0800
+
+    debug line for perf reg
+
+M	bin/regression_functions.sh
+
+commit a4765467c4a4fa0d2fc30056d5dd1439120e069c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 18:16:55 2017 -0800
+
+    fix regression and asic dep that was reverted. Add gspread key encrypted with same passwd as our amazon ec2 stuff
+
+M	argon
+A	bin/gspread_key.json.aes-128-cbc
+M	bin/regression_functions.sh
+M	spatial/core/resources/files_list
+
+commit 1d6134ef2782b844a72b565cc44fb991b659dee5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 17:55:08 2017 -0800
+
+    add performance tracking to regression
+
+M	apps
+M	argon
+M	bin/regression_functions.sh
+M	bin/tid.py
+A	spatial/core/resources/chiselgen/app-level/regression_report.py
+A	spatial/core/resources/chiselgen/app-level/regression_run.sh
+M	spatial/core/resources/chiselgen/app-level/scrape.py
+
+commit 9360c57129bea6c6ffc4207d2150cae09a165661
+Merge: ecff828 98b19d7
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 14:21:41 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 98b19d7e79b837cf3255755576e267d30ec077ab
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 14:21:31 2017 -0800
+
+    logic for partial retime pipeline injection was wrong.  Fixed but some apps still failing
+
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit ecff828703c7f32b797642ad8d7784df53a5d795
+Merge: cff71ef 5f70356
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 13:49:19 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 5f70356092ef203c9bffa661dc484c3af358dabc
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 13:48:49 2017 -0800
+
+    fix partial retime hopefully by rounding up instead of down when injecting regs
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit cff71ef3bd5a8d2fff312221ec32d76f5543070d
+Merge: 303c584 1a96cf5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 13:12:10 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 1a96cf57c309354626725a95e59746b09de0107b
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 12 13:11:58 2017 -0800
+
+    fix nw sw
+
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 
-commit c2c8c7e563adfe506a61e0a600a33284d7365aaa
+commit 303c58437abeb751d07c8ee62d511a13ebf742b9
+Merge: 8bc2dea 033e35e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 5 10:12:14 2017 -0800
+Date:   Mon Dec 11 22:29:31 2017 -0800
 
-    fix ctr_inc and rst both being on for innerpipes
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-
-commit 7def440550b5920fee90b0ef25097ecf5739d19b
+commit 033e35eb334ed2ea8b5b25393fcf9847e0f8a3fd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 22:04:41 2017 -0800
+Date:   Mon Dec 11 22:29:13 2017 -0800
 
-    fix md grid (innerpipe rst output was not wired to innerpipe rst input) and stencil3d (regfile missing new nbuf logic)
+    fix para-retime thingZ
 
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+
+commit 8bc2deaec69d14623816a17939e8825dc66a523b
+Merge: 5664987 bb87427
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 11 18:52:34 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit bb87427b01516109a695063ae60027665628b858
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 11 18:52:26 2017 -0800
+
+    turn off the para-retime when retiming disabled..
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+
+commit 56649879bcb0b96b58e6a2c44f26896c30310d7e
+Merge: ff8804e f09b369
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 11 18:50:14 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit f09b369dc8a7a93edd4a7d16859b48bdda561de3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 11 18:49:55 2017 -0800
+
+    fix the para-retiming along standard signals to match the enable coming into the node.  Let's see how many things this breaks :D
+
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit ff8804e2f6d61d089b3044117365f7187872c548
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 11 17:32:48 2017 -0800
+
+    auto merge
+
+M	argon
+
+commit d5b59a76a5ad7537b97937587c8ecb90559789de
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 11 17:32:35 2017 -0800
+
+    fix fringeASIC dependency issues
+
+M	argon
+M	spatial/core/resources/chiselgen/template-level/build.sbt
+
+commit 308f3db5f93cb2b70ecade8ea12c8d3434ed773f
+Merge: 37fb5f8 6a720be
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 11 17:20:23 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 6a720bed4ae5d0ffdec6137df93b5f65b17a96eb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 11 17:20:00 2017 -0800
+
+    fix double loss of precision screwing up retiming
+
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit 37fb5f8b4bab4db5e6e7e43696a666b5aada4e42
+Author: Raghu Prabhakar <raghup17@gmail.com>
+Date:   Mon Dec 11 13:23:19 2017 -0800
+
+    Use wildcard to include all .v and .sv files
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Makefile
+
+commit e8b86d714b9207f680353fc706e23afe8600cf8a
+Author: Raghu Prabhakar <raghup17@gmail.com>
+Date:   Mon Dec 11 13:16:10 2017 -0800
+
+    Add an 'asic' build target for generated apps. The 'asic' target borrows
+    from the 'vcs' target, but uses different bigIP, and will likely require
+    different flags to vcs. Invoking DC, ICC etc will likely also be
+    sub-targets within 'asic'.
+
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+A	spatial/core/resources/chiselgen/template-level/fringeASIC/bigIP/ASICBlackBoxes.scala
+A	spatial/core/resources/chiselgen/template-level/fringeASIC/bigIP/BigIPASIC.scala
+A	spatial/core/resources/chiselgen/template-level/fringeASIC/build/RetimeShiftRegister.sv
+A	spatial/core/resources/chiselgen/template-level/fringeASIC/build/designware_divmod.v
+A	spatial/core/resources/chiselgen/template-level/fringeASIC/build/designware_mult.v
+M	spatial/core/resources/chiselgen/template-level/fringeHW/CommonMain.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
+M	spatial/core/resources/files_list
+
+commit daca38459c16b2b99678a1b5df73b5d0eacf31ea
+Author: Raghu Prabhakar <raghup17@gmail.com>
+Date:   Mon Dec 11 13:15:36 2017 -0800
+
+    Update argon pointer with fringeASIC change
+
+M	argon
+
+commit b06ac0b7692d0a613c592de24f6f50947610a7ff
+Merge: ad48726 fee7ee4
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Dec 10 18:54:42 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit fee7ee4357062c430223b5dbee8feb08d92ef17f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Dec 10 18:54:11 2017 -0800
+
+    update arithmetic to be aware of latency
+
+M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
 M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-
-commit 4bf9a9999bf256c9c6fe05a9639353a2ed12c284
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 19:33:29 2017 -0800
-
-    fix bug with parallel ignoring masks and make ff nbuf consintent
-
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-
-commit c3cdb73e1d5c825fe922d0cc536b5d1d219e43ca
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 18:38:54 2017 -0800
-
-    fix new bug with tightened templates about sram buffer swapping. Will probably need to do the same for other nbufs?
-
 M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenMath.scala
 
-commit 79b3ae925ade507b1e857a5f392517b3e31c404f
-Merge: 75f1718 acb94df
+commit ad48726a4782ef96be2c2b0e4fa02472ae5a0479
+Merge: 9ce3154 862faf3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 15:16:12 2017 -0800
+Date:   Sat Dec 9 16:23:42 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit acb94df24ecb9fb7df6503246033aeac8418bd73
+commit 862faf39e740f8f9306d3a5fc19468013313d770
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 15:15:53 2017 -0800
+Date:   Sat Dec 9 16:23:24 2017 -0800
 
-     possibly fixed all innerpipe bugs
+    fix retime bug where latency was rounded down too early in the computation
 
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 
-commit 8a30611644ec66e0ffba9c9364f718240846caed
+commit 9ce31543e2f373a73696216aba0a4bc47a23ab04
+Merge: 36f670f cc197de
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 14:15:14 2017 -0800
-
-     fix non-retimed combinational loop with innerpipe reset change
-
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-
-commit 75f1718bedc034a050e44f4b5045a24c9c522b73
-Merge: f9a3cc2 4d4fb06
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 10:33:00 2017 -0800
+Date:   Sat Dec 9 09:16:39 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 4d4fb06d9ff92900a36ed395098bb34657ea3599
-Merge: 93edf1b 35a814d
+commit cc197deea984e06b156d6101c9190368f113f5fb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 10:30:40 2017 -0800
+Date:   Sat Dec 9 09:16:19 2017 -0800
 
-    Merge remote-tracking branch 'origin/master' into fpga
+    fix fixmul reduction crash
 
-commit 93edf1b255ad8a392c6f8956fdfdb4c61c2ba7b7
+M	spatial/core/src/spatial/models/LatencyModel.scala
+
+commit 36f670f32395bd33b9af659d221161177262ab46
+Merge: b11e04a 51d3215
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 4 09:59:25 2017 -0800
-
-    fix retime bug on innerpipe rst_en not enabling on tightened template because rst state was bypassed
-
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-
-commit f9a3cc2002f55a14b411ca800eee55ed2e3b7756
-Merge: c0acfe6 32d53ad
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 15:35:46 2017 -0800
+Date:   Fri Dec 8 22:47:13 2017 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 32d53adec03599a667c46de73549e00d56563b5c
+commit 51d32158b2671e3f286979121a370908938ba1cb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 15:35:26 2017 -0800
+Date:   Fri Dec 8 22:46:53 2017 -0800
 
-    shave cycle from beginnign
+    fix fifo and filo with new partial retime
 
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+
+commit b11e04ae56031904991acc9f7e8425e2a6327b78
+Merge: 5c5b7b4 e75ce0a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Dec 8 20:57:27 2017 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit e75ce0a3eb6a8d0fc3ef76b78101eaf36e2f71a4
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Dec 8 20:41:03 2017 -0800
+
+    implement partial retime registers.  Need to see if regression validates and how much this improves latencies
+
+M	argon
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/src/spatial/analysis/AreaAnalyzer.scala
+M	spatial/core/src/spatial/analysis/InitiationAnalyzer.scala
+M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRHackyLatencyAnalyzer.scala
+M	spatial/core/src/spatial/codegen/pirgen/PIRHackyModelingTraversal.scala
+M	spatial/core/src/spatial/codegen/pirgen/PlasticineLatencyModel.scala
+M	spatial/core/src/spatial/dse/DSEThread.scala
+M	spatial/core/src/spatial/lang/control/Foreach.scala
+M	spatial/core/src/spatial/lang/control/MemReduce.scala
+M	spatial/core/src/spatial/lang/control/Reduce.scala
+M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/models/altera/StratixVLatencyModel.scala
+M	spatial/core/src/spatial/models/package.scala
+M	spatial/core/src/spatial/models/xilinx/ZynqLatencyModel.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
 ```
-commit b792179d486cfbe5d475ede5c3226cdd32d0eed5
-Merge: 3bb3cbf 641b85c
+commit 51a2f49a3a1ba4d0a37350057ffc8231f50e3929
+Merge: 7dfde62 4348e43
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 29 15:00:15 2017 -0800
+Date:   Tue Dec 12 20:33:35 2017 -0800
 
-    Merge remote-tracking branch 'origin/pre-master'
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 641b85cbcf2c69e15398fd8edb2e9a16e152e67c
+commit 4348e43dc750e14382089309b6e59fe86a7e525b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Nov 28 07:54:04 2017 -0800
+Date:   Tue Dec 12 18:16:08 2017 -0800
 
-    add stats tracker.  Need to move scripts to their own folder soon
+    rever asic dep
 
 M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 
-commit 16f6540f965a4aa4ca5495960d7ca7629663707b
+commit 14c0a89b0dd8c896113760d06d812e6b8a8db9c2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Nov 25 22:05:24 2017 -0800
+Date:   Tue Dec 12 17:54:20 2017 -0800
 
-    fix to scattergather with no streams
+    add regression performance filesz
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-
-commit b2630a9b244d959ebaaca57e54da94a5139c6951
-Merge: 7d0dc4d 0f76530
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Nov 22 09:49:26 2017 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -402,584 +646,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f7fdd50e1b4ce2164434bc9f2bd3e5afbd77da1d
-Merge: 14a2be6 3854ec0
+commit 7be432ed53b51ac4c9321248b3e1c0c645dd8ae8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 6 16:39:43 2017 -0800
+Date:   Thu Dec 14 15:57:01 2017 -0800
 
-    Merge branch 'regression' of github.com:stanford-ppl/spatial-apps into regression
+    add unit test for bug #251
 
-commit 3854ec001634149b37b93e807a2ae899e0f0f3eb
-Merge: db60d18 c936ac7
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Nov 29 15:06:10 2017 -0800
-
-    Merge commit 'c936ac7' into regression
-
-commit c936ac79c769b3394f27fe8eab787818bf88f47f
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Nov 15 12:54:32 2017 -0800
-
-    Modified size bounds
-
-M	src/Classics.scala
-M	src/MatMults.scala
-
-commit 61a49fd35081dfc06feb230ea3bdcb9c6ad9b50e
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Nov 15 00:03:40 2017 -0800
-
-    Added bounds to DSE apps
-
-M	src/Classics.scala
-M	src/MatMults.scala
-
-commit 44de422b0ab0d20886416434038729fb29925338
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Nov 14 05:09:30 2017 -0800
-
-    update targets
-
-M	src/Classics.scala
-M	src/MatMults.scala
-M	src/Products.scala
-
-commit d28bb5367d48dbb9d8b98b472848f8af35766b2f
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Nov 14 03:23:38 2017 -0800
-
-    Removed particle filter stuff since it's not used for paper anyway
-
-D	src/MiniParticleFilter.scala
-D	src/RaoBlackParticleFilter.scala
-D	src/StreamInOutAdd.scala
-
-commit ca4e1d03ea2c3ceb3fd6a521d19a86fa596d7369
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Nov 14 02:45:36 2017 -0800
-
-    ..
-
-M	src/CHStone.scala
-M	src/MachSuite.scala
+M	src/Regression.scala
 M	src/UnitTests.scala
-
-commit 8c3d24140bb8b1e2defbc3a8adb0e710c6ee11ea
-Merge: b45e0c1 d8c8817
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Nov 13 18:47:13 2017 -0800
-
-    Merge regression
-
-commit b45e0c1a556429890a3149bf778c7da67d51b705
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Aug 10 21:47:15 2017 -0700
-
-    dse stuff
-
-M	src/UnitTests.scala
-
-commit 943e898b1f4ab24085251e3100e74c95c1599360
-Merge: 35d41ca 7282ecd
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Jul 24 16:28:25 2017 -0700
-
-    Merge remote-tracking branch 'origin/ruben' into compile
-
-commit 7282ecd8bb106ada724b3c910f9dfe037ab65024
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 24 16:22:52 2017 -0700
-
-    merge with develop
-
-M	src/RaoBlackParticleFilter.scala
-
-commit d7c6277eb9cc632289b4d3e9c302826801f6b615
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 24 16:21:17 2017 -0700
-
-    merge with develop
-
-D	src/ParticleFilter.scala
-
-commit 35d41ca75785b5e76f935f8e3ecb7b8ddbcce851
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Mon Jul 24 16:18:11 2017 -0700
-
-    small change to default BlackScholes params
-
-M	src/BlackScholes.scala
-
-commit 52e31ffa36dd01dd8ed514d8346985c7f79b1442
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 24 02:59:17 2017 -0700
-
-    interpreter version seem ok
-
-M	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit cb72d41a7b74de7304327b7c90af1de97e74a3aa
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 23 22:22:04 2017 -0700
-
-    30% ALM
-
-M	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit 60e6536c935332bcbff32b6e70f2f3c5913597da
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 23 15:46:21 2017 -0700
-
-    FixPt
-
-M	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit bb4cbf328587353b07e168dd7175443d77a9b2b8
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 17:08:41 2017 -0700
-
-    Before FixPt conversion
-
-M	src/MiniParticleFilter.scala
-
-commit 15ece22805ebaf227025c3fefa24252eff414fac
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 16:28:00 2017 -0700
-
-    fixed offset issues
-
-M	src/MiniParticleFilter.scala
-
-commit e98c3cfec7b4407f670a5f3c25ab3530b5a3fd86
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 16:18:13 2017 -0700
-
-    Mini Particle Filter
-
-A	src/MiniParticleFilter.scala
-M	src/RaoBlackParticleFilter.scala
-
-commit 192d70ec545bc6025200cc5d6cecc375627b74b8
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 22 03:44:06 2017 -0700
-
-    RBPF
-
-M	src/ParticleFilter.scala
-A	src/RaoBlackParticleFilter.scala
-M	src/StreamInOutAdd.scala
-
-commit 5346c02c445e826ae1d22acf405837f00da05055
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 00:29:54 2017 -0700
-
-    Add .buffer annotation to memories that are n-buffered writes
-
-M	src/UnitTests.scala
-
-commit f4a0c67644f6e22a0920375015e4f79698b8d0f7
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 23:57:01 2017 -0700
-
-    update tile size in dot product
-
-M	src/Products.scala
-
-commit a23f00f09ae97ffc0f868f7f9d2365076c36c6d3
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 21:05:44 2017 -0700
-
-    Fix products parameters
-
-M	src/Products.scala
-
-commit 080891c6cd73f7e816091214d6fd457dafe1cbfb
-Merge: 209cbe6 89c9404
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 14:15:04 2017 -0700
-
-    merge
-
-commit 89c940436ace0fae81945672726c696bb3a82407
-Merge: dc89ca6 99f4ed7
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 14:12:03 2017 -0700
-
-    merge
-
-commit dc89ca626cde48b7e019ac541f324a7a2d8639a1
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 20 14:10:43 2017 -0700
-
-    add .gitignore
-
-A	.gitignore
-
-commit 99f4ed7612342acd9bacd01e53ffac5aa63e84f7
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 11:42:36 2017 -0700
-
-    StreamInOut fix
-
-M	src/StreamInOutAdd.scala
-
-commit 5b7010bbda1b148b0a5d17103af5685019764dc7
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 11:01:24 2017 -0700
-
-    clean up
-
-M	build.sbt
-M	src/CHStone.scala
-M	src/FIRFilter.scala
-M	src/MachSuite.scala
-
-commit 36bb2a3db5ac78863fc7c48d43a6fbb296a1c14a
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:58:41 2017 -0700
-
-    cleanup
-
-M	src/StreamInOutAdd.scala
-
-commit 211dd816c42ebb9c5ba48225f6a171bbbfdd8344
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:51:28 2017 -0700
-
-    clean up
-
-D	gen/StreamInOutMult/controller_tree.html
-M	resources/application.conf
-D	src/Interpreter.scala
-A	src/StreamInOutAdd.scala
-D	src/StreamInOutMult.scala
-
-commit 3efc4eac7ade5f890d421670e1bc4d1d511167ca
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:34:45 2017 -0700
-
-    rm SpatialDebug
-
-M	.gitignore
-D	src/SpatialDebug.scala
-
-commit 645a5bbd7ff2e947e31328f6393bf9af3f68ca0c
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 20 10:25:12 2017 -0700
-
-    SpatialDebug
-
-M	src/ParticleFilter.scala
-A	src/SpatialDebug.scala
-
-commit 209cbe6ec18f1458fbdc5bbb8abd5a396dc3aa8b
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 19 18:01:47 2017 -0700
-
-    update ranges for products
-
-M	src/Products.scala
-
-commit cff943fa07fec4e74432613fb7972d354f4016e7
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 19 17:01:14 2017 -0700
-
-    .
-
-M	src/Products.scala
-
-commit a298283eae83fa4c10955e06131717db18632350
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Wed Jul 19 16:14:08 2017 -0700
-
-    scala-flow
-
-M	src/CHStone.scala
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit 36c41198e9912795239cfb42b30621c7e2bb787e
-Merge: 93cca32 7e63753
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 19 15:19:20 2017 -0700
-
-    Merge
-
-commit 7e63753d92603a2740924d0c172f8b3ed6f090b9
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 19 15:16:36 2017 -0700
-
-    Update BlackScholes tile size
-
-M	src/BlackScholes.scala
-
-commit ff534a6ab64b1cbd5533eafc56c16cd5edf2060c
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 19 00:24:30 2017 -0700
-
-    Minor update to BlackScholes
-
-M	src/ArgInOut.scala
-M	src/BlackScholes.scala
-
-commit 1a5b76e16e50cbb1d47e1087c6f6145b0883a70d
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jul 18 13:55:33 2017 -0700
-
-    Updates to old apps
-
-M	src/Rasters.scala
-M	src/SILIComm.scala
-M	src/UnitTests.scala
-M	src/Videos.scala
-
-commit 5452a7751e1d422df6421f424247229c91cbd13d
-Merge: 5cf8922 57cf75e
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 20:05:25 2017 -0700
-
-    merge:
-
-commit 5cf8922b92608ad7f8585126a0c94b287614115d
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 20:03:48 2017 -0700
-
-    before scheduling focus
-
-M	src/ParticleFilter.scala
-
-commit 9ce56aea898431294f8b0068b6ec82bb5fc20495
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 19:43:41 2017 -0700
-
-    fixed logLike
-
-M	src/ParticleFilter.scala
-
-commit 5b5a23a5da6af5e1e95081909c52c0f3b4a81c19
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 16:47:42 2017 -0700
-
-    Interpreter done ?
-
-M	src/ParticleFilter.scala
-
-commit 67d34321c9bc8da3f93cc2b51212b85fa0ad112d
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 17 02:06:25 2017 -0700
-
-    In2
-
-M	src/ParticleFilter.scala
-
-commit 54605873d4fe85c00144618870311805581fbc3b
-Merge: b967aba 7653ac3
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 15:01:32 2017 -0700
-
-    Merge branch 'interpreter' of https://github.com/stanford-ppl/spatial-apps into interpreter
-
-commit b967abaf84c33fbf62df12dbf5b09a009e1e5c22
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 15:01:30 2017 -0700
-
-    exp fix
-
-M	src/ParticleFilter.scala
-
-commit 7653ac38291cdf5c7626185cce38d8c6b2b6c90e
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Sun Jul 16 14:57:06 2017 -0700
-
-    Workaround for parallel writes to RegFile not working yet
-
-M	src/ParticleFilter.scala
-
-commit f4d9f761c5582f71b51e70bdca35b9f5bfe47caf
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 14:31:17 2017 -0700
-
-    Pipe waiting for concurrent analyzer fixed
-
-M	src/ParticleFilter.scala
-
-commit d0071a4964155430d7862b9dd1f24ea618f01ce2
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sun Jul 16 14:25:11 2017 -0700
-
-    RegFile version
-
-M	src/ParticleFilter.scala
-
-commit 0a6459d2b3275faa8496bb9bb8ea5be71453c7b2
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 18:34:06 2017 -0700
-
-    done
-
-M	src/ParticleFilter.scala
-
-commit 66aac8161c450f38ccb0199fd3ec5ab61de873cd
-Merge: f1566f9 87ce6ba
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 16:53:57 2017 -0700
-
-    Merge remote-tracking branch 'origin/develop' into interpreter
-
-commit f1566f9e54087b0ef53e050ad1dec767514f16bc
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 16:45:20 2017 -0700
-
-    all except normW, normPDF and resampling
-
-M	src/ParticleFilter.scala
-
-commit 202c20ba81fd4b931614f7c2773b0964d0cb3844
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 15 15:13:37 2017 -0700
-
-    app done
-
-M	src/ParticleFilter.scala
-
-commit 6572adb662238ae23637f3e10698e6ec5a3f0ff6
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Fri Jul 14 12:56:12 2017 -0700
-
-    verbosity and pf
-
-M	src/ParticleFilter.scala
-
-commit 133d98edcce98f2bcb2160b9cb6850d7c20e32d0
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 13 23:38:33 2017 -0700
-
-    before peek node
-
-M	src/ParticleFilter.scala
-
-commit 57cf75eb99464dff5dd0831dc40828cbb7a9955d
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Thu Jul 13 15:13:47 2017 -0700
-
-    Uncommented code in Bug162
-
-M	src/CHStone.scala
-
-commit d9bda08118f57f3e9790e7cdf8616d0e61ddb948
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 13 11:52:29 2017 -0700
-
-    PF progress
-
-M	src/ParticleFilter.scala
-
-commit 0516ad4395103fdbf6d6f6a3fc2cfa8ca54db020
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Thu Jul 13 00:44:36 2017 -0700
-
-    FSM
-
-A	.gitignore
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit dd814599ebbd4270eb37d9ea51c8f82e9f96f2dc
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Wed Jul 12 21:36:31 2017 -0700
-
-    ParticleFilter
-
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit 0938c35e4dd936b73bd6dd8b8a2e9afb95554667
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 12 14:18:49 2017 -0700
-
-    update .gitignore
-
-M	.gitignore
-
-commit 4d0455f57eecf15b4ac491f1d6bd19e8934513e3
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Wed Jul 12 14:06:55 2017 -0700
-
-    Added .gitignore
-
-A	.gitignore
-
-commit 93cca3290e91685b9bb5dd1af86376936a223e27
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jul 11 22:43:38 2017 -0700
-
-    Improvements to area model, bug fixes with change from Boolean to Int in Ctrl.
-
-M	src/CHStone.scala
-
-commit 7e1452064b280eae557b7083e746447913471a6e
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Tue Jul 11 22:01:00 2017 -0700
-
-    breakpoint
-
-M	src/ParticleFilter.scala
-
-commit 690884fc5c65678c2909f105d6e515b32665311e
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Tue Jul 11 19:44:44 2017 -0700
-
-    colors
-
-M	resources/application.conf
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-M	src/StreamInOutMult.scala
-
-commit 2951e01a3842f1244c4d4d1697a608239c0d7f20
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Mon Jul 10 17:42:59 2017 -0700
-
-    const struct
-
-M	src/Interpreter.scala
-M	src/ParticleFilter.scala
-
-commit ac17c427794656ba3639df7c3ebe8c5075ed853c
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 8 17:37:37 2017 -0700
-
-    apps interpreter
-
-A	src/Interpreter.scala
-A	src/ParticleFilter.scala
-M	src/StreamInOutMult.scala
-
-commit 84d07bf416d73322647fdf1906fcefef31b21b22
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 8 12:31:22 2017 -0700
-
-    call interpreter from outisde
-
-M	src/StreamInOutMult.scala
-
-commit 1f371fac881417cb034961e4811b3962c1bc6c14
-Author: Ruben Fiszel <ruben.fiszel@epfl.ch>
-Date:   Sat Jul 8 10:38:42 2017 -0700
-
-    Stream
-
-M	build.sbt
-A	gen/StreamInOutMult/controller_tree.html
-M	src/FIRFilter.scala
-A	src/StreamInOutMult.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-07_14-29-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 7cf54 | Argon- b7921 | Virtualized- 1a5ad | Spatial-apps- f7fdd
+Creation Time- 2017-12-14_20-43-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 99c90 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
