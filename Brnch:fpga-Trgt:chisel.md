@@ -1,5 +1,5 @@
 
-Time elapsed: 62 minutes, 38 seconds
+Time elapsed: 53 minutes, 1 seconds
 
 Flags: --multifile=5 --synth
 
@@ -43,6 +43,7 @@ Chisel.Unit.MultiWriteBuffer: **Pass**
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
+Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
 Chisel.Unit.SimpleMemReduce: **Pass**  
@@ -116,7 +117,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -136,13 +137,16 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit cc8922c3f64ef98a62ef850f9bb97bfd96f9d596
+commit c2858a8be2a2261bbec42b11bd12a12964626cdf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 13 15:43:20 2017 -0800
+Date:   Thu Dec 14 15:58:37 2017 -0800
 
-    properly search for app existing in regression speardsheet
+    fix JPEG by looking through retime node when matching up delayed bound syms in enable logic and fix bug #251 by including LocalReadStatus and LocalAccess nodes to cycle checker.  Had to override fixptmem optimization in a way that is probably dangerous and not elegent though
 
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
+M	apps
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -184,17 +188,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit d3ef4bfaeaa0be7e1fcfc0669b40e22f01298152
+commit 7be432ed53b51ac4c9321248b3e1c0c645dd8ae8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 17:54:01 2017 -0800
+Date:   Thu Dec 14 15:57:01 2017 -0800
 
-    make regression track performance
+    add unit test for bug #251
 
 M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-13_15-43-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- cc892 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
+Creation Time- 2017-12-14_15-58-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- c2858 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
