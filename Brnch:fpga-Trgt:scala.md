@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 0 seconds
+Time elapsed: 18 minutes, 49 seconds
 
 Flags: --sim
 
@@ -43,6 +43,7 @@ Scala.Unit.MultiWriteBuffer: **Pass**
 Scala.Unit.Niter: **Pass**  
 Scala.Unit.OHM: **Pass**  
 Scala.Unit.ParFifoLoad: **Pass**  
+Scala.Unit.RetimedFifoBranch: **Pass**  
 Scala.Unit.SequentialWrites: **Pass**  
 Scala.Unit.SimpleFold: **Pass**  
 Scala.Unit.SimpleMemReduce: **Pass**  
@@ -135,12 +136,15 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 9f2b87f3bfa5f9fcab863ddc949b56a7a6a2d17f
+commit c2858a8be2a2261bbec42b11bd12a12964626cdf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Dec 13 17:29:33 2017 -0800
+Date:   Thu Dec 14 15:58:37 2017 -0800
 
-    try to break up new resetter critical path in some apps
+    fix JPEG by looking through retime node when matching up delayed bound syms in enable logic and fix bug #251 by including LocalReadStatus and LocalAccess nodes to cycle checker.  Had to override fixptmem optimization in a way that is probably dangerous and not elegent though
 
+M	apps
+M	bin/regression_functions.sh
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
@@ -183,17 +187,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit d3ef4bfaeaa0be7e1fcfc0669b40e22f01298152
+commit 7be432ed53b51ac4c9321248b3e1c0c645dd8ae8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 17:54:01 2017 -0800
+Date:   Thu Dec 14 15:57:01 2017 -0800
 
-    make regression track performance
+    add unit test for bug #251
 
 M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-13_17-29-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 9f2b8 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- d3ef4
+Creation Time- 2017-12-14_15-58-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- c2858 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
