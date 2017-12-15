@@ -1,5 +1,5 @@
 
-Time elapsed: 52 minutes, 23 seconds
+Time elapsed: 99 minutes, 47 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -117,7 +117,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -137,23 +137,19 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit b9a6c066f138e30264f791c9bbf120df0a3b7c80
-Merge: ef9291f c2858a8
+commit b689171a6a11398bc6353bbe41e7673f538fe384
+Merge: 60fe08a d03e9c3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 15:58:55 2017 -0800
+Date:   Thu Dec 14 20:47:37 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    Merge remote-tracking branch 'origin/develop' into fpga
 
-commit c2858a8be2a2261bbec42b11bd12a12964626cdf
+commit d03e9c39366e401859616d6daab4fb7eeed8d4f1
+Merge: b9a6c06 d1a1df4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 15:58:37 2017 -0800
+Date:   Thu Dec 14 20:47:01 2017 -0800
 
-    fix JPEG by looking through retime node when matching up delayed bound syms in enable logic and fix bug #251 by including LocalReadStatus and LocalAccess nodes to cycle checker.  Had to override fixptmem optimization in a way that is probably dangerous and not elegent though
-
-M	apps
-M	bin/regression_functions.sh
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+    Merge branch 'scattergather' of https://github.com/matthewvilim/spatial-lang into develop
 ```
 
 Argon commit
@@ -209,4 +205,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-14_15-59-57 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- b9a6c | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
+Creation Time- 2017-12-15_11-01-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- b6891 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
