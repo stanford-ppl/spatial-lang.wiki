@@ -1,5 +1,5 @@
 
-Time elapsed: 19 minutes, 47 seconds
+Time elapsed: 32 minutes, 24 seconds
 
 Flags: --sim
 
@@ -136,23 +136,19 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit b9a6c066f138e30264f791c9bbf120df0a3b7c80
-Merge: ef9291f c2858a8
+commit b689171a6a11398bc6353bbe41e7673f538fe384
+Merge: 60fe08a d03e9c3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 15:58:55 2017 -0800
+Date:   Thu Dec 14 20:47:37 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    Merge remote-tracking branch 'origin/develop' into fpga
 
-commit c2858a8be2a2261bbec42b11bd12a12964626cdf
+commit d03e9c39366e401859616d6daab4fb7eeed8d4f1
+Merge: b9a6c06 d1a1df4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 15:58:37 2017 -0800
+Date:   Thu Dec 14 20:47:01 2017 -0800
 
-    fix JPEG by looking through retime node when matching up delayed bound syms in enable logic and fix bug #251 by including LocalReadStatus and LocalAccess nodes to cycle checker.  Had to override fixptmem optimization in a way that is probably dangerous and not elegent though
-
-M	apps
-M	bin/regression_functions.sh
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+    Merge branch 'scattergather' of https://github.com/matthewvilim/spatial-lang into develop
 ```
 
 Argon commit
@@ -208,4 +204,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-14_15-59-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- b9a6c | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
+Creation Time- 2017-12-15_11-01-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- b6891 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
