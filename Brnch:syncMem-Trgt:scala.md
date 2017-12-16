@@ -1,5 +1,5 @@
 
-Time elapsed: 32 minutes, 24 seconds
+Time elapsed: 18 minutes, 32 seconds
 
 Flags: --sim
 
@@ -136,19 +136,18 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit b689171a6a11398bc6353bbe41e7673f538fe384
-Merge: 60fe08a d03e9c3
+commit 44a56f765029ca3f53dd04b8d8fb4d9c3617474a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 20:47:37 2017 -0800
+Date:   Fri Dec 15 17:39:26 2017 -0800
 
-    Merge remote-tracking branch 'origin/develop' into fpga
+    stick retime register on global reset because why the heck not if this is in the critical path for timing failures
 
-commit d03e9c39366e401859616d6daab4fb7eeed8d4f1
-Merge: b9a6c06 d1a1df4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 20:47:01 2017 -0800
-
-    Merge branch 'scattergather' of https://github.com/matthewvilim/spatial-lang into develop
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
 ```
 
 Argon commit
@@ -204,4 +203,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-15_11-01-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- b6891 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
+Creation Time- 2017-12-15_17-40-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 44a56 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
