@@ -1,5 +1,5 @@
 
-Time elapsed: 99 minutes, 47 seconds
+Time elapsed: 52 minutes, 34 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -10,10 +10,12 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: **Pass**  
+Chisel.Unit.ArbitraryLambda: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
-Chisel.Unit.BlockReduce1D: **Pass**  
+Chisel.Unit.BlockReduce1D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 Chisel.Unit.BlockReduce2D: **Pass**  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
@@ -83,8 +85,10 @@ Chisel.Dense.JPEG_Markers: **Pass**
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: **Pass**  
-Chisel.Dense.MD_KNN: **Pass**  
+Chisel.Dense.MD_Grid: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.MD_KNN: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
@@ -137,19 +141,18 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit b689171a6a11398bc6353bbe41e7673f538fe384
-Merge: 60fe08a d03e9c3
+commit 44a56f765029ca3f53dd04b8d8fb4d9c3617474a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 20:47:37 2017 -0800
+Date:   Fri Dec 15 17:39:26 2017 -0800
 
-    Merge remote-tracking branch 'origin/develop' into fpga
+    stick retime register on global reset because why the heck not if this is in the critical path for timing failures
 
-commit d03e9c39366e401859616d6daab4fb7eeed8d4f1
-Merge: b9a6c06 d1a1df4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 20:47:01 2017 -0800
-
-    Merge branch 'scattergather' of https://github.com/matthewvilim/spatial-lang into develop
+M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
 ```
 
 Argon commit
@@ -205,4 +208,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-15_11-01-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- b6891 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
+Creation Time- 2017-12-15_17-41-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 44a56 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
