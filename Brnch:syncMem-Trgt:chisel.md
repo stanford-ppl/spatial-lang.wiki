@@ -1,5 +1,5 @@
 
-Time elapsed: 69 minutes, 39 seconds
+Time elapsed: 63 minutes, 57 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -83,10 +83,8 @@ Chisel.Dense.JPEG_Markers: **Pass**
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.MD_KNN: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.MD_Grid: **Pass**  
+Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
@@ -139,18 +137,18 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 44a56f765029ca3f53dd04b8d8fb4d9c3617474a
+commit c4687bbca68bbe07b69cfebd88dbd0b24c677521
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 15 17:39:26 2017 -0800
+Date:   Sat Dec 16 12:25:46 2017 -0800
 
-    stick retime register on global reset because why the heck not if this is in the critical path for timing failures
+    add knowledge of reduce innerpipes into the templates so that we can appropriately push back the ctr_en signal by a cycle so it does not delay with the retimed reset that I had to add because of timing failures
 
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -206,4 +204,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-15_17-40-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 44a56 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
+Creation Time- 2017-12-16_12-27-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- c4687 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
