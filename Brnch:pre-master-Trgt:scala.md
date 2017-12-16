@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 1 seconds
+Time elapsed: 13 minutes, 7 seconds
 
 Flags: --sim
 
@@ -136,18 +136,18 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 44a56f765029ca3f53dd04b8d8fb4d9c3617474a
+commit c4687bbca68bbe07b69cfebd88dbd0b24c677521
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 15 17:39:26 2017 -0800
+Date:   Sat Dec 16 12:25:46 2017 -0800
 
-    stick retime register on global reset because why the heck not if this is in the critical path for timing failures
+    add knowledge of reduce innerpipes into the templates so that we can appropriately push back the ctr_en signal by a cycle so it does not delay with the retimed reset that I had to add because of timing failures
 
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -203,4 +203,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-15_17-41-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 44a56 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
+Creation Time- 2017-12-16_12-28-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- c4687 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
