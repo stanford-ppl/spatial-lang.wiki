@@ -1,5 +1,5 @@
 
-Time elapsed: 63 minutes, 57 seconds
+Time elapsed: 62 minutes, 48 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -137,44 +137,24 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit c4687bbca68bbe07b69cfebd88dbd0b24c677521
+commit 1362e7314e1616df2426531b6c7d1bb334b7c3c9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 16 12:25:46 2017 -0800
+Date:   Sat Dec 16 18:53:11 2017 -0800
 
-    add knowledge of reduce innerpipes into the templates so that we can appropriately push back the ctr_en signal by a cycle so it does not delay with the retimed reset that I had to add because of timing failures
+    fix multifile 5/6 with isReduce addition to stream constructors
 
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Parallel.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Streampipe.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	argon
 ```
 
 Argon commit
 ```
-commit 51a2f49a3a1ba4d0a37350057ffc8231f50e3929
-Merge: 7dfde62 4348e43
+commit 37628a7eb82262f74ad1678e7b1b6300671132bb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 20:33:35 2017 -0800
+Date:   Sat Dec 16 18:52:16 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    fix multifile
 
-commit 4348e43dc750e14382089309b6e59fe86a7e525b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 18:16:08 2017 -0800
-
-    rever asic dep
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit 14c0a89b0dd8c896113760d06d812e6b8a8db9c2
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 17:54:20 2017 -0800
-
-    add regression performance filesz
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/Codegen.scala
 ```
 
 Virtualized commit
@@ -204,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-16_12-27-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- c4687 | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
+Creation Time- 2017-12-16_18-58-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 1362e | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 7be43
