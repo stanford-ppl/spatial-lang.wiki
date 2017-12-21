@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 1 seconds
+Time elapsed: 53 minutes, 50 seconds
 
 Flags: --multifile=5 --synth
 
@@ -65,10 +65,14 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 ### Dense
 
 Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: **Pass**  
+Chisel.Dense.BasicBLAS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-21_13-34-37.chisel.all/spatial-lang/logs/Chisel/Dense/BasicBLAS/make.log  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Convolutions: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-21_13-34-37.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/make.log  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -117,7 +121,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -137,13 +141,16 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 1362e7314e1616df2426531b6c7d1bb334b7c3c9
+commit b8a79c33eac7f9e034d7e516073371ef2bd2bbc8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 16 18:53:11 2017 -0800
+Date:   Thu Dec 21 13:34:32 2017 -0800
 
-    fix multifile 5/6 with isReduce addition to stream constructors
+    make synth regression go every 1.5 days instead of 1. add some debug regs in magcore. Try to break up critical path through counter by making each lane its own reg instnead of doing math in-cycle
 
-M	argon
+M	bin/tid.py
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Counter.scala
 ```
 
 Argon commit
@@ -170,18 +177,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 7be432ed53b51ac4c9321248b3e1c0c645dd8ae8
+commit 85111812d6e6e56e6b41c15f1df23babe7db1f92
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 15:57:01 2017 -0800
+Date:   Mon Dec 18 12:12:25 2017 -0800
 
-    add unit test for bug #251
+    fix lut test args
 
 M	src/Regression.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-16_18-57-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 1362e | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 7be43
+Creation Time- 2017-12-21_13-34-37 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- b8a79 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
