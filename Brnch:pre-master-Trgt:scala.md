@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 17 seconds
+Time elapsed: 15 minutes, 49 seconds
 
 Flags: --sim
 
@@ -136,16 +136,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit b8a79c33eac7f9e034d7e516073371ef2bd2bbc8
+commit 7d0ba27d401e84a579d1caf469f1e66b70787392
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 21 13:34:32 2017 -0800
+Date:   Sun Dec 24 05:52:07 2017 -0800
 
-    make synth regression go every 1.5 days instead of 1. add some debug regs in magcore. Try to break up critical path through counter by making each lane its own reg instnead of doing math in-cycle
+    mored ebug regs
 
-M	bin/tid.py
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Counter.scala
 ```
 
 Argon commit
@@ -185,4 +182,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-21_13-36-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- b8a79 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-24_05-53-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 7d0ba | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
