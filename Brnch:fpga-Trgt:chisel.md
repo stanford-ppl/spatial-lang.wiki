@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 50 seconds
+Time elapsed: 52 minutes, 43 seconds
 
 Flags: --multifile=5 --synth
 
@@ -67,12 +67,12 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-21_13-34-37.chisel.all/spatial-lang/logs/Chisel/Dense/BasicBLAS/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-23_20-16-06.chisel.all/spatial-lang/logs/Chisel/Dense/BasicBLAS/make.log  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-21_13-34-37.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-23_20-16-06.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/make.log  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -190,4 +190,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-21_13-34-37 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- b8a79 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-23_20-16-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- b8a79 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
