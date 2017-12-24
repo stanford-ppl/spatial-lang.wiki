@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 14 seconds
+Time elapsed: 16 minutes, 7 seconds
 
 Flags: --sim
 
@@ -136,69 +136,60 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 81e0f8f50227ec982cdc9c18229939d47c6665d4
-Merge: 99c90a2 b689171
+commit 535fa2d91104fa280b2dad1c00f891f127dda54f
+Merge: 16c2e84 7d0ba27
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 15 11:02:07 2017 -0800
+Date:   Sun Dec 24 12:21:18 2017 -0800
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit b689171a6a11398bc6353bbe41e7673f538fe384
-Merge: 60fe08a d03e9c3
+commit 7d0ba27d401e84a579d1caf469f1e66b70787392
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 20:47:37 2017 -0800
+Date:   Sun Dec 24 05:52:07 2017 -0800
 
-    Merge remote-tracking branch 'origin/develop' into fpga
+    mored ebug regs
 
-commit d03e9c39366e401859616d6daab4fb7eeed8d4f1
-Merge: b9a6c06 d1a1df4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 20:47:01 2017 -0800
-
-    Merge branch 'scattergather' of https://github.com/matthewvilim/spatial-lang into develop
-
-commit 60fe08ac86a0f1c4fff03776519a890206f55137
-Merge: b9a6c06 d1a1df4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 20:45:14 2017 -0800
-
-    Merge branch 'scattergather' of https://github.com/matthewvilim/spatial-lang into fpga
-
-commit d1a1df4db7c1594bfb1d47fbc15c4bcf117435c2
-Author: Matthew Vilim <mvilim@stanford.edu>
-Date:   Mon Dec 4 12:40:33 2017 -0800
-
-    add dense/sparse debug regs
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+
+commit b8a79c33eac7f9e034d7e516073371ef2bd2bbc8
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Dec 21 13:34:32 2017 -0800
+
+    make synth regression go every 1.5 days instead of 1. add some debug regs in magcore. Try to break up critical path through counter by making each lane its own reg instnead of doing math in-cycle
+
+M	bin/tid.py
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Counter.scala
+
+commit 2563ceaa47719b54510586ff63c3f0817cdea8a9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 18 12:12:57 2017 -0800
+
+    fix args for lut test
+
+M	apps
+
+commit 2212d13a1fe0113a311fa31d4f1713e50f0db793
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Dec 18 12:11:46 2017 -0800
+
+    fix debug reg printers for multichannel designs and fix boolean luts
+
+M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
 ```
-commit 51a2f49a3a1ba4d0a37350057ffc8231f50e3929
-Merge: 7dfde62 4348e43
+commit 37628a7eb82262f74ad1678e7b1b6300671132bb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 20:33:35 2017 -0800
+Date:   Sat Dec 16 18:52:16 2017 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    fix multifile
 
-commit 4348e43dc750e14382089309b6e59fe86a7e525b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 18:16:08 2017 -0800
-
-    rever asic dep
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit 14c0a89b0dd8c896113760d06d812e6b8a8db9c2
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 12 17:54:20 2017 -0800
-
-    add regression performance filesz
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/Codegen.scala
 ```
 
 Virtualized commit
@@ -214,18 +205,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 7be432ed53b51ac4c9321248b3e1c0c645dd8ae8
+commit 85111812d6e6e56e6b41c15f1df23babe7db1f92
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 14 15:57:01 2017 -0800
+Date:   Mon Dec 18 12:12:25 2017 -0800
 
-    add unit test for bug #251
+    fix lut test args
 
 M	src/Regression.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-15_11-02-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 81e0f | Argon- 51a2f | Virtualized- 1a5ad | Spatial-apps- 7be43
+Creation Time- 2017-12-24_12-21-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 535fa | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
