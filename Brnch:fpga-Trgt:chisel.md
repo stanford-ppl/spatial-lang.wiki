@@ -1,5 +1,5 @@
 
-Time elapsed: 52 minutes, 51 seconds
+Time elapsed: 60 minutes, 48 seconds
 
 Flags: --multifile=5 --synth
 
@@ -65,14 +65,10 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 ### Dense
 
 Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-24_05-30-58.chisel.all/spatial-lang/logs/Chisel/Dense/BasicBLAS/make.log  
+Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-24_05-30-58.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/make.log  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -141,16 +137,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit b8a79c33eac7f9e034d7e516073371ef2bd2bbc8
+commit 7d0ba27d401e84a579d1caf469f1e66b70787392
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 21 13:34:32 2017 -0800
+Date:   Sun Dec 24 05:52:07 2017 -0800
 
-    make synth regression go every 1.5 days instead of 1. add some debug regs in magcore. Try to break up critical path through counter by making each lane its own reg instnead of doing math in-cycle
+    mored ebug regs
 
-M	bin/tid.py
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Counter.scala
 ```
 
 Argon commit
@@ -190,4 +183,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-24_05-30-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- b8a79 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-24_05-52-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 7d0ba | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
