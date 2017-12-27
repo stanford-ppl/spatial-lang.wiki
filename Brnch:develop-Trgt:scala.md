@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 19 seconds
+Time elapsed: 15 minutes, 41 seconds
 
 Flags: --sim
 
@@ -136,13 +136,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 7d0ba27d401e84a579d1caf469f1e66b70787392
+commit 6add16d44ea1ff4bc81e48ef2715bf70d8d74fbe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 24 05:52:07 2017 -0800
+Date:   Tue Dec 26 18:37:56 2017 -0800
 
-    mored ebug regs
+    MI and SI regs added to axi slices to break timing fully, instead of default options
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
 ```
 
 Argon commit
@@ -182,4 +182,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-24_05-52-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 7d0ba | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-26_18-38-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 6add1 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
