@@ -1,5 +1,5 @@
 
-Time elapsed: 60 minutes, 48 seconds
+Time elapsed: 53 minutes, 55 seconds
 
 Flags: --multifile=5 --synth
 
@@ -117,7 +117,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:154: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -137,13 +137,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 7d0ba27d401e84a579d1caf469f1e66b70787392
+commit 6add16d44ea1ff4bc81e48ef2715bf70d8d74fbe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 24 05:52:07 2017 -0800
+Date:   Tue Dec 26 18:37:56 2017 -0800
 
-    mored ebug regs
+    MI and SI regs added to axi slices to break timing fully, instead of default options
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
 ```
 
 Argon commit
@@ -183,4 +183,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-24_05-52-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 7d0ba | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-26_18-38-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 6add1 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
