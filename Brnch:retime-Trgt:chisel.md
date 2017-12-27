@@ -1,5 +1,5 @@
 
-Time elapsed: 54 minutes, 15 seconds
+Time elapsed: 54 minutes, 3 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -39,7 +39,9 @@ Chisel.Unit.MemTest1D: **Pass**
 Chisel.Unit.MemTest2D: **Pass**  
 Chisel.Unit.MixedIOTest: **Pass**  
 Chisel.Unit.MultiplexedWriteTest: **Pass**  
-Chisel.Unit.MultiWriteBuffer: **Pass**  
+Chisel.Unit.MultiWriteBuffer: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-26_18-38-45.chisel.all/spatial-lang/logs/Chisel/Unit/MultiWriteBuffer/run.log  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
@@ -137,13 +139,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 7d0ba27d401e84a579d1caf469f1e66b70787392
+commit 6add16d44ea1ff4bc81e48ef2715bf70d8d74fbe
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 24 05:52:07 2017 -0800
+Date:   Tue Dec 26 18:37:56 2017 -0800
 
-    mored ebug regs
+    MI and SI regs added to axi slices to break timing fully, instead of default options
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
 ```
 
 Argon commit
@@ -183,4 +185,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-24_12-21-03 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 7d0ba | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-26_18-38-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 6add1 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
