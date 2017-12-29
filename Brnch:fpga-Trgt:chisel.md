@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 17 seconds
+Time elapsed: 50 minutes, 50 seconds
 
 Flags: --multifile=5 --synth
 
@@ -51,9 +51,7 @@ Chisel.Unit.SimpleReduce: **Pass**
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SpecialMath: **Pass**  
-Chisel.Unit.SSV1D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-fpga.2017-12-28_17-56-16.chisel.all/spatial-lang/logs/Chisel/Unit/SSV1D/run.log  
+Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
@@ -73,9 +71,7 @@ Chisel.Dense.Convolution_FPGA: **Pass**
 Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
-Chisel.Dense.EdgeDetector: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-fpga.2017-12-28_17-56-16.chisel.all/spatial-lang/logs/Chisel/Dense/EdgeDetector/run.log  
+Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
@@ -188,4 +184,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-28_17-56-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 8f2ad | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-28_19-07-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 8f2ad | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
