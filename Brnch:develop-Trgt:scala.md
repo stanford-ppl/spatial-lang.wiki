@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 54 seconds
+Time elapsed: 16 minutes, 42 seconds
 
 Flags: --sim
 
@@ -136,24 +136,24 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit aba8f1bbff0fd0be27f0b1b8ff247cf1c72419b4
+commit 089d66d93d1e709ae6b8f889ffd0d7179e397dd9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 10:40:07 2017 -0800
+Date:   Fri Dec 29 14:20:15 2017 -0800
 
-    fix kmp
+    add pygsheets key, encrypted with same password as the aws
 
-M	apps
+A	bin/pygsheets_key.json.aes-128-cbc
 ```
 
 Argon commit
 ```
-commit 37628a7eb82262f74ad1678e7b1b6300671132bb
+commit 7df75ab38d8cfe4243ad80f2d17bdd0d3353a1ef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 16 18:52:16 2017 -0800
+Date:   Fri Dec 29 14:18:02 2017 -0800
 
-    fix multifile
+    add arg api header
 
-M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -169,18 +169,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 17deccb06ac696e0b05dbdba682fcdea1e98aaf7
+commit 8e751703086da6a32c90bb1badfd00bfd8a8efcf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 10:39:53 2017 -0800
+Date:   Fri Dec 29 14:18:23 2017 -0800
 
-    fix kmp from the app-side
+    make mixediotest stress the arg api header
 
-M	src/MachSuite.scala
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-29_10-40-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- aba8f | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 17dec
+Creation Time- 2017-12-29_14-22-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 089d6 | Argon- 7df75 | Virtualized- 1a5ad | Spatial-apps- 8e751
