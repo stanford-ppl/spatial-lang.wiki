@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 6 seconds
+Time elapsed: 62 minutes, 13 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -10,9 +10,7 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-28_22-38-22.chisel.all/spatial-lang/logs/Chisel/Unit/ArbitraryLambda/run.log  
+Chisel.Unit.ArbitraryLambda: **Pass**  
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
@@ -68,9 +66,7 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: **Pass**  
-Chisel.Dense.BTC: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-28_22-38-22.chisel.all/spatial-lang/logs/Chisel/Dense/BTC/run.log  
+Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
@@ -85,10 +81,9 @@ Chisel.Dense.Gibbs_Ising2D: **Pass**
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
+Chisel.Dense.KMP: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
-Chisel.Dense.MatMult_outer: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-28_22-38-22.chisel.all/spatial-lang/logs/Chisel/Dense/MatMult_outer/run.log  
+Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
@@ -96,12 +91,8 @@ Chisel.Dense.OuterProduct: **Pass**
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-28_22-38-22.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/run.log  
-Chisel.Dense.Sobel: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-28_22-38-22.chisel.all/spatial-lang/logs/Chisel/Dense/Sobel/run.log  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
+Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
@@ -126,8 +117,6 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
-Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -147,14 +136,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 8f2ade8dcb4471da25a1fd3ea1306a6c7af1c9bf
+commit aba8f1bbff0fd0be27f0b1b8ff247cf1c72419b4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 17:45:10 2017 -0800
+Date:   Fri Dec 29 10:40:07 2017 -0800
 
-    fix goofs with reporting perf
+    fix kmp
 
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/regression_run.sh
+M	apps
 ```
 
 Argon commit
@@ -181,12 +169,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 85111812d6e6e56e6b41c15f1df23babe7db1f92
+commit 17deccb06ac696e0b05dbdba682fcdea1e98aaf7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 18 12:12:25 2017 -0800
+Date:   Fri Dec 29 10:39:53 2017 -0800
 
-    fix lut test args
+    fix kmp from the app-side
 
+M	src/MachSuite.scala
 M	src/Regression.scala
 ```
 
@@ -194,4 +183,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-28_22-38-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 8f2ad | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-29_10-40-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- aba8f | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 17dec
