@@ -1,5 +1,5 @@
 
-Time elapsed: 11 minutes, 23 seconds
+Time elapsed: 15 minutes, 40 seconds
 
 Flags: --sim
 
@@ -136,13 +136,19 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 7837bbd3139031b20ed97feb91839ab5f7525035
+commit 4f6be9411a3c4904a36f27e66a93f354e43eb9c7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 16:08:39 2017 -0800
+Date:   Thu Dec 28 17:26:05 2017 -0800
 
-    my fat fingers typed a random l in one line in tid.py..... -_-
+    safely compute tid instead of trusting 3 each time
 
-M	bin/tid.py
+M	bin/regression_functions.sh
+M	bin/synth_regression.sh
+M	spatial/core/resources/chiselgen/app-level/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/regression_run.sh
+M	spatial/core/resources/chiselgen/app-level/report.py
+M	spatial/core/resources/chiselgen/app-level/scrape.py
+M	spatial/core/resources/chiselgen/app-level/scrape.sh
 ```
 
 Argon commit
@@ -182,4 +188,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-28_16-20-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 7837b | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-28_17-26-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 4f6be | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
