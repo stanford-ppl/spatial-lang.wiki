@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 39 seconds
+Time elapsed: 27 minutes, 29 seconds
 
 Flags: --sim
 
@@ -108,7 +108,9 @@ Scala.Sparse.BFS_Bulk: **Pass**
 Scala.Sparse.BFS_Queue: **Pass**  
 Scala.Sparse.GatherStore: **Pass**  
 Scala.Sparse.PageRank_Bulk: **Pass**  
-Scala.Sparse.PageRank: **Pass**  
+Scala.Sparse.PageRank: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-28_22-38-22.scala.all/spatial-lang/logs/Scala/Sparse/PageRank/make.log  
 Scala.Sparse.ScatterGather: **Pass**  
 Scala.Sparse.SPMV_CRS: **Pass**  
 Scala.Sparse.SPMV_ELL: **Pass**  
@@ -183,4 +185,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-28_19-08-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 8f2ad | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-28_22-38-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 8f2ad | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
