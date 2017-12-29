@@ -1,5 +1,5 @@
 
-Time elapsed: 27 minutes, 29 seconds
+Time elapsed: 16 minutes, 0 seconds
 
 Flags: --sim
 
@@ -81,6 +81,7 @@ Scala.Dense.Gibbs_Ising2D: **Pass**
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
+Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -108,9 +109,7 @@ Scala.Sparse.BFS_Bulk: **Pass**
 Scala.Sparse.BFS_Queue: **Pass**  
 Scala.Sparse.GatherStore: **Pass**  
 Scala.Sparse.PageRank_Bulk: **Pass**  
-Scala.Sparse.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2017-12-28_22-38-22.scala.all/spatial-lang/logs/Scala/Sparse/PageRank/make.log  
+Scala.Sparse.PageRank: **Pass**  
 Scala.Sparse.ScatterGather: **Pass**  
 Scala.Sparse.SPMV_CRS: **Pass**  
 Scala.Sparse.SPMV_ELL: **Pass**  
@@ -119,7 +118,6 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.KMP: **Pass**  
 Scala.Fixme.SPMV_DumbPack: **Pass**  
 
 
@@ -138,14 +136,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 8f2ade8dcb4471da25a1fd3ea1306a6c7af1c9bf
+commit aba8f1bbff0fd0be27f0b1b8ff247cf1c72419b4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 17:45:10 2017 -0800
+Date:   Fri Dec 29 10:40:07 2017 -0800
 
-    fix goofs with reporting perf
+    fix kmp
 
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/regression_run.sh
+M	apps
 ```
 
 Argon commit
@@ -172,12 +169,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 85111812d6e6e56e6b41c15f1df23babe7db1f92
+commit 17deccb06ac696e0b05dbdba682fcdea1e98aaf7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 18 12:12:25 2017 -0800
+Date:   Fri Dec 29 10:39:53 2017 -0800
 
-    fix lut test args
+    fix kmp from the app-side
 
+M	src/MachSuite.scala
 M	src/Regression.scala
 ```
 
@@ -185,4 +183,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2017-12-28_22-38-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 8f2ad | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-29_10-40-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- aba8f | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 17dec
