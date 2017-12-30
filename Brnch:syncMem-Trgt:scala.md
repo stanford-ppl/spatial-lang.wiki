@@ -1,5 +1,5 @@
 
-Time elapsed: 11 minutes, 26 seconds
+Time elapsed: 17 minutes, 6 seconds
 
 Flags: --sim
 
@@ -81,6 +81,7 @@ Scala.Dense.Gibbs_Ising2D: **Pass**
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
+Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -117,7 +118,6 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.KMP: **Pass**  
 Scala.Fixme.SPMV_DumbPack: **Pass**  
 
 
@@ -136,14 +136,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 8f2ade8dcb4471da25a1fd3ea1306a6c7af1c9bf
+commit 3be28581a0a3a84247026eaa7345d05bc32f8433
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 17:45:10 2017 -0800
+Date:   Fri Dec 29 18:10:26 2017 -0800
 
-    fix goofs with reporting perf
+    auto merge
 
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/regression_run.sh
+M	apps
 ```
 
 Argon commit
@@ -170,17 +169,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 85111812d6e6e56e6b41c15f1df23babe7db1f92
+commit 8e751703086da6a32c90bb1badfd00bfd8a8efcf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 18 12:12:25 2017 -0800
+Date:   Fri Dec 29 14:18:23 2017 -0800
 
-    fix lut test args
+    make mixediotest stress the arg api header
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-28_19-09-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 8f2ad | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-29_18-10-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 3be28 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 8e751
