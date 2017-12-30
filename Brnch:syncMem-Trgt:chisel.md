@@ -1,5 +1,5 @@
 
-Time elapsed: 67 minutes, 41 seconds
+Time elapsed: 51 minutes, 47 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -18,14 +18,10 @@ Chisel.Unit.BlockReduce2D: **Pass**
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
-Chisel.Unit.CtrlEnable: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-12-29_20-08-12.chisel.all/spatial-lang/logs/Chisel/Unit/CtrlEnable/run.log  
+Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
 Chisel.Unit.DiagBanking: **Pass**  
-Chisel.Unit.DotProductFSM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-12-29_20-08-12.chisel.all/spatial-lang/logs/Chisel/Unit/DotProductFSM/run.log  
+Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
@@ -49,21 +45,15 @@ Chisel.Unit.OHM: **Pass**
 Chisel.Unit.ParFifoLoad: **Pass**  
 Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
-Chisel.Unit.SimpleFold: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-12-29_20-08-12.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleFold/run.log  
-Chisel.Unit.SimpleMemReduce: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-12-29_20-08-12.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleMemReduce/run.log  
+Chisel.Unit.SimpleFold: **Pass**  
+Chisel.Unit.SimpleMemReduce: **Pass**  
 Chisel.Unit.SimpleReduce: **Pass**  
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
-Chisel.Unit.StackLoadStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2017-12-29_20-08-12.chisel.all/spatial-lang/logs/Chisel/Unit/StackLoadStore/run.log  
+Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: **Pass**  
 Chisel.Unit.Tensor4D: **Pass**  
@@ -192,4 +182,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-29_20-08-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 3be28 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 8e751
+Creation Time- 2017-12-29_21-52-37 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 3be28 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 8e751
