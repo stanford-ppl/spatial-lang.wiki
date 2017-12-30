@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 53 seconds
+Time elapsed: 52 minutes, 1 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -15,15 +15,13 @@ Chisel.Unit.BasicCondFSM: **Pass**
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
 Chisel.Unit.BlockReduce2D: **Pass**  
-Chisel.Unit.BubbledWriteTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-syncMem.2017-12-28_19-09-11.chisel.all/spatial-lang/logs/Chisel/Unit/BubbledWriteTest/run.log  
+Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
-Chisel.Unit.CtrlEnable: **Pass**  
-Chisel.Unit.DeviceMemcpy: Fail [Execution]  
+Chisel.Unit.CtrlEnable: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-syncMem.2017-12-28_19-09-11.chisel.all/spatial-lang/logs/Chisel/Unit/DeviceMemcpy/run.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-syncMem.2017-12-29_18-10-31.chisel.all/spatial-lang/logs/Chisel/Unit/CtrlEnable/run.log  
+Chisel.Unit.DeviceMemcpy: **Pass**  
 Chisel.Unit.DiagBanking: **Pass**  
 Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
@@ -35,18 +33,14 @@ Chisel.Unit.FixPtMem: **Pass**
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
-Chisel.Unit.LaneMaskPar: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-syncMem.2017-12-28_19-09-11.chisel.all/spatial-lang/logs/Chisel/Unit/LaneMaskPar/run.log  
+Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
 Chisel.Unit.MixedIOTest: **Pass**  
-Chisel.Unit.MultiplexedWriteTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-syncMem.2017-12-28_19-09-11.chisel.all/spatial-lang/logs/Chisel/Unit/MultiplexedWriteTest/run.log  
+Chisel.Unit.MultiplexedWriteTest: **Pass**  
 Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
@@ -57,9 +51,7 @@ Chisel.Unit.SimpleFold: **Pass**
 Chisel.Unit.SimpleMemReduce: **Pass**  
 Chisel.Unit.SimpleReduce: **Pass**  
 Chisel.Unit.SimpleSequential: **Pass**  
-Chisel.Unit.SimpleTileLoadStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-syncMem.2017-12-28_19-09-11.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleTileLoadStore/run.log  
+Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
@@ -91,6 +83,7 @@ Chisel.Dense.Gibbs_Ising2D: **Pass**
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
+Chisel.Dense.KMP: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
@@ -117,9 +110,7 @@ Chisel.Dense.Viterbi: **Pass**
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
 Chisel.Sparse.GatherStore: **Pass**  
-Chisel.Sparse.PageRank_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-syncMem.2017-12-28_19-09-11.chisel.all/spatial-lang/logs/Chisel/Sparse/PageRank_Bulk/run.log  
+Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: **Pass**  
 Chisel.Sparse.ScatterGather: **Pass**  
 Chisel.Sparse.SPMV_CRS: **Pass**  
@@ -128,8 +119,6 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
-Chisel.Fixme.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:195: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
 
@@ -149,14 +138,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 8f2ade8dcb4471da25a1fd3ea1306a6c7af1c9bf
+commit 3be28581a0a3a84247026eaa7345d05bc32f8433
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 17:45:10 2017 -0800
+Date:   Fri Dec 29 18:10:26 2017 -0800
 
-    fix goofs with reporting perf
+    auto merge
 
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/regression_run.sh
+M	apps
 ```
 
 Argon commit
@@ -183,17 +171,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 85111812d6e6e56e6b41c15f1df23babe7db1f92
+commit 8e751703086da6a32c90bb1badfd00bfd8a8efcf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 18 12:12:25 2017 -0800
+Date:   Fri Dec 29 14:18:23 2017 -0800
 
-    fix lut test args
+    make mixediotest stress the arg api header
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-28_19-09-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 8f2ad | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-29_18-10-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 3be28 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 8e751
