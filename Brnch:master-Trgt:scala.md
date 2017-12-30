@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 7 seconds
+Time elapsed: 11 minutes, 21 seconds
 
 Flags: --sim
 
@@ -81,6 +81,7 @@ Scala.Dense.Gibbs_Ising2D: **Pass**
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
+Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -117,7 +118,6 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.KMP: **Pass**  
 Scala.Fixme.SPMV_DumbPack: **Pass**  
 
 
@@ -136,49 +136,113 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 535fa2d91104fa280b2dad1c00f891f127dda54f
-Merge: 16c2e84 7d0ba27
+commit 38fa5e4c8d477792c10f495d84562cc552101d99
+Merge: 535fa2d 3be2858
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 24 12:21:18 2017 -0800
+Date:   Fri Dec 29 20:08:38 2017 -0800
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 7d0ba27d401e84a579d1caf469f1e66b70787392
+commit 3be28581a0a3a84247026eaa7345d05bc32f8433
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 24 05:52:07 2017 -0800
+Date:   Fri Dec 29 18:10:26 2017 -0800
 
-    mored ebug regs
+    auto merge
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	apps
 
-commit b8a79c33eac7f9e034d7e516073371ef2bd2bbc8
+commit aba8f1bbff0fd0be27f0b1b8ff247cf1c72419b4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 21 13:34:32 2017 -0800
+Date:   Fri Dec 29 10:40:07 2017 -0800
 
-    make synth regression go every 1.5 days instead of 1. add some debug regs in magcore. Try to break up critical path through counter by making each lane its own reg instnead of doing math in-cycle
+    fix kmp
+
+M	apps
+
+commit 8f2ade8dcb4471da25a1fd3ea1306a6c7af1c9bf
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Dec 28 17:45:10 2017 -0800
+
+    fix goofs with reporting perf
+
+M	spatial/core/resources/chiselgen/app-level/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/regression_run.sh
+
+commit df31a2d2974206e70d65b38c3b61664278f82d49
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Dec 28 17:29:25 2017 -0800
+
+    mess with latency models and fix bug with RequiresRegs for some reason not being defined on every node even though LatencyOf was defined for each one. Added some WRITE_rowctr pipeline regs in modulo math in linebuffer. Hopefully this will fix Sobel?
+
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit 4f6be9411a3c4904a36f27e66a93f354e43eb9c7
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Dec 28 17:26:05 2017 -0800
+
+    safely compute tid instead of trusting 3 each time
+
+M	bin/regression_functions.sh
+M	bin/synth_regression.sh
+M	spatial/core/resources/chiselgen/app-level/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/regression_run.sh
+M	spatial/core/resources/chiselgen/app-level/report.py
+M	spatial/core/resources/chiselgen/app-level/scrape.py
+M	spatial/core/resources/chiselgen/app-level/scrape.sh
+
+commit 7837bbd3139031b20ed97feb91839ab5f7525035
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Dec 28 16:08:39 2017 -0800
+
+    my fat fingers typed a random l in one line in tid.py..... -_-
 
 M	bin/tid.py
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Counter.scala
 
-commit 2563ceaa47719b54510586ff63c3f0817cdea8a9
+commit 4d8d8b3399309c703a4336e972101d6cef84009a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 18 12:12:57 2017 -0800
+Date:   Thu Dec 28 16:05:11 2017 -0800
 
-    fix args for lut test
+    silly me forgot to change gspread to pygsheets
 
-M	apps
+M	bin/tid.py
+M	spatial/core/resources/chiselgen/app-level/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/report.py
+M	spatial/core/resources/chiselgen/app-level/scrape.py
 
-commit 2212d13a1fe0113a311fa31d4f1713e50f0db793
+commit 8c094b59833f6bc17d66ce8b4de404bfc55033cd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 18 12:11:46 2017 -0800
+Date:   Thu Dec 28 15:20:55 2017 -0800
 
-    fix debug reg printers for multichannel designs and fix boolean luts
+    fix reg
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	bin/tid.py
+M	spatial/core/resources/chiselgen/app-level/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/report.py
+M	spatial/core/resources/chiselgen/app-level/scrape.py
+
+commit 0ce9b8168573a36b1be45079f2cdec94c8d50c1a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Dec 28 13:09:59 2017 -0800
+
+    newest at top instead of newest at bottom for regression updates
+
+M	bin/tid.py
+M	spatial/core/resources/chiselgen/app-level/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/report.py
+M	spatial/core/resources/chiselgen/app-level/scrape.py
+
+commit 6add16d44ea1ff4bc81e48ef2715bf70d8d74fbe
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Dec 26 18:37:56 2017 -0800
+
+    MI and SI regs added to axi slices to break timing fully, instead of default options
+
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
 ```
 
 Argon commit
@@ -205,17 +269,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 85111812d6e6e56e6b41c15f1df23babe7db1f92
+commit 8e751703086da6a32c90bb1badfd00bfd8a8efcf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 18 12:12:25 2017 -0800
+Date:   Fri Dec 29 14:18:23 2017 -0800
 
-    fix lut test args
+    make mixediotest stress the arg api header
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-24_12-21-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 535fa | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-29_20-08-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 38fa5 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 8e751
