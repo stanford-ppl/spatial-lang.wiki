@@ -1,5 +1,5 @@
 
-Time elapsed: 49 minutes, 51 seconds
+Time elapsed: 63 minutes, 7 seconds
 
 Flags: --multifile=5 --synth
 
@@ -26,9 +26,7 @@ Chisel.Unit.FifoLoadSRAMStore: **Pass**
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-master.2017-12-29_20-08-44.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtInOutArg/run.log  
+Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.IndirectLoad: **Pass**  
@@ -62,16 +60,12 @@ Chisel.Unit.Tensor4D: **Pass**
 Chisel.Unit.Tensor5D: **Pass**  
 Chisel.Unit.UnalignedFifoLoad: **Pass**  
 Chisel.Unit.UnalignedLd: **Pass**  
-Chisel.Unit.UniqueParallelLoad: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-master.2017-12-29_20-08-44.chisel.all/spatial-lang/logs/Chisel/Unit/UniqueParallelLoad/run.log  
+Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
 Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-master.2017-12-29_20-08-44.chisel.all/spatial-lang/logs/Chisel/Dense/BasicBLAS/run.log  
+Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
@@ -81,9 +75,7 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-master.2017-12-29_20-08-44.chisel.all/spatial-lang/logs/Chisel/Dense/GEMM_Blocked/run.log  
+Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -118,9 +110,7 @@ Chisel.Sparse.BFS_Queue: **Pass**
 Chisel.Sparse.GatherStore: **Pass**  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: **Pass**  
-Chisel.Sparse.ScatterGather: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-master.2017-12-29_20-08-44.chisel.all/spatial-lang/logs/Chisel/Sparse/ScatterGather/run.log  
+Chisel.Sparse.ScatterGather: **Pass**  
 Chisel.Sparse.SPMV_CRS: **Pass**  
 Chisel.Sparse.SPMV_ELL: **Pass**  
 
@@ -292,4 +282,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-29_20-08-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 38fa5 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 8e751
+Creation Time- 2017-12-29_21-52-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 38fa5 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 8e751
