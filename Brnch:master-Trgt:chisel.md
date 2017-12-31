@@ -1,5 +1,5 @@
 
-Time elapsed: 63 minutes, 7 seconds
+Time elapsed: 64 minutes, 20 seconds
 
 Flags: --multifile=5 --synth
 
@@ -71,7 +71,9 @@ Chisel.Dense.Convolution_FPGA: **Pass**
 Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
-Chisel.Dense.EdgeDetector: **Pass**  
+Chisel.Dense.EdgeDetector: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-master.2017-12-31_10-48-15.chisel.all/spatial-lang/logs/Chisel/Dense/EdgeDetector/run.log  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
@@ -81,12 +83,16 @@ Chisel.Dense.Gibbs_Ising2D: **Pass**
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.KMP: **Pass**  
+Chisel.Dense.KMP: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-master.2017-12-31_10-48-15.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/run.log  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.NW: **Pass**  
+Chisel.Dense.NW: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-master.2017-12-31_10-48-15.chisel.all/spatial-lang/logs/Chisel/Dense/NW/run.log  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
@@ -101,7 +107,9 @@ Chisel.Dense.SW: **Pass**
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: **Pass**  
+Chisel.Dense.Viterbi: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-master.2017-12-31_10-48-15.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/run.log  
 
 ### Sparse
 
@@ -136,124 +144,47 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 38fa5e4c8d477792c10f495d84562cc552101d99
-Merge: 535fa2d 3be2858
+commit 7434864dda98ff4ad7052fcabd612252ecd69311
+Merge: a724201 4650ee3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 20:08:38 2017 -0800
+Date:   Sun Dec 31 10:48:09 2017 -0800
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 3be28581a0a3a84247026eaa7345d05bc32f8433
+commit 4650ee3877bf9d2a541b22e325a24c1e2621e9e7
+Merge: 3be2858 095db0c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 18:10:26 2017 -0800
+Date:   Sun Dec 31 10:46:17 2017 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/retime' into syncMem
 
-M	apps
-
-commit aba8f1bbff0fd0be27f0b1b8ff247cf1c72419b4
+commit 095db0cafb724a7928c2aac003d0b274a1e90f5a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 10:40:07 2017 -0800
+Date:   Sun Dec 31 10:45:19 2017 -0800
 
-    fix kmp
+    fully inject register in sram and fix readme
 
-M	apps
+M	README.md
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 
-commit 8f2ade8dcb4471da25a1fd3ea1306a6c7af1c9bf
+commit 0b83ec4fe734fed650f356aa9ea79457aa44097c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 17:45:10 2017 -0800
+Date:   Sat Dec 30 22:05:29 2017 -0800
 
-    fix goofs with reporting perf
+    attempting to break critical path for aes appearing somewhere along one of the nbuf ctrs. This commit puts one retime reg after the nbufctr output which has a 1/3 chance of being the correct one and has a 90% chance of breaking apps in regression
 
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/regression_run.sh
-
-commit df31a2d2974206e70d65b38c3b61664278f82d49
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 17:29:25 2017 -0800
-
-    mess with latency models and fix bug with RequiresRegs for some reason not being defined on every node even though LatencyOf was defined for each one. Added some WRITE_rowctr pipeline regs in modulo math in linebuffer. Hopefully this will fix Sobel?
-
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
-
-commit 4f6be9411a3c4904a36f27e66a93f354e43eb9c7
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 17:26:05 2017 -0800
-
-    safely compute tid instead of trusting 3 each time
-
-M	bin/regression_functions.sh
-M	bin/synth_regression.sh
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/regression_run.sh
-M	spatial/core/resources/chiselgen/app-level/report.py
-M	spatial/core/resources/chiselgen/app-level/scrape.py
-M	spatial/core/resources/chiselgen/app-level/scrape.sh
-
-commit 7837bbd3139031b20ed97feb91839ab5f7525035
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 16:08:39 2017 -0800
-
-    my fat fingers typed a random l in one line in tid.py..... -_-
-
-M	bin/tid.py
-
-commit 4d8d8b3399309c703a4336e972101d6cef84009a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 16:05:11 2017 -0800
-
-    silly me forgot to change gspread to pygsheets
-
-M	bin/tid.py
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/report.py
-M	spatial/core/resources/chiselgen/app-level/scrape.py
-
-commit 8c094b59833f6bc17d66ce8b4de404bfc55033cd
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 15:20:55 2017 -0800
-
-    fix reg
-
-M	bin/tid.py
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/report.py
-M	spatial/core/resources/chiselgen/app-level/scrape.py
-
-commit 0ce9b8168573a36b1be45079f2cdec94c8d50c1a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 13:09:59 2017 -0800
-
-    newest at top instead of newest at bottom for regression updates
-
-M	bin/tid.py
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/report.py
-M	spatial/core/resources/chiselgen/app-level/scrape.py
-
-commit 6add16d44ea1ff4bc81e48ef2715bf70d8d74fbe
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Dec 26 18:37:56 2017 -0800
-
-    MI and SI regs added to axi slices to break timing fully, instead of default options
-
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
 ```
-commit 37628a7eb82262f74ad1678e7b1b6300671132bb
+commit 7df75ab38d8cfe4243ad80f2d17bdd0d3353a1ef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 16 18:52:16 2017 -0800
+Date:   Fri Dec 29 14:18:02 2017 -0800
 
-    fix multifile
+    add arg api header
 
-M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -282,4 +213,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-29_21-52-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 38fa5 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 8e751
+Creation Time- 2017-12-31_10-48-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 74348 | Argon- 7df75 | Virtualized- 1a5ad | Spatial-apps- 8e751
