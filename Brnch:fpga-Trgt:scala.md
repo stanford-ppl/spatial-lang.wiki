@@ -1,5 +1,5 @@
 
-Time elapsed: 11 minutes, 14 seconds
+Time elapsed: 15 minutes, 39 seconds
 
 Flags: --sim
 
@@ -81,6 +81,7 @@ Scala.Dense.Gibbs_Ising2D: **Pass**
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
+Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -117,7 +118,6 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.KMP: **Pass**  
 Scala.Fixme.SPMV_DumbPack: **Pass**  
 
 
@@ -136,25 +136,24 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 8f2ade8dcb4471da25a1fd3ea1306a6c7af1c9bf
+commit 0b83ec4fe734fed650f356aa9ea79457aa44097c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Dec 28 17:45:10 2017 -0800
+Date:   Sat Dec 30 22:05:29 2017 -0800
 
-    fix goofs with reporting perf
+    attempting to break critical path for aes appearing somewhere along one of the nbuf ctrs. This commit puts one retime reg after the nbufctr output which has a 1/3 chance of being the correct one and has a 90% chance of breaking apps in regression
 
-M	spatial/core/resources/chiselgen/app-level/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/regression_run.sh
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
 ```
-commit 37628a7eb82262f74ad1678e7b1b6300671132bb
+commit 7df75ab38d8cfe4243ad80f2d17bdd0d3353a1ef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 16 18:52:16 2017 -0800
+Date:   Fri Dec 29 14:18:02 2017 -0800
 
-    fix multifile
+    add arg api header
 
-M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -170,17 +169,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 85111812d6e6e56e6b41c15f1df23babe7db1f92
+commit 8e751703086da6a32c90bb1badfd00bfd8a8efcf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Dec 18 12:12:25 2017 -0800
+Date:   Fri Dec 29 14:18:23 2017 -0800
 
-    fix lut test args
+    make mixediotest stress the arg api header
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-28_19-07-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 8f2ad | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 85111
+Creation Time- 2017-12-30_22-05-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 0b83e | Argon- 7df75 | Virtualized- 1a5ad | Spatial-apps- 8e751
