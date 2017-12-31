@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 46 seconds
+Time elapsed: 16 minutes, 54 seconds
 
 Flags: --sim
 
@@ -136,24 +136,96 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 3be28581a0a3a84247026eaa7345d05bc32f8433
+commit 4650ee3877bf9d2a541b22e325a24c1e2621e9e7
+Merge: 3be2858 095db0c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 18:10:26 2017 -0800
+Date:   Sun Dec 31 10:46:17 2017 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/retime' into syncMem
+
+commit 095db0cafb724a7928c2aac003d0b274a1e90f5a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sun Dec 31 10:45:19 2017 -0800
+
+    fully inject register in sram and fix readme
+
+M	README.md
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+
+commit 0b83ec4fe734fed650f356aa9ea79457aa44097c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Dec 30 22:05:29 2017 -0800
+
+    attempting to break critical path for aes appearing somewhere along one of the nbuf ctrs. This commit puts one retime reg after the nbufctr output which has a 1/3 chance of being the correct one and has a 90% chance of breaking apps in regression
+
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+
+commit 40cfa15737b931b5a0778a4ec571f83046bbbc2c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Dec 30 11:17:31 2017 -0800
+
+    casue tid to check the correct row
+
+M	bin/tid.py
+
+commit bc914972b81df866d1ea8b97e2727fc0799dd82c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Dec 30 10:47:30 2017 -0800
+
+    fix typo
+
+M	spatial/core/resources/chiselgen/app-level/scrape.py
+
+commit ef456a4aae02b59858744004707927a29ce83194
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Dec 29 18:10:16 2017 -0800
+
+    remove some warnings
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/ScatterBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+
+commit 8e78c113e74947688dcbb24fd1499453f748f138
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Dec 29 14:39:15 2017 -0800
+
+    grab proper arg # for argouts
+
+M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
+
+commit 089d66d93d1e709ae6b8f889ffd0d7179e397dd9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Dec 29 14:20:15 2017 -0800
+
+    add pygsheets key, encrypted with same password as the aws
+
+A	bin/pygsheets_key.json.aes-128-cbc
+
+commit 6d413699fa66db71084f1cc661d0aee153147255
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Dec 29 14:19:05 2017 -0800
+
+    add arg api header to make cpp nicer to read
 
 M	apps
+M	argon
+M	spatial/core/resources/chiselgen/app-level/zcu.mk
+M	spatial/core/resources/cppgen/fringeZynq/FringeContext.h
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenDRAM.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
 ```
 
 Argon commit
 ```
-commit 37628a7eb82262f74ad1678e7b1b6300671132bb
+commit 7df75ab38d8cfe4243ad80f2d17bdd0d3353a1ef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 16 18:52:16 2017 -0800
+Date:   Fri Dec 29 14:18:02 2017 -0800
 
-    fix multifile
+    add arg api header
 
-M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -182,4 +254,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-29_21-52-37 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 3be28 | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 8e751
+Creation Time- 2017-12-31_10-46-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 4650e | Argon- 7df75 | Virtualized- 1a5ad | Spatial-apps- 8e751
