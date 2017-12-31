@@ -1,5 +1,5 @@
 
-Time elapsed: 62 minutes, 13 seconds
+Time elapsed: 51 minutes, 35 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -136,24 +136,24 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit aba8f1bbff0fd0be27f0b1b8ff247cf1c72419b4
+commit 0b83ec4fe734fed650f356aa9ea79457aa44097c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 10:40:07 2017 -0800
+Date:   Sat Dec 30 22:05:29 2017 -0800
 
-    fix kmp
+    attempting to break critical path for aes appearing somewhere along one of the nbuf ctrs. This commit puts one retime reg after the nbufctr output which has a 1/3 chance of being the correct one and has a 90% chance of breaking apps in regression
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
 ```
-commit 37628a7eb82262f74ad1678e7b1b6300671132bb
+commit 7df75ab38d8cfe4243ad80f2d17bdd0d3353a1ef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 16 18:52:16 2017 -0800
+Date:   Fri Dec 29 14:18:02 2017 -0800
 
-    fix multifile
+    add arg api header
 
-M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -169,18 +169,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 17deccb06ac696e0b05dbdba682fcdea1e98aaf7
+commit 8e751703086da6a32c90bb1badfd00bfd8a8efcf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 10:39:53 2017 -0800
+Date:   Fri Dec 29 14:18:23 2017 -0800
 
-    fix kmp from the app-side
+    make mixediotest stress the arg api header
 
-M	src/MachSuite.scala
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-29_10-40-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- aba8f | Argon- 37628 | Virtualized- 1a5ad | Spatial-apps- 17dec
+Creation Time- 2017-12-30_22-06-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 0b83e | Argon- 7df75 | Virtualized- 1a5ad | Spatial-apps- 8e751
