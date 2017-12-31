@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 6 seconds
+Time elapsed: 11 minutes, 54 seconds
 
 Flags: --sim
 
@@ -136,12 +136,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 0b83ec4fe734fed650f356aa9ea79457aa44097c
+commit 095db0cafb724a7928c2aac003d0b274a1e90f5a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Dec 30 22:05:29 2017 -0800
+Date:   Sun Dec 31 10:45:19 2017 -0800
 
-    attempting to break critical path for aes appearing somewhere along one of the nbuf ctrs. This commit puts one retime reg after the nbufctr output which has a 1/3 chance of being the correct one and has a 90% chance of breaking apps in regression
+    fully inject register in sram and fix readme
 
+M	README.md
 M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
@@ -182,4 +183,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-30_22-06-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 0b83e | Argon- 7df75 | Virtualized- 1a5ad | Spatial-apps- 8e751
+Creation Time- 2017-12-31_10-46-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 095db | Argon- 7df75 | Virtualized- 1a5ad | Spatial-apps- 8e751
