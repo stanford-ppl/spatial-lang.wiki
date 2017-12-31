@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 42 seconds
+Time elapsed: 15 minutes, 43 seconds
 
 Flags: --sim
 
@@ -136,13 +136,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 089d66d93d1e709ae6b8f889ffd0d7179e397dd9
+commit 0b83ec4fe734fed650f356aa9ea79457aa44097c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 14:20:15 2017 -0800
+Date:   Sat Dec 30 22:05:29 2017 -0800
 
-    add pygsheets key, encrypted with same password as the aws
+    attempting to break critical path for aes appearing somewhere along one of the nbuf ctrs. This commit puts one retime reg after the nbufctr output which has a 1/3 chance of being the correct one and has a 90% chance of breaking apps in regression
 
-A	bin/pygsheets_key.json.aes-128-cbc
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -182,4 +182,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-29_14-22-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 089d6 | Argon- 7df75 | Virtualized- 1a5ad | Spatial-apps- 8e751
+Creation Time- 2017-12-30_22-05-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 0b83e | Argon- 7df75 | Virtualized- 1a5ad | Spatial-apps- 8e751
