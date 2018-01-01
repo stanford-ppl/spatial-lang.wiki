@@ -1,5 +1,5 @@
 
-Time elapsed: 50 minutes, 40 seconds
+Time elapsed: 53 minutes, 7 seconds
 
 Flags: --multifile=5 --synth
 
@@ -17,7 +17,7 @@ Chisel.Unit.BlockReduce1D: **Pass**
 Chisel.Unit.BlockReduce2D: **Pass**  
 Chisel.Unit.Breakpoint: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-31_16-13-50.chisel.all/spatial-lang/logs/Chisel/Unit/Breakpoint/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-01_13-34-46.chisel.all/spatial-lang/logs/Chisel/Unit/Breakpoint/make.log  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
@@ -96,7 +96,7 @@ Chisel.Dense.SGD: **Pass**
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2017-12-31_16-13-50.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-01_13-34-46.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/make.log  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
@@ -141,19 +141,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 7ce51f581bdfa3eb3706efaf69680d6583cd7100
+commit f7a9d0068acf0208a83a387f3ab5dae70da0c958
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:45 2017 -0800
+Date:   Mon Jan 1 13:34:33 2018 -0800
 
-    add breakpoints to solve bug #99
+    hold on to regression directory longer
 
-M	apps
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
-A	spatial/core/src/spatial/stdlib/PilotAI.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -194,4 +188,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-31_16-13-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 7ce51 | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
+Creation Time- 2018-01-01_13-34-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f7a9d | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
