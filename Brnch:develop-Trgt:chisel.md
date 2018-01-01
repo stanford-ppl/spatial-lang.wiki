@@ -1,5 +1,5 @@
 
-Time elapsed: 64 minutes, 37 seconds
+Time elapsed: 53 minutes, 34 seconds
 
 Flags: --multifile=5 --synth
 
@@ -15,14 +15,10 @@ Chisel.Unit.BasicCondFSM: **Pass**
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
 Chisel.Unit.BlockReduce2D: **Pass**  
-Chisel.Unit.Breakpoint: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/Breakpoint/make.log  
+Chisel.Unit.Breakpoint: **Pass**  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
-Chisel.Unit.CompactingFifo: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/CompactingFifo/run.log  
+Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
 Chisel.Unit.DiagBanking: **Pass**  
@@ -37,24 +33,18 @@ Chisel.Unit.FloatBasics: **Pass**
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LUTTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/LUTTest/run.log  
+Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
-Chisel.Unit.MixedIOTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/MixedIOTest/run.log  
+Chisel.Unit.MixedIOTest: **Pass**  
 Chisel.Unit.MultiplexedWriteTest: **Pass**  
 Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
-Chisel.Unit.RetimedFifoBranch: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/RetimedFifoBranch/run.log  
+Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
 Chisel.Unit.SimpleMemReduce: **Pass**  
@@ -63,9 +53,7 @@ Chisel.Unit.SimpleSequential: **Pass**
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
-Chisel.Unit.SSV2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/SSV2D/run.log  
+Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: **Pass**  
@@ -104,9 +92,7 @@ Chisel.Dense.OuterProduct: **Pass**
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/make.log  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
@@ -151,19 +137,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 7ce51f581bdfa3eb3706efaf69680d6583cd7100
+commit 99892952ff57f07bc23edf1d23d231f56ec005f2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:45 2017 -0800
+Date:   Mon Jan 1 13:52:02 2018 -0800
 
-    add breakpoints to solve bug #99
+    fix breakpoint mf 5/6 bug
 
-M	apps
-M	argon
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
-A	spatial/core/src/spatial/stdlib/PilotAI.scala
 ```
 
 Argon commit
@@ -204,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-31_17-06-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 7ce51 | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
+Creation Time- 2018-01-01_13-52-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 99892 | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
