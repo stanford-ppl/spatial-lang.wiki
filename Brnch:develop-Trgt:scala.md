@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 58 seconds
+Time elapsed: 13 minutes, 2 seconds
 
 Flags: --sim
 
@@ -138,19 +138,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 7ce51f581bdfa3eb3706efaf69680d6583cd7100
+commit 99892952ff57f07bc23edf1d23d231f56ec005f2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:45 2017 -0800
+Date:   Mon Jan 1 13:52:02 2018 -0800
 
-    add breakpoints to solve bug #99
+    fix breakpoint mf 5/6 bug
 
-M	apps
-M	argon
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
-A	spatial/core/src/spatial/stdlib/PilotAI.scala
 ```
 
 Argon commit
@@ -191,4 +185,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-31_17-06-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 7ce51 | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
+Creation Time- 2018-01-01_13-52-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 99892 | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
