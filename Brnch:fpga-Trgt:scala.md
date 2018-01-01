@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 19 seconds
+Time elapsed: 17 minutes, 38 seconds
 
 Flags: --sim
 
@@ -15,6 +15,8 @@ Scala.Unit.BasicCondFSM: **Pass**
 Scala.Unit.BasicFSM: **Pass**  
 Scala.Unit.BlockReduce1D: **Pass**  
 Scala.Unit.BlockReduce2D: **Pass**  
+Scala.Unit.Breakpoint: Indeterminate  
+↳&nbsp;&nbsp;Cause: Application did not report validation result.  
 Scala.Unit.BubbledWriteTest: **Pass**  
 Scala.Unit.ChangingCtrMax: **Pass**  
 Scala.Unit.CompactingFifo: **Pass**  
@@ -136,25 +138,30 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 095db0cafb724a7928c2aac003d0b274a1e90f5a
+commit 7ce51f581bdfa3eb3706efaf69680d6583cd7100
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 10:45:19 2017 -0800
+Date:   Sun Dec 31 16:13:45 2017 -0800
 
-    fully inject register in sram and fix readme
+    add breakpoints to solve bug #99
 
-M	README.md
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	apps
+M	argon
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
+A	spatial/core/src/spatial/stdlib/PilotAI.scala
 ```
 
 Argon commit
 ```
-commit 7df75ab38d8cfe4243ad80f2d17bdd0d3353a1ef
+commit c3833cc797cf9d208fbf8f5e0d6624a68997f110
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 14:18:02 2017 -0800
+Date:   Sun Dec 31 16:13:23 2017 -0800
 
-    add arg api header
+    add breakpoints
 
-M	core/src/argon/codegen/cppgen/CppFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -170,12 +177,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 8e751703086da6a32c90bb1badfd00bfd8a8efcf
+commit 8463691c6798e7ce48a656be2c58ad721b5d8783
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 14:18:23 2017 -0800
+Date:   Sun Dec 31 16:13:00 2017 -0800
 
-    make mixediotest stress the arg api header
+    add breakpt unit test
 
+M	src/Regression.scala
 M	src/UnitTests.scala
 ```
 
@@ -183,4 +191,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-31_10-45-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 095db | Argon- 7df75 | Virtualized- 1a5ad | Spatial-apps- 8e751
+Creation Time- 2017-12-31_16-13-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 7ce51 | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
