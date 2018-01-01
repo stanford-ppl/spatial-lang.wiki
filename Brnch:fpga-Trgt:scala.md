@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 38 seconds
+Time elapsed: 16 minutes, 7 seconds
 
 Flags: --sim
 
@@ -138,19 +138,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 7ce51f581bdfa3eb3706efaf69680d6583cd7100
+commit f7a9d0068acf0208a83a387f3ab5dae70da0c958
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:45 2017 -0800
+Date:   Mon Jan 1 13:34:33 2018 -0800
 
-    add breakpoints to solve bug #99
+    hold on to regression directory longer
 
-M	apps
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
-A	spatial/core/src/spatial/stdlib/PilotAI.scala
+M	bin/regression_functions.sh
 ```
 
 Argon commit
@@ -191,4 +185,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-31_16-13-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 7ce51 | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
+Creation Time- 2018-01-01_13-34-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- f7a9d | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
