@@ -1,5 +1,5 @@
 
-Time elapsed: 50 minutes, 51 seconds
+Time elapsed: 64 minutes, 37 seconds
 
 Flags: --multifile=5 --synth
 
@@ -13,17 +13,18 @@ Results
 Chisel.Unit.ArbitraryLambda: **Pass**  
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
-Chisel.Unit.BlockReduce1D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-12-31_13-50-29.chisel.all/spatial-lang/logs/Chisel/Unit/BlockReduce1D/run.log  
+Chisel.Unit.BlockReduce1D: **Pass**  
 Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.Breakpoint: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/Breakpoint/make.log  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
-Chisel.Unit.CompactingFifo: **Pass**  
-Chisel.Unit.CtrlEnable: **Pass**  
-Chisel.Unit.DeviceMemcpy: Fail [Execution]  
+Chisel.Unit.CompactingFifo: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-12-31_13-50-29.chisel.all/spatial-lang/logs/Chisel/Unit/DeviceMemcpy/run.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/CompactingFifo/run.log  
+Chisel.Unit.CtrlEnable: **Pass**  
+Chisel.Unit.DeviceMemcpy: **Pass**  
 Chisel.Unit.DiagBanking: **Pass**  
 Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
@@ -36,31 +37,35 @@ Chisel.Unit.FloatBasics: **Pass**
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LUTTest: **Pass**  
+Chisel.Unit.LUTTest: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/LUTTest/run.log  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
-Chisel.Unit.MixedIOTest: **Pass**  
+Chisel.Unit.MixedIOTest: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/MixedIOTest/run.log  
 Chisel.Unit.MultiplexedWriteTest: **Pass**  
 Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
-Chisel.Unit.OHM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-12-31_13-50-29.chisel.all/spatial-lang/logs/Chisel/Unit/OHM/run.log  
+Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
-Chisel.Unit.RetimedFifoBranch: **Pass**  
+Chisel.Unit.RetimedFifoBranch: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/RetimedFifoBranch/run.log  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
 Chisel.Unit.SimpleMemReduce: **Pass**  
 Chisel.Unit.SimpleReduce: **Pass**  
 Chisel.Unit.SimpleSequential: **Pass**  
-Chisel.Unit.SimpleTileLoadStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2017-12-31_13-50-29.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleTileLoadStore/run.log  
+Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
-Chisel.Unit.SSV2D: **Pass**  
+Chisel.Unit.SSV2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Unit/SSV2D/run.log  
 Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: **Pass**  
@@ -99,7 +104,9 @@ Chisel.Dense.OuterProduct: **Pass**
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: **Pass**  
+Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2017-12-31_17-06-14.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/make.log  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
@@ -144,25 +151,30 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 095db0cafb724a7928c2aac003d0b274a1e90f5a
+commit 7ce51f581bdfa3eb3706efaf69680d6583cd7100
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 10:45:19 2017 -0800
+Date:   Sun Dec 31 16:13:45 2017 -0800
 
-    fully inject register in sram and fix readme
+    add breakpoints to solve bug #99
 
-M	README.md
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	apps
+M	argon
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
+A	spatial/core/src/spatial/stdlib/PilotAI.scala
 ```
 
 Argon commit
 ```
-commit 7df75ab38d8cfe4243ad80f2d17bdd0d3353a1ef
+commit c3833cc797cf9d208fbf8f5e0d6624a68997f110
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 14:18:02 2017 -0800
+Date:   Sun Dec 31 16:13:23 2017 -0800
 
-    add arg api header
+    add breakpoints
 
-M	core/src/argon/codegen/cppgen/CppFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -178,12 +190,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 8e751703086da6a32c90bb1badfd00bfd8a8efcf
+commit 8463691c6798e7ce48a656be2c58ad721b5d8783
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Dec 29 14:18:23 2017 -0800
+Date:   Sun Dec 31 16:13:00 2017 -0800
 
-    make mixediotest stress the arg api header
+    add breakpt unit test
 
+M	src/Regression.scala
 M	src/UnitTests.scala
 ```
 
@@ -191,4 +204,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2017-12-31_13-50-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 095db | Argon- 7df75 | Virtualized- 1a5ad | Spatial-apps- 8e751
+Creation Time- 2017-12-31_17-06-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 7ce51 | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
