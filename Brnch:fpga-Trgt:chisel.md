@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 7 seconds
+Time elapsed: 61 minutes, 49 seconds
 
 Flags: --multifile=5 --synth
 
@@ -15,9 +15,7 @@ Chisel.Unit.BasicCondFSM: **Pass**
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
 Chisel.Unit.BlockReduce2D: **Pass**  
-Chisel.Unit.Breakpoint: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-01_13-34-46.chisel.all/spatial-lang/logs/Chisel/Unit/Breakpoint/make.log  
+Chisel.Unit.Breakpoint: **Pass**  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
@@ -32,7 +30,9 @@ Chisel.Unit.FifoStackFSM: **Pass**
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
-Chisel.Unit.IndirectLoad: **Pass**  
+Chisel.Unit.IndirectLoad: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-fpga.2018-01-01_13-52-13.chisel.all/spatial-lang/logs/Chisel/Unit/IndirectLoad/run.log  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
@@ -94,9 +94,7 @@ Chisel.Dense.OuterProduct: **Pass**
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-01_13-34-46.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/make.log  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
@@ -141,13 +139,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit f7a9d0068acf0208a83a387f3ab5dae70da0c958
+commit 99892952ff57f07bc23edf1d23d231f56ec005f2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 13:34:33 2018 -0800
+Date:   Mon Jan 1 13:52:02 2018 -0800
 
-    hold on to regression directory longer
+    fix breakpoint mf 5/6 bug
 
-M	bin/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -188,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-01_13-34-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f7a9d | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
+Creation Time- 2018-01-01_13-52-13 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 99892 | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
