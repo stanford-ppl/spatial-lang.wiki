@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 15 seconds
+Time elapsed: 58 minutes, 56 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -15,8 +15,7 @@ Chisel.Unit.BasicCondFSM: **Pass**
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
 Chisel.Unit.BlockReduce2D: **Pass**  
-Chisel.Unit.Breakpoint: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.Breakpoint: **Pass**  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
@@ -36,9 +35,7 @@ Chisel.Unit.InOutArg: **Pass**
 Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
-Chisel.Unit.Memcpy2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-01-01_18-07-47.chisel.all/spatial-lang/logs/Chisel/Unit/Memcpy2D/run.log  
+Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
 Chisel.Unit.MixedIOTest: **Pass**  
@@ -79,7 +76,7 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
@@ -93,7 +90,7 @@ Chisel.Dense.MD_Grid: **Pass**
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
@@ -103,7 +100,7 @@ Chisel.Dense.Sort_Merge: **Pass**
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
@@ -125,7 +122,7 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 1800 seconds  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 
 
 ***
@@ -143,13 +140,14 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 9e2a07e72624e6bd61eb15b642ece0a9de1c4a5f
+commit 6adb0beaa4b5297793b7c9acdf87b244ee4b3759
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 18:07:07 2018 -0800
+Date:   Mon Jan 1 22:43:56 2018 -0800
 
-    fix reg scala script
+    fix breakpoitns bug
 
 M	apps
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -176,17 +174,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 01d86d3f257996d005105e6471d2f275b8c55a12
+commit 8296b28dd269a68542e559057fbbc40c03d970f5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 18:06:41 2018 -0800
+Date:   Mon Jan 1 22:43:43 2018 -0800
 
-    update regression location for scripts
+    fix breakpoitns test
 
 M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-01_18-07-47 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 9e2a0 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 01d86
+Creation Time- 2018-01-01_22-44-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 6adb0 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
