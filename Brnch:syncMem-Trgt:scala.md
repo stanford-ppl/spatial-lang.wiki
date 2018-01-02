@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 27 seconds
+Time elapsed: 16 minutes, 1 seconds
 
 Flags: --sim
 
@@ -138,20 +138,19 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 3e3deacd287ab97992ae6b373ec580724ed434fb
-Merge: 3cb5518 6adb0be
+commit be4cf35618f25f2b250afffa8a91f672b6ceac12
+Merge: 3e3deac dff6996
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:44:53 2018 -0800
+Date:   Tue Jan 2 11:56:05 2018 -0800
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit 6adb0beaa4b5297793b7c9acdf87b244ee4b3759
+commit dff6996165c756c657b8da94d35e07b1500a0acd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:56 2018 -0800
+Date:   Tue Jan 2 11:55:27 2018 -0800
 
-    fix breakpoitns bug
+    fix bug with double-counting instrumentation regs
 
-M	apps
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
@@ -193,4 +192,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-01_22-44-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 3e3de | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-02_11-56-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- be4cf | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
