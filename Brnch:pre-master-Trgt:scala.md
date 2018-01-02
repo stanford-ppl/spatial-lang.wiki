@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 20 seconds
+Time elapsed: 12 minutes, 8 seconds
 
 Flags: --sim
 
@@ -138,37 +138,39 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 2550cc6bb9a7a495ec6f95a2262a59e035981a9a
-Merge: 4650ee3 7ce51f5
+commit 3cb55187032e0568fd3fef65ee42a3d5da675a82
+Merge: 3165fe2 9e2a07e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 17:06:52 2017 -0800
+Date:   Mon Jan 1 18:08:03 2018 -0800
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit 7ce51f581bdfa3eb3706efaf69680d6583cd7100
+commit 9e2a07e72624e6bd61eb15b642ece0a9de1c4a5f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:45 2017 -0800
+Date:   Mon Jan 1 18:07:07 2018 -0800
 
-    add breakpoints to solve bug #99
+    fix reg scala script
 
 M	apps
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
-A	spatial/core/src/spatial/stdlib/PilotAI.scala
+
+commit e2003fd4c560cb7aed951c016d8f8b19f6880868
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 1 17:51:52 2018 -0800
+
+    make change that #234 is talking about to unify pir with fpga tile store.  Could not reproduce bug
+
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
 ```
 
 Argon commit
 ```
-commit c3833cc797cf9d208fbf8f5e0d6624a68997f110
+commit 60d6cf58d6d744bebb37c9001598617ccfd1df38
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:23 2017 -0800
+Date:   Mon Jan 1 17:22:38 2018 -0800
 
-    add breakpoints
+    move generated makefiles to their own directory to make things look tidier
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -184,18 +186,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 8463691c6798e7ce48a656be2c58ad721b5d8783
+commit 01d86d3f257996d005105e6471d2f275b8c55a12
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:00 2017 -0800
+Date:   Mon Jan 1 18:06:41 2018 -0800
 
-    add breakpt unit test
+    update regression location for scripts
 
 M	src/Regression.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-31_17-07-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 2550c | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
+Creation Time- 2018-01-01_18-08-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 3cb55 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 01d86
