@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 46 seconds
+Time elapsed: 17 minutes, 34 seconds
 
 Flags: --sim
 
@@ -138,24 +138,24 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 99892952ff57f07bc23edf1d23d231f56ec005f2
+commit f43b8f1ff4de24c8980d301934ab6939f084bb7a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 13:52:02 2018 -0800
+Date:   Mon Jan 1 17:25:35 2018 -0800
 
-    fix breakpoint mf 5/6 bug
+    forgot to reference bug #103 in previous commit.  Add sleep api
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/lang/static/DebuggingApi.scala
 ```
 
 Argon commit
 ```
-commit c3833cc797cf9d208fbf8f5e0d6624a68997f110
+commit 60d6cf58d6d744bebb37c9001598617ccfd1df38
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:23 2017 -0800
+Date:   Mon Jan 1 17:22:38 2018 -0800
 
-    add breakpoints
+    move generated makefiles to their own directory to make things look tidier
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -171,13 +171,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 8463691c6798e7ce48a656be2c58ad721b5d8783
+commit 42c87d44403a1d8002dbffa0c38a543bc40f5b0b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:00 2017 -0800
+Date:   Mon Jan 1 17:23:25 2018 -0800
 
-    add breakpt unit test
+    add exkapmle of sleep
 
-M	src/Regression.scala
 M	src/UnitTests.scala
 ```
 
@@ -185,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-01_13-52-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 99892 | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
+Creation Time- 2018-01-01_17-28-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- f43b8 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 42c87
