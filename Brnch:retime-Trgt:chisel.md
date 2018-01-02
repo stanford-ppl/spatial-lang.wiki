@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 56 seconds
+Time elapsed: 57 minutes, 16 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -140,13 +140,12 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 6adb0beaa4b5297793b7c9acdf87b244ee4b3759
+commit dff6996165c756c657b8da94d35e07b1500a0acd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:56 2018 -0800
+Date:   Tue Jan 2 11:55:27 2018 -0800
 
-    fix breakpoitns bug
+    fix bug with double-counting instrumentation regs
 
-M	apps
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
@@ -188,4 +187,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-01_22-44-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 6adb0 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-02_11-55-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- dff69 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
