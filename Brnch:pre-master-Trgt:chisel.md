@@ -1,5 +1,5 @@
 
-Time elapsed: 55 minutes, 26 seconds
+Time elapsed: 56 minutes, 16 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -15,9 +15,7 @@ Chisel.Unit.BasicCondFSM: **Pass**
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
 Chisel.Unit.BlockReduce2D: **Pass**  
-Chisel.Unit.Breakpoint: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-pre-master.2018-01-01_22-45-17.chisel.all/spatial-lang/logs/Chisel/Unit/Breakpoint/make.log  
+Chisel.Unit.Breakpoint: **Pass**  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
@@ -94,9 +92,7 @@ Chisel.Dense.OuterProduct: **Pass**
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-pre-master.2018-01-01_22-45-17.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/make.log  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
@@ -112,7 +108,9 @@ Chisel.Dense.Viterbi: **Pass**
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.GatherStore: **Pass**  
+Chisel.Sparse.GatherStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-pre-master.2018-01-02_11-56-29.chisel.all/spatial-lang/logs/Chisel/Sparse/GatherStore/run.log  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: **Pass**  
 Chisel.Sparse.ScatterGather: **Pass**  
@@ -141,20 +139,19 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 3e3deacd287ab97992ae6b373ec580724ed434fb
-Merge: 3cb5518 6adb0be
+commit be4cf35618f25f2b250afffa8a91f672b6ceac12
+Merge: 3e3deac dff6996
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:44:53 2018 -0800
+Date:   Tue Jan 2 11:56:05 2018 -0800
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit 6adb0beaa4b5297793b7c9acdf87b244ee4b3759
+commit dff6996165c756c657b8da94d35e07b1500a0acd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:56 2018 -0800
+Date:   Tue Jan 2 11:55:27 2018 -0800
 
-    fix breakpoitns bug
+    fix bug with double-counting instrumentation regs
 
-M	apps
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
@@ -196,4 +193,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-01_22-45-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 3e3de | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-02_11-56-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- be4cf | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
