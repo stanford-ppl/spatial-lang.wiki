@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 15 seconds
+Time elapsed: 15 minutes, 56 seconds
 
 Flags: --sim
 
@@ -138,14 +138,26 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 6adb0beaa4b5297793b7c9acdf87b244ee4b3759
+commit 245007b05290df80b8a490b9988a53588f3f3f11
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:56 2018 -0800
+Date:   Tue Jan 2 14:58:04 2018 -0800
 
-    fix breakpoitns bug
+    add app property reporter to regression. Add BuiltInLatency field for pipe retimer to handle cases like a fifodeq that has a bulit in single cycle retime.  Hopefully this change to fifo template breaks the critical path in some apps like jpegmarker
 
-M	apps
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/src/spatial/targets/AlteraDevice.scala
+M	spatial/core/src/spatial/targets/XilinxDevice.scala
+M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
@@ -186,4 +198,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-01_22-44-03 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 6adb0 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-02_14-58-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 24500 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
