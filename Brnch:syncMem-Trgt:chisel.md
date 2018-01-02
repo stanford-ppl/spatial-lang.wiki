@@ -1,5 +1,5 @@
 
-Time elapsed: 73 minutes, 18 seconds
+Time elapsed: 68 minutes, 11 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -98,14 +98,18 @@ Chisel.Dense.SimpleRowStridedConv: **Pass**
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.Stencil2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2018-01-02_11-56-11.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil2D/run.log  
+Chisel.Dense.Stencil3D: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: **Pass**  
+Chisel.Dense.Viterbi: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2018-01-02_11-56-11.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/run.log  
 
 ### Sparse
 
@@ -120,7 +124,9 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 
 ### Fixme
 
-Chisel.Fixme.Backprop: **Pass**  
+Chisel.Fixme.Backprop: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2018-01-02_11-56-11.chisel.all/spatial-lang/logs/Chisel/Fixme/Backprop/run.log  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 
@@ -140,20 +146,19 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 3e3deacd287ab97992ae6b373ec580724ed434fb
-Merge: 3cb5518 6adb0be
+commit be4cf35618f25f2b250afffa8a91f672b6ceac12
+Merge: 3e3deac dff6996
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:44:53 2018 -0800
+Date:   Tue Jan 2 11:56:05 2018 -0800
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit 6adb0beaa4b5297793b7c9acdf87b244ee4b3759
+commit dff6996165c756c657b8da94d35e07b1500a0acd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:56 2018 -0800
+Date:   Tue Jan 2 11:55:27 2018 -0800
 
-    fix breakpoitns bug
+    fix bug with double-counting instrumentation regs
 
-M	apps
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
@@ -195,4 +200,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-01_22-44-57 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 3e3de | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-02_11-56-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- be4cf | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
