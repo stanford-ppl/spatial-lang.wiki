@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 34 seconds
+Time elapsed: 19 minutes, 52 seconds
 
 Flags: --sim
 
@@ -138,13 +138,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit f43b8f1ff4de24c8980d301934ab6939f084bb7a
+commit 9e2a07e72624e6bd61eb15b642ece0a9de1c4a5f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 17:25:35 2018 -0800
+Date:   Mon Jan 1 18:07:07 2018 -0800
 
-    forgot to reference bug #103 in previous commit.  Add sleep api
+    fix reg scala script
 
-M	spatial/core/src/spatial/lang/static/DebuggingApi.scala
+M	apps
 ```
 
 Argon commit
@@ -171,17 +171,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 42c87d44403a1d8002dbffa0c38a543bc40f5b0b
+commit 01d86d3f257996d005105e6471d2f275b8c55a12
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 17:23:25 2018 -0800
+Date:   Mon Jan 1 18:06:41 2018 -0800
 
-    add exkapmle of sleep
+    update regression location for scripts
 
-M	src/UnitTests.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-01_17-28-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- f43b8 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 42c87
+Creation Time- 2018-01-01_18-07-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 9e2a0 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 01d86
