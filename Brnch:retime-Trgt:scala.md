@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 38 seconds
+Time elapsed: 12 minutes, 12 seconds
 
 Flags: --sim
 
@@ -138,30 +138,24 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 7ce51f581bdfa3eb3706efaf69680d6583cd7100
+commit 9e2a07e72624e6bd61eb15b642ece0a9de1c4a5f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:45 2017 -0800
+Date:   Mon Jan 1 18:07:07 2018 -0800
 
-    add breakpoints to solve bug #99
+    fix reg scala script
 
 M	apps
-M	argon
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
-A	spatial/core/src/spatial/stdlib/PilotAI.scala
 ```
 
 Argon commit
 ```
-commit c3833cc797cf9d208fbf8f5e0d6624a68997f110
+commit 60d6cf58d6d744bebb37c9001598617ccfd1df38
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:23 2017 -0800
+Date:   Mon Jan 1 17:22:38 2018 -0800
 
-    add breakpoints
+    move generated makefiles to their own directory to make things look tidier
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -177,18 +171,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 8463691c6798e7ce48a656be2c58ad721b5d8783
+commit 01d86d3f257996d005105e6471d2f275b8c55a12
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Dec 31 16:13:00 2017 -0800
+Date:   Mon Jan 1 18:06:41 2018 -0800
 
-    add breakpt unit test
+    update regression location for scripts
 
 M	src/Regression.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2017-12-31_17-06-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 7ce51 | Argon- c3833 | Virtualized- 1a5ad | Spatial-apps- 84636
+Creation Time- 2018-01-01_18-07-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 9e2a0 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 01d86
