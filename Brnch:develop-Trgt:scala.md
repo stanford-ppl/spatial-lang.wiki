@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 19 seconds
+Time elapsed: 11 minutes, 49 seconds
 
 Flags: --sim
 
@@ -138,14 +138,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 6adb0beaa4b5297793b7c9acdf87b244ee4b3759
+commit a6e8bd8adb25bda939686aa0b90cc95fb76e70c8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:56 2018 -0800
+Date:   Tue Jan 2 15:22:58 2018 -0800
 
-    fix breakpoitns bug
+    fix bug with densestore cmd looking at the ready signal from the wdata stream and not the cmd stream
 
-M	apps
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
@@ -186,4 +185,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-01_22-44-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 6adb0 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-02_15-23-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- a6e8b | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
