@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 21 seconds
+Time elapsed: 16 minutes, 0 seconds
 
 Flags: --sim
 
@@ -15,8 +15,7 @@ Scala.Unit.BasicCondFSM: **Pass**
 Scala.Unit.BasicFSM: **Pass**  
 Scala.Unit.BlockReduce1D: **Pass**  
 Scala.Unit.BlockReduce2D: **Pass**  
-Scala.Unit.Breakpoint: Indeterminate  
-↳&nbsp;&nbsp;Cause: Application did not report validation result.  
+Scala.Unit.Breakpoint: **Pass**  
 Scala.Unit.BubbledWriteTest: **Pass**  
 Scala.Unit.ChangingCtrMax: **Pass**  
 Scala.Unit.CompactingFifo: **Pass**  
@@ -88,9 +87,7 @@ Scala.Dense.MatMult_inner: **Pass**
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
 Scala.Dense.MD_KNN: **Pass**  
-Scala.Dense.NW: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-fpga.2018-01-03_10-14-13.scala.all/spatial-lang/logs/Scala/Dense/NW/make.log  
+Scala.Dense.NW: **Pass**  
 Scala.Dense.OuterProduct: **Pass**  
 Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SGD: **Pass**  
@@ -140,15 +137,18 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 67f81adb54ea0fed30b4a92633f707fd49701b3f
+commit 43f9f987b00de7467ec04bc96140ffb9a27efe3e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 10:14:09 2018 -0800
+Date:   Wed Jan 3 14:33:57 2018 -0800
 
-    fix dumb typo
+    implement partial reduce for bug #242. Fix warnings per bug #252
 
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
+M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/bigIP/BigIP.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/lang/control/MemReduce.scala
+M	spatial/core/src/spatial/lang/control/Reduce.scala
 ```
 
 Argon commit
@@ -175,13 +175,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 8296b28dd269a68542e559057fbbc40c03d970f5
+commit 95f046fd82ade538024ad14f2a5b961746bf4abb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:43 2018 -0800
+Date:   Wed Jan 3 14:31:56 2018 -0800
 
-    fix breakpoitns test
+    update partial accum example in blockreduce apps
 
-M	src/Regression.scala
 M	src/UnitTests.scala
 ```
 
@@ -189,4 +188,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-03_10-14-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 67f81 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-03_14-34-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 43f9f | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 95f04
