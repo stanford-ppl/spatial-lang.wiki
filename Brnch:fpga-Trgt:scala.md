@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 2 seconds
+Time elapsed: 17 minutes, 6 seconds
 
 Flags: --sim
 
@@ -138,16 +138,15 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 25779d66cd3a39718f9925f4ebea988f0923da9b
+commit 0037fac8d438ad1695599952f970318fd85514fa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 15:12:13 2018 -0800
+Date:   Tue Jan 2 19:36:46 2018 -0800
 
-    fix runaway property reports and add some porperties
+    try different try catch
 
-M	bin/tid.py
 M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
 ```
 
 Argon commit
@@ -188,4 +187,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-02_15-18-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 25779 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-02_19-36-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 0037f | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
