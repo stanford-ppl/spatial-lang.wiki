@@ -1,5 +1,5 @@
 
-Time elapsed: 65 minutes, 7 seconds
+Time elapsed: 59 minutes, 27 seconds
 
 Flags: --multifile=5 --synth
 
@@ -137,15 +137,18 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 1f78e234730fde08b8d44b7a5f2dd05afa2e9ef8
+commit 43f9f987b00de7467ec04bc96140ffb9a27efe3e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 11:20:53 2018 -0800
+Date:   Wed Jan 3 14:33:57 2018 -0800
 
-    fix python error.... -_-
+    implement partial reduce for bug #242. Fix warnings per bug #252
 
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
+M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/bigIP/BigIP.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/lang/control/MemReduce.scala
+M	spatial/core/src/spatial/lang/control/Reduce.scala
 ```
 
 Argon commit
@@ -172,13 +175,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 8296b28dd269a68542e559057fbbc40c03d970f5
+commit 95f046fd82ade538024ad14f2a5b961746bf4abb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:43 2018 -0800
+Date:   Wed Jan 3 14:31:56 2018 -0800
 
-    fix breakpoitns test
+    update partial accum example in blockreduce apps
 
-M	src/Regression.scala
 M	src/UnitTests.scala
 ```
 
@@ -186,4 +188,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-03_11-21-11 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 1f78e | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-03_14-34-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 43f9f | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 95f04
