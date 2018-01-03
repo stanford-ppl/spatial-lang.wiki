@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 53 seconds
+Time elapsed: 16 minutes, 8 seconds
 
 Flags: --sim
 
@@ -138,13 +138,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit dff6996165c756c657b8da94d35e07b1500a0acd
+commit a6e8bd8adb25bda939686aa0b90cc95fb76e70c8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 11:55:27 2018 -0800
+Date:   Tue Jan 2 15:22:58 2018 -0800
 
-    fix bug with double-counting instrumentation regs
+    fix bug with densestore cmd looking at the ready signal from the wdata stream and not the cmd stream
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
@@ -185,4 +185,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-02_11-55-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- dff69 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-02_15-23-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- a6e8b | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
