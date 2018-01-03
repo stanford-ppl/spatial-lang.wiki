@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 56 seconds
+Time elapsed: 16 minutes, 2 seconds
 
 Flags: --sim
 
@@ -138,26 +138,16 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 245007b05290df80b8a490b9988a53588f3f3f11
+commit 25779d66cd3a39718f9925f4ebea988f0923da9b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 14:58:04 2018 -0800
+Date:   Tue Jan 2 15:12:13 2018 -0800
 
-    add app property reporter to regression. Add BuiltInLatency field for pipe retimer to handle cases like a fifodeq that has a bulit in single cycle retime.  Hopefully this change to fifo template breaks the critical path in some apps like jpegmarker
+    fix runaway property reports and add some porperties
 
+M	bin/tid.py
 M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/targets/AlteraDevice.scala
-M	spatial/core/src/spatial/targets/XilinxDevice.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
 ```
 
 Argon commit
@@ -198,4 +188,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-02_14-58-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 24500 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-02_15-18-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 25779 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
