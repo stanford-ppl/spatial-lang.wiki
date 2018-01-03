@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 6 seconds
+Time elapsed: 12 minutes, 27 seconds
 
 Flags: --sim
 
@@ -138,11 +138,11 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 0037fac8d438ad1695599952f970318fd85514fa
+commit 0dabf01e7a6cbf19c0c2bc71ba5d39434a53250f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 19:36:46 2018 -0800
+Date:   Tue Jan 2 19:17:45 2018 -0800
 
-    try different try catch
+    safe pygsheets writes
 
 M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
 M	spatial/core/resources/chiselgen/app-level/scripts/report.py
@@ -187,4 +187,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-02_19-36-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 0037f | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-02_19-17-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 0dabf | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
