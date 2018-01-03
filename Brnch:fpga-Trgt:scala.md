@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 41 seconds
+Time elapsed: 16 minutes, 21 seconds
 
 Flags: --sim
 
@@ -88,7 +88,9 @@ Scala.Dense.MatMult_inner: **Pass**
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
 Scala.Dense.MD_KNN: **Pass**  
-Scala.Dense.NW: **Pass**  
+Scala.Dense.NW: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-fpga.2018-01-03_10-14-13.scala.all/spatial-lang/logs/Scala/Dense/NW/make.log  
 Scala.Dense.OuterProduct: **Pass**  
 Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SGD: **Pass**  
@@ -138,11 +140,11 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 1f78e234730fde08b8d44b7a5f2dd05afa2e9ef8
+commit 67f81adb54ea0fed30b4a92633f707fd49701b3f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 11:20:53 2018 -0800
+Date:   Wed Jan 3 10:14:09 2018 -0800
 
-    fix python error.... -_-
+    fix dumb typo
 
 M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
 M	spatial/core/resources/chiselgen/app-level/scripts/report.py
@@ -187,4 +189,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-03_11-21-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 1f78e | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-03_10-14-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 67f81 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
