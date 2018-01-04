@@ -1,5 +1,5 @@
 
-Time elapsed: 57 minutes, 28 seconds
+Time elapsed: 67 minutes, 36 seconds
 
 Flags: --multifile=5 --synth
 
@@ -75,8 +75,7 @@ Chisel.Dense.DotProduct: **Pass**
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
@@ -138,15 +137,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit cf95972eb2f11149ce0dc26d5052914cdcac92cb
+commit 0a82f46c8387683dc2414d1120eec8ba12cbbdd0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 20:17:43 2018 -0800
+Date:   Wed Jan 3 22:48:45 2018 -0800
 
-    another catch exceptions for pygsheets failures..
+    make gda compile faster and less likely to timeout in regression
 
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
+M	apps
 ```
 
 Argon commit
@@ -173,17 +170,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6f0c01045368722ccb7a04efe61faa4683862503
+commit f0ad42dbd72382e522b74546efbdf10ff438c49e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 15:38:42 2018 -0800
+Date:   Wed Jan 3 22:48:31 2018 -0800
 
-    remove comment about #244
+    make gda compile faster
 
-M	src/UnitTests.scala
+M	src/Classics.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-03_20-17-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- cf959 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
+Creation Time- 2018-01-03_22-48-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 0a82f | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
