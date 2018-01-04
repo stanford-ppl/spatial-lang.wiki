@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 8 seconds
+Time elapsed: 13 minutes, 7 seconds
 
 Flags: --sim
 
@@ -15,8 +15,7 @@ Scala.Unit.BasicCondFSM: **Pass**
 Scala.Unit.BasicFSM: **Pass**  
 Scala.Unit.BlockReduce1D: **Pass**  
 Scala.Unit.BlockReduce2D: **Pass**  
-Scala.Unit.Breakpoint: Indeterminate  
-↳&nbsp;&nbsp;Cause: Application did not report validation result.  
+Scala.Unit.Breakpoint: **Pass**  
 Scala.Unit.BubbledWriteTest: **Pass**  
 Scala.Unit.ChangingCtrMax: **Pass**  
 Scala.Unit.CompactingFifo: **Pass**  
@@ -138,13 +137,18 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit a6e8bd8adb25bda939686aa0b90cc95fb76e70c8
+commit 43f9f987b00de7467ec04bc96140ffb9a27efe3e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 15:22:58 2018 -0800
+Date:   Wed Jan 3 14:33:57 2018 -0800
 
-    fix bug with densestore cmd looking at the ready signal from the wdata stream and not the cmd stream
+    implement partial reduce for bug #242. Fix warnings per bug #252
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/bigIP/BigIP.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/lang/control/MemReduce.scala
+M	spatial/core/src/spatial/lang/control/Reduce.scala
 ```
 
 Argon commit
@@ -171,13 +175,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 8296b28dd269a68542e559057fbbc40c03d970f5
+commit 95f046fd82ade538024ad14f2a5b961746bf4abb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:43 2018 -0800
+Date:   Wed Jan 3 14:31:56 2018 -0800
 
-    fix breakpoitns test
+    update partial accum example in blockreduce apps
 
-M	src/Regression.scala
 M	src/UnitTests.scala
 ```
 
@@ -185,4 +188,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-02_15-23-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- a6e8b | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-03_14-55-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 43f9f | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 95f04
