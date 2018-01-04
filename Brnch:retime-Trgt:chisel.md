@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 40 seconds
+Time elapsed: 59 minutes, 17 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -138,29 +138,24 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 43f9f987b00de7467ec04bc96140ffb9a27efe3e
+commit 86103b6f929dbd76e1928df4a14a594416bcfea9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 14:33:57 2018 -0800
+Date:   Wed Jan 3 18:08:28 2018 -0800
 
-    implement partial reduce for bug #242. Fix warnings per bug #252
+    remove dependency check just to check if all apps are healthy
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/bigIP/BigIP.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/lang/control/MemReduce.scala
-M	spatial/core/src/spatial/lang/control/Reduce.scala
+M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
 ```
 
 Argon commit
 ```
-commit 60d6cf58d6d744bebb37c9001598617ccfd1df38
+commit 1aa7430c6218e833d3e135f7045be1a140c9c87b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 17:22:38 2018 -0800
+Date:   Wed Jan 3 15:46:20 2018 -0800
 
-    move generated makefiles to their own directory to make things look tidier
+    remove antiDepsOf because there is already depsOf
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/core/Effects.scala
 ```
 
 Virtualized commit
@@ -176,11 +171,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 95f046fd82ade538024ad14f2a5b961746bf4abb
+commit 6f0c01045368722ccb7a04efe61faa4683862503
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 14:31:56 2018 -0800
+Date:   Wed Jan 3 15:38:42 2018 -0800
 
-    update partial accum example in blockreduce apps
+    remove comment about #244
 
 M	src/UnitTests.scala
 ```
@@ -189,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-03_14-55-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 43f9f | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 95f04
+Creation Time- 2018-01-03_18-09-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 86103 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
