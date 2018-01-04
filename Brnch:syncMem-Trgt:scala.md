@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 15 seconds
+Time elapsed: 12 minutes, 54 seconds
 
 Flags: --sim
 
@@ -137,20 +137,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 47f0fe078808ebd050fc741020df0f2532b8eff0
-Merge: 590d256 86103b6
+commit e317797b94f79cd4891e6c1eaf717836dbedac61
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 18:09:30 2018 -0800
+Date:   Wed Jan 3 22:49:26 2018 -0800
 
-    Merge remote-tracking branch 'origin/retime' into syncMem
+    auto merge
 
-commit 86103b6f929dbd76e1928df4a14a594416bcfea9
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 18:08:28 2018 -0800
-
-    remove dependency check just to check if all apps are healthy
-
-M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
+M	apps
 ```
 
 Argon commit
@@ -177,17 +170,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6f0c01045368722ccb7a04efe61faa4683862503
+commit f0ad42dbd72382e522b74546efbdf10ff438c49e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 15:38:42 2018 -0800
+Date:   Wed Jan 3 22:48:31 2018 -0800
 
-    remove comment about #244
+    make gda compile faster
 
-M	src/UnitTests.scala
+M	src/Classics.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-03_18-09-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 47f0f | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
+Creation Time- 2018-01-03_22-49-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- e3177 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
