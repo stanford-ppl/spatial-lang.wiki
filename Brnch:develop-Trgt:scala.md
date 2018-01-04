@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 16 seconds
+Time elapsed: 16 minutes, 18 seconds
 
 Flags: --sim
 
@@ -32,9 +32,7 @@ Scala.Unit.FixPtMem: **Pass**
 Scala.Unit.FloatBasics: **Pass**  
 Scala.Unit.IndirectLoad: **Pass**  
 Scala.Unit.InOutArg: **Pass**  
-Scala.Unit.LaneMaskPar: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x3199 (UnitTests.scala:2803:28) and x3202 (UnitTests.scala:2803:28).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x3199 (UnitTests.scala:2803:28) and x3202 (UnitTests.scala:2803:28).  
+Scala.Unit.LaneMaskPar: **Pass**  
 Scala.Unit.LUTTest: **Pass**  
 Scala.Unit.MaskedWrite: **Pass**  
 Scala.Unit.Memcpy2D: **Pass**  
@@ -80,45 +78,27 @@ Scala.Dense.FFT_Transpose: **Pass**
 Scala.Dense.GDA: **Pass**  
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
-Scala.Dense.Gibbs_Ising2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x5761 (Classics.scala:978:58) and x5835 (Classics.scala:978:58).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x5761 (Classics.scala:978:58) and x5835 (Classics.scala:978:58).  
+Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
-Scala.Dense.KMP: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x6818 (MachSuite.scala:1360:81) and x6890 (MachSuite.scala:1360:81).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x6818 (MachSuite.scala:1360:81) and x6890 (MachSuite.scala:1360:81).  
-Scala.Dense.MatMult_inner: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x7027 (MatMults.scala:153:43) and x7038 (MatMults.scala:153:43).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x7027 (MatMults.scala:153:43) and x7038 (MatMults.scala:153:43).  
+Scala.Dense.KMP: **Pass**  
+Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
-Scala.Dense.MD_Grid: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x15958 (MachSuite.scala:1247:14) and x16074 (MachSuite.scala:1247:14).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x15958 (MachSuite.scala:1247:14) and x16074 (MachSuite.scala:1247:14).  
+Scala.Dense.MD_Grid: **Pass**  
 Scala.Dense.MD_KNN: **Pass**  
-Scala.Dense.NW: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x9255 (MachSuite.scala:884:60) and x9315 (MachSuite.scala:884:60).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x9255 (MachSuite.scala:884:60) and x9315 (MachSuite.scala:884:60).  
+Scala.Dense.NW: **Pass**  
 Scala.Dense.OuterProduct: **Pass**  
-Scala.Dense.SGD: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x3861 (Classics.scala:1406:22) and x3901 (Classics.scala:1407:22).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x3861 (Classics.scala:1406:22) and x3901 (Classics.scala:1407:22).  
 Scala.Dense.SGD_minibatch: **Pass**  
+Scala.Dense.SGD: **Pass**  
 Scala.Dense.SHA1: **Pass**  
 Scala.Dense.SimpleRowStridedConv: **Pass**  
-Scala.Dense.Sobel: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x10151 (Classics.scala:2282:37) and x10661 (Classics.scala:2282:37).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x10151 (Classics.scala:2282:37) and x10661 (Classics.scala:2282:37).  
+Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
-Scala.Dense.Stencil3D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x6808 (MachSuite.scala:747:10) and x7065 (MachSuite.scala:747:10).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x6808 (MachSuite.scala:747:10) and x7065 (MachSuite.scala:747:10).  
-Scala.Dense.SW: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x9692 (Classics.scala:2134:60) and x9766 (Classics.scala:2134:60).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x9692 (Classics.scala:2134:60) and x9766 (Classics.scala:2134:60).  
+Scala.Dense.Stencil3D: **Pass**  
+Scala.Dense.SW: **Pass**  
 Scala.Dense.SYRK_col: **Pass**  
 Scala.Dense.TPCHQ6: **Pass**  
 Scala.Dense.TRSM: **Pass**  
@@ -130,18 +110,15 @@ Scala.Sparse.BFS_Bulk: **Pass**
 Scala.Sparse.BFS_Queue: **Pass**  
 Scala.Sparse.GatherStore: **Pass**  
 Scala.Sparse.PageRank_Bulk: **Pass**  
-Scala.Sparse.PageRank: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x10197 (Classics.scala:1256:41) and x10227 (Classics.scala:1256:41).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x10197 (Classics.scala:1256:41) and x10227 (Classics.scala:1256:41).  
+Scala.Sparse.PageRank: **Pass**  
 Scala.Sparse.ScatterGather: **Pass**  
 Scala.Sparse.SPMV_CRS: **Pass**  
 Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
-Scala.Fixme.Backprop: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x26548 (MachSuite.scala:2364:57) and x26554 (MachSuite.scala:2364:57).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x26548 (MachSuite.scala:2364:57) and x26554 (MachSuite.scala:2364:57).  
+Scala.Fixme.Backprop: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Fixme.SPMV_DumbPack: **Pass**  
 
 
@@ -160,13 +137,12 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 98295da29dd91bf315cc900440eb5c0055f923d1
+commit 86103b6f929dbd76e1928df4a14a594416bcfea9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 15:46:48 2018 -0800
+Date:   Wed Jan 3 18:08:28 2018 -0800
 
-    use depsOf instead of antiDepsOf
+    remove dependency check just to check if all apps are healthy
 
-M	argon
 M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
 ```
 
@@ -207,4 +183,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-03_17-12-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 98295 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
+Creation Time- 2018-01-03_18-08-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 86103 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
