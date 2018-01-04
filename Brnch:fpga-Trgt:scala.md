@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 39 seconds
+Time elapsed: 12 minutes, 19 seconds
 
 Flags: --sim
 
@@ -112,9 +112,7 @@ Scala.Sparse.GatherStore: **Pass**
 Scala.Sparse.PageRank_Bulk: **Pass**  
 Scala.Sparse.PageRank: **Pass**  
 Scala.Sparse.ScatterGather: **Pass**  
-Scala.Sparse.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-03_18-08-32.scala.all/spatial-lang/logs/Scala/Sparse/SPMV_CRS/make.log  
+Scala.Sparse.SPMV_CRS: **Pass**  
 Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
@@ -139,13 +137,15 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 86103b6f929dbd76e1928df4a14a594416bcfea9
+commit cf95972eb2f11149ce0dc26d5052914cdcac92cb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 18:08:28 2018 -0800
+Date:   Wed Jan 3 20:17:43 2018 -0800
 
-    remove dependency check just to check if all apps are healthy
+    another catch exceptions for pygsheets failures..
 
-M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
 ```
 
 Argon commit
@@ -185,4 +185,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-03_18-08-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 86103 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
+Creation Time- 2018-01-03_20-17-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- cf959 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
