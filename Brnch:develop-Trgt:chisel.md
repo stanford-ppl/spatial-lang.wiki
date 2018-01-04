@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 24 seconds
+Time elapsed: 65 minutes, 10 seconds
 
 Flags: --multifile=5 --synth
 
@@ -32,9 +32,7 @@ Chisel.Unit.FixPtMem: **Pass**
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
-Chisel.Unit.LaneMaskPar: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x3199 (UnitTests.scala:2803:28) and x3202 (UnitTests.scala:2803:28).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x3199 (UnitTests.scala:2803:28) and x3202 (UnitTests.scala:2803:28).  
+Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
@@ -80,45 +78,31 @@ Chisel.Dense.FFT_Transpose: **Pass**
 Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
-Chisel.Dense.Gibbs_Ising2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x5761 (Classics.scala:978:58) and x5835 (Classics.scala:978:58).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x5761 (Classics.scala:978:58) and x5835 (Classics.scala:978:58).  
+Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.KMP: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x6818 (MachSuite.scala:1360:81) and x6890 (MachSuite.scala:1360:81).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x6818 (MachSuite.scala:1360:81) and x6890 (MachSuite.scala:1360:81).  
-Chisel.Dense.MatMult_inner: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x7027 (MatMults.scala:153:43) and x7038 (MatMults.scala:153:43).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x7027 (MatMults.scala:153:43) and x7038 (MatMults.scala:153:43).  
+Chisel.Dense.KMP: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-03_18-08-51.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/run.log  
+Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x15958 (MachSuite.scala:1247:14) and x16074 (MachSuite.scala:1247:14).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x15958 (MachSuite.scala:1247:14) and x16074 (MachSuite.scala:1247:14).  
+Chisel.Dense.MD_Grid: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-03_18-08-51.chisel.all/spatial-lang/logs/Chisel/Dense/MD_Grid/run.log  
 Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.NW: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x9255 (MachSuite.scala:884:60) and x9315 (MachSuite.scala:884:60).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x9255 (MachSuite.scala:884:60) and x9315 (MachSuite.scala:884:60).  
+Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
-Chisel.Dense.SGD: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x3861 (Classics.scala:1406:22) and x3901 (Classics.scala:1407:22).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x3861 (Classics.scala:1406:22) and x3901 (Classics.scala:1407:22).  
 Chisel.Dense.SGD_minibatch: **Pass**  
+Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
-Chisel.Dense.Sobel: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x10151 (Classics.scala:2282:37) and x10661 (Classics.scala:2282:37).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x10151 (Classics.scala:2282:37) and x10661 (Classics.scala:2282:37).  
+Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x6808 (MachSuite.scala:747:10) and x7065 (MachSuite.scala:747:10).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x6808 (MachSuite.scala:747:10) and x7065 (MachSuite.scala:747:10).  
-Chisel.Dense.SW: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x9692 (Classics.scala:2134:60) and x9766 (Classics.scala:2134:60).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x9692 (Classics.scala:2134:60) and x9766 (Classics.scala:2134:60).  
+Chisel.Dense.Stencil3D: **Pass**  
+Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
@@ -130,18 +114,14 @@ Chisel.Sparse.BFS_Bulk: **Pass**
 Chisel.Sparse.BFS_Queue: **Pass**  
 Chisel.Sparse.GatherStore: **Pass**  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
-Chisel.Sparse.PageRank: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x10197 (Classics.scala:1256:41) and x10227 (Classics.scala:1256:41).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x10197 (Classics.scala:1256:41) and x10227 (Classics.scala:1256:41).  
+Chisel.Sparse.PageRank: **Pass**  
 Chisel.Sparse.ScatterGather: **Pass**  
 Chisel.Sparse.SPMV_CRS: **Pass**  
 Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
-Chisel.Fixme.Backprop: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Trying to schedule nodes with dependencies in parallel with each other: x26548 (MachSuite.scala:2364:57) and x26554 (MachSuite.scala:2364:57).  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Trying to schedule nodes with dependencies in parallel with each other: x26548 (MachSuite.scala:2364:57) and x26554 (MachSuite.scala:2364:57).  
+Chisel.Fixme.Backprop: **Pass**  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 
@@ -161,13 +141,12 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 98295da29dd91bf315cc900440eb5c0055f923d1
+commit 86103b6f929dbd76e1928df4a14a594416bcfea9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 15:46:48 2018 -0800
+Date:   Wed Jan 3 18:08:28 2018 -0800
 
-    use depsOf instead of antiDepsOf
+    remove dependency check just to check if all apps are healthy
 
-M	argon
 M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
 ```
 
@@ -208,4 +187,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-03_15-47-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 98295 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
+Creation Time- 2018-01-03_18-08-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 86103 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
