@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 21 seconds
+Time elapsed: 16 minutes, 15 seconds
 
 Flags: --sim
 
@@ -137,24 +137,31 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 8aaa360a241947028ce873d55b7eff0c477b276a
+commit 47f0fe078808ebd050fc741020df0f2532b8eff0
+Merge: 590d256 86103b6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 15:41:26 2018 -0800
+Date:   Wed Jan 3 18:09:30 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/retime' into syncMem
 
-M	apps
+commit 86103b6f929dbd76e1928df4a14a594416bcfea9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jan 3 18:08:28 2018 -0800
+
+    remove dependency check just to check if all apps are healthy
+
+M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
 ```
 
 Argon commit
 ```
-commit 60d6cf58d6d744bebb37c9001598617ccfd1df38
+commit 1aa7430c6218e833d3e135f7045be1a140c9c87b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 17:22:38 2018 -0800
+Date:   Wed Jan 3 15:46:20 2018 -0800
 
-    move generated makefiles to their own directory to make things look tidier
+    remove antiDepsOf because there is already depsOf
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/core/Effects.scala
 ```
 
 Virtualized commit
@@ -183,4 +190,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-03_15-41-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 8aaa3 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 6f0c0
+Creation Time- 2018-01-03_18-09-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 47f0f | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
