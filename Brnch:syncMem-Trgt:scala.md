@@ -1,5 +1,5 @@
 
-Time elapsed: 11 minutes, 50 seconds
+Time elapsed: 16 minutes, 21 seconds
 
 Flags: --sim
 
@@ -15,8 +15,7 @@ Scala.Unit.BasicCondFSM: **Pass**
 Scala.Unit.BasicFSM: **Pass**  
 Scala.Unit.BlockReduce1D: **Pass**  
 Scala.Unit.BlockReduce2D: **Pass**  
-Scala.Unit.Breakpoint: Indeterminate  
-↳&nbsp;&nbsp;Cause: Application did not report validation result.  
+Scala.Unit.Breakpoint: **Pass**  
 Scala.Unit.BubbledWriteTest: **Pass**  
 Scala.Unit.ChangingCtrMax: **Pass**  
 Scala.Unit.CompactingFifo: **Pass**  
@@ -138,52 +137,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 0fdb7eac30e551537c6e8dfe44e5e30b78f7b56b
-Merge: be4cf35 a6e8bd8
+commit 8aaa360a241947028ce873d55b7eff0c477b276a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 15:27:56 2018 -0800
+Date:   Wed Jan 3 15:41:26 2018 -0800
 
-    Merge remote-tracking branch 'origin/retime' into syncMem
+    auto merge
 
-commit a6e8bd8adb25bda939686aa0b90cc95fb76e70c8
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 15:22:58 2018 -0800
-
-    fix bug with densestore cmd looking at the ready signal from the wdata stream and not the cmd stream
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-
-commit 25779d66cd3a39718f9925f4ebea988f0923da9b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 15:12:13 2018 -0800
-
-    fix runaway property reports and add some porperties
-
-M	bin/tid.py
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit 245007b05290df80b8a490b9988a53588f3f3f11
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 14:58:04 2018 -0800
-
-    add app property reporter to regression. Add BuiltInLatency field for pipe retimer to handle cases like a fifodeq that has a bulit in single cycle retime.  Hopefully this change to fifo template breaks the critical path in some apps like jpegmarker
-
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/targets/AlteraDevice.scala
-M	spatial/core/src/spatial/targets/XilinxDevice.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+M	apps
 ```
 
 Argon commit
@@ -210,13 +170,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 8296b28dd269a68542e559057fbbc40c03d970f5
+commit 6f0c01045368722ccb7a04efe61faa4683862503
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:43 2018 -0800
+Date:   Wed Jan 3 15:38:42 2018 -0800
 
-    fix breakpoitns test
+    remove comment about #244
 
-M	src/Regression.scala
 M	src/UnitTests.scala
 ```
 
@@ -224,4 +183,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-02_15-28-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 0fdb7 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-03_15-41-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 8aaa3 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 6f0c0
