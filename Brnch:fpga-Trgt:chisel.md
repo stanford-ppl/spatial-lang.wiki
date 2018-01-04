@@ -1,5 +1,5 @@
 
-Time elapsed: 56 minutes, 3 seconds
+Time elapsed: 57 minutes, 28 seconds
 
 Flags: --multifile=5 --synth
 
@@ -75,16 +75,15 @@ Chisel.Dense.DotProduct: **Pass**
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: **Pass**  
+Chisel.Dense.GDA: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-03_18-08-32.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/make.log  
+Chisel.Dense.KMP: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
@@ -104,9 +103,7 @@ Chisel.Dense.SW: **Pass**
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-03_18-08-32.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/run.log  
+Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
@@ -141,13 +138,15 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 86103b6f929dbd76e1928df4a14a594416bcfea9
+commit cf95972eb2f11149ce0dc26d5052914cdcac92cb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 18:08:28 2018 -0800
+Date:   Wed Jan 3 20:17:43 2018 -0800
 
-    remove dependency check just to check if all apps are healthy
+    another catch exceptions for pygsheets failures..
 
-M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
 ```
 
 Argon commit
@@ -187,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-03_18-08-32 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 86103 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
+Creation Time- 2018-01-03_20-17-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- cf959 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
