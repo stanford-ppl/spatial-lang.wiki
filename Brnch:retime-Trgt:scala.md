@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 59 seconds
+Time elapsed: 13 minutes, 38 seconds
 
 Flags: --sim
 
@@ -137,14 +137,16 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 8113ec9612c401e49e349ad6448cbf34207a2b85
+commit 826812bd207b2152de58c12ff126451a39b3ffef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 4 21:18:21 2018 -0800
+Date:   Fri Jan 5 09:37:10 2018 -0800
 
-    fix typos with recent retime changes
+    fix remaining typos in DL changes and implement enabled delay lines for streamout pipes
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
 ```
 
 Argon commit
@@ -184,4 +186,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-04_21-19-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 8113e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-05_09-37-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 82681 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
