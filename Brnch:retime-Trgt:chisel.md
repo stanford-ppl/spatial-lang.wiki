@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 5 seconds
+Time elapsed: 60 minutes, 39 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -57,7 +57,9 @@ Chisel.Unit.SSV2D: **Pass**
 Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: **Pass**  
-Chisel.Unit.Tensor4D: **Pass**  
+Chisel.Unit.Tensor4D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-01-05_09-37-56.chisel.all/spatial-lang/logs/Chisel/Unit/Tensor4D/make.log  
 Chisel.Unit.Tensor5D: **Pass**  
 Chisel.Unit.UnalignedFifoLoad: **Pass**  
 Chisel.Unit.UnalignedLd: **Pass**  
@@ -68,19 +70,15 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
-Chisel.Dense.Convolution_FPGA: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-01-04_21-19-12.chisel.all/spatial-lang/logs/Chisel/Dense/Convolution_FPGA/make.log  
-Chisel.Dense.Convolutions: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-01-04_21-19-12.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/make.log  
+Chisel.Dense.Convolution_FPGA: **Pass**  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.GDA: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
@@ -88,29 +86,24 @@ Chisel.Dense.JPEG_Decompress: **Pass**
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
-Chisel.Dense.MatMult_inner: **Pass**  
+Chisel.Dense.MatMult_inner: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: **Pass**  
+Chisel.Dense.OuterProduct: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-01-04_21-19-12.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/make.log  
-Chisel.Dense.Sobel: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-01-04_21-19-12.chisel.all/spatial-lang/logs/Chisel/Dense/Sobel/make.log  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
+Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.Stencil2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-01-04_21-19-12.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil2D/make.log  
+Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-01-04_21-19-12.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil3D/make.log  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
@@ -150,14 +143,16 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 8113ec9612c401e49e349ad6448cbf34207a2b85
+commit 826812bd207b2152de58c12ff126451a39b3ffef
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 4 21:18:21 2018 -0800
+Date:   Fri Jan 5 09:37:10 2018 -0800
 
-    fix typos with recent retime changes
+    fix remaining typos in DL changes and implement enabled delay lines for streamout pipes
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
 ```
 
 Argon commit
@@ -197,4 +192,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-04_21-19-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 8113e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-05_09-37-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 82681 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
