@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 12 seconds
+Time elapsed: 16 minutes, 19 seconds
 
 Flags: --sim
 
@@ -137,19 +137,15 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit e952954c1049366e8db08b8b0d277134c5cc8770
+commit 3c3b3742b953893f1d7d1e6cc34e4ba005a9a935
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 14:12:05 2018 -0800
+Date:   Fri Jan 5 15:33:18 2018 -0800
 
-    fix matmult_inner hang, which was due to an unfortunate cycle when the stream out ready went low the same time that the done came out of the reg chain.  Fixed by checking the rising edge instead of the signal directly but this bug may come back again.  Properly wire through flow signals into sram templates since their retime chains are implicit
+    safer python scripts
 
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
 ```
 
 Argon commit
@@ -189,4 +185,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-05_14-12-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e9529 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-05_15-33-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 3c3b3 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
