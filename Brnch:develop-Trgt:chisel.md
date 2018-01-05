@@ -1,5 +1,5 @@
 
-Time elapsed: 65 minutes, 5 seconds
+Time elapsed: 65 minutes, 44 seconds
 
 Flags: --multifile=5 --synth
 
@@ -26,9 +26,7 @@ Chisel.Unit.DotProductFSM: **Pass**
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Unit/FifoStackFSM/make.log  
+Chisel.Unit.FifoStackFSM: **Pass**  
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
@@ -67,26 +65,18 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Dense/AES/make.log  
+Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: **Pass**  
-Chisel.Dense.BTC: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Dense/BTC/make.log  
+Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Dense/Convolution_FPGA/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_21-18-52.chisel.all/spatial-lang/logs/Chisel/Dense/Convolution_FPGA/make.log  
 Chisel.Dense.Convolutions: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/make.log  
-Chisel.Dense.Differentiator: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Dense/Differentiator/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_21-18-52.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/make.log  
+Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
-Chisel.Dense.EdgeDetector: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Dense/EdgeDetector/make.log  
+Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
@@ -105,23 +95,21 @@ Chisel.Dense.NW: **Pass**
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
-Chisel.Dense.SHA1: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Dense/SHA1/make.log  
+Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_21-18-52.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/make.log  
 Chisel.Dense.Sobel: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Dense/Sobel/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_21-18-52.chisel.all/spatial-lang/logs/Chisel/Dense/Sobel/make.log  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil2D/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_21-18-52.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil2D/make.log  
 Chisel.Dense.Stencil3D: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_19-13-09.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil3D/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-04_21-18-52.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil3D/make.log  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
@@ -161,28 +149,14 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 58ea98686993494611c8a08844c32b9238c70bc3
+commit 8113ec9612c401e49e349ad6448cbf34207a2b85
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 4 19:12:45 2018 -0800
+Date:   Thu Jan 4 21:18:21 2018 -0800
 
-    prepare to reimplement retimed stream interface in a safe way that allows ready to go low by including an enable on the retime shift registers. Running regression to make sure we are in the same place as before
+    fix typos with recent retime changes
 
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -222,4 +196,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-04_19-13-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 58ea9 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-04_21-18-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 8113e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
