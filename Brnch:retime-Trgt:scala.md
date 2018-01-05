@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 2 seconds
+Time elapsed: 13 minutes, 48 seconds
 
 Flags: --sim
 
@@ -137,13 +137,28 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 86103b6f929dbd76e1928df4a14a594416bcfea9
+commit 58ea98686993494611c8a08844c32b9238c70bc3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 18:08:28 2018 -0800
+Date:   Thu Jan 4 19:12:45 2018 -0800
 
-    remove dependency check just to check if all apps are healthy
+    prepare to reimplement retimed stream interface in a safe way that allows ready to go low by including an enable on the retime shift registers. Running regression to make sure we are in the same place as before
 
-M	spatial/core/src/spatial/analysis/ControllerSanityCheck.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -170,17 +185,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6f0c01045368722ccb7a04efe61faa4683862503
+commit f0ad42dbd72382e522b74546efbdf10ff438c49e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 15:38:42 2018 -0800
+Date:   Wed Jan 3 22:48:31 2018 -0800
 
-    remove comment about #244
+    make gda compile faster
 
-M	src/UnitTests.scala
+M	src/Classics.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-03_20-18-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 86103 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6f0c0
+Creation Time- 2018-01-04_19-13-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 58ea9 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
