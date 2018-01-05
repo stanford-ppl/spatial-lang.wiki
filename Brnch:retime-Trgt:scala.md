@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 48 seconds
+Time elapsed: 12 minutes, 59 seconds
 
 Flags: --sim
 
@@ -137,28 +137,14 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 58ea98686993494611c8a08844c32b9238c70bc3
+commit 8113ec9612c401e49e349ad6448cbf34207a2b85
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 4 19:12:45 2018 -0800
+Date:   Thu Jan 4 21:18:21 2018 -0800
 
-    prepare to reimplement retimed stream interface in a safe way that allows ready to go low by including an enable on the retime shift registers. Running regression to make sure we are in the same place as before
+    fix typos with recent retime changes
 
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -198,4 +184,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-04_19-13-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 58ea9 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-04_21-19-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 8113e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
