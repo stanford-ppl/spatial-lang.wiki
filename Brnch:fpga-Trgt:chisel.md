@@ -1,5 +1,5 @@
 
-Time elapsed: 57 minutes, 33 seconds
+Time elapsed: 57 minutes, 47 seconds
 
 Flags: --multifile=5 --synth
 
@@ -71,9 +71,7 @@ Chisel.Dense.BTC: **Pass**
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
-Chisel.Dense.DotProduct: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Dense/DotProduct/run.log  
+Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
@@ -82,27 +80,19 @@ Chisel.Dense.GEMM_Blocked: **Pass**
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
-Chisel.Dense.JPEG_Markers: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Markers/run.log  
+Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
-Chisel.Dense.MatMult_inner: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Dense/MatMult_inner/run.log  
+Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Dense/OuterProduct/run.log  
+Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/run.log  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
@@ -116,9 +106,7 @@ Chisel.Dense.Viterbi: **Pass**
 
 ### Sparse
 
-Chisel.Sparse.BFS_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Sparse/BFS_Bulk/run.log  
+Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
 Chisel.Sparse.GatherStore: **Pass**  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
@@ -149,13 +137,15 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit f02091c5775145b76271e3173acd3867e2095da8
+commit 3c3b3742b953893f1d7d1e6cc34e4ba005a9a935
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 14:52:39 2018 -0800
+Date:   Fri Jan 5 15:33:18 2018 -0800
 
-    fix typo
+    safer python scripts
 
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
 ```
 
 Argon commit
@@ -195,4 +185,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-05_14-52-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f0209 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-05_15-33-32 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 3c3b3 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
