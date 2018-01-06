@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 6 seconds
+Time elapsed: 67 minutes, 12 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -68,10 +68,8 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
-Chisel.Dense.Convolution_FPGA: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.Convolutions: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Convolution_FPGA: **Pass**  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -94,14 +92,11 @@ Chisel.Dense.OuterProduct: **Pass**
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.Sobel: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
+Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.Stencil2D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SW: **Pass**  
@@ -143,15 +138,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 3c3b3742b953893f1d7d1e6cc34e4ba005a9a935
+commit efe4bffb4907bcab938885d9e26171e58816dcca
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 15:33:18 2018 -0800
+Date:   Fri Jan 5 17:38:23 2018 -0800
 
-    safer python scripts
+    connect flow signal to the sram that sits inside the lb
 
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
 ```
 
 Argon commit
@@ -191,4 +184,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-05_15-34-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 3c3b3 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-05_17-38-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- efe4b | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
