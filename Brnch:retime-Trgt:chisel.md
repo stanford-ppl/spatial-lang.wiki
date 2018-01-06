@@ -1,5 +1,5 @@
 
-Time elapsed: 67 minutes, 12 seconds
+Time elapsed: 58 minutes, 0 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -97,8 +97,7 @@ Chisel.Dense.Sobel: **Pass**
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
@@ -138,13 +137,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit efe4bffb4907bcab938885d9e26171e58816dcca
+commit 02d876cbcae4f3a553c2103bed9abdf1fcf0768b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 17:38:23 2018 -0800
+Date:   Fri Jan 5 22:54:23 2018 -0800
 
-    connect flow signal to the sram that sits inside the lb
+    missed a change in previous commit
 
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -184,4 +183,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-05_17-38-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- efe4b | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-05_22-54-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 02d87 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
