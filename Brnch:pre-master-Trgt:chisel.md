@@ -1,5 +1,5 @@
 
-Time elapsed: 65 minutes, 35 seconds
+Time elapsed: 57 minutes, 35 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -61,15 +61,11 @@ Chisel.Unit.Tensor4D: **Pass**
 Chisel.Unit.Tensor5D: **Pass**  
 Chisel.Unit.UnalignedFifoLoad: **Pass**  
 Chisel.Unit.UnalignedLd: **Pass**  
-Chisel.Unit.UniqueParallelLoad: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-02_15-28-20.chisel.all/spatial-lang/logs/Chisel/Unit/UniqueParallelLoad/run.log  
+Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
-Chisel.Dense.AES: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-02_15-28-20.chisel.all/spatial-lang/logs/Chisel/Dense/AES/run.log  
+Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
@@ -79,29 +75,17 @@ Chisel.Dense.DotProduct: **Pass**
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-02_15-28-20.chisel.all/spatial-lang/logs/Chisel/Dense/GDA/run.log  
+Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
-Chisel.Dense.Gibbs_Ising2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-02_15-28-20.chisel.all/spatial-lang/logs/Chisel/Dense/Gibbs_Ising2D/run.log  
+Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
-Chisel.Dense.Kmeans: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-02_15-28-20.chisel.all/spatial-lang/logs/Chisel/Dense/Kmeans/run.log  
-Chisel.Dense.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-02_15-28-20.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/run.log  
-Chisel.Dense.MatMult_inner: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-02_15-28-20.chisel.all/spatial-lang/logs/Chisel/Dense/MatMult_inner/run.log  
+Chisel.Dense.Kmeans: **Pass**  
+Chisel.Dense.KMP: **Pass**  
+Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-02_15-28-20.chisel.all/spatial-lang/logs/Chisel/Dense/MD_Grid/run.log  
+Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
@@ -113,16 +97,12 @@ Chisel.Dense.Sobel: **Pass**
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-02_15-28-20.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil3D/run.log  
+Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-02_15-28-20.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/run.log  
+Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
@@ -157,63 +137,124 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 0fdb7eac30e551537c6e8dfe44e5e30b78f7b56b
-Merge: be4cf35 a6e8bd8
+commit d7ace8da6c0e77826a2a8e1c2b37d478de379ea6
+Merge: e317797 efe4bff
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 15:27:56 2018 -0800
+Date:   Fri Jan 5 17:38:58 2018 -0800
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit a6e8bd8adb25bda939686aa0b90cc95fb76e70c8
+commit efe4bffb4907bcab938885d9e26171e58816dcca
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 15:22:58 2018 -0800
+Date:   Fri Jan 5 17:38:23 2018 -0800
 
-    fix bug with densestore cmd looking at the ready signal from the wdata stream and not the cmd stream
+    connect flow signal to the sram that sits inside the lb
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
 
-commit 25779d66cd3a39718f9925f4ebea988f0923da9b
+commit 3c3b3742b953893f1d7d1e6cc34e4ba005a9a935
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 15:12:13 2018 -0800
+Date:   Fri Jan 5 15:33:18 2018 -0800
 
-    fix runaway property reports and add some porperties
-
-M	bin/tid.py
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit 245007b05290df80b8a490b9988a53588f3f3f11
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 14:58:04 2018 -0800
-
-    add app property reporter to regression. Add BuiltInLatency field for pipe retimer to handle cases like a fifodeq that has a bulit in single cycle retime.  Hopefully this change to fifo template breaks the critical path in some apps like jpegmarker
+    safer python scripts
 
 M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
+
+commit f02091c5775145b76271e3173acd3867e2095da8
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Jan 5 14:52:39 2018 -0800
+
+    fix typo
+
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+
+commit e952954c1049366e8db08b8b0d277134c5cc8770
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Jan 5 14:12:05 2018 -0800
+
+    fix matmult_inner hang, which was due to an unfortunate cycle when the stream out ready went low the same time that the done came out of the reg chain.  Fixed by checking the rising edge instead of the signal directly but this bug may come back again.  Properly wire through flow signals into sram templates since their retime chains are implicit
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/targets/AlteraDevice.scala
-M	spatial/core/src/spatial/targets/XilinxDevice.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit 826812bd207b2152de58c12ff126451a39b3ffef
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Jan 5 09:37:10 2018 -0800
+
+    fix remaining typos in DL changes and implement enabled delay lines for streamout pipes
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+
+commit 8113ec9612c401e49e349ad6448cbf34207a2b85
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Jan 4 21:18:21 2018 -0800
+
+    fix typos with recent retime changes
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+
+commit 58ea98686993494611c8a08844c32b9238c70bc3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Jan 4 19:12:45 2018 -0800
+
+    prepare to reimplement retimed stream interface in a safe way that allows ready to go low by including an enable on the retime shift registers. Running regression to make sure we are in the same place as before
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+
+commit 0a82f46c8387683dc2414d1120eec8ba12cbbdd0
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jan 3 22:48:45 2018 -0800
+
+    make gda compile faster and less likely to timeout in regression
+
+M	apps
+
+commit cf95972eb2f11149ce0dc26d5052914cdcac92cb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jan 3 20:17:43 2018 -0800
+
+    another catch exceptions for pygsheets failures..
+
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
 ```
 
 Argon commit
 ```
-commit 60d6cf58d6d744bebb37c9001598617ccfd1df38
+commit 1aa7430c6218e833d3e135f7045be1a140c9c87b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 17:22:38 2018 -0800
+Date:   Wed Jan 3 15:46:20 2018 -0800
 
-    move generated makefiles to their own directory to make things look tidier
+    remove antiDepsOf because there is already depsOf
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/core/Effects.scala
 ```
 
 Virtualized commit
@@ -229,18 +270,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 8296b28dd269a68542e559057fbbc40c03d970f5
+commit f0ad42dbd72382e522b74546efbdf10ff438c49e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:43 2018 -0800
+Date:   Wed Jan 3 22:48:31 2018 -0800
 
-    fix breakpoitns test
+    make gda compile faster
 
-M	src/Regression.scala
-M	src/UnitTests.scala
+M	src/Classics.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-02_15-28-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 0fdb7 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-05_17-39-25 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- d7ace | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
