@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 52 seconds
+Time elapsed: 12 minutes, 56 seconds
 
 Flags: --sim
 
@@ -15,8 +15,7 @@ Scala.Unit.BasicCondFSM: **Pass**
 Scala.Unit.BasicFSM: **Pass**  
 Scala.Unit.BlockReduce1D: **Pass**  
 Scala.Unit.BlockReduce2D: **Pass**  
-Scala.Unit.Breakpoint: Indeterminate  
-↳&nbsp;&nbsp;Cause: Application did not report validation result.  
+Scala.Unit.Breakpoint: **Pass**  
 Scala.Unit.BubbledWriteTest: **Pass**  
 Scala.Unit.ChangingCtrMax: **Pass**  
 Scala.Unit.CompactingFifo: **Pass**  
@@ -138,63 +137,124 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 0fdb7eac30e551537c6e8dfe44e5e30b78f7b56b
-Merge: be4cf35 a6e8bd8
+commit d7ace8da6c0e77826a2a8e1c2b37d478de379ea6
+Merge: e317797 efe4bff
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 15:27:56 2018 -0800
+Date:   Fri Jan 5 17:38:58 2018 -0800
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit a6e8bd8adb25bda939686aa0b90cc95fb76e70c8
+commit efe4bffb4907bcab938885d9e26171e58816dcca
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 15:22:58 2018 -0800
+Date:   Fri Jan 5 17:38:23 2018 -0800
 
-    fix bug with densestore cmd looking at the ready signal from the wdata stream and not the cmd stream
+    connect flow signal to the sram that sits inside the lb
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
 
-commit 25779d66cd3a39718f9925f4ebea988f0923da9b
+commit 3c3b3742b953893f1d7d1e6cc34e4ba005a9a935
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 15:12:13 2018 -0800
+Date:   Fri Jan 5 15:33:18 2018 -0800
 
-    fix runaway property reports and add some porperties
-
-M	bin/tid.py
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit 245007b05290df80b8a490b9988a53588f3f3f11
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 2 14:58:04 2018 -0800
-
-    add app property reporter to regression. Add BuiltInLatency field for pipe retimer to handle cases like a fifodeq that has a bulit in single cycle retime.  Hopefully this change to fifo template breaks the critical path in some apps like jpegmarker
+    safer python scripts
 
 M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/analysis/ModelingTraversal.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
+
+commit f02091c5775145b76271e3173acd3867e2095da8
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Jan 5 14:52:39 2018 -0800
+
+    fix typo
+
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+
+commit e952954c1049366e8db08b8b0d277134c5cc8770
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Jan 5 14:12:05 2018 -0800
+
+    fix matmult_inner hang, which was due to an unfortunate cycle when the stream out ready went low the same time that the done came out of the reg chain.  Fixed by checking the rising edge instead of the signal directly but this bug may come back again.  Properly wire through flow signals into sram templates since their retime chains are implicit
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/models/LatencyModel.scala
-M	spatial/core/src/spatial/targets/AlteraDevice.scala
-M	spatial/core/src/spatial/targets/XilinxDevice.scala
-M	spatial/core/src/spatial/transform/PipeRetimer.scala
+
+commit 826812bd207b2152de58c12ff126451a39b3ffef
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Jan 5 09:37:10 2018 -0800
+
+    fix remaining typos in DL changes and implement enabled delay lines for streamout pipes
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+
+commit 8113ec9612c401e49e349ad6448cbf34207a2b85
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Jan 4 21:18:21 2018 -0800
+
+    fix typos with recent retime changes
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+
+commit 58ea98686993494611c8a08844c32b9238c70bc3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Jan 4 19:12:45 2018 -0800
+
+    prepare to reimplement retimed stream interface in a safe way that allows ready to go low by including an enable on the retime shift registers. Running regression to make sure we are in the same place as before
+
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
+M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+
+commit 0a82f46c8387683dc2414d1120eec8ba12cbbdd0
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jan 3 22:48:45 2018 -0800
+
+    make gda compile faster and less likely to timeout in regression
+
+M	apps
+
+commit cf95972eb2f11149ce0dc26d5052914cdcac92cb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jan 3 20:17:43 2018 -0800
+
+    another catch exceptions for pygsheets failures..
+
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
 ```
 
 Argon commit
 ```
-commit 60d6cf58d6d744bebb37c9001598617ccfd1df38
+commit 1aa7430c6218e833d3e135f7045be1a140c9c87b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 17:22:38 2018 -0800
+Date:   Wed Jan 3 15:46:20 2018 -0800
 
-    move generated makefiles to their own directory to make things look tidier
+    remove antiDepsOf because there is already depsOf
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/core/Effects.scala
 ```
 
 Virtualized commit
@@ -210,18 +270,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 8296b28dd269a68542e559057fbbc40c03d970f5
+commit f0ad42dbd72382e522b74546efbdf10ff438c49e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 1 22:43:43 2018 -0800
+Date:   Wed Jan 3 22:48:31 2018 -0800
 
-    fix breakpoitns test
+    make gda compile faster
 
-M	src/Regression.scala
-M	src/UnitTests.scala
+M	src/Classics.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-02_15-28-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 0fdb7 | Argon- 60d6c | Virtualized- 1a5ad | Spatial-apps- 8296b
+Creation Time- 2018-01-05_17-39-25 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- d7ace | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
