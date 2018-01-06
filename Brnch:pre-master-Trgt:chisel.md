@@ -1,5 +1,5 @@
 
-Time elapsed: 57 minutes, 35 seconds
+Time elapsed: 57 minutes, 13 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -137,113 +137,40 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit d7ace8da6c0e77826a2a8e1c2b37d478de379ea6
-Merge: e317797 efe4bff
+commit f79294ebaad02658f4fb902106e3a898b68d73da
+Merge: d7ace8d 02d876c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 17:38:58 2018 -0800
+Date:   Fri Jan 5 22:55:00 2018 -0800
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit efe4bffb4907bcab938885d9e26171e58816dcca
+commit 02d876cbcae4f3a553c2103bed9abdf1fcf0768b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 17:38:23 2018 -0800
+Date:   Fri Jan 5 22:54:23 2018 -0800
 
-    connect flow signal to the sram that sits inside the lb
+    missed a change in previous commit
 
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 
-commit 3c3b3742b953893f1d7d1e6cc34e4ba005a9a935
+commit 6d37c835172ed52202b9fced0788e1ead59cb90c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 15:33:18 2018 -0800
+Date:   Fri Jan 5 22:40:26 2018 -0800
 
-    safer python scripts
+    fix the hang in stencil3D, which was due to the done signal that is supposed to reset the inhibitor of a pipe flashing while the retime pipeline is stalled, so fixed by special casing inhibitors to obey a delayed flow signal rather than the real-time flow signal which should be the correct thing to do, even though logic has become very complicated (works only on fridays during rain while standing on one leg?)
 
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 
-commit f02091c5775145b76271e3173acd3867e2095da8
+commit 1727c6d65000945b31a1ae5b8197468b9b6a0380
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 14:52:39 2018 -0800
+Date:   Fri Jan 5 22:21:32 2018 -0800
 
-    fix typo
+    fix syncmem gda bug with the sync sram template not respecting flow halts by routing flow signal all the way down to it
 
+M	spatial/core/resources/chiselgen/template-level/fringeAWS/SRAMVerilogAWS.v
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/SRAMVerilogSim.v
 M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-
-commit e952954c1049366e8db08b8b0d277134c5cc8770
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 14:12:05 2018 -0800
-
-    fix matmult_inner hang, which was due to an unfortunate cycle when the stream out ready went low the same time that the done came out of the reg chain.  Fixed by checking the rising edge instead of the signal directly but this bug may come back again.  Properly wire through flow signals into sram templates since their retime chains are implicit
-
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit 826812bd207b2152de58c12ff126451a39b3ffef
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 09:37:10 2018 -0800
-
-    fix remaining typos in DL changes and implement enabled delay lines for streamout pipes
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-
-commit 8113ec9612c401e49e349ad6448cbf34207a2b85
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 4 21:18:21 2018 -0800
-
-    fix typos with recent retime changes
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-
-commit 58ea98686993494611c8a08844c32b9238c70bc3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 4 19:12:45 2018 -0800
-
-    prepare to reimplement retimed stream interface in a safe way that allows ready to go low by including an enable on the retime shift registers. Running regression to make sure we are in the same place as before
-
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenCounter.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-
-commit 0a82f46c8387683dc2414d1120eec8ba12cbbdd0
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 22:48:45 2018 -0800
-
-    make gda compile faster and less likely to timeout in regression
-
-M	apps
-
-commit cf95972eb2f11149ce0dc26d5052914cdcac92cb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 20:17:43 2018 -0800
-
-    another catch exceptions for pygsheets failures..
-
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
 ```
 
 Argon commit
@@ -283,4 +210,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-05_17-39-25 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- d7ace | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-05_22-55-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- f7929 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
