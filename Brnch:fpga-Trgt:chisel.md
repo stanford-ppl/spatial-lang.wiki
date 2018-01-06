@@ -1,5 +1,5 @@
 
-Time elapsed: 57 minutes, 11 seconds
+Time elapsed: 57 minutes, 33 seconds
 
 Flags: --multifile=5 --synth
 
@@ -16,9 +16,7 @@ Chisel.Unit.BasicFSM: **Pass**
 Chisel.Unit.BlockReduce1D: **Pass**  
 Chisel.Unit.BlockReduce2D: **Pass**  
 Chisel.Unit.Breakpoint: **Pass**  
-Chisel.Unit.BubbledWriteTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-12-10.chisel.all/spatial-lang/logs/Chisel/Unit/BubbledWriteTest/make.log  
+Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
@@ -41,9 +39,7 @@ Chisel.Unit.Memcpy2D: **Pass**
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
 Chisel.Unit.MixedIOTest: **Pass**  
-Chisel.Unit.MultiplexedWriteTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-12-10.chisel.all/spatial-lang/logs/Chisel/Unit/MultiplexedWriteTest/make.log  
+Chisel.Unit.MultiplexedWriteTest: **Pass**  
 Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
@@ -74,10 +70,10 @@ Chisel.Dense.BasicBLAS: **Pass**
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
-Chisel.Dense.Differentiator: Fail [Execution]  
+Chisel.Dense.Differentiator: **Pass**  
+Chisel.Dense.DotProduct: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-12-10.chisel.all/spatial-lang/logs/Chisel/Dense/Differentiator/make.log  
-Chisel.Dense.DotProduct: **Pass**  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Dense/DotProduct/run.log  
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
@@ -86,20 +82,27 @@ Chisel.Dense.GEMM_Blocked: **Pass**
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
-Chisel.Dense.JPEG_Markers: **Pass**  
+Chisel.Dense.JPEG_Markers: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Markers/run.log  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
-Chisel.Dense.MatMult_inner: **Pass**  
+Chisel.Dense.MatMult_inner: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Dense/MatMult_inner/run.log  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Dense/OuterProduct/run.log  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: **Pass**  
+Chisel.Dense.SimpleRowStridedConv: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Dense/SimpleRowStridedConv/run.log  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
@@ -113,7 +116,9 @@ Chisel.Dense.Viterbi: **Pass**
 
 ### Sparse
 
-Chisel.Sparse.BFS_Bulk: **Pass**  
+Chisel.Sparse.BFS_Bulk: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-05_14-52-43.chisel.all/spatial-lang/logs/Chisel/Sparse/BFS_Bulk/run.log  
 Chisel.Sparse.BFS_Queue: **Pass**  
 Chisel.Sparse.GatherStore: **Pass**  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
@@ -144,19 +149,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit e952954c1049366e8db08b8b0d277134c5cc8770
+commit f02091c5775145b76271e3173acd3867e2095da8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 14:12:05 2018 -0800
+Date:   Fri Jan 5 14:52:39 2018 -0800
 
-    fix matmult_inner hang, which was due to an unfortunate cycle when the stream out ready went low the same time that the done came out of the reg chain.  Fixed by checking the rising edge instead of the signal directly but this bug may come back again.  Properly wire through flow signals into sram templates since their retime chains are implicit
+    fix typo
 
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/RetimeShiftRegister.sv
-M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
 M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -196,4 +195,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-05_14-12-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- e9529 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-05_14-52-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f0209 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
