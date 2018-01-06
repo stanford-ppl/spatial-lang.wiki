@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 56 seconds
+Time elapsed: 16 minutes, 12 seconds
 
 Flags: --sim
 
@@ -137,13 +137,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit efe4bffb4907bcab938885d9e26171e58816dcca
+commit 02d876cbcae4f3a553c2103bed9abdf1fcf0768b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 17:38:23 2018 -0800
+Date:   Fri Jan 5 22:54:23 2018 -0800
 
-    connect flow signal to the sram that sits inside the lb
+    missed a change in previous commit
 
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -183,4 +183,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-05_17-38-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- efe4b | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-05_22-54-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 02d87 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
