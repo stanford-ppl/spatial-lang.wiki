@@ -1,7 +1,6 @@
 
-Time elapsed: 17 minutes, 15 seconds
+Time elapsed: 0 minutes, 5 seconds
 
-Flags: --sim
 
 Results
 -------
@@ -10,116 +9,15 @@ Results
 
 ### Unit
 
-Scala.Unit.ArbitraryLambda: **Pass**  
-Scala.Unit.BasicCondFSM: **Pass**  
-Scala.Unit.BasicFSM: **Pass**  
-Scala.Unit.BlockReduce1D: **Pass**  
-Scala.Unit.BlockReduce2D: **Pass**  
-Scala.Unit.Breakpoint: **Pass**  
-Scala.Unit.BubbledWriteTest: **Pass**  
-Scala.Unit.ChangingCtrMax: **Pass**  
-Scala.Unit.CompactingFifo: **Pass**  
-Scala.Unit.CtrlEnable: **Pass**  
-Scala.Unit.DeviceMemcpy: **Pass**  
-Scala.Unit.DiagBanking: **Pass**  
-Scala.Unit.DotProductFSM: **Pass**  
-Scala.Unit.FifoLoadSRAMStore: **Pass**  
-Scala.Unit.FifoLoadStore: **Pass**  
-Scala.Unit.FifoPushPop: **Pass**  
-Scala.Unit.FifoStackFSM: **Pass**  
-Scala.Unit.FixPtInOutArg: **Pass**  
-Scala.Unit.FixPtMem: **Pass**  
-Scala.Unit.FloatBasics: **Pass**  
-Scala.Unit.IndirectLoad: **Pass**  
-Scala.Unit.InOutArg: **Pass**  
-Scala.Unit.LaneMaskPar: **Pass**  
-Scala.Unit.LUTTest: **Pass**  
-Scala.Unit.MaskedWrite: **Pass**  
-Scala.Unit.Memcpy2D: **Pass**  
-Scala.Unit.MemTest1D: **Pass**  
-Scala.Unit.MemTest2D: **Pass**  
-Scala.Unit.MixedIOTest: **Pass**  
-Scala.Unit.MultiplexedWriteTest: **Pass**  
-Scala.Unit.MultiWriteBuffer: **Pass**  
-Scala.Unit.Niter: **Pass**  
-Scala.Unit.OHM: **Pass**  
-Scala.Unit.ParFifoLoad: **Pass**  
-Scala.Unit.RetimedFifoBranch: **Pass**  
-Scala.Unit.SequentialWrites: **Pass**  
-Scala.Unit.SimpleFold: **Pass**  
-Scala.Unit.SimpleMemReduce: **Pass**  
-Scala.Unit.SimpleReduce: **Pass**  
-Scala.Unit.SimpleSequential: **Pass**  
-Scala.Unit.SimpleTileLoadStore: **Pass**  
-Scala.Unit.SpecialMath: **Pass**  
-Scala.Unit.SSV1D: **Pass**  
-Scala.Unit.SSV2D: **Pass**  
-Scala.Unit.StackLoadStore: **Pass**  
-Scala.Unit.StridedLoad: **Pass**  
-Scala.Unit.Tensor3D: **Pass**  
-Scala.Unit.Tensor4D: **Pass**  
-Scala.Unit.Tensor5D: **Pass**  
-Scala.Unit.UnalignedFifoLoad: **Pass**  
-Scala.Unit.UnalignedLd: **Pass**  
-Scala.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
-Scala.Dense.AES: **Pass**  
-Scala.Dense.BasicBLAS: **Pass**  
-Scala.Dense.BTC: **Pass**  
-Scala.Dense.Convolution_FPGA: **Pass**  
-Scala.Dense.Convolutions: **Pass**  
-Scala.Dense.Differentiator: **Pass**  
-Scala.Dense.DotProduct: **Pass**  
-Scala.Dense.EdgeDetector: **Pass**  
-Scala.Dense.FFT_Strided: **Pass**  
-Scala.Dense.FFT_Transpose: **Pass**  
-Scala.Dense.GDA: **Pass**  
-Scala.Dense.GEMM_Blocked: **Pass**  
-Scala.Dense.GEMM_NCubed: **Pass**  
-Scala.Dense.Gibbs_Ising2D: **Pass**  
-Scala.Dense.JPEG_Decompress: **Pass**  
-Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: **Pass**  
-Scala.Dense.KMP: **Pass**  
-Scala.Dense.MatMult_inner: **Pass**  
-Scala.Dense.MatMult_outer: **Pass**  
-Scala.Dense.MD_Grid: **Pass**  
-Scala.Dense.MD_KNN: **Pass**  
-Scala.Dense.NW: **Pass**  
-Scala.Dense.OuterProduct: **Pass**  
-Scala.Dense.SGD_minibatch: **Pass**  
-Scala.Dense.SGD: **Pass**  
-Scala.Dense.SHA1: **Pass**  
-Scala.Dense.SimpleRowStridedConv: **Pass**  
-Scala.Dense.Sobel: **Pass**  
-Scala.Dense.Sort_Merge: **Pass**  
-Scala.Dense.Sort_Radix: **Pass**  
-Scala.Dense.Stencil2D: **Pass**  
-Scala.Dense.Stencil3D: **Pass**  
-Scala.Dense.SW: **Pass**  
-Scala.Dense.SYRK_col: **Pass**  
-Scala.Dense.TPCHQ6: **Pass**  
-Scala.Dense.TRSM: **Pass**  
-Scala.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
-Scala.Sparse.BFS_Bulk: **Pass**  
-Scala.Sparse.BFS_Queue: **Pass**  
-Scala.Sparse.GatherStore: **Pass**  
-Scala.Sparse.PageRank_Bulk: **Pass**  
-Scala.Sparse.PageRank: **Pass**  
-Scala.Sparse.ScatterGather: **Pass**  
-Scala.Sparse.SPMV_CRS: **Pass**  
-Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
-Scala.Fixme.Backprop: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.SPMV_DumbPack: **Pass**  
 
 
 ***
@@ -137,13 +35,52 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 0a88f648a2bc715ba47a26e5200627271739542b
+commit 2f8f092928915a7d0ebda69757a6ab93a1c4bed4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 9 09:24:04 2018 -0800
+Date:   Tue Jan 9 10:53:32 2018 -0800
 
-    strip away those extra debug regs
+    refactor to make bin directory less cluttered and add zcu reg
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	README.md
+M	apps
+D	bin/aws.sh
+D	bin/aws_scraper.py
+D	bin/clean_backlog.sh
+D	bin/converter.py
+D	bin/ezgit.sh
+D	bin/gspread_key.json.aes-128-cbc
+D	bin/matmult.py
+D	bin/pir_regression.sh
+D	bin/pygsheets_key.json.aes-128-cbc
+D	bin/receive.sh
+D	bin/regression
+D	bin/regression_functions.sh
+D	bin/run_backlog.sh
+D	bin/run_regression.sh
+D	bin/synth_launcher.sh
+D	bin/synth_regression.sh
+D	bin/tid.py
+D	bin/vulture.sh
+D	bin/window.sh
+D	bin/zynq.sh
+D	bin/zynq_scrape.sh
+M	spatial/core/resources/chiselgen/app-level/scripts/report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
+A	utilities/aws_scraper.py
+A	utilities/converter.py
+A	utilities/ezgit.sh
+A	utilities/gspread_key.json.aes-128-cbc
+A	utilities/matmult.py
+A	utilities/pygsheets_key.json.aes-128-cbc
+A	utilities/receive.sh
+A	utilities/regression_functions.sh
+A	utilities/run_regression.sh
+A	utilities/synth_launcher.sh
+A	utilities/synth_regression.sh
+A	utilities/tid.py
+A	utilities/vulture.sh
+A	utilities/window.sh
+A	utilities/zynq_scrape.sh
 ```
 
 Argon commit
@@ -170,17 +107,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f0ad42dbd72382e522b74546efbdf10ff438c49e
+commit 6d422ff698c480774b5576a7cbc9fca9eea7186b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 22:48:31 2018 -0800
+Date:   Tue Jan 9 09:49:12 2018 -0800
 
-    make gda compile faster
+    add zcu support
 
-M	src/Classics.scala
+M	src/MatMults.scala
+M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-09_09-24-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 0a88f | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-09_10-53-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 2f8f0 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
