@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 0 seconds
+Time elapsed: 58 minutes, 46 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -66,10 +66,14 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 ### Dense
 
 Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: **Pass**  
+Chisel.Dense.BasicBLAS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-01-08_20-02-30.chisel.all/spatial-lang/logs/Chisel/Dense/BasicBLAS/make.log  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Convolutions: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-01-08_20-02-30.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/make.log  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -137,13 +141,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 02d876cbcae4f3a553c2103bed9abdf1fcf0768b
+commit 6ef3a642aec6a1d56293aa6fda5bea52bbfbba8b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 22:54:23 2018 -0800
+Date:   Mon Jan 8 19:58:55 2018 -0800
 
-    missed a change in previous commit
+    fix typo
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
 ```
 
 Argon commit
@@ -183,4 +187,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-05_22-54-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 02d87 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-08_20-02-30 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 6ef3a | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
