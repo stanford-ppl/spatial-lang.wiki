@@ -1,5 +1,5 @@
 
-Time elapsed: 11 minutes, 57 seconds
+Time elapsed: 12 minutes, 31 seconds
 
 Flags: --sim
 
@@ -137,12 +137,16 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit edc17b078f139ba2c479dc41aca921dfc28ccb31
+commit 8097ed956009dea7b62e883c88f6ac88cada59d1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 21:15:03 2018 -0800
+Date:   Mon Jan 8 23:51:35 2018 -0800
 
-    fix name of missing int
+    fix vcs streamid slicing and fix slicing that happens in magcore
 
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeDE1SoC.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 ```
 
@@ -183,4 +187,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-08_21-16-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- edc17 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-08_23-52-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 8097e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
