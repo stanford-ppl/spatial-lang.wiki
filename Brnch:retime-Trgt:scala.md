@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 12 seconds
+Time elapsed: 21 minutes, 13 seconds
 
 Flags: --sim
 
@@ -81,8 +81,7 @@ Scala.Dense.GEMM_NCubed: **Pass**
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
@@ -138,13 +137,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit edc17b078f139ba2c479dc41aca921dfc28ccb31
+commit 7bd1e8766486462146105da899eeff4e5f10684b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 21:15:03 2018 -0800
+Date:   Tue Jan 9 12:45:49 2018 -0800
 
-    fix name of missing int
+    reinserted regression script since SOMEONE accidentally deleted it (sorry)
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+A	bin/regression
 ```
 
 Argon commit
@@ -171,17 +170,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f0ad42dbd72382e522b74546efbdf10ff438c49e
+commit 6d422ff698c480774b5576a7cbc9fca9eea7186b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 22:48:31 2018 -0800
+Date:   Tue Jan 9 09:49:12 2018 -0800
 
-    make gda compile faster
+    add zcu support
 
-M	src/Classics.scala
+M	src/MatMults.scala
+M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-08_21-16-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- edc17 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-09_12-49-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 7bd1e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
