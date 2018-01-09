@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 12 seconds
+Time elapsed: 14 minutes, 3 seconds
 
 Flags: --sim
 
@@ -137,13 +137,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 02d876cbcae4f3a553c2103bed9abdf1fcf0768b
+commit 6ef3a642aec6a1d56293aa6fda5bea52bbfbba8b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 22:54:23 2018 -0800
+Date:   Mon Jan 8 19:58:55 2018 -0800
 
-    missed a change in previous commit
+    fix typo
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
 ```
 
 Argon commit
@@ -183,4 +183,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-05_22-54-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 02d87 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-08_20-02-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 6ef3a | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
