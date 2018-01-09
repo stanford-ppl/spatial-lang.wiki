@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 21 seconds
+Time elapsed: 17 minutes, 15 seconds
 
 Flags: --sim
 
@@ -137,16 +137,12 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 8097ed956009dea7b62e883c88f6ac88cada59d1
+commit 0a88f648a2bc715ba47a26e5200627271739542b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 23:51:35 2018 -0800
+Date:   Tue Jan 9 09:24:04 2018 -0800
 
-    fix vcs streamid slicing and fix slicing that happens in magcore
+    strip away those extra debug regs
 
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeDE1SoC.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 ```
 
@@ -187,4 +183,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-08_23-51-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 8097e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-09_09-24-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 0a88f | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
