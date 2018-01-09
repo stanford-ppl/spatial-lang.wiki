@@ -1,5 +1,5 @@
 
-Time elapsed: 14 minutes, 3 seconds
+Time elapsed: 18 minutes, 12 seconds
 
 Flags: --sim
 
@@ -81,7 +81,8 @@ Scala.Dense.GEMM_NCubed: **Pass**
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: **Pass**  
+Scala.Dense.Kmeans: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
@@ -137,13 +138,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 6ef3a642aec6a1d56293aa6fda5bea52bbfbba8b
+commit edc17b078f139ba2c479dc41aca921dfc28ccb31
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 19:58:55 2018 -0800
+Date:   Mon Jan 8 21:15:03 2018 -0800
 
-    fix typo
+    fix name of missing int
 
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 ```
 
 Argon commit
@@ -183,4 +184,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-08_20-02-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 6ef3a | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-08_21-16-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- edc17 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
