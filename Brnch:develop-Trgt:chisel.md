@@ -1,5 +1,5 @@
 
-Time elapsed: 65 minutes, 35 seconds
+Time elapsed: 65 minutes, 41 seconds
 
 Flags: --multifile=5 --synth
 
@@ -66,16 +66,21 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 ### Dense
 
 Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: **Pass**  
+Chisel.Dense.BasicBLAS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-08_19-59-17.chisel.all/spatial-lang/logs/Chisel/Dense/BasicBLAS/make.log  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Convolutions: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-develop.2018-01-08_19-59-17.chisel.all/spatial-lang/logs/Chisel/Dense/Convolutions/make.log  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.GDA: **Pass**  
+Chisel.Dense.GDA: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
@@ -137,15 +142,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 3c3b3742b953893f1d7d1e6cc34e4ba005a9a935
+commit 6ef3a642aec6a1d56293aa6fda5bea52bbfbba8b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 5 15:33:18 2018 -0800
+Date:   Mon Jan 8 19:58:55 2018 -0800
 
-    safer python scripts
+    fix typo
 
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
 ```
 
 Argon commit
@@ -185,4 +188,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-05_15-33-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 3c3b3 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-08_19-59-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 6ef3a | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
