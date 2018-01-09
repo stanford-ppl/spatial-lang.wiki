@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 15 seconds
+Time elapsed: 12 minutes, 25 seconds
 
 Flags: --sim
 
@@ -137,182 +137,44 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 7b0dfad614a8212970b36645ba2f1626bd49485c
-Merge: 363705e cf227b6
+commit 9873cfcb324e8e61f4579a11b40c75e170525b3f
+Merge: 7b0dfad 51521d4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 20:53:04 2018 -0800
+Date:   Mon Jan 8 21:17:49 2018 -0800
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit cf227b6ddf5dfb9d4d3c0cb53f42edebe8ec391c
-Merge: f79294e 6ef3a64
+commit 51521d4eae4699f519683c129a13a39c8fd80544
+Merge: cf227b6 edc17b0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 20:02:43 2018 -0800
+Date:   Mon Jan 8 21:17:11 2018 -0800
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit 6ef3a642aec6a1d56293aa6fda5bea52bbfbba8b
+commit edc17b078f139ba2c479dc41aca921dfc28ccb31
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 19:58:55 2018 -0800
+Date:   Mon Jan 8 21:15:03 2018 -0800
 
-    fix typo
+    fix name of missing int
 
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 
-commit 91c3939a76973a260446f9724462a7380b05f6b1
+commit ca899c3ef735658f398af548dfc4387cb207b4fd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 19:38:47 2018 -0800
+Date:   Mon Jan 8 21:14:15 2018 -0800
 
-    fix argout laziness in cpp and remove the clock converter and bit slice streamId properly
+    add more debug regs
 
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+
+commit dece7ed94b17820d078ca8212904b543bb429fc0
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 8 21:12:36 2018 -0800
+
+    move slicing to magcore instead of bridge interface
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextDE1SoC.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-
-commit c2f11671fdebd160478b7ad20f5a6776328dfa34
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 17:30:12 2018 -0800
-
-    bypass clock converter
-
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-
-commit 20393858b6b35ef0364a747a8eff3e724593049e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 17:12:01 2018 -0800
-
-    more quick fixes
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-
-commit d9446756cfe9a1945b8d0b0a78a0052636f8704f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 16:57:28 2018 -0800
-
-    delete lines that weren't supposed to be in the MAGA core
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-
-commit 7e67da5829316534a623ead3a2e8f80302478e79
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 16:54:06 2018 -0800
-
-    hopefully break critical path on sobel by adding reg to global reset
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 91ec8214c033c3537c4a4ca80b7fc1bbe42b3b30
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 15:59:42 2018 -0800
-
-    update debugging stuff
-
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-
-commit b16dc03a42e829b73a42f02b0b72fd898ca9dc53
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 13:31:21 2018 -0800
-
-    fix broken debug signal connection and add some debug regs
-
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-
-commit 2e334ef7a15d151ad1b60fde75d086bce2f3e6f4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 12:32:33 2018 -0800
-
-    add top intefrace probe
-
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-
-commit 2e0a3d013dc168f37a978b872ad94d3970d05b8e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 11:48:19 2018 -0800
-
-    full loopback of axi debug signals
-
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/axi4/Bundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-
-commit 84e2634bee750707a457a1b18212dabe1f135308
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jan 7 18:35:48 2018 -0800
-
-    wire up loopback signals for debugging axi
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-
-commit 4abe6236fc9ca252d62dab9e16c8e07c504ebb5a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jan 6 18:46:09 2018 -0800
-
-    more debug reg tweaks
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-
-commit d38cc3e0b32733e51ff19fc85467264d091fc8fb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jan 6 18:38:47 2018 -0800
-
-    fix typo
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-
-commit 5c22cbbad7780a463b1d07608db665f7c8979aeb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jan 6 18:38:07 2018 -0800
-
-    more tweaks to debugregs
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-
-commit 29896d49ea03987ba7d14c814bd67567e21122e0
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Jan 6 17:54:54 2018 -0800
-
-    make debug regs play nicely with instrumentation
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
-M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextDE1SoC.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
 ```
 
 Argon commit
@@ -352,4 +214,4 @@ M	src/Classics.scala
 
 
 
-Creation Time- 2018-01-08_20-53-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 7b0df | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-08_21-17-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 9873c | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
