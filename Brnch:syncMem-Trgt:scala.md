@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 4 seconds
+Time elapsed: 13 minutes, 29 seconds
 
 Flags: --sim
 
@@ -137,37 +137,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 51521d4eae4699f519683c129a13a39c8fd80544
-Merge: cf227b6 edc17b0
+commit 7bd1e8766486462146105da899eeff4e5f10684b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 21:17:11 2018 -0800
+Date:   Tue Jan 9 12:45:49 2018 -0800
 
-    Merge remote-tracking branch 'origin/retime' into syncMem
+    reinserted regression script since SOMEONE accidentally deleted it (sorry)
 
-commit edc17b078f139ba2c479dc41aca921dfc28ccb31
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 21:15:03 2018 -0800
-
-    fix name of missing int
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-
-commit ca899c3ef735658f398af548dfc4387cb207b4fd
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 21:14:15 2018 -0800
-
-    add more debug regs
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-
-commit dece7ed94b17820d078ca8212904b543bb429fc0
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 8 21:12:36 2018 -0800
-
-    move slicing to magcore instead of bridge interface
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
+A	bin/regression
 ```
 
 Argon commit
@@ -194,17 +170,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f0ad42dbd72382e522b74546efbdf10ff438c49e
+commit 6d422ff698c480774b5576a7cbc9fca9eea7186b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 22:48:31 2018 -0800
+Date:   Tue Jan 9 09:49:12 2018 -0800
 
-    make gda compile faster
+    add zcu support
 
-M	src/Classics.scala
+M	src/MatMults.scala
+M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-08_21-17-16 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 51521 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- f0ad4
+Creation Time- 2018-01-09_12-49-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 7bd1e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
