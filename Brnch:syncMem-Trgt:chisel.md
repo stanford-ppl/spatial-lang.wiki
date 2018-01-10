@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 43 seconds
+Time elapsed: 77 minutes, 35 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -53,8 +53,7 @@ Chisel.Unit.SimpleSequential: **Pass**
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
-Chisel.Unit.SSV2D: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: **Pass**  
@@ -186,4 +185,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-09_12-49-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 7bd1e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
+Creation Time- 2018-01-09_17-17-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 7bd1e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
