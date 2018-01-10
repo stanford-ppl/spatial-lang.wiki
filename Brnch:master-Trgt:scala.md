@@ -1,5 +1,5 @@
 
-Time elapsed: 11 minutes, 48 seconds
+Time elapsed: 12 minutes, 0 seconds
 
 Flags: --sim
 
@@ -40,9 +40,7 @@ Scala.Unit.MemTest1D: **Pass**
 Scala.Unit.MemTest2D: **Pass**  
 Scala.Unit.MixedIOTest: **Pass**  
 Scala.Unit.MultiplexedWriteTest: **Pass**  
-Scala.Unit.MultiWriteBuffer: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-master.2018-01-09_12-50-00.scala.all/spatial-lang/logs/Scala/Unit/MultiWriteBuffer/run.log  
+Scala.Unit.MultiWriteBuffer: **Pass**  
 Scala.Unit.Niter: **Pass**  
 Scala.Unit.OHM: **Pass**  
 Scala.Unit.ParFifoLoad: **Pass**  
@@ -139,13 +137,22 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 4203784c90b5630199ef53fdb59145a7ba2c5a14
+commit 4e4b81fc9329538e3d2f8413085d68cb39864c61
+Merge: 4203784 1b7978a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 9 12:49:56 2018 -0800
+Date:   Tue Jan 9 14:18:06 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga'
 
-M	apps
+commit 1b7978ad0e5c5add493a0aa7b939186f17b32db7
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jan 9 14:17:58 2018 -0800
+
+    clean up zcu minimistakes
+
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	utilities/tid.py
 ```
 
 Argon commit
@@ -187,4 +194,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-09_12-50-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 42037 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
+Creation Time- 2018-01-09_17-17-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 4e4b8 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
