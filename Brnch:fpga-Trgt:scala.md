@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 4 seconds
+Time elapsed: 37 minutes, 23 seconds
 
 Flags: --sim
 
@@ -31,7 +31,8 @@ Scala.Unit.FixPtInOutArg: **Pass**
 Scala.Unit.FixPtMem: **Pass**  
 Scala.Unit.FloatBasics: **Pass**  
 Scala.Unit.IndirectLoad: **Pass**  
-Scala.Unit.InOutArg: **Pass**  
+Scala.Unit.InOutArg: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: java.lang.AssertionError: assertion failed: Thou shalt not input -99 to this app  
 Scala.Unit.LaneMaskPar: **Pass**  
 Scala.Unit.LUTTest: **Pass**  
 Scala.Unit.MaskedWrite: **Pass**  
@@ -137,24 +138,33 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 7bd1e8766486462146105da899eeff4e5f10684b
+commit 9859418a340978c4b6033cac26a054cde439663a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 9 12:45:49 2018 -0800
+Date:   Wed Jan 10 13:03:35 2018 -0800
 
-    reinserted regression script since SOMEONE accidentally deleted it (sorry)
+    add assert rules if it is inside the accel, add some more app properties for unaligned transactions
 
-A	bin/regression
+M	apps
+M	argon
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
 ```
 
 Argon commit
 ```
-commit 1aa7430c6218e833d3e135f7045be1a140c9c87b
+commit 858e06b23a8a769381a0bcb3bf88bf307022ec5d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 15:46:20 2018 -0800
+Date:   Wed Jan 10 13:02:16 2018 -0800
 
-    remove antiDepsOf because there is already depsOf
+    update assert inside accel
 
-M	core/src/argon/core/Effects.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenPrint.scala
 ```
 
 Virtualized commit
@@ -170,14 +180,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6d422ff698c480774b5576a7cbc9fca9eea7186b
+commit c1bae90b541a1354ef9241de0c42071988472a92
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 9 09:49:12 2018 -0800
+Date:   Wed Jan 10 13:02:35 2018 -0800
 
-    add zcu support
+    add assert to inoutarg
 
-M	src/MatMults.scala
-M	src/Regression.scala
 M	src/UnitTests.scala
 ```
 
@@ -185,4 +193,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-09_12-48-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 7bd1e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
+Creation Time- 2018-01-10_13-03-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 98594 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- c1bae
