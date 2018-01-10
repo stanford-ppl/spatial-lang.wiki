@@ -1,5 +1,5 @@
 
-Time elapsed: 75 minutes, 1 seconds
+Time elapsed: 99 minutes, 33 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -38,8 +38,7 @@ Chisel.Unit.MaskedWrite: **Pass**
 Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
-Chisel.Unit.MixedIOTest: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Chisel.Unit.MixedIOTest: **Pass**  
 Chisel.Unit.MultiplexedWriteTest: **Pass**  
 Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
@@ -186,4 +185,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-09_12-49-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 7bd1e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
+Creation Time- 2018-01-09_17-21-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 7bd1e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
