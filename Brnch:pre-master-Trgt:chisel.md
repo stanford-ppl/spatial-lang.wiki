@@ -1,6 +1,7 @@
 
-Time elapsed: 0 minutes, 8 seconds
+Time elapsed: 75 minutes, 1 seconds
 
+Flags: --multifile=5 --instrument --synth
 
 Results
 -------
@@ -9,15 +10,117 @@ Results
 
 ### Unit
 
+Chisel.Unit.ArbitraryLambda: **Pass**  
+Chisel.Unit.BasicCondFSM: **Pass**  
+Chisel.Unit.BasicFSM: **Pass**  
+Chisel.Unit.BlockReduce1D: **Pass**  
+Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.Breakpoint: **Pass**  
+Chisel.Unit.BubbledWriteTest: **Pass**  
+Chisel.Unit.ChangingCtrMax: **Pass**  
+Chisel.Unit.CompactingFifo: **Pass**  
+Chisel.Unit.CtrlEnable: **Pass**  
+Chisel.Unit.DeviceMemcpy: **Pass**  
+Chisel.Unit.DiagBanking: **Pass**  
+Chisel.Unit.DotProductFSM: **Pass**  
+Chisel.Unit.FifoLoadSRAMStore: **Pass**  
+Chisel.Unit.FifoLoadStore: **Pass**  
+Chisel.Unit.FifoPushPop: **Pass**  
+Chisel.Unit.FifoStackFSM: **Pass**  
+Chisel.Unit.FixPtInOutArg: **Pass**  
+Chisel.Unit.FixPtMem: **Pass**  
+Chisel.Unit.FloatBasics: **Pass**  
+Chisel.Unit.IndirectLoad: **Pass**  
+Chisel.Unit.InOutArg: **Pass**  
+Chisel.Unit.LaneMaskPar: **Pass**  
+Chisel.Unit.LUTTest: **Pass**  
+Chisel.Unit.MaskedWrite: **Pass**  
+Chisel.Unit.Memcpy2D: **Pass**  
+Chisel.Unit.MemTest1D: **Pass**  
+Chisel.Unit.MemTest2D: **Pass**  
+Chisel.Unit.MixedIOTest: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Chisel.Unit.MultiplexedWriteTest: **Pass**  
+Chisel.Unit.MultiWriteBuffer: **Pass**  
+Chisel.Unit.Niter: **Pass**  
+Chisel.Unit.OHM: **Pass**  
+Chisel.Unit.ParFifoLoad: **Pass**  
+Chisel.Unit.RetimedFifoBranch: **Pass**  
+Chisel.Unit.SequentialWrites: **Pass**  
+Chisel.Unit.SimpleFold: **Pass**  
+Chisel.Unit.SimpleMemReduce: **Pass**  
+Chisel.Unit.SimpleReduce: **Pass**  
+Chisel.Unit.SimpleSequential: **Pass**  
+Chisel.Unit.SimpleTileLoadStore: **Pass**  
+Chisel.Unit.SpecialMath: **Pass**  
+Chisel.Unit.SSV1D: **Pass**  
+Chisel.Unit.SSV2D: **Pass**  
+Chisel.Unit.StackLoadStore: **Pass**  
+Chisel.Unit.StridedLoad: **Pass**  
+Chisel.Unit.Tensor3D: **Pass**  
+Chisel.Unit.Tensor4D: **Pass**  
+Chisel.Unit.Tensor5D: **Pass**  
+Chisel.Unit.UnalignedFifoLoad: **Pass**  
+Chisel.Unit.UnalignedLd: **Pass**  
+Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
+Chisel.Dense.AES: **Pass**  
+Chisel.Dense.BasicBLAS: **Pass**  
+Chisel.Dense.BTC: **Pass**  
+Chisel.Dense.Convolution_FPGA: **Pass**  
+Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Differentiator: **Pass**  
+Chisel.Dense.DotProduct: **Pass**  
+Chisel.Dense.EdgeDetector: **Pass**  
+Chisel.Dense.FFT_Strided: **Pass**  
+Chisel.Dense.FFT_Transpose: **Pass**  
+Chisel.Dense.GDA: **Pass**  
+Chisel.Dense.GEMM_Blocked: **Pass**  
+Chisel.Dense.GEMM_NCubed: **Pass**  
+Chisel.Dense.Gibbs_Ising2D: **Pass**  
+Chisel.Dense.JPEG_Decompress: **Pass**  
+Chisel.Dense.JPEG_Markers: **Pass**  
+Chisel.Dense.Kmeans: **Pass**  
+Chisel.Dense.KMP: **Pass**  
+Chisel.Dense.MatMult_inner: **Pass**  
+Chisel.Dense.MatMult_outer: **Pass**  
+Chisel.Dense.MD_Grid: **Pass**  
+Chisel.Dense.MD_KNN: **Pass**  
+Chisel.Dense.NW: **Pass**  
+Chisel.Dense.OuterProduct: **Pass**  
+Chisel.Dense.SGD_minibatch: **Pass**  
+Chisel.Dense.SGD: **Pass**  
+Chisel.Dense.SHA1: **Pass**  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
+Chisel.Dense.Sobel: **Pass**  
+Chisel.Dense.Sort_Merge: **Pass**  
+Chisel.Dense.Sort_Radix: **Pass**  
+Chisel.Dense.Stencil2D: **Pass**  
+Chisel.Dense.Stencil3D: **Pass**  
+Chisel.Dense.SW: **Pass**  
+Chisel.Dense.SYRK_col: **Pass**  
+Chisel.Dense.TPCHQ6: **Pass**  
+Chisel.Dense.TRSM: **Pass**  
+Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
+Chisel.Sparse.BFS_Bulk: **Pass**  
+Chisel.Sparse.BFS_Queue: **Pass**  
+Chisel.Sparse.GatherStore: **Pass**  
+Chisel.Sparse.PageRank_Bulk: **Pass**  
+Chisel.Sparse.PageRank: **Pass**  
+Chisel.Sparse.ScatterGather: **Pass**  
+Chisel.Sparse.SPMV_CRS: **Pass**  
+Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
+Chisel.Fixme.Backprop: **Pass**  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 
 
 ***
@@ -35,59 +138,13 @@ Results
 
 Spatial commit
 ```
-commit e7b9c0df2fead8d56544b537de7752061b18bb70
-Merge: c33b8ce 2f8f092
+commit 7bd1e8766486462146105da899eeff4e5f10684b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 9 10:54:29 2018 -0800
+Date:   Tue Jan 9 12:45:49 2018 -0800
 
-    Merge remote-tracking branch 'origin/retime' into syncMem
+    reinserted regression script since SOMEONE accidentally deleted it (sorry)
 
-commit 2f8f092928915a7d0ebda69757a6ab93a1c4bed4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 9 10:53:32 2018 -0800
-
-    refactor to make bin directory less cluttered and add zcu reg
-
-M	README.md
-M	apps
-D	bin/aws.sh
-D	bin/aws_scraper.py
-D	bin/clean_backlog.sh
-D	bin/converter.py
-D	bin/ezgit.sh
-D	bin/gspread_key.json.aes-128-cbc
-D	bin/matmult.py
-D	bin/pir_regression.sh
-D	bin/pygsheets_key.json.aes-128-cbc
-D	bin/receive.sh
-D	bin/regression
-D	bin/regression_functions.sh
-D	bin/run_backlog.sh
-D	bin/run_regression.sh
-D	bin/synth_launcher.sh
-D	bin/synth_regression.sh
-D	bin/tid.py
-D	bin/vulture.sh
-D	bin/window.sh
-D	bin/zynq.sh
-D	bin/zynq_scrape.sh
-M	spatial/core/resources/chiselgen/app-level/scripts/report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
-A	utilities/aws_scraper.py
-A	utilities/converter.py
-A	utilities/ezgit.sh
-A	utilities/gspread_key.json.aes-128-cbc
-A	utilities/matmult.py
-A	utilities/pygsheets_key.json.aes-128-cbc
-A	utilities/receive.sh
-A	utilities/regression_functions.sh
-A	utilities/run_regression.sh
-A	utilities/synth_launcher.sh
-A	utilities/synth_regression.sh
-A	utilities/tid.py
-A	utilities/vulture.sh
-A	utilities/window.sh
-A	utilities/zynq_scrape.sh
+A	bin/regression
 ```
 
 Argon commit
@@ -129,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-09_10-54-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- e7b9c | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
+Creation Time- 2018-01-09_12-49-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 7bd1e | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
