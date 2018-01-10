@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 11 seconds
+Time elapsed: 56 minutes, 1 seconds
 
 Flags: --multifile=5 --synth
 
@@ -69,8 +69,7 @@ Chisel.Dense.AES: **Pass**
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -138,13 +137,22 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 4203784c90b5630199ef53fdb59145a7ba2c5a14
+commit 4e4b81fc9329538e3d2f8413085d68cb39864c61
+Merge: 4203784 1b7978a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 9 12:49:56 2018 -0800
+Date:   Tue Jan 9 14:18:06 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga'
 
-M	apps
+commit 1b7978ad0e5c5add493a0aa7b939186f17b32db7
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jan 9 14:17:58 2018 -0800
+
+    clean up zcu minimistakes
+
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	utilities/tid.py
 ```
 
 Argon commit
@@ -186,4 +194,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-09_12-50-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 42037 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
+Creation Time- 2018-01-09_17-17-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 4e4b8 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
