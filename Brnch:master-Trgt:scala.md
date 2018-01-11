@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 0 seconds
+Time elapsed: 12 minutes, 31 seconds
 
 Flags: --sim
 
@@ -137,33 +137,71 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 4e4b81fc9329538e3d2f8413085d68cb39864c61
-Merge: 4203784 1b7978a
+commit c1e5efb3411dddcb55a79aac2e4e4aaac72bdbee
+Merge: 032d531 793dd23
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 9 14:18:06 2018 -0800
+Date:   Thu Jan 11 10:12:24 2018 -0800
 
-    Merge remote-tracking branch 'origin/fpga'
+    Merge remote-tracking branch 'origin/pre-master'
 
-commit 1b7978ad0e5c5add493a0aa7b939186f17b32db7
+commit 793dd238decd4c00c9c4667fe7693fb165f176ca
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 9 14:17:58 2018 -0800
+Date:   Wed Jan 10 19:43:31 2018 -0800
 
-    clean up zcu minimistakes
+    fix python for perf regression and fix inoutarg in scala since it uses an assert now
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	apps
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
 M	utilities/tid.py
+
+commit d7e3c6a5a9897e69283609e3b2e8e7d53982dab7
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jan 10 17:17:49 2018 -0800
+
+    fix minor quoting bugs with assert stuff and make regression delete the properties passing bit vector
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+M	utilities/tid.py
+
+commit e19f29778af1770e4863012cf72ee71434dae5e6
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jan 10 13:31:53 2018 -0800
+
+    fix alignment of debugregs with instrumentation turned on
+
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+
+commit 9859418a340978c4b6033cac26a054cde439663a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jan 10 13:03:35 2018 -0800
+
+    add assert rules if it is inside the accel, add some more app properties for unaligned transactions
+
+M	apps
+M	argon
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
 ```
 
 Argon commit
 ```
-commit 1aa7430c6218e833d3e135f7045be1a140c9c87b
+commit 858e06b23a8a769381a0bcb3bf88bf307022ec5d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 3 15:46:20 2018 -0800
+Date:   Wed Jan 10 13:02:16 2018 -0800
 
-    remove antiDepsOf because there is already depsOf
+    update assert inside accel
 
-M	core/src/argon/core/Effects.scala
+M	core/src/argon/codegen/chiselgen/ChiselGenPrint.scala
 ```
 
 Virtualized commit
@@ -179,14 +217,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 6d422ff698c480774b5576a7cbc9fca9eea7186b
+commit 1b907aecdc123ecee51800ef15a0f41c93e37a93
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 9 09:49:12 2018 -0800
+Date:   Wed Jan 10 19:43:10 2018 -0800
 
-    add zcu support
+    fix scala breaking inoutarg
 
-M	src/MatMults.scala
-M	src/Regression.scala
 M	src/UnitTests.scala
 ```
 
@@ -194,4 +230,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-09_17-17-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 4e4b8 | Argon- 1aa74 | Virtualized- 1a5ad | Spatial-apps- 6d422
+Creation Time- 2018-01-11_10-12-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- c1e5e | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
