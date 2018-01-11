@@ -1,5 +1,5 @@
 
-Time elapsed: 104 minutes, 3 seconds
+Time elapsed: 96 minutes, 21 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -69,8 +69,7 @@ Chisel.Dense.AES: **Pass**
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -186,4 +185,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-10_19-44-30 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 793dd | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
+Creation Time- 2018-01-11_10-12-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 793dd | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
