@@ -1,5 +1,5 @@
 
-Time elapsed: 34 minutes, 33 seconds
+Time elapsed: 33 minutes, 54 seconds
 
 Flags: --sim
 
@@ -31,8 +31,7 @@ Scala.Unit.FixPtInOutArg: **Pass**
 Scala.Unit.FixPtMem: **Pass**  
 Scala.Unit.FloatBasics: **Pass**  
 Scala.Unit.IndirectLoad: **Pass**  
-Scala.Unit.InOutArg: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: java.lang.AssertionError: assertion failed: Thou shalt not input -99 to this app  
+Scala.Unit.InOutArg: **Pass**  
 Scala.Unit.LaneMaskPar: **Pass**  
 Scala.Unit.LUTTest: **Pass**  
 Scala.Unit.MaskedWrite: **Pass**  
@@ -138,15 +137,14 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit d7e3c6a5a9897e69283609e3b2e8e7d53982dab7
+commit 793dd238decd4c00c9c4667fe7693fb165f176ca
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 17:17:49 2018 -0800
+Date:   Wed Jan 10 19:43:31 2018 -0800
 
-    fix minor quoting bugs with assert stuff and make regression delete the properties passing bit vector
+    fix python for perf regression and fix inoutarg in scala since it uses an assert now
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+M	apps
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
 M	utilities/tid.py
 ```
 
@@ -174,11 +172,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c1bae90b541a1354ef9241de0c42071988472a92
+commit 1b907aecdc123ecee51800ef15a0f41c93e37a93
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 13:02:35 2018 -0800
+Date:   Wed Jan 10 19:43:10 2018 -0800
 
-    add assert to inoutarg
+    fix scala breaking inoutarg
 
 M	src/UnitTests.scala
 ```
@@ -187,4 +185,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-10_17-17-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- d7e3c | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- c1bae
+Creation Time- 2018-01-10_19-43-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 793dd | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
