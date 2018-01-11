@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 6 seconds
+Time elapsed: 33 minutes, 41 seconds
 
 Flags: --sim
 
@@ -38,9 +38,7 @@ Scala.Unit.LUTTest: **Pass**
 Scala.Unit.MaskedWrite: **Pass**  
 Scala.Unit.Memcpy2D: **Pass**  
 Scala.Unit.MemTest1D: **Pass**  
-Scala.Unit.MemTest2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-develop.2018-01-10_14-03-20.scala.all/spatial-lang/logs/Scala/Unit/MemTest2D/make.log  
+Scala.Unit.MemTest2D: **Pass**  
 Scala.Unit.MixedIOTest: **Pass**  
 Scala.Unit.MultiplexedWriteTest: **Pass**  
 Scala.Unit.MultiWriteBuffer: **Pass**  
@@ -140,15 +138,16 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit e19f29778af1770e4863012cf72ee71434dae5e6
+commit d7e3c6a5a9897e69283609e3b2e8e7d53982dab7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 13:31:53 2018 -0800
+Date:   Wed Jan 10 17:17:49 2018 -0800
 
-    fix alignment of debugregs with instrumentation turned on
+    fix minor quoting bugs with assert stuff and make regression delete the properties passing bit vector
 
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+M	utilities/tid.py
 ```
 
 Argon commit
@@ -188,4 +187,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-10_14-03-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- e19f2 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- c1bae
+Creation Time- 2018-01-10_17-18-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- d7e3c | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- c1bae
