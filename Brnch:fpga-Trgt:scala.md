@@ -1,5 +1,5 @@
 
-Time elapsed: 37 minutes, 23 seconds
+Time elapsed: 34 minutes, 33 seconds
 
 Flags: --sim
 
@@ -138,22 +138,16 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 9859418a340978c4b6033cac26a054cde439663a
+commit d7e3c6a5a9897e69283609e3b2e8e7d53982dab7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 13:03:35 2018 -0800
+Date:   Wed Jan 10 17:17:49 2018 -0800
 
-    add assert rules if it is inside the accel, add some more app properties for unaligned transactions
+    fix minor quoting bugs with assert stuff and make regression delete the properties passing bit vector
 
-M	apps
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
+M	utilities/tid.py
 ```
 
 Argon commit
@@ -193,4 +187,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-10_13-03-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 98594 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- c1bae
+Creation Time- 2018-01-10_17-17-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- d7e3c | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- c1bae
