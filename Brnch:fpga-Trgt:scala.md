@@ -1,5 +1,5 @@
 
-Time elapsed: 27 minutes, 29 seconds
+Time elapsed: 12 minutes, 51 seconds
 
 Flags: --sim
 
@@ -137,11 +137,11 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit e78081af103f35be84478290935aa8eb1aebc731
+commit 457fe495ecd655cd06fd54dad0bf79383b08c148
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 11 16:06:27 2018 -0800
+Date:   Thu Jan 11 16:36:38 2018 -0800
 
-    fix zynq arg interface for passing in neg values
+    fix naming of argouts
 
 M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
@@ -183,4 +183,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-11_16-06-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e7808 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
+Creation Time- 2018-01-11_16-36-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 457fe | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
