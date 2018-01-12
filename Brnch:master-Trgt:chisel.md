@@ -1,5 +1,5 @@
 
-Time elapsed: 57 minutes, 15 seconds
+Time elapsed: 58 minutes, 24 seconds
 
 Flags: --multifile=5 --synth
 
@@ -216,4 +216,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-11_18-56-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 4d3e1 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 63340
+Creation Time- 2018-01-12_10-14-27 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 4d3e1 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 63340
