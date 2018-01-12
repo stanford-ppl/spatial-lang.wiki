@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 25 seconds
+Time elapsed: 53 minutes, 57 seconds
 
 Flags: --sim
 
@@ -83,7 +83,8 @@ Scala.Dense.JPEG_Decompress: **Pass**
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
-Scala.Dense.MatMult_inner: **Pass**  
+Scala.Dense.MatMult_inner: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
 Scala.Dense.MD_KNN: **Pass**  
@@ -92,7 +93,7 @@ Scala.Dense.OuterProduct: **Pass**
 Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SGD: **Pass**  
 Scala.Dense.SHA1: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /home/mattfel/regression/testdir-master.2018-01-11_18-56-41.scala.all/spatial-lang/apps/data/crypto/sha_txt.csv (No such file or directory)  
+↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /home/mattfel/regression/testdir-master.2018-01-12_10-14-27.scala.all/spatial-lang/apps/data/crypto/sha_txt.csv (No such file or directory)  
 Scala.Dense.SimpleRowStridedConv: **Pass**  
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
@@ -216,4 +217,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-11_18-56-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 4d3e1 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 63340
+Creation Time- 2018-01-12_10-14-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 4d3e1 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 63340
