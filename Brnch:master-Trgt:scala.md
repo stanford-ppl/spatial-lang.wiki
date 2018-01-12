@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 57 seconds
+Time elapsed: 26 minutes, 43 seconds
 
 Flags: --sim
 
@@ -83,8 +83,7 @@ Scala.Dense.JPEG_Decompress: **Pass**
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
-Scala.Dense.MatMult_inner: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
 Scala.Dense.MD_KNN: **Pass**  
@@ -92,8 +91,7 @@ Scala.Dense.NW: **Pass**
 Scala.Dense.OuterProduct: **Pass**  
 Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SGD: **Pass**  
-Scala.Dense.SHA1: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /home/mattfel/regression/testdir-master.2018-01-12_10-14-27.scala.all/spatial-lang/apps/data/crypto/sha_txt.csv (No such file or directory)  
+Scala.Dense.SHA1: **Pass**  
 Scala.Dense.SimpleRowStridedConv: **Pass**  
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
@@ -139,44 +137,20 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 4d3e160fe860974c73ff32f3995395ded5f002fe
-Merge: c1e5efb e557d31
+commit a8031c95d8191e6291e9c12b5cdad1dd8fbcfd1e
+Merge: 4d3e160 60ec043
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 11 18:56:35 2018 -0800
+Date:   Fri Jan 12 12:02:48 2018 -0800
 
-    Merge remote-tracking branch 'origin/pre-master'
+    Merge remote-tracking branch 'origin/fpga'
 
-commit e557d311ea66be76a76a2d9f9c28cbb5f4483974
+commit 60ec04385a1dbbfb56fddc4e30552d071572c815
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 11 18:55:46 2018 -0800
+Date:   Fri Jan 12 10:15:49 2018 -0800
 
-    move some apps resources
+    aodd resources to apps
 
 M	apps
-
-commit 457fe495ecd655cd06fd54dad0bf79383b08c148
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 11 16:36:38 2018 -0800
-
-    fix naming of argouts
-
-M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
-
-commit 1116f9c9cd08e6809d1461fcf252dad70f6ba027
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 11 16:28:21 2018 -0800
-
-    add flow to aws shift reg
-
-M	spatial/core/resources/chiselgen/template-level/fringeAWS/RetimeShiftRegister.sv
-
-commit e78081af103f35be84478290935aa8eb1aebc731
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 11 16:06:27 2018 -0800
-
-    fix zynq arg interface for passing in neg values
-
-M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
@@ -203,18 +177,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 63340eb618bc6a227fc806e615758e229fb0aa9a
+commit a570480b3482fa7c1f8a067b770a48b5b9e4e440
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 11 18:55:26 2018 -0800
+Date:   Fri Jan 12 10:15:37 2018 -0800
 
-    move chstone files to local
+    add files
 
-M	src/CHStone.scala
-M	src/UnitTests.scala
+A	data/crypto/sha_txt.csv
+A	data/mpeg/mpeg2_inRdBfr.csv
+A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-12_10-14-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 4d3e1 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 63340
+Creation Time- 2018-01-12_12-02-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- a8031 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- a5704
