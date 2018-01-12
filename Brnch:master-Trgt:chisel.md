@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 11 seconds
+Time elapsed: 57 minutes, 15 seconds
 
 Flags: --multifile=5 --synth
 
@@ -88,11 +88,11 @@ Chisel.Dense.MatMult_outer: **Pass**
 Chisel.Dense.MD_Grid: **Pass**  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
-Chisel.Dense.SHA1: **Pass**  
+Chisel.Dense.SHA1: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: TopHost.cpp:36: void Application(int, std::vector<std::basic_string<char> >*): Assertion \`x14432_file.good() && "File filename does not exist"' failed.  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
@@ -138,60 +138,44 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit c1e5efb3411dddcb55a79aac2e4e4aaac72bdbee
-Merge: 032d531 793dd23
+commit 4d3e160fe860974c73ff32f3995395ded5f002fe
+Merge: c1e5efb e557d31
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 11 10:12:24 2018 -0800
+Date:   Thu Jan 11 18:56:35 2018 -0800
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 793dd238decd4c00c9c4667fe7693fb165f176ca
+commit e557d311ea66be76a76a2d9f9c28cbb5f4483974
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 19:43:31 2018 -0800
+Date:   Thu Jan 11 18:55:46 2018 -0800
 
-    fix python for perf regression and fix inoutarg in scala since it uses an assert now
+    move some apps resources
 
 M	apps
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	utilities/tid.py
 
-commit d7e3c6a5a9897e69283609e3b2e8e7d53982dab7
+commit 457fe495ecd655cd06fd54dad0bf79383b08c148
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 17:17:49 2018 -0800
+Date:   Thu Jan 11 16:36:38 2018 -0800
 
-    fix minor quoting bugs with assert stuff and make regression delete the properties passing bit vector
+    fix naming of argouts
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-M	utilities/tid.py
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 
-commit e19f29778af1770e4863012cf72ee71434dae5e6
+commit 1116f9c9cd08e6809d1461fcf252dad70f6ba027
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 13:31:53 2018 -0800
+Date:   Thu Jan 11 16:28:21 2018 -0800
 
-    fix alignment of debugregs with instrumentation turned on
+    add flow to aws shift reg
 
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+M	spatial/core/resources/chiselgen/template-level/fringeAWS/RetimeShiftRegister.sv
 
-commit 9859418a340978c4b6033cac26a054cde439663a
+commit e78081af103f35be84478290935aa8eb1aebc731
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 13:03:35 2018 -0800
+Date:   Thu Jan 11 16:06:27 2018 -0800
 
-    add assert rules if it is inside the accel, add some more app properties for unaligned transactions
+    fix zynq arg interface for passing in neg values
 
-M	apps
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenDebugging.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
@@ -218,12 +202,13 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 1b907aecdc123ecee51800ef15a0f41c93e37a93
+commit 63340eb618bc6a227fc806e615758e229fb0aa9a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 19:43:10 2018 -0800
+Date:   Thu Jan 11 18:55:26 2018 -0800
 
-    fix scala breaking inoutarg
+    move chstone files to local
 
+M	src/CHStone.scala
 M	src/UnitTests.scala
 ```
 
@@ -231,4 +216,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-11_10-12-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- c1e5e | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
+Creation Time- 2018-01-11_18-56-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 4d3e1 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 63340
