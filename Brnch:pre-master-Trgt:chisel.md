@@ -1,5 +1,5 @@
 
-Time elapsed: 90 minutes, 41 seconds
+Time elapsed: 104 minutes, 48 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -10,128 +10,68 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/ArbitraryLambda/make.log  
+Chisel.Unit.ArbitraryLambda: **Pass**  
 Chisel.Unit.BasicCondFSM: **Pass**  
-Chisel.Unit.BasicFSM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/BasicFSM/make.log  
+Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
-Chisel.Unit.BlockReduce2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/BlockReduce2D/make.log  
-Chisel.Unit.Breakpoint: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/Breakpoint/make.log  
+Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.Breakpoint: **Pass**  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/DiagBanking/make.log  
-Chisel.Unit.DotProductFSM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/DotProductFSM/make.log  
+Chisel.Unit.DiagBanking: **Pass**  
+Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
-Chisel.Unit.FifoPushPop: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/FifoPushPop/make.log  
-Chisel.Unit.FifoStackFSM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/FifoStackFSM/make.log  
-Chisel.Unit.FixPtInOutArg: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtInOutArg/make.log  
+Chisel.Unit.FifoPushPop: **Pass**  
+Chisel.Unit.FifoStackFSM: **Pass**  
+Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
-Chisel.Unit.FloatBasics: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/FloatBasics/make.log  
+Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.IndirectLoad: **Pass**  
-Chisel.Unit.InOutArg: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/InOutArg/make.log  
-Chisel.Unit.LaneMaskPar: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/LaneMaskPar/make.log  
-Chisel.Unit.LUTTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/LUTTest/make.log  
+Chisel.Unit.InOutArg: **Pass**  
+Chisel.Unit.LaneMaskPar: **Pass**  
+Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
-Chisel.Unit.MemTest1D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/MemTest1D/make.log  
-Chisel.Unit.MemTest2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/MemTest2D/make.log  
-Chisel.Unit.MixedIOTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/MixedIOTest/make.log  
+Chisel.Unit.MemTest1D: **Pass**  
+Chisel.Unit.MemTest2D: **Pass**  
+Chisel.Unit.MixedIOTest: **Pass**  
 Chisel.Unit.MultiplexedWriteTest: **Pass**  
 Chisel.Unit.MultiWriteBuffer: **Pass**  
-Chisel.Unit.Niter: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/Niter/make.log  
+Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
-Chisel.Unit.ParFifoLoad: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/ParFifoLoad/make.log  
-Chisel.Unit.RetimedFifoBranch: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/RetimedFifoBranch/make.log  
+Chisel.Unit.ParFifoLoad: **Pass**  
+Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
-Chisel.Unit.SimpleFold: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleFold/make.log  
+Chisel.Unit.SimpleFold: **Pass**  
 Chisel.Unit.SimpleMemReduce: **Pass**  
-Chisel.Unit.SimpleReduce: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleReduce/make.log  
-Chisel.Unit.SimpleSequential: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleSequential/make.log  
+Chisel.Unit.SimpleReduce: **Pass**  
+Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
-Chisel.Unit.SpecialMath: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/SpecialMath/make.log  
-Chisel.Unit.SSV1D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/SSV1D/make.log  
-Chisel.Unit.SSV2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/SSV2D/make.log  
+Chisel.Unit.SpecialMath: **Pass**  
+Chisel.Unit.SSV1D: **Pass**  
+Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: **Pass**  
 Chisel.Unit.Tensor4D: **Pass**  
 Chisel.Unit.Tensor5D: **Pass**  
-Chisel.Unit.UnalignedFifoLoad: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedFifoLoad/make.log  
-Chisel.Unit.UnalignedLd: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedLd/make.log  
-Chisel.Unit.UniqueParallelLoad: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Unit/UniqueParallelLoad/make.log  
+Chisel.Unit.UnalignedFifoLoad: **Pass**  
+Chisel.Unit.UnalignedLd: **Pass**  
+Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
 Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BasicBLAS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Dense/BasicBLAS/make.log  
+Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
-Chisel.Dense.DotProduct: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Dense/DotProduct/make.log  
+Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
@@ -139,16 +79,10 @@ Chisel.Dense.GDA: **Pass**
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.JPEG_Decompress: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
-Chisel.Dense.JPEG_Markers: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Markers/make.log  
+Chisel.Dense.JPEG_Decompress: **Pass**  
+Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/make.log  
+Chisel.Dense.KMP: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
@@ -166,9 +100,7 @@ Chisel.Dense.Stencil2D: **Pass**
 Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
-Chisel.Dense.TPCHQ6: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-pre-master.2018-01-11_16-07-31.chisel.all/spatial-lang/logs/Chisel/Dense/TPCHQ6/make.log  
+Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: **Pass**  
 
@@ -205,11 +137,11 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit e78081af103f35be84478290935aa8eb1aebc731
+commit 457fe495ecd655cd06fd54dad0bf79383b08c148
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 11 16:06:27 2018 -0800
+Date:   Thu Jan 11 16:36:38 2018 -0800
 
-    fix zynq arg interface for passing in neg values
+    fix naming of argouts
 
 M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
@@ -251,4 +183,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-11_16-07-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- e7808 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
+Creation Time- 2018-01-11_16-37-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 457fe | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
