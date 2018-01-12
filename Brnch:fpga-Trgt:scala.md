@@ -1,5 +1,5 @@
 
-Time elapsed: 33 minutes, 54 seconds
+Time elapsed: 27 minutes, 29 seconds
 
 Flags: --sim
 
@@ -137,15 +137,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 793dd238decd4c00c9c4667fe7693fb165f176ca
+commit e78081af103f35be84478290935aa8eb1aebc731
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 19:43:31 2018 -0800
+Date:   Thu Jan 11 16:06:27 2018 -0800
 
-    fix python for perf regression and fix inoutarg in scala since it uses an assert now
+    fix zynq arg interface for passing in neg values
 
-M	apps
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	utilities/tid.py
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
@@ -185,4 +183,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-10_19-43-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 793dd | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
+Creation Time- 2018-01-11_16-06-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e7808 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
