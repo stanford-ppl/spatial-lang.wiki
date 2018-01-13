@@ -1,5 +1,5 @@
 
-Time elapsed: 7 minutes, 18 seconds
+Time elapsed: 6 minutes, 19 seconds
 
 Flags: --sim
 
@@ -14,50 +14,53 @@ Results
 ### Dense
 
 Scala.Dense.AES: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.Convolution_FPGA: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.FFT_Strided: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.GDA: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.Gibbs_Ising2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.Kmeans: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.KMP: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+Scala.Dense.MatMult_outer: Fail [Spatial Compile]  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.MD_KNN: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.NW: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.SGD: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.SGD_minibatch: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.Sort_Merge: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.Stencil2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.Stencil3D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Scala.Dense.TPCHQ6: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-12_23-41-57.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-13_09-58-15.scala.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 
 ### Sparse
 
@@ -78,13 +81,13 @@ Scala.Dense.TPCHQ6: Fail [Spatial Compile]
 
 Spatial commit
 ```
-commit 89d8720ef50d731ae0d04b1856501ecc15e84262
+commit 662c26a43348f38070017f817b04d6fa0c06de2c
 Author: Matthew <mattfel@stanford.edu>
-Date:   Fri Jan 12 23:41:54 2018 -0800
+Date:   Sat Jan 13 09:58:11 2018 -0800
 
-    update apps, not sure what changed
+    fix calculation of physical mems in sram since banking scheme may not have same dims as mem
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
 ```
 
 Argon commit
@@ -133,4 +136,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-12_23-41-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 89d87 | Argon- 9518b | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-13_09-58-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 662c2 | Argon- 9518b | Virtualized- 1a5ad | Spatial-apps- a5704
