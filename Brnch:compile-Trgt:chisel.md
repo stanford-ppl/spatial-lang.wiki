@@ -1,5 +1,5 @@
 
-Time elapsed: 4 minutes, 53 seconds
+Time elapsed: 4 minutes, 46 seconds
 
 Flags: --multifile=5 --synth
 
@@ -14,56 +14,56 @@ Results
 ### Dense
 
 Chisel.Dense.AES: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.Convolution_FPGA: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.FFT_Strided: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.GDA: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.Gibbs_Ising2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.Kmeans: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.KMP: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.MatMult_inner: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.MatMult_outer: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.MD_KNN: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.NW: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.SGD: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.SGD_minibatch: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.Sort_Merge: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.Stencil2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.Stencil3D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 Chisel.Dense.TPCHQ6: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_09-39-59.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;Cause: java.io.IOException: Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot run program "./emptiness" (in directory "/home/mattfel/regression/testdir-compile.2018-01-14_10-28-56.chisel.all/spatial-lang/isl-bin"): error=2, No such file or directory  
 
 ### Sparse
 
@@ -137,4 +137,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-14_09-39-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 8a9ec | Argon- 5d5b2 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-14_10-28-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 8a9ec | Argon- 5d5b2 | Virtualized- 1a5ad | Spatial-apps- a5704
