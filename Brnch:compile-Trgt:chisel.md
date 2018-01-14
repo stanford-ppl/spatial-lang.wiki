@@ -1,5 +1,5 @@
 
-Time elapsed: 6 minutes, 30 seconds
+Time elapsed: 6 minutes, 41 seconds
 
 Flags: --multifile=5 --synth
 
@@ -82,4 +82,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-14_11-12-27 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 67420 | Argon- 5d5b2 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-14_15-19-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 67420 | Argon- 5d5b2 | Virtualized- 1a5ad | Spatial-apps- a5704
