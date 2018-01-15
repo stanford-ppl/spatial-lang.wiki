@@ -1,5 +1,5 @@
 
-Time elapsed: 7 minutes, 52 seconds
+Time elapsed: 8 minutes, 45 seconds
 
 Flags: --multifile=5 --synth
 
@@ -33,20 +33,14 @@ Results
 
 Spatial commit
 ```
-commit f26333ca27cdbd0d68898a1f70bae7f2fb6c453e
+commit 2b2fc96841991e78eda874808ac798a82c1adff4
 Author: Matthew <mattfel@stanford.edu>
-Date:   Sun Jan 14 19:50:31 2018 -0800
+Date:   Sun Jan 14 23:45:34 2018 -0800
 
-    sram and stream codegen added. scala and chisel seem to match each other at least
+    fix fifo and filo ops
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
-M	spatial/core/src/spatial/transform/unrolling/ControllerUnrolling.scala
-M	utilities/regression_functions.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
 ```
 
 Argon commit
@@ -88,4 +82,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-14_19-50-37 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- f2633 | Argon- 5d5b2 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-15_10-42-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 2b2fc | Argon- 5d5b2 | Virtualized- 1a5ad | Spatial-apps- a5704
