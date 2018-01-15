@@ -1,5 +1,5 @@
 
-Time elapsed: 8 minutes, 25 seconds
+Time elapsed: 7 minutes, 49 seconds
 
 Flags: --sim
 
@@ -33,14 +33,14 @@ Results
 
 Spatial commit
 ```
-commit 2b2fc96841991e78eda874808ac798a82c1adff4
+commit 6c34b811cd42e1674734b6653a92b6533774dc26
 Author: Matthew <mattfel@stanford.edu>
-Date:   Sun Jan 14 23:45:34 2018 -0800
+Date:   Mon Jan 15 12:06:26 2018 -0800
 
-    fix fifo and filo ops
+    convert regular exception to spatial exception
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFIFO.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFILO.scala
+M	spatial/core/src/spatial/SpatialExceptions.scala
+M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
 ```
 
 Argon commit
@@ -82,4 +82,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-15_10-42-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 2b2fc | Argon- 5d5b2 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-15_12-06-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 6c34b | Argon- 5d5b2 | Virtualized- 1a5ad | Spatial-apps- a5704
