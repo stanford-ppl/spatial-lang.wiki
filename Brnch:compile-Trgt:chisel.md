@@ -1,5 +1,5 @@
 
-Time elapsed: 6 minutes, 41 seconds
+Time elapsed: 7 minutes, 52 seconds
 
 Flags: --multifile=5 --synth
 
@@ -33,13 +33,19 @@ Results
 
 Spatial commit
 ```
-commit 674207ad731614b129cdbde8bcea7371e79ee51f
+commit f26333ca27cdbd0d68898a1f70bae7f2fb6c453e
 Author: Matthew <mattfel@stanford.edu>
-Date:   Sun Jan 14 11:03:59 2018 -0800
+Date:   Sun Jan 14 19:50:31 2018 -0800
 
-    fix regression compile so it makes emptiness and fix templates failure
+    sram and stream codegen added. scala and chisel seem to match each other at least
 
-M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/metadata/SpatialMetadata.scala
+M	spatial/core/src/spatial/transform/unrolling/ControllerUnrolling.scala
 M	utilities/regression_functions.sh
 ```
 
@@ -82,4 +88,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-14_15-19-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 67420 | Argon- 5d5b2 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-14_19-50-37 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- f2633 | Argon- 5d5b2 | Virtualized- 1a5ad | Spatial-apps- a5704
