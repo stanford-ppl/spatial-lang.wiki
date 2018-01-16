@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 39 seconds
+Time elapsed: 18 minutes, 49 seconds
 
 Flags: --sim
 
@@ -81,8 +81,7 @@ Scala.Dense.GEMM_NCubed: **Pass**
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
@@ -138,16 +137,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit e598791719cc4b35aaa3b911aa0144aadcb509af
+commit 18e3f67a2a435e8e33b00933fd5263bb3669f960
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 15:34:13 2018 -0800
+Date:   Mon Jan 15 17:03:47 2018 -0800
 
-     add --help and -h printer to scala and chisel backends
+    make file missing assert print filename
 
-M	argon
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialBool.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFltPt.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
 ```
 
 Argon commit
@@ -197,4 +193,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-15_15-37-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- e5987 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-16_11-04-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 18e3f | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
