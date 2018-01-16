@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 21 seconds
+Time elapsed: 12 minutes, 30 seconds
 
 Flags: --sim
 
@@ -86,7 +86,7 @@ Scala.Dense.BasicBLAS: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;&nbsp;&nbsp;6 errors found during Memory Layout Analyzer  
 Scala.Dense.BTC: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_13-46-35.scala.all/spatial-lang/logs/Scala/Dense/BTC/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.scala.all/spatial-lang/logs/Scala/Dense/BTC/make.log  
 Scala.Dense.Convolution_FPGA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: 4 errors found during Memory Layout Analyzer  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;4 errors found during Memory Layout Analyzer  
@@ -100,7 +100,7 @@ Scala.Dense.EdgeDetector: **Pass**
 Scala.Dense.FFT_Strided: **Pass**  
 Scala.Dense.FFT_Transpose: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_13-46-35.scala.all/spatial-lang/logs/Scala/Dense/FFT_Transpose/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.scala.all/spatial-lang/logs/Scala/Dense/FFT_Transpose/make.log  
 Scala.Dense.GDA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Could not bank all x1042 reads with writes  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x1042 reads with writes  
@@ -136,7 +136,7 @@ Scala.Dense.SGD: Fail [Spatial Compile]
 Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SHA1: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_13-46-35.scala.all/spatial-lang/logs/Scala/Dense/SHA1/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.scala.all/spatial-lang/logs/Scala/Dense/SHA1/make.log  
 Scala.Dense.SimpleRowStridedConv: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.IndexOutOfBoundsException: 1  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;1  
@@ -145,7 +145,8 @@ Scala.Dense.Sobel: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;&nbsp;&nbsp;4 errors found during Memory Layout Analyzer  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
-Scala.Dense.Stencil2D: **Pass**  
+Scala.Dense.Stencil2D: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.Stencil3D: Indeterminate  
 ↳&nbsp;&nbsp;Cause: Application did not report validation result.  
 Scala.Dense.SW: **Pass**  
@@ -527,4 +528,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-16_13-46-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 58ace | Argon- f73fe | Virtualized- 1a5ad | Spatial-apps- f140f
+Creation Time- 2018-01-16_14-51-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 58ace | Argon- f73fe | Virtualized- 1a5ad | Spatial-apps- f140f
