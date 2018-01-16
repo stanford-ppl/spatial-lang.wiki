@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 30 seconds
+Time elapsed: 26 minutes, 9 seconds
 
 Flags: --multifile=5 --synth
 
@@ -10,38 +10,22 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/ArbitraryLambda/make.log  
-Chisel.Unit.BasicCondFSM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/BasicCondFSM/make.log  
-Chisel.Unit.BasicFSM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/BasicFSM/make.log  
+Chisel.Unit.ArbitraryLambda: **Pass**  
+Chisel.Unit.BasicCondFSM: **Pass**  
+Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Unit.BlockReduce2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/BlockReduce2D/make.log  
-Chisel.Unit.Breakpoint: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/Breakpoint/make.log  
+Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.Breakpoint: **Pass**  
 Chisel.Unit.BubbledWriteTest: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/BubbledWriteTest/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_15-24-39.chisel.all/spatial-lang/logs/Chisel/Unit/BubbledWriteTest/make.log  
 Chisel.Unit.ChangingCtrMax: **Pass**  
-Chisel.Unit.CompactingFifo: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/CompactingFifo/make.log  
-Chisel.Unit.CtrlEnable: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/CtrlEnable/make.log  
+Chisel.Unit.CompactingFifo: **Pass**  
+Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
 Chisel.Unit.DiagBanking: **Pass**  
-Chisel.Unit.DotProductFSM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/DotProductFSM/make.log  
+Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
@@ -54,13 +38,10 @@ Chisel.Unit.FixPtMem: Fail [Validation]
 Chisel.Unit.FloatBasics: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: scala.MatchError: FltPt[_24,_8] (of class argon.nodes.FltPtType)  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;FltPt[_24,_8] (of class argon.nodes.FltPtType)  
-Chisel.Unit.IndirectLoad: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/IndirectLoad/make.log  
+Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
-Chisel.Unit.LaneMaskPar: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/LaneMaskPar/make.log  
+Chisel.Unit.LaneMaskPar: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.LUTTest: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x602 during mirroring!  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x602 during mirroring!  
@@ -70,24 +51,15 @@ Chisel.Unit.MaskedWrite: Fail [Spatial Compile]
 Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
-Chisel.Unit.MixedIOTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/MixedIOTest/make.log  
-Chisel.Unit.MultiplexedWriteTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/MultiplexedWriteTest/make.log  
+Chisel.Unit.MixedIOTest: **Pass**  
+Chisel.Unit.MultiplexedWriteTest: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.MultiWriteBuffer: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Unit.Niter: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/Niter/make.log  
-Chisel.Unit.OHM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/OHM/make.log  
+Chisel.Unit.Niter: **Pass**  
+Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
-Chisel.Unit.RetimedFifoBranch: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/RetimedFifoBranch/make.log  
+Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
@@ -114,12 +86,9 @@ Chisel.Unit.Tensor4D: Fail [Spatial Compile]
 Chisel.Unit.Tensor5D: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: spatial.UndefinedChildException: Internal exception #1008: Parent (x4252,-1) does not appear to contain (x4072,(x4252,-1)) while running childContaining  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Internal exception #1008: Parent (x4252,-1) does not appear to contain (x4072,(x4252,-1)) while running childContaining  
-Chisel.Unit.UnalignedFifoLoad: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedFifoLoad/make.log  
-Chisel.Unit.UnalignedLd: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedLd/make.log  
+Chisel.Unit.UnalignedFifoLoad: **Pass**  
+Chisel.Unit.UnalignedLd: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
@@ -139,14 +108,12 @@ Chisel.Dense.Convolution_FPGA: Fail [Spatial Compile]
 Chisel.Dense.Convolutions: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: 22 errors found during Memory Layout Analyzer  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;22 errors found during Memory Layout Analyzer  
-Chisel.Dense.Differentiator: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Dense/Differentiator/make.log  
+Chisel.Dense.Differentiator: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.DotProduct: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.EdgeDetector: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Dense/EdgeDetector/make.log  
+Chisel.Dense.EdgeDetector: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.FFT_Strided: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x5611 not yet handled in partial retiming  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x5611 not yet handled in partial retiming  
@@ -166,7 +133,7 @@ Chisel.Dense.Gibbs_Ising2D: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x1361 reads with writes  
 Chisel.Dense.JPEG_Decompress: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_15-24-39.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
 Chisel.Dense.JPEG_Markers: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x12338 during mirroring!  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x12338 during mirroring!  
@@ -175,19 +142,18 @@ Chisel.Dense.Kmeans: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
 Chisel.Dense.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_15-24-39.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/make.log  
 Chisel.Dense.MatMult_inner: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: (x1760,1)  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: (x1760,1)  
 Chisel.Dense.MatMult_outer: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Dense/MatMult_outer/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_15-24-39.chisel.all/spatial-lang/logs/Chisel/Dense/MatMult_outer/make.log  
 Chisel.Dense.MD_Grid: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: 3 errors found during Buffer Analyzer  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;3 errors found during Buffer Analyzer  
-Chisel.Dense.MD_KNN: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Dense/MD_KNN/make.log  
+Chisel.Dense.MD_KNN: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.NW: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x13671 not yet handled in partial retiming  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x13671 not yet handled in partial retiming  
@@ -205,12 +171,8 @@ Chisel.Dense.SimpleRowStridedConv: Fail [Spatial Compile]
 Chisel.Dense.Sobel: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: 4 errors found during Memory Layout Analyzer  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;4 errors found during Memory Layout Analyzer  
-Chisel.Dense.Sort_Merge: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Merge/make.log  
-Chisel.Dense.Sort_Radix: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Radix/make.log  
+Chisel.Dense.Sort_Merge: **Pass**  
+Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Unimplemented - BankedLineBufferEnq  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Unimplemented - BankedLineBufferEnq  
@@ -220,32 +182,22 @@ Chisel.Dense.Stencil3D: Fail [Spatial Compile]
 Chisel.Dense.SW: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x14153 not yet handled in partial retiming  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x14153 not yet handled in partial retiming  
-Chisel.Dense.SYRK_col: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Dense/SYRK_col/make.log  
+Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.TRSM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Dense/TRSM/make.log  
-Chisel.Dense.Viterbi: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/make.log  
+Chisel.Dense.TRSM: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
-Chisel.Sparse.BFS_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Sparse/BFS_Bulk/make.log  
-Chisel.Sparse.BFS_Queue: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Sparse/BFS_Queue/make.log  
+Chisel.Sparse.BFS_Bulk: **Pass**  
+Chisel.Sparse.BFS_Queue: **Pass**  
 Chisel.Sparse.GatherStore: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.UnsupportedOperationException: empty.min  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;empty.min  
-Chisel.Sparse.PageRank_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.chisel.all/spatial-lang/logs/Chisel/Sparse/PageRank_Bulk/make.log  
+Chisel.Sparse.PageRank_Bulk: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Sparse.PageRank: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Memory x10393, port Seq(0,1) had no read top controllers  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Memory x10393, port Seq(0,1) had no read top controllers  
@@ -284,73 +236,26 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Spatial Compile]
 
 Spatial commit
 ```
-commit 58ace2c17cd7240d3ebc83023824595f5b7702e1
-Merge: b94d715 a31fbd6
+commit 977a42f613501df1a9329c077c15da194646df3d
 Author: Matthew <mattfel@stanford.edu>
-Date:   Tue Jan 16 13:46:30 2018 -0800
+Date:   Tue Jan 16 15:24:34 2018 -0800
 
-    fix accum reset signal and add compile to pygsheets tracking
-
-commit a31fbd629c9f5e5f1c1419757bab2a1ab33d4629
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 16 11:28:33 2018 -0800
-
-    make instrument.sh safer by checking for null sym
-
-M	spatial/core/resources/chiselgen/app-level/scripts/instrument.sh
-
-commit 7951a20342729406ba68f9152dba31c8a3acf5a1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 17:24:42 2018 -0800
-
-    move packet to trash before sleeping in regression
-
-M	utilities/regression_functions.sh
-
-commit 18e3f67a2a435e8e33b00933fd5263bb3669f960
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 17:03:47 2018 -0800
-
-    make file missing assert print filename
-
-M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
-
-commit e598791719cc4b35aaa3b911aa0144aadcb509af
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 15:34:13 2018 -0800
-
-     add --help and -h printer to scala and chisel backends
+    fix compiling for regfile ops and fix init reg value quoting with rawquote
 
 M	argon
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialBool.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFltPt.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
 ```
-commit f73fefc22a64c978681086cfc71244dbe9f4dc2d
-Merge: 57ab582 cf072df
+commit cbbd2789f7fa6aa4d34268feca606121cde94259
 Author: Matthew <mattfel@stanford.edu>
-Date:   Tue Jan 16 13:04:58 2018 -0800
+Date:   Tue Jan 16 15:24:12 2018 -0800
 
-    Merge remote-tracking branch 'origin/develop' into compile
-
-commit cf072df7581d313587b93f1bd8ee21d1e8bc8860
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 15:32:43 2018 -0800
-
-    add --help and -h to all apps
+    fix quoting for naming off
 
 M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/cppgen/CppCodegen.scala
-M	core/src/argon/codegen/cppgen/CppFileGen.scala
-M	core/src/argon/codegen/cppgen/CppGenArray.scala
-M	core/src/argon/codegen/cppgen/CppGenBool.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
-M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
-M	core/src/argon/codegen/scalagen/ScalaFileGen.scala
-M	core/src/argon/codegen/scalagen/ScalaGenArray.scala
 ```
 
 Virtualized commit
@@ -616,4 +521,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-16_14-51-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 58ace | Argon- f73fe | Virtualized- 1a5ad | Spatial-apps- f140f
+Creation Time- 2018-01-16_15-24-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 977a4 | Argon- cbbd2 | Virtualized- 1a5ad | Spatial-apps- f140f
