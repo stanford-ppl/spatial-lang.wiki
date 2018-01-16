@@ -1,5 +1,5 @@
 
-Time elapsed: 19 minutes, 50 seconds
+Time elapsed: 17 minutes, 50 seconds
 
 Flags: --sim
 
@@ -86,7 +86,7 @@ Scala.Dense.BasicBLAS: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;&nbsp;&nbsp;6 errors found during Memory Layout Analyzer  
 Scala.Dense.BTC: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_00-01-42.scala.all/spatial-lang/logs/Scala/Dense/BTC/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_12-47-17.scala.all/spatial-lang/logs/Scala/Dense/BTC/make.log  
 Scala.Dense.Convolution_FPGA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: 4 errors found during Memory Layout Analyzer  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;4 errors found during Memory Layout Analyzer  
@@ -100,7 +100,7 @@ Scala.Dense.EdgeDetector: **Pass**
 Scala.Dense.FFT_Strided: **Pass**  
 Scala.Dense.FFT_Transpose: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_00-01-42.scala.all/spatial-lang/logs/Scala/Dense/FFT_Transpose/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_12-47-17.scala.all/spatial-lang/logs/Scala/Dense/FFT_Transpose/make.log  
 Scala.Dense.GDA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Could not bank all x1042 reads with writes  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x1042 reads with writes  
@@ -136,7 +136,7 @@ Scala.Dense.SGD: Fail [Spatial Compile]
 Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SHA1: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_00-01-42.scala.all/spatial-lang/logs/Scala/Dense/SHA1/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_12-47-17.scala.all/spatial-lang/logs/Scala/Dense/SHA1/make.log  
 Scala.Dense.SimpleRowStridedConv: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.IndexOutOfBoundsException: 1  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;1  
@@ -145,7 +145,8 @@ Scala.Dense.Sobel: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;&nbsp;&nbsp;4 errors found during Memory Layout Analyzer  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
-Scala.Dense.Stencil2D: **Pass**  
+Scala.Dense.Stencil2D: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.Stencil3D: Indeterminate  
 ↳&nbsp;&nbsp;Cause: Application did not report validation result.  
 Scala.Dense.SW: **Pass**  
@@ -192,24 +193,27 @@ Scala.Fixme.SPMV_DumbPack: Fail [Spatial Compile]
 
 Spatial commit
 ```
-commit eb62f186a5aea34477e756163f7dcb857eaed9ec
+commit b94d7153f8eabc844b75e10e3f33763be23be50e
 Author: Matthew <mattfel@stanford.edu>
-Date:   Tue Jan 16 00:01:35 2018 -0800
+Date:   Tue Jan 16 12:47:12 2018 -0800
 
-    fix typo from my fat fingers
+    fix tricky case with compression, since mems no longer have duplicate id's appended to them it screws with any signals with the mem in their base stringe
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	argon
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/transform/unrolling/ControllerUnrolling.scala
 ```
 
 Argon commit
 ```
-commit 5d5b2b735339d62c225e605f04e29af6e8f058c1
+commit 57ab5822d5ced0b16478470ec5339cded3e30b5a
 Author: Matthew <mattfel@stanford.edu>
-Date:   Sun Jan 14 09:39:16 2018 -0800
+Date:   Tue Jan 16 12:46:35 2018 -0800
 
-    make type casting error more useful
+    fixed compression on new kind of sram interface bundle
 
-M	core/src/argon/lang/FixPt.scala
+M	core/src/argon/codegen/Codegen.scala
 ```
 
 Virtualized commit
@@ -475,4 +479,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-16_00-01-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- eb62f | Argon- 5d5b2 | Virtualized- 1a5ad | Spatial-apps- f140f
+Creation Time- 2018-01-16_12-47-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- b94d7 | Argon- 57ab5 | Virtualized- 1a5ad | Spatial-apps- f140f
