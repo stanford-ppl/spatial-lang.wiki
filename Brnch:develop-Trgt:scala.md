@@ -1,5 +1,5 @@
 
-Time elapsed: 25 minutes, 26 seconds
+Time elapsed: 22 minutes, 32 seconds
 
 Flags: --sim
 
@@ -137,26 +137,35 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 793dd238decd4c00c9c4667fe7693fb165f176ca
+commit e598791719cc4b35aaa3b911aa0144aadcb509af
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 19:43:31 2018 -0800
+Date:   Mon Jan 15 15:34:13 2018 -0800
 
-    fix python for perf regression and fix inoutarg in scala since it uses an assert now
+     add --help and -h printer to scala and chisel backends
 
-M	apps
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	utilities/tid.py
+M	argon
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialBool.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFltPt.scala
 ```
 
 Argon commit
 ```
-commit 858e06b23a8a769381a0bcb3bf88bf307022ec5d
+commit cf072df7581d313587b93f1bd8ee21d1e8bc8860
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 13:02:16 2018 -0800
+Date:   Mon Jan 15 15:32:43 2018 -0800
 
-    update assert inside accel
+    add --help and -h to all apps
 
-M	core/src/argon/codegen/chiselgen/ChiselGenPrint.scala
+M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/cppgen/CppCodegen.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
+M	core/src/argon/codegen/cppgen/CppGenArray.scala
+M	core/src/argon/codegen/cppgen/CppGenBool.scala
+M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
+M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
+M	core/src/argon/codegen/scalagen/ScalaFileGen.scala
+M	core/src/argon/codegen/scalagen/ScalaGenArray.scala
 ```
 
 Virtualized commit
@@ -172,17 +181,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 1b907aecdc123ecee51800ef15a0f41c93e37a93
+commit a570480b3482fa7c1f8a067b770a48b5b9e4e440
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 19:43:10 2018 -0800
+Date:   Fri Jan 12 10:15:37 2018 -0800
 
-    fix scala breaking inoutarg
+    add files
 
-M	src/UnitTests.scala
+A	data/crypto/sha_txt.csv
+A	data/mpeg/mpeg2_inRdBfr.csv
+A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-11_10-11-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 793dd | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- 1b907
+Creation Time- 2018-01-15_15-34-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- e5987 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
