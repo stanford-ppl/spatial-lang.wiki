@@ -1,5 +1,5 @@
 
-Time elapsed: 19 minutes, 36 seconds
+Time elapsed: 47 minutes, 0 seconds
 
 Flags: --multifile=5 --synth
 
@@ -17,9 +17,9 @@ Chisel.Unit.BlockReduce1D: Fail [Validation]
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.BlockReduce2D: **Pass**  
 Chisel.Unit.Breakpoint: **Pass**  
-Chisel.Unit.BubbledWriteTest: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.UnsupportedOperationException: empty.min  
-↳&nbsp;&nbsp;&nbsp;&nbsp;empty.min  
+Chisel.Unit.BubbledWriteTest: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-17_14-39-07.chisel.all/spatial-lang/logs/Chisel/Unit/BubbledWriteTest/make.log  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
@@ -62,8 +62,7 @@ Chisel.Unit.SimpleTileLoadStore: Fail [Validation]
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
-Chisel.Unit.StackLoadStore: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: spatial.UndefinedChildException: Internal exception #1008: Parent (x2607,-1) does not appear to contain (x2487,(x2607,-1)) while running childContaining  
@@ -118,7 +117,7 @@ Chisel.Dense.Gibbs_Ising2D: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x1361 reads with writes  
 Chisel.Dense.JPEG_Decompress: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-17_10-28-04.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-17_14-39-07.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
 Chisel.Dense.JPEG_Markers: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x12338 during mirroring!  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x12338 during mirroring!  
@@ -127,7 +126,7 @@ Chisel.Dense.Kmeans: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
 Chisel.Dense.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-17_10-28-04.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-17_14-39-07.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/make.log  
 Chisel.Dense.MatMult_inner: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: (x1760,1)  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: (x1760,1)  
@@ -137,9 +136,7 @@ Chisel.Dense.MatMult_outer: Fail [Spatial Compile]
 Chisel.Dense.MD_Grid: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: 3 errors found during Buffer Analyzer  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;3 errors found during Buffer Analyzer  
-Chisel.Dense.MD_KNN: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.UnsupportedOperationException: empty.min  
-↳&nbsp;&nbsp;&nbsp;&nbsp;empty.min  
+Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Node enable x13671 not yet handled in partial retiming  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Node enable x13671 not yet handled in partial retiming  
@@ -179,16 +176,15 @@ Chisel.Dense.Viterbi: **Pass**
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.GatherStore: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.UnsupportedOperationException: empty.min  
-↳&nbsp;&nbsp;&nbsp;&nbsp;empty.min  
+Chisel.Sparse.GatherStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Memory x10393, port Seq(0,1) had no read top controllers  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Memory x10393, port Seq(0,1) had no read top controllers  
-Chisel.Sparse.ScatterGather: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.UnsupportedOperationException: empty.min  
-↳&nbsp;&nbsp;&nbsp;&nbsp;empty.min  
+Chisel.Sparse.ScatterGather: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-17_14-39-07.chisel.all/spatial-lang/logs/Chisel/Sparse/ScatterGather/make.log  
 Chisel.Sparse.SPMV_CRS: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: 1 error found during Memory Layout Analyzer  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
@@ -221,15 +217,14 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Spatial Compile]
 
 Spatial commit
 ```
-commit b8d9c8a897d93d892558115ea0bfc642d2707a26
+commit 802cb093b0f99a7a2b9215a5ba5cb14ef949cf77
 Author: Matthew <mattfel@stanford.edu>
-Date:   Wed Jan 17 10:28:00 2018 -0800
+Date:   Wed Jan 17 14:39:01 2018 -0800
 
-    fix nbufsram and ff issues iwth new sram banking. Should fix a few unit tests
+    fix buffering ctrl swapping connections logic since it was wrong for broadcasting. Fix FILO by changing Mem1D addr width to its exact width instead of always 32
 
-M	spatial/core/resources/chiselgen/template-level/templates/FF.scala
+M	spatial/core/resources/chiselgen/template-level/templates/FIFO.scala
 M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
@@ -507,4 +502,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-17_10-28-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- b8d9c | Argon- cbbd2 | Virtualized- 1a5ad | Spatial-apps- f140f
+Creation Time- 2018-01-17_14-39-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 802cb | Argon- cbbd2 | Virtualized- 1a5ad | Spatial-apps- f140f
