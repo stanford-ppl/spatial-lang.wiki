@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 30 seconds
+Time elapsed: 17 minutes, 51 seconds
 
 Flags: --sim
 
@@ -86,7 +86,7 @@ Scala.Dense.BasicBLAS: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;&nbsp;&nbsp;6 errors found during Memory Layout Analyzer  
 Scala.Dense.BTC: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.scala.all/spatial-lang/logs/Scala/Dense/BTC/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_15-24-39.scala.all/spatial-lang/logs/Scala/Dense/BTC/make.log  
 Scala.Dense.Convolution_FPGA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: 4 errors found during Memory Layout Analyzer  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;4 errors found during Memory Layout Analyzer  
@@ -100,7 +100,7 @@ Scala.Dense.EdgeDetector: **Pass**
 Scala.Dense.FFT_Strided: **Pass**  
 Scala.Dense.FFT_Transpose: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.scala.all/spatial-lang/logs/Scala/Dense/FFT_Transpose/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_15-24-39.scala.all/spatial-lang/logs/Scala/Dense/FFT_Transpose/make.log  
 Scala.Dense.GDA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Could not bank all x1042 reads with writes  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x1042 reads with writes  
@@ -136,7 +136,7 @@ Scala.Dense.SGD: Fail [Spatial Compile]
 Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SHA1: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-16_14-51-26.scala.all/spatial-lang/logs/Scala/Dense/SHA1/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-16_15-24-39.scala.all/spatial-lang/logs/Scala/Dense/SHA1/make.log  
 Scala.Dense.SimpleRowStridedConv: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.IndexOutOfBoundsException: 1  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;1  
@@ -145,8 +145,7 @@ Scala.Dense.Sobel: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;&nbsp;&nbsp;4 errors found during Memory Layout Analyzer  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
-Scala.Dense.Stencil2D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: Indeterminate  
 ↳&nbsp;&nbsp;Cause: Application did not report validation result.  
 Scala.Dense.SW: **Pass**  
@@ -196,73 +195,26 @@ Scala.Fixme.SPMV_DumbPack: Fail [Spatial Compile]
 
 Spatial commit
 ```
-commit 58ace2c17cd7240d3ebc83023824595f5b7702e1
-Merge: b94d715 a31fbd6
+commit 977a42f613501df1a9329c077c15da194646df3d
 Author: Matthew <mattfel@stanford.edu>
-Date:   Tue Jan 16 13:46:30 2018 -0800
+Date:   Tue Jan 16 15:24:34 2018 -0800
 
-    fix accum reset signal and add compile to pygsheets tracking
-
-commit a31fbd629c9f5e5f1c1419757bab2a1ab33d4629
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 16 11:28:33 2018 -0800
-
-    make instrument.sh safer by checking for null sym
-
-M	spatial/core/resources/chiselgen/app-level/scripts/instrument.sh
-
-commit 7951a20342729406ba68f9152dba31c8a3acf5a1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 17:24:42 2018 -0800
-
-    move packet to trash before sleeping in regression
-
-M	utilities/regression_functions.sh
-
-commit 18e3f67a2a435e8e33b00933fd5263bb3669f960
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 17:03:47 2018 -0800
-
-    make file missing assert print filename
-
-M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
-
-commit e598791719cc4b35aaa3b911aa0144aadcb509af
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 15:34:13 2018 -0800
-
-     add --help and -h printer to scala and chisel backends
+    fix compiling for regfile ops and fix init reg value quoting with rawquote
 
 M	argon
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialBool.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFltPt.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
 ```
-commit f73fefc22a64c978681086cfc71244dbe9f4dc2d
-Merge: 57ab582 cf072df
+commit cbbd2789f7fa6aa4d34268feca606121cde94259
 Author: Matthew <mattfel@stanford.edu>
-Date:   Tue Jan 16 13:04:58 2018 -0800
+Date:   Tue Jan 16 15:24:12 2018 -0800
 
-    Merge remote-tracking branch 'origin/develop' into compile
-
-commit cf072df7581d313587b93f1bd8ee21d1e8bc8860
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 15:32:43 2018 -0800
-
-    add --help and -h to all apps
+    fix quoting for naming off
 
 M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/cppgen/CppCodegen.scala
-M	core/src/argon/codegen/cppgen/CppFileGen.scala
-M	core/src/argon/codegen/cppgen/CppGenArray.scala
-M	core/src/argon/codegen/cppgen/CppGenBool.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
-M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
-M	core/src/argon/codegen/scalagen/ScalaFileGen.scala
-M	core/src/argon/codegen/scalagen/ScalaGenArray.scala
 ```
 
 Virtualized commit
@@ -528,4 +480,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-16_14-51-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 58ace | Argon- f73fe | Virtualized- 1a5ad | Spatial-apps- f140f
+Creation Time- 2018-01-16_15-24-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 977a4 | Argon- cbbd2 | Virtualized- 1a5ad | Spatial-apps- f140f
