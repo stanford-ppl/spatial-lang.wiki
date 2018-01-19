@@ -1,5 +1,5 @@
 
-Time elapsed: 46 minutes, 50 seconds
+Time elapsed: 54 minutes, 37 seconds
 
 Flags: --multifile=5 --synth
 
@@ -19,7 +19,7 @@ Chisel.Unit.BlockReduce2D: **Pass**
 Chisel.Unit.Breakpoint: **Pass**  
 Chisel.Unit.BubbledWriteTest: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-17_16-49-31.chisel.all/spatial-lang/logs/Chisel/Unit/BubbledWriteTest/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-18_19-03-01.chisel.all/spatial-lang/logs/Chisel/Unit/BubbledWriteTest/make.log  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
@@ -47,7 +47,8 @@ Chisel.Unit.MemTest2D: **Pass**
 Chisel.Unit.MixedIOTest: **Pass**  
 Chisel.Unit.MultiplexedWriteTest: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Unit.MultiWriteBuffer: **Pass**  
+Chisel.Unit.MultiWriteBuffer: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
@@ -64,15 +65,9 @@ Chisel.Unit.SSV1D: **Pass**
 Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
-Chisel.Unit.Tensor3D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: spatial.UndefinedChildException: Internal exception #1008: Parent (x2607,-1) does not appear to contain (x2487,(x2607,-1)) while running childContaining  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Internal exception #1008: Parent (x2607,-1) does not appear to contain (x2487,(x2607,-1)) while running childContaining  
-Chisel.Unit.Tensor4D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: spatial.UndefinedChildException: Internal exception #1008: Parent (x3405,-1) does not appear to contain (x3252,(x3405,-1)) while running childContaining  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Internal exception #1008: Parent (x3405,-1) does not appear to contain (x3252,(x3405,-1)) while running childContaining  
-Chisel.Unit.Tensor5D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: spatial.UndefinedChildException: Internal exception #1008: Parent (x4252,-1) does not appear to contain (x4072,(x4252,-1)) while running childContaining  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Internal exception #1008: Parent (x4252,-1) does not appear to contain (x4072,(x4252,-1)) while running childContaining  
+Chisel.Unit.Tensor3D: **Pass**  
+Chisel.Unit.Tensor4D: **Pass**  
+Chisel.Unit.Tensor5D: **Pass**  
 Chisel.Unit.UnalignedFifoLoad: **Pass**  
 Chisel.Unit.UnalignedLd: **Pass**  
 Chisel.Unit.UniqueParallelLoad: **Pass**  
@@ -82,18 +77,16 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 Chisel.Dense.AES: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x3689 during mirroring!  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x3689 during mirroring!  
-Chisel.Dense.BasicBLAS: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 6 errors found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;6 errors found during Memory Layout Analyzer  
+Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: argon.GenerationFailedException: Don't know how to generate node BankedLUTLoad(x26803,Vector(List(Const(0))),Vector(x27309),List(x27305))  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Don't know how to generate node BankedLUTLoad(x26803,Vector(List(Const(0))),Vector(x27309),List(x27305))  
+↳&nbsp;&nbsp;Cause: argon.GenerationFailedException: Don't know how to generate node BankedLUTLoad(x28898,Vector(List(Const(0))),Vector(x29424),List(x29420))  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Don't know how to generate node BankedLUTLoad(x28898,Vector(List(Const(0))),Vector(x29424),List(x29420))  
 Chisel.Dense.Convolution_FPGA: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 4 errors found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;4 errors found during Memory Layout Analyzer  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x2492 during mirroring!  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x2492 during mirroring!  
 Chisel.Dense.Convolutions: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 22 errors found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;22 errors found during Memory Layout Analyzer  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: (0,0)  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: (0,0)  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
@@ -101,39 +94,33 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.FFT_Transpose: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: argon.GenerationFailedException: Don't know how to generate node BankedLUTLoad(x26074,Vector(List(x26099)),Vector(x26107),List(Const(true)))  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Don't know how to generate node BankedLUTLoad(x26074,Vector(List(x26099)),Vector(x26107),List(Const(true)))  
+↳&nbsp;&nbsp;Cause: argon.GenerationFailedException: Don't know how to generate node BankedLUTLoad(x55531,Vector(List(x55556)),Vector(x55564),List(Const(true)))  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Don't know how to generate node BankedLUTLoad(x55531,Vector(List(x55556)),Vector(x55564),List(Const(true)))  
 Chisel.Dense.GDA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Could not bank all x1042 reads with writes  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x1042 reads with writes  
-Chisel.Dense.GEMM_Blocked: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 1 error found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
+Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Could not bank all x1361 reads with writes  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x1361 reads with writes  
 Chisel.Dense.JPEG_Decompress: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-17_16-49-31.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-18_19-03-01.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
 Chisel.Dense.JPEG_Markers: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x12338 during mirroring!  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x12338 during mirroring!  
-Chisel.Dense.Kmeans: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 1 error found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
+Chisel.Dense.Kmeans: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.KMP: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-17_16-49-31.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/make.log  
-Chisel.Dense.MatMult_inner: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: (x1760,1)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: (x1760,1)  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-18_19-03-01.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/make.log  
+Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Memory accum_1 (x12238) had no readers?  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Memory accum_1 (x12238) had no readers?  
-Chisel.Dense.MD_Grid: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 3 errors found during Buffer Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;3 errors found during Buffer Analyzer  
+Chisel.Dense.MD_Grid: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
@@ -148,8 +135,8 @@ Chisel.Dense.SimpleRowStridedConv: Fail [Spatial Compile]
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Unimplemented - BankedLineBufferRotateEnq  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Unimplemented - BankedLineBufferRotateEnq  
 Chisel.Dense.Sobel: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 4 errors found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;4 errors found during Memory Layout Analyzer  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x3608 during mirroring!  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x3608 during mirroring!  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: Fail [Spatial Compile]  
@@ -171,29 +158,25 @@ Chisel.Dense.Viterbi: **Pass**
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
 Chisel.Sparse.GatherStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:196: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
-Chisel.Sparse.PageRank: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Memory x10393, port Seq(0,1) had no read top controllers  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Memory x10393, port Seq(0,1) had no read top controllers  
+Chisel.Sparse.PageRank: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:196: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Sparse.ScatterGather: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-17_16-49-31.chisel.all/spatial-lang/logs/Chisel/Sparse/ScatterGather/make.log  
-Chisel.Sparse.SPMV_CRS: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 1 error found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
-Chisel.Sparse.SPMV_ELL: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 1 error found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-18_19-03-01.chisel.all/spatial-lang/logs/Chisel/Sparse/ScatterGather/make.log  
+Chisel.Sparse.SPMV_CRS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:196: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+Chisel.Sparse.SPMV_ELL: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:196: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 
 ### Fixme
 
 Chisel.Fixme.Backprop: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Could not bank all x13356 reads with writes  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x13356 reads with writes  
-Chisel.Fixme.SPMV_DumbPack: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 1 error found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:196: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 
 
 ***
@@ -211,6 +194,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Spatial Compile]
 
 Spatial commit
 ```
+commit f920f1b0e7c11af61d5f2e0f9ea81c30a7ec313d
+Merge: 4f4c892 8e06535
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jan 17 17:35:24 2018 -0800
+
+    Merge branch 'compile' of github.com:stanford-ppl/spatial-lang into compile
+
 commit 8e06535275328cc01f25333944f1ee221e431b8a
 Author: Matthew <mattfel@stanford.edu>
 Date:   Wed Jan 17 16:49:27 2018 -0800
@@ -495,4 +485,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-17_16-49-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 8e065 | Argon- cbbd2 | Virtualized- 1a5ad | Spatial-apps- f140f
+Creation Time- 2018-01-18_19-03-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- f920f | Argon- cbbd2 | Virtualized- 1a5ad | Spatial-apps- f140f
