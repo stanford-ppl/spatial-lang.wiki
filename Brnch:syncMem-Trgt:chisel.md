@@ -1,5 +1,5 @@
 
-Time elapsed: 82 minutes, 33 seconds
+Time elapsed: 61 minutes, 4 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -76,7 +76,8 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: **Pass**  
+Chisel.Dense.GEMM_Blocked: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -137,16 +138,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit e598791719cc4b35aaa3b911aa0144aadcb509af
+commit e3db447c69a19623c5986f838eea38e3487d9563
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 15:34:13 2018 -0800
+Date:   Thu Jan 18 22:28:26 2018 -0800
 
-     add --help and -h printer to scala and chisel backends
+    add zcu perf to regression
 
-M	argon
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialBool.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFltPt.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
 ```
 
 Argon commit
@@ -196,4 +194,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-15_15-37-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- e5987 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-18_22-30-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- e3db4 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
