@@ -1,5 +1,5 @@
 
-Time elapsed: 102 minutes, 51 seconds
+Time elapsed: 59 minutes, 5 seconds
 
 Flags: --multifile=5 --synth
 
@@ -137,31 +137,74 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit a8031c95d8191e6291e9c12b5cdad1dd8fbcfd1e
-Merge: 4d3e160 60ec043
+commit bc8e9b14a7006445a8bd21224703289bff98c7ea
+Merge: a8031c9 e3db447
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 12 12:02:48 2018 -0800
+Date:   Thu Jan 18 22:33:43 2018 -0800
 
-    Merge remote-tracking branch 'origin/fpga'
+    Merge remote-tracking branch 'origin/pre-master'
 
-commit 60ec04385a1dbbfb56fddc4e30552d071572c815
+commit e3db447c69a19623c5986f838eea38e3487d9563
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 12 10:15:49 2018 -0800
+Date:   Thu Jan 18 22:28:26 2018 -0800
 
-    aodd resources to apps
+    add zcu perf to regression
 
-M	apps
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
+
+commit a31fbd629c9f5e5f1c1419757bab2a1ab33d4629
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Jan 16 11:28:33 2018 -0800
+
+    make instrument.sh safer by checking for null sym
+
+M	spatial/core/resources/chiselgen/app-level/scripts/instrument.sh
+
+commit 7951a20342729406ba68f9152dba31c8a3acf5a1
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 15 17:24:42 2018 -0800
+
+    move packet to trash before sleeping in regression
+
+M	utilities/regression_functions.sh
+
+commit 18e3f67a2a435e8e33b00933fd5263bb3669f960
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 15 17:03:47 2018 -0800
+
+    make file missing assert print filename
+
+M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
+
+commit e598791719cc4b35aaa3b911aa0144aadcb509af
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 15 15:34:13 2018 -0800
+
+     add --help and -h printer to scala and chisel backends
+
+M	argon
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialBool.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
+M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFltPt.scala
 ```
 
 Argon commit
 ```
-commit 858e06b23a8a769381a0bcb3bf88bf307022ec5d
+commit cf072df7581d313587b93f1bd8ee21d1e8bc8860
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 10 13:02:16 2018 -0800
+Date:   Mon Jan 15 15:32:43 2018 -0800
 
-    update assert inside accel
+    add --help and -h to all apps
 
-M	core/src/argon/codegen/chiselgen/ChiselGenPrint.scala
+M	core/src/argon/codegen/Codegen.scala
+M	core/src/argon/codegen/cppgen/CppCodegen.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
+M	core/src/argon/codegen/cppgen/CppGenArray.scala
+M	core/src/argon/codegen/cppgen/CppGenBool.scala
+M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
+M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
+M	core/src/argon/codegen/scalagen/ScalaFileGen.scala
+M	core/src/argon/codegen/scalagen/ScalaGenArray.scala
 ```
 
 Virtualized commit
@@ -192,4 +235,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-12_12-02-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- a8031 | Argon- 858e0 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-18_22-33-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- bc8e9 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
