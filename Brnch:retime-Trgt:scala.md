@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 25 seconds
+Time elapsed: 27 minutes, 17 seconds
 
 Flags: --sim
 
@@ -137,13 +137,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 18e3f67a2a435e8e33b00933fd5263bb3669f960
+commit e3db447c69a19623c5986f838eea38e3487d9563
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 17:03:47 2018 -0800
+Date:   Thu Jan 18 22:28:26 2018 -0800
 
-    make file missing assert print filename
+    add zcu perf to regression
 
-M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
 ```
 
 Argon commit
@@ -193,4 +193,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-16_12-56-38 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 18e3f | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-18_22-29-03 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- e3db4 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
