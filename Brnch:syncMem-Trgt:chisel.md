@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 4 seconds
+Time elapsed: 87 minutes, 21 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -76,8 +76,7 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -194,4 +193,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-18_22-30-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- e3db4 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-19_09-47-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- e3db4 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
