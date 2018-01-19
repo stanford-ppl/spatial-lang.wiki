@@ -1,5 +1,5 @@
 
-Time elapsed: 22 minutes, 32 seconds
+Time elapsed: 18 minutes, 53 seconds
 
 Flags: --sim
 
@@ -137,16 +137,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit e598791719cc4b35aaa3b911aa0144aadcb509af
+commit e3db447c69a19623c5986f838eea38e3487d9563
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 15:34:13 2018 -0800
+Date:   Thu Jan 18 22:28:26 2018 -0800
 
-     add --help and -h printer to scala and chisel backends
+    add zcu perf to regression
 
-M	argon
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialBool.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFixPt.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSpatialFltPt.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
 ```
 
 Argon commit
@@ -196,4 +193,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-15_15-34-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- e5987 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-18_22-28-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- e3db4 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
