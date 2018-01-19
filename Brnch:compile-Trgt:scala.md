@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 38 seconds
+Time elapsed: 21 minutes, 0 seconds
 
 Flags: --sim
 
@@ -63,15 +63,9 @@ Scala.Unit.SSV1D: **Pass**
 Scala.Unit.SSV2D: **Pass**  
 Scala.Unit.StackLoadStore: **Pass**  
 Scala.Unit.StridedLoad: **Pass**  
-Scala.Unit.Tensor3D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: spatial.UndefinedChildException: Internal exception #1008: Parent (x2607,-1) does not appear to contain (x2487,(x2607,-1)) while running childContaining  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Internal exception #1008: Parent (x2607,-1) does not appear to contain (x2487,(x2607,-1)) while running childContaining  
-Scala.Unit.Tensor4D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: spatial.UndefinedChildException: Internal exception #1008: Parent (x3405,-1) does not appear to contain (x3252,(x3405,-1)) while running childContaining  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Internal exception #1008: Parent (x3405,-1) does not appear to contain (x3252,(x3405,-1)) while running childContaining  
-Scala.Unit.Tensor5D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: spatial.UndefinedChildException: Internal exception #1008: Parent (x4252,-1) does not appear to contain (x4072,(x4252,-1)) while running childContaining  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Internal exception #1008: Parent (x4252,-1) does not appear to contain (x4072,(x4252,-1)) while running childContaining  
+Scala.Unit.Tensor3D: **Pass**  
+Scala.Unit.Tensor4D: **Pass**  
+Scala.Unit.Tensor5D: **Pass**  
 Scala.Unit.UnalignedFifoLoad: **Pass**  
 Scala.Unit.UnalignedLd: **Pass**  
 Scala.Unit.UniqueParallelLoad: **Pass**  
@@ -81,18 +75,16 @@ Scala.Unit.UniqueParallelLoad: **Pass**
 Scala.Dense.AES: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x3689 during mirroring!  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x3689 during mirroring!  
-Scala.Dense.BasicBLAS: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 6 errors found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;6 errors found during Memory Layout Analyzer  
+Scala.Dense.BasicBLAS: **Pass**  
 Scala.Dense.BTC: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-17_16-49-31.scala.all/spatial-lang/logs/Scala/Dense/BTC/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-18_19-03-01.scala.all/spatial-lang/logs/Scala/Dense/BTC/make.log  
 Scala.Dense.Convolution_FPGA: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 4 errors found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;4 errors found during Memory Layout Analyzer  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x2492 during mirroring!  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x2492 during mirroring!  
 Scala.Dense.Convolutions: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 22 errors found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;22 errors found during Memory Layout Analyzer  
+↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: (0,0)  
+↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: (0,0)  
 Scala.Dense.Differentiator: **Pass**  
 Scala.Dense.DotProduct: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
@@ -100,33 +92,28 @@ Scala.Dense.EdgeDetector: **Pass**
 Scala.Dense.FFT_Strided: **Pass**  
 Scala.Dense.FFT_Transpose: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-17_16-49-31.scala.all/spatial-lang/logs/Scala/Dense/FFT_Transpose/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-18_19-03-01.scala.all/spatial-lang/logs/Scala/Dense/FFT_Transpose/make.log  
 Scala.Dense.GDA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Could not bank all x1042 reads with writes  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x1042 reads with writes  
-Scala.Dense.GEMM_Blocked: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 1 error found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
+Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
 Scala.Dense.Gibbs_Ising2D: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Could not bank all x1361 reads with writes  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x1361 reads with writes  
-Scala.Dense.JPEG_Decompress: **Pass**  
+Scala.Dense.JPEG_Decompress: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.JPEG_Markers: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x12338 during mirroring!  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x12338 during mirroring!  
-Scala.Dense.Kmeans: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 1 error found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
+Scala.Dense.Kmeans: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.KMP: **Pass**  
-Scala.Dense.MatMult_inner: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: (x1760,1)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: (x1760,1)  
+Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Dense.MD_Grid: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 3 errors found during Buffer Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;3 errors found during Buffer Analyzer  
+Scala.Dense.MD_Grid: Indeterminate  
+↳&nbsp;&nbsp;Cause: Application did not report validation result.  
 Scala.Dense.MD_KNN: **Pass**  
 Scala.Dense.NW: **Pass**  
 Scala.Dense.OuterProduct: **Pass**  
@@ -136,13 +123,13 @@ Scala.Dense.SGD: Fail [Spatial Compile]
 Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SHA1: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-17_16-49-31.scala.all/spatial-lang/logs/Scala/Dense/SHA1/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-18_19-03-01.scala.all/spatial-lang/logs/Scala/Dense/SHA1/make.log  
 Scala.Dense.SimpleRowStridedConv: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.IndexOutOfBoundsException: 1  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;1  
 Scala.Dense.Sobel: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 4 errors found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;4 errors found during Memory Layout Analyzer  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x3608 during mirroring!  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x3608 during mirroring!  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
 Scala.Dense.Stencil2D: Fail [Validation]  
@@ -164,21 +151,15 @@ Scala.Sparse.GatherStore: **Pass**
 Scala.Sparse.PageRank_Bulk: **Pass**  
 Scala.Sparse.PageRank: **Pass**  
 Scala.Sparse.ScatterGather: **Pass**  
-Scala.Sparse.SPMV_CRS: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 1 error found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
-Scala.Sparse.SPMV_ELL: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 1 error found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
+Scala.Sparse.SPMV_CRS: **Pass**  
+Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
 Scala.Fixme.Backprop: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Could not bank all x13356 reads with writes  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x13356 reads with writes  
-Scala.Fixme.SPMV_DumbPack: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: 1 error found during Memory Layout Analyzer  
-↳&nbsp;&nbsp;&nbsp;&nbsp;1 error found during Memory Layout Analyzer  
+Scala.Fixme.SPMV_DumbPack: **Pass**  
 
 
 ***
@@ -196,6 +177,13 @@ Scala.Fixme.SPMV_DumbPack: Fail [Spatial Compile]
 
 Spatial commit
 ```
+commit f920f1b0e7c11af61d5f2e0f9ea81c30a7ec313d
+Merge: 4f4c892 8e06535
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Wed Jan 17 17:35:24 2018 -0800
+
+    Merge branch 'compile' of github.com:stanford-ppl/spatial-lang into compile
+
 commit 8e06535275328cc01f25333944f1ee221e431b8a
 Author: Matthew <mattfel@stanford.edu>
 Date:   Wed Jan 17 16:49:27 2018 -0800
@@ -480,4 +468,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-17_16-49-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 8e065 | Argon- cbbd2 | Virtualized- 1a5ad | Spatial-apps- f140f
+Creation Time- 2018-01-18_19-03-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- f920f | Argon- cbbd2 | Virtualized- 1a5ad | Spatial-apps- f140f
