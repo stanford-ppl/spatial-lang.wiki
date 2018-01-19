@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 54 seconds
+Time elapsed: 18 minutes, 34 seconds
 
 Flags: --sim
 
@@ -193,4 +193,4 @@ A	data/mpeg/mpeg2_out_ld_Rdptr.csv
 
 
 
-Creation Time- 2018-01-18_22-30-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- e3db4 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-19_09-47-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- e3db4 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
