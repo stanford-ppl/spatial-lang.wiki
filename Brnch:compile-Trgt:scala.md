@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 10 seconds
+Time elapsed: 18 minutes, 9 seconds
 
 Flags: --sim
 
@@ -78,7 +78,7 @@ Scala.Dense.AES: Fail [Spatial Compile]
 Scala.Dense.BasicBLAS: **Pass**  
 Scala.Dense.BTC: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-19_14-54-18.scala.all/spatial-lang/logs/Scala/Dense/BTC/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-20_14-12-12.scala.all/spatial-lang/logs/Scala/Dense/BTC/make.log  
 Scala.Dense.Convolution_FPGA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x2492 during mirroring!  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x2492 during mirroring!  
@@ -92,7 +92,7 @@ Scala.Dense.EdgeDetector: **Pass**
 Scala.Dense.FFT_Strided: **Pass**  
 Scala.Dense.FFT_Transpose: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-19_14-54-18.scala.all/spatial-lang/logs/Scala/Dense/FFT_Transpose/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-20_14-12-12.scala.all/spatial-lang/logs/Scala/Dense/FFT_Transpose/make.log  
 Scala.Dense.GDA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Could not bank all x1042 reads with writes  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Could not bank all x1042 reads with writes  
@@ -123,7 +123,7 @@ Scala.Dense.SGD: Fail [Spatial Compile]
 Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SHA1: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-19_14-54-18.scala.all/spatial-lang/logs/Scala/Dense/SHA1/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-20_14-12-12.scala.all/spatial-lang/logs/Scala/Dense/SHA1/make.log  
 Scala.Dense.SimpleRowStridedConv: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.IndexOutOfBoundsException: 1  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;1  
@@ -177,13 +177,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 0921975ccffe6236378ff7858d70461b808b0cea
+commit 537d9342936408306a33a85f4222f735090c54d8
 Author: Matthew <mattfel@stanford.edu>
-Date:   Fri Jan 19 14:54:12 2018 -0800
+Date:   Sat Jan 20 14:12:06 2018 -0800
 
-     fix reg manual reset quote
+    fix FFT_Strided by changing reset signal to accumaltor, checking to see what fails/passes before I scrub UnrolledReduce CG a little
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
 ```
 
 Argon commit
@@ -460,4 +460,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-19_14-54-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 09219 | Argon- cbbd2 | Virtualized- 1a5ad | Spatial-apps- f140f
+Creation Time- 2018-01-20_14-12-12 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 537d9 | Argon- cbbd2 | Virtualized- 1a5ad | Spatial-apps- f140f
