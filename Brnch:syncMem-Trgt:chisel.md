@@ -1,5 +1,5 @@
 
-Time elapsed: 87 minutes, 21 seconds
+Time elapsed: 74 minutes, 10 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -43,6 +43,7 @@ Chisel.Unit.MultiplexedWriteTest: **Pass**
 Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
+Chisel.Unit.PageBoundaryTest: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
 Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
@@ -137,32 +138,28 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit e3db447c69a19623c5986f838eea38e3487d9563
+commit a11e61f9c4b6094ca011c2bb0baa2c7da2e7d2a2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Jan 18 22:28:26 2018 -0800
+Date:   Mon Jan 22 23:47:02 2018 -0800
 
-    add zcu perf to regression
+     fix too few debug regs for some apps and move zcu to cci axi ports
 
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
 ```
 
 Argon commit
 ```
-commit cf072df7581d313587b93f1bd8ee21d1e8bc8860
+commit ce91373df000c88b96f3cdaacd13825f02161683
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 15:32:43 2018 -0800
+Date:   Mon Jan 22 19:52:20 2018 -0800
 
-    add --help and -h to all apps
+    add asic back in
 
-M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/cppgen/CppCodegen.scala
-M	core/src/argon/codegen/cppgen/CppFileGen.scala
-M	core/src/argon/codegen/cppgen/CppGenArray.scala
-M	core/src/argon/codegen/cppgen/CppGenBool.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
-M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
-M	core/src/argon/codegen/scalagen/ScalaFileGen.scala
-M	core/src/argon/codegen/scalagen/ScalaGenArray.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -178,19 +175,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit a570480b3482fa7c1f8a067b770a48b5b9e4e440
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Jan 12 10:15:37 2018 -0800
+commit 03886b1c95f05bd118882166c116c7f2b9f1a1a0
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Mon Jan 22 19:58:34 2018 -0800
 
-    add files
+    updated products
 
-A	data/crypto/sha_txt.csv
-A	data/mpeg/mpeg2_inRdBfr.csv
-A	data/mpeg/mpeg2_out_ld_Rdptr.csv
+M	src/Products.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-19_09-47-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- e3db4 | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- a5704
+Creation Time- 2018-01-22_23-49-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- a11e6 | Argon- ce913 | Virtualized- 1a5ad | Spatial-apps- 03886
