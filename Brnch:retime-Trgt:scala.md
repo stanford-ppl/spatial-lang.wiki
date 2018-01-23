@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 44 seconds
+Time elapsed: 13 minutes, 36 seconds
 
 Flags: --sim
 
@@ -138,28 +138,28 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit acc09897305e2b895c9eabc3b234486c53e5470e
+commit a11e61f9c4b6094ca011c2bb0baa2c7da2e7d2a2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:45:07 2018 -0800
+Date:   Mon Jan 22 23:47:02 2018 -0800
 
-    fix mismatch between loopbacks
+     fix too few debug regs for some apps and move zcu to cci axi ports
 
 M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/vivado.tcl
 ```
 
 Argon commit
 ```
-commit f8911cb102976fbe8d34909dc8bed39af14326d4
+commit ce91373df000c88b96f3cdaacd13825f02161683
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:21:19 2018 -0800
+Date:   Mon Jan 22 19:52:20 2018 -0800
 
-    add loopbacks for argouts
+    add asic back in
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
 ```
 
 Virtualized commit
@@ -175,17 +175,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 77f47a028b6016d15079bf38129f29558a134ef3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 17:07:22 2018 -0800
+commit 03886b1c95f05bd118882166c116c7f2b9f1a1a0
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Mon Jan 22 19:58:34 2018 -0800
 
-    add arria10 to reg
+    updated products
 
-M	src/Regression.scala
+M	src/Products.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-01-22_19-46-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- acc09 | Argon- f8911 | Virtualized- 1a5ad | Spatial-apps- 77f47
+Creation Time- 2018-01-22_23-48-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- a11e6 | Argon- ce913 | Virtualized- 1a5ad | Spatial-apps- 03886
