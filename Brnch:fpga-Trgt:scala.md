@@ -1,5 +1,5 @@
 
-Time elapsed: 23 minutes, 22 seconds
+Time elapsed: 17 minutes, 17 seconds
 
 Flags: --sim
 
@@ -138,32 +138,38 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 5e46f1239013966eab638b52fae098e0791ad3e5
+commit 7f3776b3e2bb1c2d69a5e0a589a309cc697df90a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jan 21 09:45:39 2018 -0800
+Date:   Mon Jan 22 19:22:44 2018 -0800
 
-    make Regression file happy
+    add support for arria10 regression and fix argout loopback
 
 M	apps
+M	argon
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeDE1SoC.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	utilities/synth_regression.sh
+M	utilities/tid.py
 ```
 
 Argon commit
 ```
-commit cf072df7581d313587b93f1bd8ee21d1e8bc8860
+commit f8911cb102976fbe8d34909dc8bed39af14326d4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 15 15:32:43 2018 -0800
+Date:   Mon Jan 22 19:21:19 2018 -0800
 
-    add --help and -h to all apps
+    add loopbacks for argouts
 
-M	core/src/argon/codegen/Codegen.scala
-M	core/src/argon/codegen/cppgen/CppCodegen.scala
-M	core/src/argon/codegen/cppgen/CppFileGen.scala
-M	core/src/argon/codegen/cppgen/CppGenArray.scala
-M	core/src/argon/codegen/cppgen/CppGenBool.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
-M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
-M	core/src/argon/codegen/scalagen/ScalaFileGen.scala
-M	core/src/argon/codegen/scalagen/ScalaGenArray.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -179,11 +185,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit e979c3241cf7cf3f1a82cc050dc351a0ad580f4e
+commit 77f47a028b6016d15079bf38129f29558a134ef3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Jan 21 09:45:27 2018 -0800
+Date:   Mon Jan 22 17:07:22 2018 -0800
 
-    remove line from regression
+    add arria10 to reg
 
 M	src/Regression.scala
 ```
@@ -192,4 +198,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-01-21_09-45-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 5e46f | Argon- cf072 | Virtualized- 1a5ad | Spatial-apps- e979c
+Creation Time- 2018-01-22_19-22-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 7f377 | Argon- f8911 | Virtualized- 1a5ad | Spatial-apps- 77f47
