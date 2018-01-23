@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 17 seconds
+Time elapsed: 21 minutes, 18 seconds
 
 Flags: --sim
 
@@ -138,27 +138,17 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 7f3776b3e2bb1c2d69a5e0a589a309cc697df90a
+commit acc09897305e2b895c9eabc3b234486c53e5470e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:22:44 2018 -0800
+Date:   Mon Jan 22 19:45:07 2018 -0800
 
-    add support for arria10 regression and fix argout loopback
+    fix mismatch between loopbacks
 
-M	apps
-M	argon
 M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/app-level/scripts/report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
 M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeDE1SoC.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeGlobals.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	utilities/synth_regression.sh
-M	utilities/tid.py
 ```
 
 Argon commit
@@ -198,4 +188,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-01-22_19-22-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 7f377 | Argon- f8911 | Virtualized- 1a5ad | Spatial-apps- 77f47
+Creation Time- 2018-01-22_19-46-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- acc09 | Argon- f8911 | Virtualized- 1a5ad | Spatial-apps- 77f47
