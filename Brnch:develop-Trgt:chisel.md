@@ -1,6 +1,7 @@
 
-Time elapsed: 1 minutes, 17 seconds
+Time elapsed: 59 minutes, 40 seconds
 
+Flags: --multifile=5 --synth
 
 Results
 -------
@@ -9,15 +10,118 @@ Results
 
 ### Unit
 
+Chisel.Unit.ArbitraryLambda: **Pass**  
+Chisel.Unit.BasicCondFSM: **Pass**  
+Chisel.Unit.BasicFSM: **Pass**  
+Chisel.Unit.BlockReduce1D: **Pass**  
+Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.Breakpoint: **Pass**  
+Chisel.Unit.BubbledWriteTest: **Pass**  
+Chisel.Unit.ChangingCtrMax: **Pass**  
+Chisel.Unit.CompactingFifo: **Pass**  
+Chisel.Unit.CtrlEnable: **Pass**  
+Chisel.Unit.DeviceMemcpy: **Pass**  
+Chisel.Unit.DiagBanking: **Pass**  
+Chisel.Unit.DotProductFSM: **Pass**  
+Chisel.Unit.FifoLoadSRAMStore: **Pass**  
+Chisel.Unit.FifoLoadStore: **Pass**  
+Chisel.Unit.FifoPushPop: **Pass**  
+Chisel.Unit.FifoStackFSM: **Pass**  
+Chisel.Unit.FixPtInOutArg: **Pass**  
+Chisel.Unit.FixPtMem: **Pass**  
+Chisel.Unit.FloatBasics: **Pass**  
+Chisel.Unit.IndirectLoad: **Pass**  
+Chisel.Unit.InOutArg: **Pass**  
+Chisel.Unit.LaneMaskPar: **Pass**  
+Chisel.Unit.LUTTest: **Pass**  
+Chisel.Unit.MaskedWrite: **Pass**  
+Chisel.Unit.Memcpy2D: **Pass**  
+Chisel.Unit.MemTest1D: **Pass**  
+Chisel.Unit.MemTest2D: **Pass**  
+Chisel.Unit.MixedIOTest: **Pass**  
+Chisel.Unit.MultiplexedWriteTest: **Pass**  
+Chisel.Unit.MultiWriteBuffer: **Pass**  
+Chisel.Unit.Niter: **Pass**  
+Chisel.Unit.OHM: **Pass**  
+Chisel.Unit.PageBoundaryTest: **Pass**  
+Chisel.Unit.ParFifoLoad: **Pass**  
+Chisel.Unit.RetimedFifoBranch: **Pass**  
+Chisel.Unit.SequentialWrites: **Pass**  
+Chisel.Unit.SimpleFold: **Pass**  
+Chisel.Unit.SimpleMemReduce: **Pass**  
+Chisel.Unit.SimpleReduce: **Pass**  
+Chisel.Unit.SimpleSequential: **Pass**  
+Chisel.Unit.SimpleTileLoadStore: **Pass**  
+Chisel.Unit.SpecialMath: **Pass**  
+Chisel.Unit.SSV1D: **Pass**  
+Chisel.Unit.SSV2D: **Pass**  
+Chisel.Unit.StackLoadStore: **Pass**  
+Chisel.Unit.StridedLoad: **Pass**  
+Chisel.Unit.Tensor3D: **Pass**  
+Chisel.Unit.Tensor4D: **Pass**  
+Chisel.Unit.Tensor5D: **Pass**  
+Chisel.Unit.UnalignedFifoLoad: **Pass**  
+Chisel.Unit.UnalignedLd: **Pass**  
+Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
+Chisel.Dense.AES: **Pass**  
+Chisel.Dense.BasicBLAS: **Pass**  
+Chisel.Dense.BTC: **Pass**  
+Chisel.Dense.Convolution_FPGA: **Pass**  
+Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Differentiator: **Pass**  
+Chisel.Dense.DotProduct: **Pass**  
+Chisel.Dense.EdgeDetector: **Pass**  
+Chisel.Dense.FFT_Strided: **Pass**  
+Chisel.Dense.FFT_Transpose: **Pass**  
+Chisel.Dense.GDA: **Pass**  
+Chisel.Dense.GEMM_Blocked: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.GEMM_NCubed: **Pass**  
+Chisel.Dense.Gibbs_Ising2D: **Pass**  
+Chisel.Dense.JPEG_Decompress: **Pass**  
+Chisel.Dense.JPEG_Markers: **Pass**  
+Chisel.Dense.Kmeans: **Pass**  
+Chisel.Dense.KMP: **Pass**  
+Chisel.Dense.MatMult_inner: **Pass**  
+Chisel.Dense.MatMult_outer: **Pass**  
+Chisel.Dense.MD_Grid: **Pass**  
+Chisel.Dense.MD_KNN: **Pass**  
+Chisel.Dense.NW: **Pass**  
+Chisel.Dense.OuterProduct: **Pass**  
+Chisel.Dense.SGD_minibatch: **Pass**  
+Chisel.Dense.SGD: **Pass**  
+Chisel.Dense.SHA1: **Pass**  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
+Chisel.Dense.Sobel: **Pass**  
+Chisel.Dense.Sort_Merge: **Pass**  
+Chisel.Dense.Sort_Radix: **Pass**  
+Chisel.Dense.Stencil2D: **Pass**  
+Chisel.Dense.Stencil3D: **Pass**  
+Chisel.Dense.SW: **Pass**  
+Chisel.Dense.SYRK_col: **Pass**  
+Chisel.Dense.TPCHQ6: **Pass**  
+Chisel.Dense.TRSM: **Pass**  
+Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
+Chisel.Sparse.BFS_Bulk: **Pass**  
+Chisel.Sparse.BFS_Queue: **Pass**  
+Chisel.Sparse.GatherStore: **Pass**  
+Chisel.Sparse.PageRank_Bulk: **Pass**  
+Chisel.Sparse.PageRank: **Pass**  
+Chisel.Sparse.ScatterGather: **Pass**  
+Chisel.Sparse.SPMV_CRS: **Pass**  
+Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
+Chisel.Fixme.Backprop: **Pass**  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 
 
 ***
@@ -35,13 +139,13 @@ Results
 
 Spatial commit
 ```
-commit f25205817177f9c906291d20f33584177230b441
+commit 9758fcdf82cfbe8c61f4837807a2d72a09a7c301
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 24 11:46:18 2018 -0800
+Date:   Wed Jan 24 13:34:16 2018 -0800
 
-    not sure why apps changed but adding it
+    fix typop
 
-M	apps
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
@@ -275,4 +379,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-24_13-12-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- f2520 | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-24_13-34-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 9758f | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
