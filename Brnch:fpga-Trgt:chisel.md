@@ -1,5 +1,5 @@
 
-Time elapsed: 1 minutes, 16 seconds
+Time elapsed: 1 minutes, 20 seconds
 
 
 Results
@@ -275,4 +275,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-24_11-46-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f2520 | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-24_13-13-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f2520 | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
