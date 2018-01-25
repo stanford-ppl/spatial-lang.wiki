@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 55 seconds
+Time elapsed: 19 minutes, 54 seconds
 
 Flags: --sim
 
@@ -138,13 +138,20 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 41c3c8622bbe0f8c0c6a1ba9d49721684ddad578
+commit d9b7f93b66d675e042ea543f00e7398fd0ae6575
+Merge: 0a497cc 9758fcd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 24 11:46:44 2018 -0800
+Date:   Wed Jan 24 13:37:34 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/develop' into retime
 
-M	apps
+commit 9758fcdf82cfbe8c61f4837807a2d72a09a7c301
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jan 24 13:34:16 2018 -0800
+
+    fix typop
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
@@ -378,4 +385,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-24_11-46-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 41c3c | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-24_13-37-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- d9b7f | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
