@@ -1,5 +1,5 @@
 
-Time elapsed: 54 minutes, 35 seconds
+Time elapsed: 25 minutes, 23 seconds
 
 Flags: --sim
 
@@ -22,8 +22,7 @@ Scala.Unit.CompactingFifo: **Pass**
 Scala.Unit.CtrlEnable: **Pass**  
 Scala.Unit.DeviceMemcpy: **Pass**  
 Scala.Unit.DiagBanking: **Pass**  
-Scala.Unit.DotProductFSM: Fail [Backend Compile]  
-↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Scala.Unit.DotProductFSM: **Pass**  
 Scala.Unit.FifoLoadSRAMStore: **Pass**  
 Scala.Unit.FifoLoadStore: **Pass**  
 Scala.Unit.FifoPushPop: **Pass**  
@@ -440,4 +439,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-25_09-22-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 1e74f | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-25_10-44-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 1e74f | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
