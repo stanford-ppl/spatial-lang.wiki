@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 40 seconds
+Time elapsed: 68 minutes, 4 seconds
 
 Flags: --multifile=5 --synth
 
@@ -77,8 +77,7 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -379,4 +378,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-24_13-34-41 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 9758f | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-24_19-15-40 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 9758f | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
