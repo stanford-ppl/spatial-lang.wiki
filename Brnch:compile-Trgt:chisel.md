@@ -1,5 +1,5 @@
 
-Time elapsed: 46 minutes, 49 seconds
+Time elapsed: 47 minutes, 25 seconds
 
 Flags: --multifile=5 --synth
 
@@ -67,9 +67,8 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-26_12-48-06.chisel.all/spatial-lang/logs/Chisel/Dense/AES/make.log  
+Chisel.Dense.AES: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
@@ -79,17 +78,13 @@ Chisel.Dense.Convolution_FPGA: Fail [Spatial Compile]
 Chisel.Dense.Convolutions: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.util.NoSuchElementException: key not found: (0,0)  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;key not found: (0,0)  
-Chisel.Dense.Differentiator: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: scala.MatchError: x2272 (of class argon.core.Sym)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;x2272 (of class argon.core.Sym)  
+Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
-Chisel.Dense.EdgeDetector: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: scala.MatchError: x3084 (of class argon.core.Sym)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;x3084 (of class argon.core.Sym)  
+Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-26_12-48-06.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Transpose/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-26_14-57-15.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Transpose/make.log  
 Chisel.Dense.GDA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Memory sigmaTile_1 (x54451) had no readers?  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Memory sigmaTile_1 (x54451) had no readers?  
@@ -99,7 +94,7 @@ Chisel.Dense.Gibbs_Ising2D: Fail [Validation]
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.JPEG_Decompress: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-26_12-48-06.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-26_14-57-15.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
 Chisel.Dense.JPEG_Markers: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x12338 during mirroring!  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x12338 during mirroring!  
@@ -129,8 +124,8 @@ Chisel.Dense.Sobel: Fail [Spatial Compile]
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: scala.MatchError: x3141 (of class argon.core.Sym)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;x3141 (of class argon.core.Sym)  
+↳&nbsp;&nbsp;Cause: java.lang.Exception: Unimplemented - BankedLineBufferEnq  
+↳&nbsp;&nbsp;&nbsp;&nbsp;Unimplemented - BankedLineBufferEnq  
 Chisel.Dense.Stencil3D: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Unimplemented - BankedLineBufferEnq  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Unimplemented - BankedLineBufferEnq  
@@ -152,9 +147,9 @@ Chisel.Sparse.PageRank: Fail [Execution]
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:196: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Sparse.ScatterGather: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-26_12-48-06.chisel.all/spatial-lang/logs/Chisel/Sparse/ScatterGather/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-26_14-57-15.chisel.all/spatial-lang/logs/Chisel/Sparse/ScatterGather/make.log  
 Chisel.Sparse.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:196: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:155: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
 Chisel.Sparse.SPMV_ELL: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:196: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 
@@ -180,13 +175,13 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 0404a2971c618119b6106134364b3f3e1d841a9e
+commit e2320b03d4e4af0749e4fde5009018934de33b4b
 Author: Matthew <mattfel@stanford.edu>
-Date:   Fri Jan 26 12:48:02 2018 -0800
+Date:   Fri Jan 26 14:57:10 2018 -0800
 
-    fix regfile reset signals and compress new regfile interface
+    fix regfile shiftIn for codegen and fix 0-vector shiftregfiles inside nbufs
 
-M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
@@ -417,4 +412,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-26_12-48-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 0404a | Argon- b64c5 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-26_14-57-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- e2320 | Argon- b64c5 | Virtualized- 1a5ad | Spatial-apps- 4a738
