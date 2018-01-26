@@ -1,5 +1,5 @@
 
-Time elapsed: 54 minutes, 19 seconds
+Time elapsed: 46 minutes, 49 seconds
 
 Flags: --multifile=5 --synth
 
@@ -34,9 +34,7 @@ Chisel.Unit.FloatBasics: **Pass**
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LUTTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-26_11-41-23.chisel.all/spatial-lang/logs/Chisel/Unit/LUTTest/make.log  
+Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
@@ -69,13 +67,12 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Cannot compress Wire(Vec(1,new RegW_Info(32,List(32),8)))!  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot compress Wire(Vec(1,new RegW_Info(32,List(32),8)))!  
+Chisel.Dense.AES: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-26_12-48-06.chisel.all/spatial-lang/logs/Chisel/Dense/AES/make.log  
 Chisel.Dense.BasicBLAS: **Pass**  
-Chisel.Dense.BTC: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Cannot compress Wire(Vec(8,new RegW_Info(32,List(32),32)))!  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot compress Wire(Vec(8,new RegW_Info(32,List(32),32)))!  
+Chisel.Dense.BTC: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Convolution_FPGA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x2492 during mirroring!  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x2492 during mirroring!  
@@ -92,7 +89,7 @@ Chisel.Dense.EdgeDetector: Fail [Spatial Compile]
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-26_11-41-23.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Transpose/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-26_12-48-06.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Transpose/make.log  
 Chisel.Dense.GDA: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Memory sigmaTile_1 (x54451) had no readers?  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Memory sigmaTile_1 (x54451) had no readers?  
@@ -102,7 +99,7 @@ Chisel.Dense.Gibbs_Ising2D: Fail [Validation]
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.JPEG_Decompress: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-26_11-41-23.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-26_12-48-06.chisel.all/spatial-lang/logs/Chisel/Dense/JPEG_Decompress/make.log  
 Chisel.Dense.JPEG_Markers: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Used untransformed symbol x12338 during mirroring!  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Used untransformed symbol x12338 during mirroring!  
@@ -121,9 +118,8 @@ Chisel.Dense.NW: **Pass**
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
-Chisel.Dense.SHA1: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.Exception: Cannot compress Wire(Vec(1,new RegW_Info(32,List(32),32)))!  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Cannot compress Wire(Vec(1,new RegW_Info(32,List(32),32)))!  
+Chisel.Dense.SHA1: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.SimpleRowStridedConv: Fail [Spatial Compile]  
 ↳&nbsp;&nbsp;Cause: java.lang.Exception: Unimplemented - BankedLineBufferRotateEnq  
 ↳&nbsp;&nbsp;&nbsp;&nbsp;Unimplemented - BankedLineBufferRotateEnq  
@@ -156,9 +152,9 @@ Chisel.Sparse.PageRank: Fail [Execution]
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:196: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Sparse.ScatterGather: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-compile.2018-01-26_11-41-23.chisel.all/spatial-lang/logs/Chisel/Sparse/ScatterGather/make.log  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-compile.2018-01-26_12-48-06.chisel.all/spatial-lang/logs/Chisel/Sparse/ScatterGather/make.log  
 Chisel.Sparse.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:155: uint64_t FringeContextVCS::getCycles(): Assertion \`0' failed.  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:196: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Sparse.SPMV_ELL: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:196: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 
@@ -184,88 +180,25 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 998ce96d7c92ad141e5b1e20cc47d19ece9eae07
+commit 0404a2971c618119b6106134364b3f3e1d841a9e
 Author: Matthew <mattfel@stanford.edu>
-Date:   Fri Jan 26 11:41:07 2018 -0800
+Date:   Fri Jan 26 12:48:02 2018 -0800
 
-    fix regfiles and luts
+    fix regfile reset signals and compress new regfile interface
 
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
+M	argon
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
 ```
-commit 12c03941709c1a2cd372875009a8737d6c90cec3
-Merge: aaf38ad d6a4783
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jan 23 19:50:29 2018 -0800
-
-    Merge branch 'compile' of github.com:stanford-ppl/argon into compile
-
-commit d6a4783d776d169ddeb76d976741ed5467cf8b1c
-Merge: 2279a44 ce91373
+commit b64c539a3781eb411e9ece25df38dc2a9a96cbb2
 Author: Matthew <mattfel@stanford.edu>
-Date:   Tue Jan 23 13:01:10 2018 -0800
+Date:   Fri Jan 26 12:47:45 2018 -0800
 
-    Merge remote-tracking branch 'origin/develop' into HEAD
+    fix compression for new regfile interfaces
 
-commit ce91373df000c88b96f3cdaacd13825f02161683
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:52:20 2018 -0800
-
-    add asic back in
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit c1e6932c7f1dcc943f58a876402a3ba534f94f6e
-Merge: f8911cb 27f3e3c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:48:19 2018 -0800
-
-    Merge remote-tracking branch 'origin/arria10' into fpga
-
-commit f8911cb102976fbe8d34909dc8bed39af14326d4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:21:19 2018 -0800
-
-    add loopbacks for argouts
-
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-
-commit 27f3e3c27b9da396875bddb9e401b1b7d0732a87
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Mon Jan 15 18:45:10 2018 -0800
-
-    added depends for scripts
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit d66abe2f2614fc14890f462245c099c770504e2a
-Merge: df25867 cf072df
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Mon Jan 15 16:58:13 2018 -0800
-
-    modified chiselcodegen
-
-commit df258673982158887beefc9aaa9d69a25cc53bda
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Thu Jan 11 15:35:03 2018 -0800
-
-    added dependencies for arria10
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/cppgen/CppCodegen.scala
-
-commit 28397da670b0d6e86f0fc681eb5bf28785f9517a
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Tue Nov 28 20:00:23 2017 -0800
-
-    added dependencies for arria10 on argon
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/Codegen.scala
 ```
 
 Virtualized commit
@@ -484,4 +417,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-26_11-41-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 998ce | Argon- 12c03 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-26_12-48-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 0404a | Argon- b64c5 | Virtualized- 1a5ad | Spatial-apps- 4a738
