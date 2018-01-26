@@ -1,5 +1,5 @@
 
-Time elapsed: 33 minutes, 16 seconds
+Time elapsed: 26 minutes, 23 seconds
 
 Flags: --sim
 
@@ -154,13 +154,15 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 0615bea373ba54aca4c549f04d3882e3e7783827
+commit 998ce96d7c92ad141e5b1e20cc47d19ece9eae07
 Author: Matthew <mattfel@stanford.edu>
-Date:   Wed Jan 24 13:26:51 2018 -0800
+Date:   Fri Jan 26 11:41:07 2018 -0800
 
-    getting health check
+    fix regfiles and luts
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
+M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
@@ -452,4 +454,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-24_13-26-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 0615b | Argon- 12c03 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-26_11-41-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 998ce | Argon- 12c03 | Virtualized- 1a5ad | Spatial-apps- 4a738
