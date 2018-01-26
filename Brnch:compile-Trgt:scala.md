@@ -1,5 +1,5 @@
 
-Time elapsed: 35 minutes, 52 seconds
+Time elapsed: 36 minutes, 27 seconds
 
 Flags: --sim
 
@@ -154,13 +154,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 0404a2971c618119b6106134364b3f3e1d841a9e
+commit e2320b03d4e4af0749e4fde5009018934de33b4b
 Author: Matthew <mattfel@stanford.edu>
-Date:   Fri Jan 26 12:48:02 2018 -0800
+Date:   Fri Jan 26 14:57:10 2018 -0800
 
-    fix regfile reset signals and compress new regfile interface
+    fix regfile shiftIn for codegen and fix 0-vector shiftregfiles inside nbufs
 
-M	argon
+M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
@@ -391,4 +391,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-26_12-48-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 0404a | Argon- b64c5 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-26_14-57-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- e2320 | Argon- b64c5 | Virtualized- 1a5ad | Spatial-apps- 4a738
