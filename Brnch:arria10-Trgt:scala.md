@@ -1,5 +1,5 @@
 
-Time elapsed: 0 minutes, 42 seconds
+Time elapsed: 0 minutes, 43 seconds
 
 
 Results
@@ -43,13 +43,17 @@ M	apps
 
 Argon commit
 ```
-commit ce91373df000c88b96f3cdaacd13825f02161683
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:52:20 2018 -0800
+commit 578f2f6d0981f31e40d3e29fd5b6f8c4b5473025
+Author: David Koeplinger <dkoeplinger@gmail.com>
+Date:   Tue Jan 23 19:55:41 2018 -0800
 
-    add asic back in
+    Fix CSE across unrelated type casts
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/core/cake/LayerStaging.scala
+M	core/src/argon/lang/FixPt.scala
+M	core/src/argon/lang/FltPt.scala
+M	core/src/argon/nodes/FixPt.scala
+M	core/src/argon/nodes/FltPt.scala
 ```
 
 Virtualized commit
@@ -268,4 +272,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-24_20-48-15 | Status- debug | Type- scala | tests- all | User- tianzhao | Origin- tucson | Destination- london | Branch- arria10 | Spatial- 1948f | Argon- dd8ba | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-25_22-13-59 | Status- debug | Type- scala | tests- all | User- tianzhao | Origin- tucson | Destination- london | Branch- arria10 | Spatial- 1948f | Argon- dd8ba | Virtualized- 1a5ad | Spatial-apps- 4a738
