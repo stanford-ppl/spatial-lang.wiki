@@ -1,5 +1,5 @@
 
-Time elapsed: 26 minutes, 23 seconds
+Time elapsed: 35 minutes, 52 seconds
 
 Flags: --sim
 
@@ -154,88 +154,25 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 998ce96d7c92ad141e5b1e20cc47d19ece9eae07
+commit 0404a2971c618119b6106134364b3f3e1d841a9e
 Author: Matthew <mattfel@stanford.edu>
-Date:   Fri Jan 26 11:41:07 2018 -0800
+Date:   Fri Jan 26 12:48:02 2018 -0800
 
-    fix regfiles and luts
+    fix regfile reset signals and compress new regfile interface
 
-M	spatial/core/resources/chiselgen/template-level/templates/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/Launcher.scala
-M	spatial/core/resources/chiselgen/template-level/tests/templates/RegFile.scala
+M	argon
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
 ```
 
 Argon commit
 ```
-commit 12c03941709c1a2cd372875009a8737d6c90cec3
-Merge: aaf38ad d6a4783
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jan 23 19:50:29 2018 -0800
-
-    Merge branch 'compile' of github.com:stanford-ppl/argon into compile
-
-commit d6a4783d776d169ddeb76d976741ed5467cf8b1c
-Merge: 2279a44 ce91373
+commit b64c539a3781eb411e9ece25df38dc2a9a96cbb2
 Author: Matthew <mattfel@stanford.edu>
-Date:   Tue Jan 23 13:01:10 2018 -0800
+Date:   Fri Jan 26 12:47:45 2018 -0800
 
-    Merge remote-tracking branch 'origin/develop' into HEAD
+    fix compression for new regfile interfaces
 
-commit ce91373df000c88b96f3cdaacd13825f02161683
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:52:20 2018 -0800
-
-    add asic back in
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit c1e6932c7f1dcc943f58a876402a3ba534f94f6e
-Merge: f8911cb 27f3e3c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:48:19 2018 -0800
-
-    Merge remote-tracking branch 'origin/arria10' into fpga
-
-commit f8911cb102976fbe8d34909dc8bed39af14326d4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:21:19 2018 -0800
-
-    add loopbacks for argouts
-
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-
-commit 27f3e3c27b9da396875bddb9e401b1b7d0732a87
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Mon Jan 15 18:45:10 2018 -0800
-
-    added depends for scripts
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit d66abe2f2614fc14890f462245c099c770504e2a
-Merge: df25867 cf072df
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Mon Jan 15 16:58:13 2018 -0800
-
-    modified chiselcodegen
-
-commit df258673982158887beefc9aaa9d69a25cc53bda
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Thu Jan 11 15:35:03 2018 -0800
-
-    added dependencies for arria10
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-M	core/src/argon/codegen/cppgen/CppCodegen.scala
-
-commit 28397da670b0d6e86f0fc681eb5bf28785f9517a
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Tue Nov 28 20:00:23 2017 -0800
-
-    added dependencies for arria10 on argon
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+M	core/src/argon/codegen/Codegen.scala
 ```
 
 Virtualized commit
@@ -454,4 +391,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-26_11-41-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- london | Branch- compile | Spatial- 998ce | Argon- 12c03 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-26_12-48-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- tucson | Destination- tucson | Branch- compile | Spatial- 0404a | Argon- b64c5 | Virtualized- 1a5ad | Spatial-apps- 4a738
