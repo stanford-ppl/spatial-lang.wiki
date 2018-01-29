@@ -1,6 +1,7 @@
 
-Time elapsed: 0 minutes, 44 seconds
+Time elapsed: 59 minutes, 15 seconds
 
+Flags: --multifile=5 --synth
 
 Results
 -------
@@ -9,15 +10,118 @@ Results
 
 ### Unit
 
+Chisel.Unit.ArbitraryLambda: **Pass**  
+Chisel.Unit.BasicCondFSM: **Pass**  
+Chisel.Unit.BasicFSM: **Pass**  
+Chisel.Unit.BlockReduce1D: **Pass**  
+Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.Breakpoint: **Pass**  
+Chisel.Unit.BubbledWriteTest: **Pass**  
+Chisel.Unit.ChangingCtrMax: **Pass**  
+Chisel.Unit.CompactingFifo: **Pass**  
+Chisel.Unit.CtrlEnable: **Pass**  
+Chisel.Unit.DeviceMemcpy: **Pass**  
+Chisel.Unit.DiagBanking: **Pass**  
+Chisel.Unit.DotProductFSM: **Pass**  
+Chisel.Unit.FifoLoadSRAMStore: **Pass**  
+Chisel.Unit.FifoLoadStore: **Pass**  
+Chisel.Unit.FifoPushPop: **Pass**  
+Chisel.Unit.FifoStackFSM: **Pass**  
+Chisel.Unit.FixPtInOutArg: **Pass**  
+Chisel.Unit.FixPtMem: **Pass**  
+Chisel.Unit.FloatBasics: **Pass**  
+Chisel.Unit.IndirectLoad: **Pass**  
+Chisel.Unit.InOutArg: **Pass**  
+Chisel.Unit.LaneMaskPar: **Pass**  
+Chisel.Unit.LUTTest: **Pass**  
+Chisel.Unit.MaskedWrite: **Pass**  
+Chisel.Unit.Memcpy2D: **Pass**  
+Chisel.Unit.MemTest1D: **Pass**  
+Chisel.Unit.MemTest2D: **Pass**  
+Chisel.Unit.MixedIOTest: **Pass**  
+Chisel.Unit.MultiplexedWriteTest: **Pass**  
+Chisel.Unit.MultiWriteBuffer: **Pass**  
+Chisel.Unit.Niter: **Pass**  
+Chisel.Unit.OHM: **Pass**  
+Chisel.Unit.PageBoundaryTest: **Pass**  
+Chisel.Unit.ParFifoLoad: **Pass**  
+Chisel.Unit.RetimedFifoBranch: **Pass**  
+Chisel.Unit.SequentialWrites: **Pass**  
+Chisel.Unit.SimpleFold: **Pass**  
+Chisel.Unit.SimpleMemReduce: **Pass**  
+Chisel.Unit.SimpleReduce: **Pass**  
+Chisel.Unit.SimpleSequential: **Pass**  
+Chisel.Unit.SimpleTileLoadStore: **Pass**  
+Chisel.Unit.SpecialMath: **Pass**  
+Chisel.Unit.SSV1D: **Pass**  
+Chisel.Unit.SSV2D: **Pass**  
+Chisel.Unit.StackLoadStore: **Pass**  
+Chisel.Unit.StridedLoad: **Pass**  
+Chisel.Unit.Tensor3D: **Pass**  
+Chisel.Unit.Tensor4D: **Pass**  
+Chisel.Unit.Tensor5D: **Pass**  
+Chisel.Unit.UnalignedFifoLoad: **Pass**  
+Chisel.Unit.UnalignedLd: **Pass**  
+Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
+Chisel.Dense.AES: **Pass**  
+Chisel.Dense.BasicBLAS: **Pass**  
+Chisel.Dense.BTC: **Pass**  
+Chisel.Dense.Convolution_FPGA: **Pass**  
+Chisel.Dense.Convolutions: **Pass**  
+Chisel.Dense.Differentiator: **Pass**  
+Chisel.Dense.DotProduct: **Pass**  
+Chisel.Dense.EdgeDetector: **Pass**  
+Chisel.Dense.FFT_Strided: **Pass**  
+Chisel.Dense.FFT_Transpose: **Pass**  
+Chisel.Dense.GDA: **Pass**  
+Chisel.Dense.GEMM_Blocked: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.GEMM_NCubed: **Pass**  
+Chisel.Dense.Gibbs_Ising2D: **Pass**  
+Chisel.Dense.JPEG_Decompress: **Pass**  
+Chisel.Dense.JPEG_Markers: **Pass**  
+Chisel.Dense.Kmeans: **Pass**  
+Chisel.Dense.KMP: **Pass**  
+Chisel.Dense.MatMult_inner: **Pass**  
+Chisel.Dense.MatMult_outer: **Pass**  
+Chisel.Dense.MD_Grid: **Pass**  
+Chisel.Dense.MD_KNN: **Pass**  
+Chisel.Dense.NW: **Pass**  
+Chisel.Dense.OuterProduct: **Pass**  
+Chisel.Dense.SGD_minibatch: **Pass**  
+Chisel.Dense.SGD: **Pass**  
+Chisel.Dense.SHA1: **Pass**  
+Chisel.Dense.SimpleRowStridedConv: **Pass**  
+Chisel.Dense.Sobel: **Pass**  
+Chisel.Dense.Sort_Merge: **Pass**  
+Chisel.Dense.Sort_Radix: **Pass**  
+Chisel.Dense.Stencil2D: **Pass**  
+Chisel.Dense.Stencil3D: **Pass**  
+Chisel.Dense.SW: **Pass**  
+Chisel.Dense.SYRK_col: **Pass**  
+Chisel.Dense.TPCHQ6: **Pass**  
+Chisel.Dense.TRSM: **Pass**  
+Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
+Chisel.Sparse.BFS_Bulk: **Pass**  
+Chisel.Sparse.BFS_Queue: **Pass**  
+Chisel.Sparse.GatherStore: **Pass**  
+Chisel.Sparse.PageRank_Bulk: **Pass**  
+Chisel.Sparse.PageRank: **Pass**  
+Chisel.Sparse.ScatterGather: **Pass**  
+Chisel.Sparse.SPMV_CRS: **Pass**  
+Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
+Chisel.Fixme.Backprop: **Pass**  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 
 
 ***
@@ -32,20 +136,26 @@ Results
 
 Spatial commit
 ```
-commit a4a4635e854235510e7eba15a21041a797386b6b
+commit 211570d2325b6591dc54a7a670af73adbd59eeb6
 Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Sat Jan 27 18:13:00 2018 -0800
+Date:   Mon Jan 29 13:55:21 2018 -0800
 
-    updated the base image to be a 130 by 210 region. Roughly 70% of available region on arria10 soc
+    updated addressmap of arria10 so that memory starts from 0x20000000
 
-M	apps
-M	argon
-M	regen.sh
-M	spatial/core/resources/chiselgen/app-level/Makefile
+M	bin/arria10_debuggers/read_sdram_hps.c
+M	bin/arria10_debuggers/test_arria10.sh
+M	spatial/core/resources/cppgen/fringeArria10/Arria10AddressMap.h
 ```
 
 Argon commit
 ```
+commit dfdda6bd2d1e4a88e1ac26a52d1fc9ae3e9532c2
+Merge: dd8ba76 578f2f6
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Sat Jan 27 12:57:32 2018 -0800
+
+    Merge branch 'develop' of https://github.com/stanford-ppl/argon into arria10
+
 commit 578f2f6d0981f31e40d3e29fd5b6f8c4b5473025
 Author: David Koeplinger <dkoeplinger@gmail.com>
 Date:   Tue Jan 23 19:55:41 2018 -0800
@@ -57,6 +167,21 @@ M	core/src/argon/lang/FixPt.scala
 M	core/src/argon/lang/FltPt.scala
 M	core/src/argon/nodes/FixPt.scala
 M	core/src/argon/nodes/FltPt.scala
+
+commit ce91373df000c88b96f3cdaacd13825f02161683
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 22 19:52:20 2018 -0800
+
+    add asic back in
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit c1e6932c7f1dcc943f58a876402a3ba534f94f6e
+Merge: f8911cb 27f3e3c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 22 19:48:19 2018 -0800
+
+    Merge remote-tracking branch 'origin/arria10' into fpga
 ```
 
 Virtualized commit
@@ -275,4 +400,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-29_13-50-53 | Status- debug | Type- chisel | tests- all | User- tianzhao | Origin- tucson | Destination- london | Branch- arria10 | Spatial- a4a46 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-29_13-58-50 | Status- debug | Type- chisel | tests- all | User- tianzhao | Origin- tucson | Destination- london | Branch- arria10 | Spatial- 21157 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 4a738
