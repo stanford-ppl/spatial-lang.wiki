@@ -1,6 +1,7 @@
 
-Time elapsed: 1 minutes, 21 seconds
+Time elapsed: 36 minutes, 24 seconds
 
+Flags: --sim
 
 Results
 -------
@@ -9,15 +10,117 @@ Results
 
 ### Unit
 
+Scala.Unit.ArbitraryLambda: **Pass**  
+Scala.Unit.BasicCondFSM: **Pass**  
+Scala.Unit.BasicFSM: **Pass**  
+Scala.Unit.BlockReduce1D: **Pass**  
+Scala.Unit.BlockReduce2D: **Pass**  
+Scala.Unit.Breakpoint: **Pass**  
+Scala.Unit.BubbledWriteTest: **Pass**  
+Scala.Unit.ChangingCtrMax: **Pass**  
+Scala.Unit.CompactingFifo: **Pass**  
+Scala.Unit.CtrlEnable: **Pass**  
+Scala.Unit.DeviceMemcpy: **Pass**  
+Scala.Unit.DiagBanking: **Pass**  
+Scala.Unit.DotProductFSM: **Pass**  
+Scala.Unit.FifoLoadSRAMStore: **Pass**  
+Scala.Unit.FifoLoadStore: **Pass**  
+Scala.Unit.FifoPushPop: **Pass**  
+Scala.Unit.FifoStackFSM: **Pass**  
+Scala.Unit.FixPtInOutArg: **Pass**  
+Scala.Unit.FixPtMem: **Pass**  
+Scala.Unit.FloatBasics: **Pass**  
+Scala.Unit.IndirectLoad: **Pass**  
+Scala.Unit.InOutArg: **Pass**  
+Scala.Unit.LaneMaskPar: **Pass**  
+Scala.Unit.LUTTest: **Pass**  
+Scala.Unit.MaskedWrite: **Pass**  
+Scala.Unit.Memcpy2D: **Pass**  
+Scala.Unit.MemTest1D: **Pass**  
+Scala.Unit.MemTest2D: **Pass**  
+Scala.Unit.MixedIOTest: **Pass**  
+Scala.Unit.MultiplexedWriteTest: **Pass**  
+Scala.Unit.MultiWriteBuffer: **Pass**  
+Scala.Unit.Niter: **Pass**  
+Scala.Unit.OHM: **Pass**  
+Scala.Unit.PageBoundaryTest: **Pass**  
+Scala.Unit.ParFifoLoad: **Pass**  
+Scala.Unit.RetimedFifoBranch: **Pass**  
+Scala.Unit.SequentialWrites: **Pass**  
+Scala.Unit.SimpleFold: **Pass**  
+Scala.Unit.SimpleMemReduce: **Pass**  
+Scala.Unit.SimpleReduce: **Pass**  
+Scala.Unit.SimpleSequential: **Pass**  
+Scala.Unit.SimpleTileLoadStore: **Pass**  
+Scala.Unit.SpecialMath: **Pass**  
+Scala.Unit.SSV1D: **Pass**  
+Scala.Unit.SSV2D: **Pass**  
+Scala.Unit.StackLoadStore: **Pass**  
+Scala.Unit.StridedLoad: **Pass**  
+Scala.Unit.Tensor3D: **Pass**  
+Scala.Unit.Tensor4D: **Pass**  
+Scala.Unit.Tensor5D: **Pass**  
+Scala.Unit.UnalignedFifoLoad: **Pass**  
+Scala.Unit.UnalignedLd: **Pass**  
+Scala.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
+Scala.Dense.AES: **Pass**  
+Scala.Dense.BasicBLAS: **Pass**  
+Scala.Dense.BTC: **Pass**  
+Scala.Dense.Convolution_FPGA: **Pass**  
+Scala.Dense.Convolutions: **Pass**  
+Scala.Dense.Differentiator: **Pass**  
+Scala.Dense.DotProduct: **Pass**  
+Scala.Dense.EdgeDetector: **Pass**  
+Scala.Dense.FFT_Strided: **Pass**  
+Scala.Dense.FFT_Transpose: **Pass**  
+Scala.Dense.GDA: **Pass**  
+Scala.Dense.GEMM_Blocked: **Pass**  
+Scala.Dense.GEMM_NCubed: **Pass**  
+Scala.Dense.Gibbs_Ising2D: **Pass**  
+Scala.Dense.JPEG_Decompress: **Pass**  
+Scala.Dense.JPEG_Markers: **Pass**  
+Scala.Dense.Kmeans: **Pass**  
+Scala.Dense.KMP: **Pass**  
+Scala.Dense.MatMult_inner: **Pass**  
+Scala.Dense.MatMult_outer: **Pass**  
+Scala.Dense.MD_Grid: **Pass**  
+Scala.Dense.MD_KNN: **Pass**  
+Scala.Dense.NW: **Pass**  
+Scala.Dense.OuterProduct: **Pass**  
+Scala.Dense.SGD_minibatch: **Pass**  
+Scala.Dense.SGD: **Pass**  
+Scala.Dense.SHA1: **Pass**  
+Scala.Dense.SimpleRowStridedConv: **Pass**  
+Scala.Dense.Sobel: **Pass**  
+Scala.Dense.Sort_Merge: **Pass**  
+Scala.Dense.Sort_Radix: **Pass**  
+Scala.Dense.Stencil2D: **Pass**  
+Scala.Dense.Stencil3D: **Pass**  
+Scala.Dense.SW: **Pass**  
+Scala.Dense.SYRK_col: **Pass**  
+Scala.Dense.TPCHQ6: **Pass**  
+Scala.Dense.TRSM: **Pass**  
+Scala.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
+Scala.Sparse.BFS_Bulk: **Pass**  
+Scala.Sparse.BFS_Queue: **Pass**  
+Scala.Sparse.GatherStore: **Pass**  
+Scala.Sparse.PageRank_Bulk: **Pass**  
+Scala.Sparse.PageRank: **Pass**  
+Scala.Sparse.ScatterGather: **Pass**  
+Scala.Sparse.SPMV_CRS: **Pass**  
+Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
+Scala.Fixme.Backprop: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Fixme.SPMV_DumbPack: **Pass**  
 
 
 ***
@@ -32,20 +135,26 @@ Results
 
 Spatial commit
 ```
-commit a4a4635e854235510e7eba15a21041a797386b6b
+commit 211570d2325b6591dc54a7a670af73adbd59eeb6
 Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Sat Jan 27 18:13:00 2018 -0800
+Date:   Mon Jan 29 13:55:21 2018 -0800
 
-    updated the base image to be a 130 by 210 region. Roughly 70% of available region on arria10 soc
+    updated addressmap of arria10 so that memory starts from 0x20000000
 
-M	apps
-M	argon
-M	regen.sh
-M	spatial/core/resources/chiselgen/app-level/Makefile
+M	bin/arria10_debuggers/read_sdram_hps.c
+M	bin/arria10_debuggers/test_arria10.sh
+M	spatial/core/resources/cppgen/fringeArria10/Arria10AddressMap.h
 ```
 
 Argon commit
 ```
+commit dfdda6bd2d1e4a88e1ac26a52d1fc9ae3e9532c2
+Merge: dd8ba76 578f2f6
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Sat Jan 27 12:57:32 2018 -0800
+
+    Merge branch 'develop' of https://github.com/stanford-ppl/argon into arria10
+
 commit 578f2f6d0981f31e40d3e29fd5b6f8c4b5473025
 Author: David Koeplinger <dkoeplinger@gmail.com>
 Date:   Tue Jan 23 19:55:41 2018 -0800
@@ -57,6 +166,21 @@ M	core/src/argon/lang/FixPt.scala
 M	core/src/argon/lang/FltPt.scala
 M	core/src/argon/nodes/FixPt.scala
 M	core/src/argon/nodes/FltPt.scala
+
+commit ce91373df000c88b96f3cdaacd13825f02161683
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 22 19:52:20 2018 -0800
+
+    add asic back in
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit c1e6932c7f1dcc943f58a876402a3ba534f94f6e
+Merge: f8911cb 27f3e3c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 22 19:48:19 2018 -0800
+
+    Merge remote-tracking branch 'origin/arria10' into fpga
 ```
 
 Virtualized commit
@@ -275,4 +399,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-29_13-50-53 | Status- debug | Type- scala | tests- all | User- tianzhao | Origin- tucson | Destination- tucson | Branch- arria10 | Spatial- a4a46 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-29_13-58-50 | Status- debug | Type- scala | tests- all | User- tianzhao | Origin- tucson | Destination- tucson | Branch- arria10 | Spatial- 21157 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 4a738
