@@ -1,5 +1,5 @@
 
-Time elapsed: 0 minutes, 49 seconds
+Time elapsed: 1 minutes, 21 seconds
 
 
 Results
@@ -275,4 +275,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-27_18-59-58 | Status- debug | Type- scala | tests- all | User- tianzhao | Origin- tucson | Destination- tucson | Branch- arria10 | Spatial- a4a46 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-29_13-50-53 | Status- debug | Type- scala | tests- all | User- tianzhao | Origin- tucson | Destination- tucson | Branch- arria10 | Spatial- a4a46 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 4a738
