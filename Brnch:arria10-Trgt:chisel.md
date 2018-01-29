@@ -1,5 +1,5 @@
 
-Time elapsed: 1 minutes, 4 seconds
+Time elapsed: 0 minutes, 44 seconds
 
 
 Results
@@ -32,13 +32,16 @@ Results
 
 Spatial commit
 ```
-commit 1948fe001d35b354269a1e64469e59fddb4a3ff4
+commit a4a4635e854235510e7eba15a21041a797386b6b
 Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Wed Jan 24 16:43:49 2018 -0800
+Date:   Sat Jan 27 18:13:00 2018 -0800
 
-    updated apps at regression
+    updated the base image to be a 130 by 210 region. Roughly 70% of available region on arria10 soc
 
 M	apps
+M	argon
+M	regen.sh
+M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
@@ -272,4 +275,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-25_22-13-59 | Status- debug | Type- chisel | tests- all | User- tianzhao | Origin- tucson | Destination- tucson | Branch- arria10 | Spatial- 1948f | Argon- dd8ba | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-29_13-50-53 | Status- debug | Type- chisel | tests- all | User- tianzhao | Origin- tucson | Destination- london | Branch- arria10 | Spatial- a4a46 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 4a738
