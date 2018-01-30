@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 2 seconds
+Time elapsed: 33 minutes, 44 seconds
 
 Flags: --sim
 
@@ -138,24 +138,189 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit d9b7f93b66d675e042ea543f00e7398fd0ae6575
-Merge: 0a497cc 9758fcd
+commit 8698468b5c1f9f4d194e60a9f63e89260ee72814
+Merge: d9b7f93 3eee251
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 24 13:37:34 2018 -0800
+Date:   Mon Jan 29 17:19:41 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 9758fcdf82cfbe8c61f4837807a2d72a09a7c301
+commit 3eee2519e5f275d06ae8943d3d27143c16816333
+Merge: 72920e6 3d68da3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 24 13:34:16 2018 -0800
+Date:   Mon Jan 29 17:18:35 2018 -0800
 
-    fix typop
+    Merge remote-tracking branch 'origin/develop' into fpga
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+commit 3d68da30bc5e9ce88aa782077f192904404dfaf7
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Mon Jan 29 14:24:04 2018 -0800
+
+    updated gitignore to ignore some local utility files
+
+M	.gitignore
+
+commit 72920e6462bc79de51c82db346ba1df2ac043ac5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 29 14:08:02 2018 -0800
+
+    clean magcore and bd project to show some new signals. Change aws synth to 250mhz. Add slack to travis yml for regression
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	utilities/regression_functions.sh
+M	utilities/synth_regression.sh
+
+commit 211570d2325b6591dc54a7a670af73adbd59eeb6
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Mon Jan 29 13:55:21 2018 -0800
+
+    updated addressmap of arria10 so that memory starts from 0x20000000
+
+M	bin/arria10_debuggers/read_sdram_hps.c
+M	bin/arria10_debuggers/test_arria10.sh
+M	spatial/core/resources/cppgen/fringeArria10/Arria10AddressMap.h
+
+commit a4a4635e854235510e7eba15a21041a797386b6b
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Sat Jan 27 18:13:00 2018 -0800
+
+    updated the base image to be a 130 by 210 region. Roughly 70% of available region on arria10 soc
+
+M	apps
+M	argon
+M	regen.sh
+M	spatial/core/resources/chiselgen/app-level/Makefile
+
+commit 8cc30f9f1de72efa8b51f2161e150c6c4feb569a
+Merge: 756d706 3e99488
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Sat Jan 27 12:57:17 2018 -0800
+
+    Merge branch 'develop' of https://github.com/stanford-ppl/spatial-lang into arria10
+
+commit 756d7063d7e41ead7a09062e91b85da4e84f8d57
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Fri Jan 26 17:47:39 2018 -0800
+
+    updated regen with instrumentation flag
+
+M	regen.sh
+
+commit a1ded1404150314cdfcbc0966d60155fee323d61
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Fri Jan 26 17:07:10 2018 -0800
+
+    updated fpga mask for a bigger region
+
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/ghrd_10as066n2.qpf
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/output_files/pr_base.pr_region.pmsf
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/output_files/pr_base.static.msf
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/pr_alternate_fit.qsf
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/pr_alternate_fit.qws
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/pr_alternate_synth.qws
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/pr_base.qsf
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/pr_base.qws
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/qdb/_compiler/pr_alternate_fit/_flat/17.1.0/legacy/1/pr_alternate_fit.db_info
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/qdb/_compiler/pr_alternate_synth/_flat/17.1.0/legacy/1/pr_alternate_synth.db_info
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/qdb/_compiler/pr_base/_flat/17.1.0/legacy/1/pr_base.db_info
+
+commit 906bff4eee006e2f802222678dcc43cf3a0cedb0
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Thu Jan 25 21:09:50 2018 -0800
+
+    updated arria10 mk
+
+M	spatial/core/resources/chiselgen/app-level/Makefile
+M	spatial/core/resources/chiselgen/app-level/scripts/arria10.mk
+
+commit 94164b78c20615d584a4992bdd8725ea832635dc
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Thu Jan 25 21:03:51 2018 -0800
+
+    updated arria10sw again
+
+M	regen.sh
+M	spatial/core/resources/chiselgen/app-level/Makefile
+A	spatial/core/resources/cppgen/fringeArria10/Arria10AddressMap.h
+M	spatial/core/resources/cppgen/fringeArria10/FringeContext.h
+A	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
+A	spatial/core/resources/cppgen/fringeArria10/FringeContextZynq.h
+M	spatial/core/resources/cppgen/fringeArria10/Makefile
+A	spatial/core/resources/cppgen/fringeArria10/ZynqAddressMap.h
+A	spatial/core/resources/cppgen/fringeArria10/ZynqUtils.cpp
+A	spatial/core/resources/cppgen/fringeArria10/ZynqUtils.h
+M	spatial/core/resources/files_list
+
+commit 3e99488c47cbf97255df4dfb1f545747327d5af6
+Author: Matthew Vilim <mvilim@stanford.edu>
+Date:   Thu Jan 25 16:44:02 2018 -0800
+
+    update apps
+
+M	apps
+
+commit 7dde4044653c555392b67f67e4531a0538db0ae9
+Author: Matthew Vilim <mvilim@stanford.edu>
+Date:   Wed Jan 24 17:02:40 2018 -0800
+
+    move streamId to tag and expand Zynq tag width to 32 bits
+
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/GatherBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/ScatterBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+
+commit 7f358f26df81733c559feabeebac95d97fd759dd
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Thu Jan 25 14:19:01 2018 -0800
+
+    updated fringeArria10 with some fringeZynq modes
+
+M	spatial/core/resources/chiselgen/app-level/Makefile
+D	spatial/core/resources/cppgen/fringeArria10/Arria10AddressMap.h
+D	spatial/core/resources/cppgen/fringeArria10/Arria10Utils.cpp
+D	spatial/core/resources/cppgen/fringeArria10/Arria10Utils.h
+M	spatial/core/resources/cppgen/fringeArria10/FringeContext.h
+D	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
+M	spatial/core/resources/cppgen/fringeArria10/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeArria10/Makefile
+
+commit 1948fe001d35b354269a1e64469e59fddb4a3ff4
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Wed Jan 24 16:43:49 2018 -0800
+
+    updated apps at regression
+
+M	apps
+
+commit 5e77752a8a5d6394f6bbaef109aaa528fec04a12
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Wed Jan 24 15:51:30 2018 -0800
+
+    updated .pmsf of the base image for arria10soc partial reconfiguration masking verification
+
+M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/output_files/pr_base.pr_region.pmsf
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/output_files/pr_base.sld
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/build/output_files/pr_base.static.msf
+M	spatial/core/resources/files_list
 ```
 
 Argon commit
 ```
+commit dfdda6bd2d1e4a88e1ac26a52d1fc9ae3e9532c2
+Merge: dd8ba76 578f2f6
+Author: kelayamatoz <zhaotian1991713@gmail.com>
+Date:   Sat Jan 27 12:57:32 2018 -0800
+
+    Merge branch 'develop' of https://github.com/stanford-ppl/argon into arria10
+
 commit 578f2f6d0981f31e40d3e29fd5b6f8c4b5473025
 Author: David Koeplinger <dkoeplinger@gmail.com>
 Date:   Tue Jan 23 19:55:41 2018 -0800
@@ -167,6 +332,21 @@ M	core/src/argon/lang/FixPt.scala
 M	core/src/argon/lang/FltPt.scala
 M	core/src/argon/nodes/FixPt.scala
 M	core/src/argon/nodes/FltPt.scala
+
+commit ce91373df000c88b96f3cdaacd13825f02161683
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 22 19:52:20 2018 -0800
+
+    add asic back in
+
+M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
+
+commit c1e6932c7f1dcc943f58a876402a3ba534f94f6e
+Merge: f8911cb 27f3e3c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Jan 22 19:48:19 2018 -0800
+
+    Merge remote-tracking branch 'origin/arria10' into fpga
 ```
 
 Virtualized commit
@@ -385,4 +565,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-24_19-16-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- d9b7f | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-29_17-19-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 86984 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 4a738
