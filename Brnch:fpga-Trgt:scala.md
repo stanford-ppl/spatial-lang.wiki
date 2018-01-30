@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 50 seconds
+Time elapsed: 40 minutes, 25 seconds
 
 Flags: --sim
 
@@ -138,13 +138,16 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 9758fcdf82cfbe8c61f4837807a2d72a09a7c301
+commit 72920e6462bc79de51c82db346ba1df2ac043ac5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 24 13:34:16 2018 -0800
+Date:   Mon Jan 29 14:08:02 2018 -0800
 
-    fix typop
+    clean magcore and bd project to show some new signals. Change aws synth to 250mhz. Add slack to travis yml for regression
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	utilities/regression_functions.sh
+M	utilities/synth_regression.sh
 ```
 
 Argon commit
@@ -378,4 +381,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-24_13-34-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 9758f | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
+Creation Time- 2018-01-29_14-08-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 72920 | Argon- 578f2 | Virtualized- 1a5ad | Spatial-apps- 4a738
