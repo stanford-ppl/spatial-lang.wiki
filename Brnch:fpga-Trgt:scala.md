@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 41 seconds
+Time elapsed: 13 minutes, 28 seconds
 
 Flags: --sim
 
@@ -139,21 +139,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 45b8816b0b935226e3990ab5ba30be213f280d4c
+commit d0017fbbe3bd72ea01760f635a471d2087a8a7c9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 14:52:39 2018 -0800
+Date:   Wed Jan 31 14:57:16 2018 -0800
 
-    unify all the scripts that interact with gdocs and make them search for correct column per-page
+    update files list
 
-D	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
-D	spatial/core/resources/chiselgen/app-level/scripts/report.py
-D	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-A	utilities/gdocs.py
-M	utilities/regression_functions.sh
-M	utilities/synth_regression.sh
-D	utilities/tid.py
+M	spatial/core/resources/files_list
 ```
 
 Argon commit
@@ -219,4 +211,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-31_14-52-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 45b88 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-01-31_14-57-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- d0017 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
