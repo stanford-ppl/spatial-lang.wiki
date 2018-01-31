@@ -1,5 +1,5 @@
 
-Time elapsed: 35 minutes, 4 seconds
+Time elapsed: 13 minutes, 41 seconds
 
 Flags: --sim
 
@@ -139,16 +139,21 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 09b6cfda3d2fe6e18e2da3b4ddadc527b93c38fc
+commit 45b8816b0b935226e3990ab5ba30be213f280d4c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 30 15:56:21 2018 -0800
+Date:   Wed Jan 31 14:52:39 2018 -0800
 
-    corrections to multiplexed lb writers with transient and safe check when synth time is missing
+    unify all the scripts that interact with gdocs and make them search for correct column per-page
 
-M	apps
+D	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
+D	spatial/core/resources/chiselgen/app-level/scripts/report.py
+D	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
 M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+A	utilities/gdocs.py
+M	utilities/regression_functions.sh
+M	utilities/synth_regression.sh
+D	utilities/tid.py
 ```
 
 Argon commit
@@ -214,4 +219,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-30_15-56-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 09b6c | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-01-31_14-52-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 45b88 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
