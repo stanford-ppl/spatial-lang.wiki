@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 43 seconds
+Time elapsed: 62 minutes, 1 seconds
 
 Flags: --multifile=5 --instrument --synth
 
@@ -70,8 +70,7 @@ Chisel.Dense.AES: **Pass**
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -139,56 +138,42 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 33d7fa012e6b90294951c5a3e6aa27e664bc2694
-Merge: 06cfcab 3dd8159
+commit 163b8fd77809ee043117915b4107935a4003f3ec
+Merge: f446282 2acd0e6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 10:48:20 2018 -0800
+Date:   Wed Jan 31 23:06:13 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 3dd8159039f76ca7f7f678f4263800da731038d5
-Merge: efad09d 55d92ed
+commit 2acd0e6df9af3c5b93361a243b982b8c3bc9c165
+Merge: ab3865c 74a4eb1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 10:48:11 2018 -0800
+Date:   Wed Jan 31 17:57:07 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit efad09d11862469cccb6fbc73390f2231ba67067
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Tue Jan 30 19:12:50 2018 -0800
-
-    updated arria10 soc membase address
-
-M	spatial/core/resources/cppgen/fringeArria10/Arria10AddressMap.h
-
-commit 55d92ed123974b922a1a7ae1045052a2adf53807
+commit 74a4eb1173dbcdaf28b924f11a0fcdbe8fa06ac9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 30 16:30:31 2018 -0800
+Date:   Wed Jan 31 17:56:39 2018 -0800
 
-    delete dirs properly on arria10 and zcu
+    not sure how datetime went back to its messed up version
 
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
+M	utilities/gdocs.py
 
-commit 09b6cfda3d2fe6e18e2da3b4ddadc527b93c38fc
+commit ab3865cd1c9a0a8522fe5cea13ea81148eec9ded
+Merge: 5bfa6a2 c4ac211
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 30 15:56:21 2018 -0800
+Date:   Wed Jan 31 17:35:33 2018 -0800
 
-    corrections to multiplexed lb writers with transient and safe check when synth time is missing
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	apps
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-
-commit 985aa32c07b39b2ec3b48044df18e1a489c2f187
+commit c4ac2117d1a6266a8c17ab2834db42d43d78236e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 30 14:54:51 2018 -0800
+Date:   Wed Jan 31 17:31:30 2018 -0800
 
-    implemnet multiplexed writers to linebuffer, add end/start stamps to arria make
+    flipped args
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	utilities/gdocs.py
 ```
 
 Argon commit
@@ -254,4 +239,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-31_10-49-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 33d7f | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-01-31_23-06-54 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 163b8 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
