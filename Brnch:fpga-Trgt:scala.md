@@ -1,5 +1,5 @@
 
-Time elapsed: 34 minutes, 57 seconds
+Time elapsed: 26 minutes, 28 seconds
 
 Flags: --sim
 
@@ -138,11 +138,11 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 48c728d392a6922bc76ca4f1fc835eda7cb07625
+commit c4ac2117d1a6266a8c17ab2834db42d43d78236e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 16:46:52 2018 -0800
+Date:   Wed Jan 31 17:31:30 2018 -0800
 
-    fix typos
+    flipped args
 
 M	utilities/gdocs.py
 ```
@@ -210,4 +210,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-31_16-46-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 48c72 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-01-31_17-33-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- c4ac2 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
