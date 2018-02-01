@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 28 seconds
+Time elapsed: 34 minutes, 57 seconds
 
 Flags: --sim
 
@@ -93,8 +93,7 @@ Scala.Dense.OuterProduct: **Pass**
 Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SGD: **Pass**  
 Scala.Dense.SHA1: **Pass**  
-Scala.Dense.SimpleRowStridedConv: Indeterminate  
-↳&nbsp;&nbsp;Cause: Application did not report validation result.  
+Scala.Dense.SimpleRowStridedConv: **Pass**  
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
@@ -139,13 +138,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit d0017fbbe3bd72ea01760f635a471d2087a8a7c9
+commit 48c728d392a6922bc76ca4f1fc835eda7cb07625
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 14:57:16 2018 -0800
+Date:   Wed Jan 31 16:46:52 2018 -0800
 
-    update files list
+    fix typos
 
-M	spatial/core/resources/files_list
+M	utilities/gdocs.py
 ```
 
 Argon commit
@@ -211,4 +210,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-31_14-57-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- d0017 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-01-31_16-46-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 48c72 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
