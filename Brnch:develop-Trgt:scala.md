@@ -1,5 +1,5 @@
 
-Time elapsed: 24 minutes, 40 seconds
+Time elapsed: 13 minutes, 58 seconds
 
 Flags: --sim
 
@@ -138,18 +138,18 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit ab3865cd1c9a0a8522fe5cea13ea81148eec9ded
-Merge: 5bfa6a2 c4ac211
+commit 2acd0e6df9af3c5b93361a243b982b8c3bc9c165
+Merge: ab3865c 74a4eb1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:35:33 2018 -0800
+Date:   Wed Jan 31 17:57:07 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit c4ac2117d1a6266a8c17ab2834db42d43d78236e
+commit 74a4eb1173dbcdaf28b924f11a0fcdbe8fa06ac9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:31:30 2018 -0800
+Date:   Wed Jan 31 17:56:39 2018 -0800
 
-    flipped args
+    not sure how datetime went back to its messed up version
 
 M	utilities/gdocs.py
 ```
@@ -217,4 +217,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-31_17-35-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- ab386 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-01-31_20-13-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 2acd0 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
