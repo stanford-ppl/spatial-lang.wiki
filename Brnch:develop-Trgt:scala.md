@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 28 seconds
+Time elapsed: 24 minutes, 40 seconds
 
 Flags: --sim
 
@@ -93,8 +93,7 @@ Scala.Dense.OuterProduct: **Pass**
 Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SGD: **Pass**  
 Scala.Dense.SHA1: **Pass**  
-Scala.Dense.SimpleRowStridedConv: Indeterminate  
-↳&nbsp;&nbsp;Cause: Application did not report validation result.  
+Scala.Dense.SimpleRowStridedConv: **Pass**  
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
@@ -139,20 +138,20 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 1e03a4bd69bedcd73dde0563f8fbe60b8a4aff44
-Merge: 466848b d0017fb
+commit ab3865cd1c9a0a8522fe5cea13ea81148eec9ded
+Merge: 5bfa6a2 c4ac211
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 14:57:34 2018 -0800
+Date:   Wed Jan 31 17:35:33 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit d0017fbbe3bd72ea01760f635a471d2087a8a7c9
+commit c4ac2117d1a6266a8c17ab2834db42d43d78236e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 14:57:16 2018 -0800
+Date:   Wed Jan 31 17:31:30 2018 -0800
 
-    update files list
+    flipped args
 
-M	spatial/core/resources/files_list
+M	utilities/gdocs.py
 ```
 
 Argon commit
@@ -218,4 +217,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-31_14-57-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 1e03a | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-01-31_17-35-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- ab386 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
