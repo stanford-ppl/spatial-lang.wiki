@@ -1,5 +1,5 @@
 
-Time elapsed: 31 minutes, 16 seconds
+Time elapsed: 13 minutes, 28 seconds
 
 Flags: --sim
 
@@ -139,16 +139,20 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 09b6cfda3d2fe6e18e2da3b4ddadc527b93c38fc
+commit 1e03a4bd69bedcd73dde0563f8fbe60b8a4aff44
+Merge: 466848b d0017fb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 30 15:56:21 2018 -0800
+Date:   Wed Jan 31 14:57:34 2018 -0800
 
-    corrections to multiplexed lb writers with transient and safe check when synth time is missing
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	apps
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+commit d0017fbbe3bd72ea01760f635a471d2087a8a7c9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Jan 31 14:57:16 2018 -0800
+
+    update files list
+
+M	spatial/core/resources/files_list
 ```
 
 Argon commit
@@ -214,4 +218,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-30_15-56-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 09b6c | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-01-31_14-57-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 1e03a | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
