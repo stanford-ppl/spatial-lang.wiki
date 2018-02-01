@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 48 seconds
+Time elapsed: 58 minutes, 58 seconds
 
 Flags: --multifile=5 --synth
 
@@ -66,82 +66,44 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/AES/run.log  
+Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
-Chisel.Dense.Convolution_FPGA: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/Convolution_FPGA/run.log  
+Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Convolutions: **Pass**  
-Chisel.Dense.Differentiator: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/Differentiator/run.log  
+Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
-Chisel.Dense.EdgeDetector: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/EdgeDetector/run.log  
-Chisel.Dense.FFT_Strided: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Strided/run.log  
-Chisel.Dense.FFT_Transpose: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/FFT_Transpose/run.log  
+Chisel.Dense.EdgeDetector: **Pass**  
+Chisel.Dense.FFT_Strided: **Pass**  
+Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/GEMM_Blocked/run.log  
-Chisel.Dense.GEMM_NCubed: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/GEMM_NCubed/run.log  
+Chisel.Dense.GEMM_Blocked: **Pass**  
+Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
-Chisel.Dense.Kmeans: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/Kmeans/run.log  
-Chisel.Dense.KMP: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/KMP/run.log  
+Chisel.Dense.Kmeans: **Pass**  
+Chisel.Dense.KMP: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/MD_Grid/run.log  
-Chisel.Dense.MD_KNN: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/MD_KNN/run.log  
-Chisel.Dense.NW: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/NW/run.log  
+Chisel.Dense.MD_Grid: **Pass**  
+Chisel.Dense.MD_KNN: **Pass**  
+Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
-Chisel.Dense.SGD: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/SGD/run.log  
 Chisel.Dense.SGD_minibatch: **Pass**  
+Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Merge/run.log  
-Chisel.Dense.Sort_Radix: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Radix/run.log  
-Chisel.Dense.Stencil2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil2D/run.log  
-Chisel.Dense.Stencil3D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil3D/run.log  
+Chisel.Dense.Sort_Merge: **Pass**  
+Chisel.Dense.Sort_Radix: **Pass**  
+Chisel.Dense.Stencil2D: **Pass**  
+Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-01-31_17-33-24.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/run.log  
+Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
@@ -176,11 +138,11 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit c4ac2117d1a6266a8c17ab2834db42d43d78236e
+commit 74a4eb1173dbcdaf28b924f11a0fcdbe8fa06ac9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:31:30 2018 -0800
+Date:   Wed Jan 31 17:56:39 2018 -0800
 
-    flipped args
+    not sure how datetime went back to its messed up version
 
 M	utilities/gdocs.py
 ```
@@ -248,4 +210,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-31_17-33-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- c4ac2 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-01-31_17-56-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 74a4e | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
