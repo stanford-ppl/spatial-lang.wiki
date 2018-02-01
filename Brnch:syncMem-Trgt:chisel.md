@@ -1,5 +1,5 @@
 
-Time elapsed: 85 minutes, 45 seconds
+Time elapsed: 87 minutes, 54 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -70,8 +70,7 @@ Chisel.Dense.AES: **Pass**
 Chisel.Dense.BasicBLAS: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Convolutions: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Convolutions: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
 Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
@@ -139,104 +138,52 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 33d7fa012e6b90294951c5a3e6aa27e664bc2694
-Merge: 06cfcab 3dd8159
+commit 163b8fd77809ee043117915b4107935a4003f3ec
+Merge: f446282 2acd0e6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 10:48:20 2018 -0800
+Date:   Wed Jan 31 23:06:13 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 3dd8159039f76ca7f7f678f4263800da731038d5
-Merge: efad09d 55d92ed
+commit 2acd0e6df9af3c5b93361a243b982b8c3bc9c165
+Merge: ab3865c 74a4eb1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 10:48:11 2018 -0800
+Date:   Wed Jan 31 17:57:07 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit efad09d11862469cccb6fbc73390f2231ba67067
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Tue Jan 30 19:12:50 2018 -0800
-
-    updated arria10 soc membase address
-
-M	spatial/core/resources/cppgen/fringeArria10/Arria10AddressMap.h
-
-commit 55d92ed123974b922a1a7ae1045052a2adf53807
+commit 74a4eb1173dbcdaf28b924f11a0fcdbe8fa06ac9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 30 16:30:31 2018 -0800
+Date:   Wed Jan 31 17:56:39 2018 -0800
 
-    delete dirs properly on arria10 and zcu
+    not sure how datetime went back to its messed up version
 
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
+M	utilities/gdocs.py
 
-commit 09b6cfda3d2fe6e18e2da3b4ddadc527b93c38fc
+commit ab3865cd1c9a0a8522fe5cea13ea81148eec9ded
+Merge: 5bfa6a2 c4ac211
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 30 15:56:21 2018 -0800
+Date:   Wed Jan 31 17:35:33 2018 -0800
 
-    corrections to multiplexed lb writers with transient and safe check when synth time is missing
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	apps
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-
-commit 985aa32c07b39b2ec3b48044df18e1a489c2f187
+commit c4ac2117d1a6266a8c17ab2834db42d43d78236e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 30 14:54:51 2018 -0800
+Date:   Wed Jan 31 17:31:30 2018 -0800
 
-    implemnet multiplexed writers to linebuffer, add end/start stamps to arria make
+    flipped args
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
+M	utilities/gdocs.py
 ```
 
 Argon commit
 ```
-commit dfdda6bd2d1e4a88e1ac26a52d1fc9ae3e9532c2
-Merge: dd8ba76 578f2f6
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Sat Jan 27 12:57:32 2018 -0800
 
-    Merge branch 'develop' of https://github.com/stanford-ppl/argon into arria10
-
-commit 578f2f6d0981f31e40d3e29fd5b6f8c4b5473025
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jan 23 19:55:41 2018 -0800
-
-    Fix CSE across unrelated type casts
-
-M	core/src/argon/core/cake/LayerStaging.scala
-M	core/src/argon/lang/FixPt.scala
-M	core/src/argon/lang/FltPt.scala
-M	core/src/argon/nodes/FixPt.scala
-M	core/src/argon/nodes/FltPt.scala
-
-commit ce91373df000c88b96f3cdaacd13825f02161683
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:52:20 2018 -0800
-
-    add asic back in
-
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit c1e6932c7f1dcc943f58a876402a3ba534f94f6e
-Merge: f8911cb 27f3e3c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:48:19 2018 -0800
-
-    Merge remote-tracking branch 'origin/arria10' into fpga
 ```
 
 Virtualized commit
 ```
-commit 1a5adc8e9cd171f1a8c3f1f66dddbc04d89aa51f
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 17:15:08 2017 -0700
 
-    fix mistake in Structs
-
-M	src/org/virtualized/Structs.scala
 ```
 
 Spatial-Apps commit
@@ -254,4 +201,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-31_10-49-38 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 33d7f | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-01-31_23-06-36 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 163b8 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
