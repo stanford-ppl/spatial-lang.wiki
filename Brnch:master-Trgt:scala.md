@@ -1,5 +1,5 @@
 
-Time elapsed: 32 minutes, 18 seconds
+Time elapsed: 40 minutes, 32 seconds
 
 Flags: --sim
 
@@ -138,153 +138,20 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 48a653bb1b5d2d088d4827fb2e6f83cd56105388
-Merge: 53913e1 163b8fd
+commit 92f5b1cb4e1de10e061b4a76f6b1011d43f6cde5
+Merge: 48a653b e010294
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 23:22:21 2018 -0800
+Date:   Fri Feb 2 15:40:43 2018 -0800
 
-    Merge remote-tracking branch 'origin/pre-master'
+    Merge remote-tracking branch 'origin/fpga'
 
-commit 163b8fd77809ee043117915b4107935a4003f3ec
-Merge: f446282 2acd0e6
+commit e010294c0e3e25d135f1f9023945c5c47ed94a86
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 23:06:13 2018 -0800
+Date:   Fri Feb 2 15:39:30 2018 -0800
 
-    Merge remote-tracking branch 'origin/develop' into retime
+    align memcpy
 
-commit 2acd0e6df9af3c5b93361a243b982b8c3bc9c165
-Merge: ab3865c 74a4eb1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:57:07 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 74a4eb1173dbcdaf28b924f11a0fcdbe8fa06ac9
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:56:39 2018 -0800
-
-    not sure how datetime went back to its messed up version
-
-M	utilities/gdocs.py
-
-commit ab3865cd1c9a0a8522fe5cea13ea81148eec9ded
-Merge: 5bfa6a2 c4ac211
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:35:33 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit c4ac2117d1a6266a8c17ab2834db42d43d78236e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:31:30 2018 -0800
-
-    flipped args
-
-M	utilities/gdocs.py
-
-commit f446282db0689ce60bae1b3069f599b510a7412e
-Merge: b5ddb19 5bfa6a2
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 16:47:29 2018 -0800
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 5bfa6a29f2c96e71ca5b1c23cfe05b76b7b028ad
-Merge: 2960201 48c728d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 16:47:10 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 48c728d392a6922bc76ca4f1fc835eda7cb07625
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 16:46:52 2018 -0800
-
-    fix typos
-
-M	utilities/gdocs.py
-
-commit b5ddb19fb9730a7fb4c77e6e3303e3527eefff07
-Merge: bc20996 2960201
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 16:30:47 2018 -0800
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 2960201a1669da465d718296a6f01857b33a504d
-Merge: 1e03a4b 4f4f743
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 16:30:06 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 4f4f743a0a548235a5366b285cd5c8b95f323bd7
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 16:29:44 2018 -0800
-
-    fix convolutions 2d ordering of connectWport for linebuffers and scala missing a switch as lca of linebuf nodes
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenLineBuffer.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenSwitch.scala
-
-commit bc20996cf1c08b4650d248a510d98dcb39376ba8
-Merge: 5c32df4 1e03a4b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 14:57:53 2018 -0800
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 1e03a4bd69bedcd73dde0563f8fbe60b8a4aff44
-Merge: 466848b d0017fb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 14:57:34 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit d0017fbbe3bd72ea01760f635a471d2087a8a7c9
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 14:57:16 2018 -0800
-
-    update files list
-
-M	spatial/core/resources/files_list
-
-commit 5c32df4ddebfb68bade9046069e063ff19cad2f6
-Merge: 33d7fa0 466848b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 14:53:19 2018 -0800
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 466848ba41a8f9f3a54c44efba2d86f1c1974339
-Merge: 3dd8159 45b8816
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 14:52:57 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 45b8816b0b935226e3990ab5ba30be213f280d4c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 14:52:39 2018 -0800
-
-    unify all the scripts that interact with gdocs and make them search for correct column per-page
-
-D	spatial/core/resources/chiselgen/app-level/scripts/regression_report.py
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
-D	spatial/core/resources/chiselgen/app-level/scripts/report.py
-D	spatial/core/resources/chiselgen/app-level/scripts/scrape.py
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-A	utilities/gdocs.py
-M	utilities/regression_functions.sh
-M	utilities/synth_regression.sh
-D	utilities/tid.py
-
-commit 8db862068daea708a2d32ed73a987d30c420dbae
-Merge: 55d92ed efad09d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 10:47:59 2018 -0800
-
-    Merge remote-tracking branch 'origin/develop' into fpga
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
 ```
 
 Argon commit
@@ -350,4 +217,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-31_23-22-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 48a65 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-02-02_15-40-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 92f5b | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
