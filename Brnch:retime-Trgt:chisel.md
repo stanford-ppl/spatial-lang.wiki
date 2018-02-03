@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 56 seconds
+Time elapsed: 61 minutes, 48 seconds
 
 Flags: --retiming --multifile=5 --synth
 
@@ -59,7 +59,8 @@ Chisel.Unit.StackLoadStore: **Pass**
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: **Pass**  
 Chisel.Unit.Tensor4D: **Pass**  
-Chisel.Unit.Tensor5D: **Pass**  
+Chisel.Unit.Tensor5D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.UnalignedFifoLoad: **Pass**  
 Chisel.Unit.UnalignedLd: **Pass**  
 Chisel.Unit.UniqueParallelLoad: **Pass**  
@@ -138,42 +139,75 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 163b8fd77809ee043117915b4107935a4003f3ec
-Merge: f446282 2acd0e6
+commit f984a2206b99d836b1e8cec4f491edf56ea09041
+Merge: 163b8fd e6a5320
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 23:06:13 2018 -0800
+Date:   Fri Feb 2 16:55:56 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 2acd0e6df9af3c5b93361a243b982b8c3bc9c165
-Merge: ab3865c 74a4eb1
+commit e6a53206ce0fd1be1da66a5630b3632d11715dd6
+Merge: 2acd0e6 9d653f0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:57:07 2018 -0800
+Date:   Fri Feb 2 16:55:37 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 74a4eb1173dbcdaf28b924f11a0fcdbe8fa06ac9
+commit 9d653f06735704aa5df97804fbccc4ce9f7cb7fc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:56:39 2018 -0800
+Date:   Fri Feb 2 16:55:20 2018 -0800
 
-    not sure how datetime went back to its messed up version
+    change mb to kb
 
-M	utilities/gdocs.py
+M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
+M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
+M	spatial/core/resources/cppgen/fringeArria10/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	spatial/core/resources/cppgen/fringeXSIM/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
 
-commit ab3865cd1c9a0a8522fe5cea13ea81148eec9ded
-Merge: 5bfa6a2 c4ac211
+commit e4b4b939a7794f6482d1966881205fb606ee4d93
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:35:33 2018 -0800
+Date:   Fri Feb 2 16:52:55 2018 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    fix vcs flushcache and function call to flushcash in cpp
 
-commit c4ac2117d1a6266a8c17ab2834db42d43d78236e
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+
+commit 813d65504361f12a4ade9e6aa94b566d8f43e6e5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:31:30 2018 -0800
+Date:   Fri Feb 2 16:47:38 2018 -0800
 
-    flipped args
+    add flushCache explicit before and after execution and remove it from memcpy
 
-M	utilities/gdocs.py
+M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
+M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
+M	spatial/core/resources/cppgen/fringeArria10/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextDE1SoC.h
+M	spatial/core/resources/cppgen/fringeSW/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeSW/FringeContextSim.h
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	spatial/core/resources/cppgen/fringeXSIM/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+
+commit e010294c0e3e25d135f1f9023945c5c47ed94a86
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 2 15:39:30 2018 -0800
+
+    align memcpy
+
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
 ```
 
 Argon commit
@@ -239,4 +273,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-31_23-06-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 163b8 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-02-02_16-56-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- f984a | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
