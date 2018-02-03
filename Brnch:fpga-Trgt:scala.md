@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 17 seconds
+Time elapsed: 53 minutes, 34 seconds
 
 Flags: --sim
 
@@ -138,13 +138,22 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 74a4eb1173dbcdaf28b924f11a0fcdbe8fa06ac9
+commit 9d653f06735704aa5df97804fbccc4ce9f7cb7fc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Jan 31 17:56:39 2018 -0800
+Date:   Fri Feb 2 16:55:20 2018 -0800
 
-    not sure how datetime went back to its messed up version
+    change mb to kb
 
-M	utilities/gdocs.py
+M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
+M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
+M	spatial/core/resources/cppgen/fringeArria10/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	spatial/core/resources/cppgen/fringeXSIM/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
 ```
 
 Argon commit
@@ -210,4 +219,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-01-31_17-56-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 74a4e | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-02-02_16-55-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 9d653 | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
