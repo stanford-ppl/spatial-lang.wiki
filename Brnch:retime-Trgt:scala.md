@@ -1,5 +1,5 @@
 
-Time elapsed: 14 minutes, 6 seconds
+Time elapsed: 12 minutes, 39 seconds
 
 Flags: --sim
 
@@ -22,9 +22,7 @@ Scala.Unit.CompactingFifo: **Pass**
 Scala.Unit.CtrlEnable: **Pass**  
 Scala.Unit.DeviceMemcpy: **Pass**  
 Scala.Unit.DiagBanking: **Pass**  
-Scala.Unit.DotProductFSM: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-02-02_16-56-01.scala.all/spatial-lang/logs/Scala/Unit/DotProductFSM/run.log  
+Scala.Unit.DotProductFSM: **Pass**  
 Scala.Unit.FifoLoadSRAMStore: **Pass**  
 Scala.Unit.FifoLoadStore: **Pass**  
 Scala.Unit.FifoPushPop: **Pass**  
@@ -140,112 +138,24 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit f984a2206b99d836b1e8cec4f491edf56ea09041
-Merge: 163b8fd e6a5320
+commit 90e11c6c839dac9ea48ae84a6de32925aeeb9a39
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 16:55:56 2018 -0800
+Date:   Tue Feb 6 23:03:20 2018 -0800
 
-    Merge remote-tracking branch 'origin/develop' into retime
+    auto merge
 
-commit e6a53206ce0fd1be1da66a5630b3632d11715dd6
-Merge: 2acd0e6 9d653f0
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 16:55:37 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 9d653f06735704aa5df97804fbccc4ce9f7cb7fc
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 16:55:20 2018 -0800
-
-    change mb to kb
-
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-
-commit e4b4b939a7794f6482d1966881205fb606ee4d93
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 16:52:55 2018 -0800
-
-    fix vcs flushcache and function call to flushcash in cpp
-
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-
-commit 813d65504361f12a4ade9e6aa94b566d8f43e6e5
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 16:47:38 2018 -0800
-
-    add flushCache explicit before and after execution and remove it from memcpy
-
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextDE1SoC.h
-M	spatial/core/resources/cppgen/fringeSW/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeSW/FringeContextSim.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-
-commit e010294c0e3e25d135f1f9023945c5c47ed94a86
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 15:39:30 2018 -0800
-
-    align memcpy
-
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+M	argon
 ```
 
 Argon commit
 ```
-commit dfdda6bd2d1e4a88e1ac26a52d1fc9ae3e9532c2
-Merge: dd8ba76 578f2f6
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Sat Jan 27 12:57:32 2018 -0800
-
-    Merge branch 'develop' of https://github.com/stanford-ppl/argon into arria10
-
-commit 578f2f6d0981f31e40d3e29fd5b6f8c4b5473025
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jan 23 19:55:41 2018 -0800
-
-    Fix CSE across unrelated type casts
-
-M	core/src/argon/core/cake/LayerStaging.scala
-M	core/src/argon/lang/FixPt.scala
-M	core/src/argon/lang/FltPt.scala
-M	core/src/argon/nodes/FixPt.scala
-M	core/src/argon/nodes/FltPt.scala
-
-commit ce91373df000c88b96f3cdaacd13825f02161683
+commit 82428fa1f63f9156cfd47dbe526dbcd7b40ddac3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:52:20 2018 -0800
+Date:   Tue Feb 6 23:01:49 2018 -0800
 
-    add asic back in
+    get ready to treat zcu differently
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit c1e6932c7f1dcc943f58a876402a3ba534f94f6e
-Merge: f8911cb 27f3e3c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:48:19 2018 -0800
-
-    Merge remote-tracking branch 'origin/arria10' into fpga
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -274,4 +184,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-02_16-56-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- f984a | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-02-06_23-03-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 90e11 | Argon- 82428 | Virtualized- 1a5ad | Spatial-apps- 482cf
