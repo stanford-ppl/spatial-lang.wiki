@@ -1,5 +1,5 @@
 
-Time elapsed: 70 minutes, 36 seconds
+Time elapsed: 76 minutes, 35 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -77,7 +77,8 @@ Chisel.Dense.EdgeDetector: **Pass**
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: **Pass**  
+Chisel.Dense.GEMM_Blocked: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -94,7 +95,8 @@ Chisel.Dense.SGD_minibatch: **Pass**
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
-Chisel.Dense.Sobel: **Pass**  
+Chisel.Dense.Sobel: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
@@ -138,64 +140,24 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 05f7afc9d4549a5c7109ba43949a440903f938b8
-Merge: f984a22 0bae019
+commit 90e11c6c839dac9ea48ae84a6de32925aeeb9a39
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 5 17:28:51 2018 -0800
+Date:   Tue Feb 6 23:03:20 2018 -0800
 
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 0bae01956910513e70e27c170e0c29e7c1858a1d
-Merge: 696be6b af74afe
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 5 17:28:19 2018 -0800
-
-    Merge remote-tracking branch 'origin/develop' into fpga
-
-commit 696be6b3e461340c757d2ca24b6e90e356e1a4b0
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 5 17:28:07 2018 -0800
-
-    break out zcu to its own dir and set AxCACHE to 15 for zcu only because it just seems to work for some reason
+    auto merge
 
 M	argon
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/app-level/scripts/zcu.mk
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
-A	spatial/core/resources/cppgen/fringeZCU/FringeContext.h
-A	spatial/core/resources/cppgen/fringeZCU/FringeContextBase.h
-A	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-A	spatial/core/resources/cppgen/fringeZCU/Makefile
-A	spatial/core/resources/cppgen/fringeZCU/ZCUAddressMap.h
-A	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.cpp
-A	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
-A	spatial/core/resources/cppgen/fringeZCU/utils/run.sh
-A	spatial/core/resources/cppgen/fringeZCU/utils/setClocks.sh
-A	spatial/core/resources/cppgen/fringeZCU/utils/set_perms
-M	spatial/core/resources/files_list
-
-commit af74afe04d88c7ad7626bc54838350fe003fa6a4
-Author: Stefan Hadjis <shadjis@stanford.edu>
-Date:   Sat Feb 3 16:14:30 2018 -0800
-
-    fix compiler error
-
-M	spatial/core/resources/cppgen/fringeAWS/design/cl_dram_dma.sv_TEMPLATE
-M	spatial/core/resources/cppgen/fringeAWS/design/cl_ocl_slv.sv_TEMPLATE
-M	spatial/core/resources/cppgen/fringeAWS/gen_aws_design.py
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
 ```
 
 Argon commit
 ```
-commit 437971d7a702e6cc498a15de8b22821137ecb12f
+commit 82428fa1f63f9156cfd47dbe526dbcd7b40ddac3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 5 17:26:47 2018 -0800
+Date:   Tue Feb 6 23:01:49 2018 -0800
 
-    give zcu its own resources dir
+    get ready to treat zcu differently
 
-M	core/src/argon/codegen/cppgen/CppCodegen.scala
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -224,4 +186,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-05_17-30-32 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 05f7a | Argon- 43797 | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-02-06_23-03-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 90e11 | Argon- 82428 | Virtualized- 1a5ad | Spatial-apps- 482cf
