@@ -1,5 +1,5 @@
 
-Time elapsed: 14 minutes, 1 seconds
+Time elapsed: 19 minutes, 0 seconds
 
 Flags: --sim
 
@@ -138,112 +138,220 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit f984a2206b99d836b1e8cec4f491edf56ea09041
-Merge: 163b8fd e6a5320
+commit 755e3b80aba22d6b1677eaa0209a478d4fb6f1ad
+Merge: 90e11c6 b57ee51
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 16:55:56 2018 -0800
+Date:   Sat Feb 10 09:12:32 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit e6a53206ce0fd1be1da66a5630b3632d11715dd6
-Merge: 2acd0e6 9d653f0
+commit b57ee5142739832a38590b81f654eb3f3ba1c807
+Merge: d839c5c 2cecbf6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 16:55:37 2018 -0800
+Date:   Sat Feb 10 09:12:01 2018 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    develop automerge
 
-commit 9d653f06735704aa5df97804fbccc4ce9f7cb7fc
+commit 2cecbf6ff12066e831e5c622fbf3fd07c3708aeb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 16:55:20 2018 -0800
+Date:   Fri Feb 9 20:12:23 2018 -0800
 
-    change mb to kb
+    update argon too
 
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
+M	argon
+
+commit 76ccdaa36ce9b3ae91f4866926c2d8f345a3798d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 9 20:12:09 2018 -0800
+
+    fix zcu to the best of my ability and start support for unaligned stores
+
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOWidthConvert.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	utilities/synth_regression.sh
+
+commit d839c5cdeb420e1df83126f7903a615e51e450ad
+Author: Matthew Vilim <mvilim@stanford.edu>
+Date:   Tue Jan 30 14:42:29 2018 -0800
+
+    retime Fringe
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Counter.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Depulser.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FF.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/UpDownCtr.scala
+M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+
+commit 20a19c4a0c6d585970bc762dbdd4d18701e4305a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Feb 8 11:39:55 2018 -0800
+
+    fix viterbi segfault on zynq
+
 M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
 
-commit e4b4b939a7794f6482d1966881205fb606ee4d93
+commit bcce1e574aa03930bc9f6657b75d4c0c2f238caa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 16:52:55 2018 -0800
+Date:   Tue Feb 6 23:02:57 2018 -0800
 
-    fix vcs flushcache and function call to flushcash in cpp
+    change # cores for synth regression, split zcu into its own sw
 
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-
-commit 813d65504361f12a4ade9e6aa94b566d8f43e6e5
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 16:47:38 2018 -0800
-
-    add flushCache explicit before and after execution and remove it from memcpy
-
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeDE1SoC/FringeContextDE1SoC.h
-M	spatial/core/resources/cppgen/fringeSW/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeSW/FringeContextSim.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeXSIM/FringeContextXSIM.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-
-commit e010294c0e3e25d135f1f9023945c5c47ed94a86
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 2 15:39:30 2018 -0800
-
-    align memcpy
-
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+M	argon
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/zcu.mk
+M	spatial/core/resources/chiselgen/template-level/fringeHW/AXI4LiteToRFBridge.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/cppgen/fringeZCU/ZCUAddressMap.h
+M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/bspconfig.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/diskio.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/ff.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/ffconf.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/integer.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/libxil.a
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_api_sys.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_apu.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_callbacks.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_cfg_obj.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_client.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_common.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_defs.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/psu_init.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/sleep.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/vectors.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xbasic_types.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcanps.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcanps_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcoresightpsdcc.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcpu_cortexa53.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcsudma.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcsudma_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu0_cfg.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu1_cfg.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu2_cfg.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu3_cfg.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu4_cfg.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu5_cfg.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddrcpsu.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xdebug.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xemacps.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xemacps_bd.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xemacps_bdring.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xemacps_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xenv.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xenv_standalone.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfpd_slcr.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfpd_slcr_secure.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfpd_xmpu_cfg.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfpd_xmpu_sink.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_authentication.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_board.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_bs.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_config.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_csu_dma.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_debug.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_dfu_util.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_error.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_hooks.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_image_header.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_main.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_misc.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_misc_drivers.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_plpartition_valid.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_qspi.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_usb.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xgpiops.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xgpiops_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xiicps.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xiicps_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_assert.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_cache.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_cache_vxworks.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_errata.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_exception.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_hal.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_io.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_macroback.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_mem.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_mmu.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_printf.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_smc.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_testcache.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_testio.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_testmem.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_types.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xiou_secure_slcr.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xiou_slcr.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xipipsu.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xipipsu_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xlpd_slcr.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xlpd_slcr_secure.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xlpd_xppu.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xlpd_xppu_sink.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xocm_xmpu_cfg.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xparameters.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xparameters_ps.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xplatform_info.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xpseudo_asm.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xpseudo_asm_gcc.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xqspipsu.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xqspipsu_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xreg_cortexa53.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xrtcpsu.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xrtcpsu_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xscugic.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xscugic_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsdps.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsdps_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure_aes.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure_rsa.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure_sha.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure_sha2.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xstatus.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsysmonpsu.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsysmonpsu_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xtime_l.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xttcps.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xttcps_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xuartps.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xuartps_hw.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xwdtps.h
+A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xwdtps_hw.h
+M	spatial/core/resources/files_list
+M	utilities/synth_regression.sh
 ```
 
 Argon commit
 ```
-commit dfdda6bd2d1e4a88e1ac26a52d1fc9ae3e9532c2
-Merge: dd8ba76 578f2f6
-Author: kelayamatoz <zhaotian1991713@gmail.com>
-Date:   Sat Jan 27 12:57:32 2018 -0800
-
-    Merge branch 'develop' of https://github.com/stanford-ppl/argon into arria10
-
-commit 578f2f6d0981f31e40d3e29fd5b6f8c4b5473025
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Tue Jan 23 19:55:41 2018 -0800
-
-    Fix CSE across unrelated type casts
-
-M	core/src/argon/core/cake/LayerStaging.scala
-M	core/src/argon/lang/FixPt.scala
-M	core/src/argon/lang/FltPt.scala
-M	core/src/argon/nodes/FixPt.scala
-M	core/src/argon/nodes/FltPt.scala
-
-commit ce91373df000c88b96f3cdaacd13825f02161683
+commit 8f3add17239dd109edaa56d3f0b85e6a8228c712
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:52:20 2018 -0800
+Date:   Fri Feb 9 20:10:48 2018 -0800
 
-    add asic back in
+    update w width
 
-M	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-
-commit c1e6932c7f1dcc943f58a876402a3ba534f94f6e
-Merge: f8911cb 27f3e3c
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Jan 22 19:48:19 2018 -0800
-
-    Merge remote-tracking branch 'origin/arria10' into fpga
+M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
 
 Virtualized commit
@@ -272,4 +380,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-02_16-57-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- f984a | Argon- dfdda | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-02-10_09-14-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 755e3 | Argon- 8f3ad | Virtualized- 1a5ad | Spatial-apps- 482cf
