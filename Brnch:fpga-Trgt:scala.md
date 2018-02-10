@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 0 seconds
+Time elapsed: 24 minutes, 30 seconds
 
 Flags: --sim
 
@@ -33,13 +33,13 @@ Scala.Unit.FloatBasics: **Pass**
 Scala.Unit.IndirectLoad: **Pass**  
 Scala.Unit.InOutArg: **Pass**  
 Scala.Unit.LaneMaskPar: **Pass**  
+Scala.Unit.LittleTypeTest: **Pass**  
 Scala.Unit.LUTTest: **Pass**  
 Scala.Unit.MaskedWrite: **Pass**  
 Scala.Unit.Memcpy2D: **Pass**  
 Scala.Unit.MemTest1D: **Pass**  
 Scala.Unit.MemTest2D: **Pass**  
 Scala.Unit.MixedIOTest: **Pass**  
-Scala.Unit.MultiplexedWriteTest: **Pass**  
 Scala.Unit.MultiWriteBuffer: **Pass**  
 Scala.Unit.Niter: **Pass**  
 Scala.Unit.OHM: **Pass**  
@@ -62,20 +62,22 @@ Scala.Unit.Tensor4D: **Pass**
 Scala.Unit.Tensor5D: **Pass**  
 Scala.Unit.UnalignedFifoLoad: **Pass**  
 Scala.Unit.UnalignedLd: **Pass**  
+Scala.Unit.UnalignedTileLoadStore: **Pass**  
 Scala.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
 Scala.Dense.AES: **Pass**  
-Scala.Dense.BasicBLAS: **Pass**  
+Scala.Dense.BlockReduce1D: **Pass**  
 Scala.Dense.BTC: **Pass**  
 Scala.Dense.Convolution_FPGA: **Pass**  
-Scala.Dense.Convolutions: **Pass**  
 Scala.Dense.Differentiator: **Pass**  
 Scala.Dense.DotProduct: **Pass**  
 Scala.Dense.EdgeDetector: **Pass**  
 Scala.Dense.FFT_Strided: **Pass**  
 Scala.Dense.FFT_Transpose: **Pass**  
+Scala.Dense.FixPtMem: **Pass**  
+Scala.Dense.FloatBasics: **Pass**  
 Scala.Dense.GDA: **Pass**  
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
@@ -88,6 +90,8 @@ Scala.Dense.MatMult_inner: **Pass**
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
 Scala.Dense.MD_KNN: **Pass**  
+Scala.Dense.MultiplexedWriteTest: **Pass**  
+Scala.Dense.Niter: **Pass**  
 Scala.Dense.NW: **Pass**  
 Scala.Dense.OuterProduct: **Pass**  
 Scala.Dense.SGD_minibatch: **Pass**  
@@ -97,10 +101,14 @@ Scala.Dense.SimpleRowStridedConv: **Pass**
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
+Scala.Dense.SpecialMath: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SW: **Pass**  
 Scala.Dense.SYRK_col: **Pass**  
+Scala.Dense.Tensor3D: **Pass**  
+Scala.Dense.Tensor4D: **Pass**  
+Scala.Dense.Tensor5D: **Pass**  
 Scala.Dense.TPCHQ6: **Pass**  
 Scala.Dense.TRSM: **Pass**  
 Scala.Dense.Viterbi: **Pass**  
@@ -138,13 +146,22 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 2cecbf6ff12066e831e5c622fbf3fd07c3708aeb
+commit fff75913c501ea2abb599cd2a6ead3b5751f78e9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 9 20:12:23 2018 -0800
+Date:   Sat Feb 10 13:03:33 2018 -0800
 
-    update argon too
+    connect accel strobe to fringe strobe to dram strobe
 
-M	argon
+M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOWidthConvert.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+A	spatial/core/resources/chiselgen/template-level/fringeZynq/build/AXI4LiteToRFBridgeZCUVerilog.v
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
@@ -171,17 +188,24 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 482cf7e8d89c3a9fac3de93eb698e0f1246a1ff0
+commit 72c99d15562da78760b3f6143866c77bc8b8efad
+Merge: 995de56 b158eed
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 30 15:55:41 2018 -0800
+Date:   Sat Feb 10 13:00:39 2018 -0800
 
-    multiplexed lb testing
+    merge latest
 
-M	src/UnitTests.scala
+commit b158eed378bb028a7ed0dbad439512de5b2636c6
+Author: Matthew <mattfel@stanford.edu>
+Date:   Thu Feb 1 11:09:05 2018 -0800
+
+    latest regression branch
+
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-10_10-25-03 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 2cecb | Argon- 8f3ad | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-02-10_13-03-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- fff75 | Argon- 8f3ad | Virtualized- 1a5ad | Spatial-apps- 72c99
