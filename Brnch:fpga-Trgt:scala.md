@@ -1,5 +1,5 @@
 
-Time elapsed: 24 minutes, 30 seconds
+Time elapsed: 22 minutes, 21 seconds
 
 Flags: --sim
 
@@ -146,31 +146,25 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit fff75913c501ea2abb599cd2a6ead3b5751f78e9
+commit fb93128735d1e38edef1006de20f1dfdac1b4f9b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 13:03:33 2018 -0800
+Date:   Sat Feb 10 14:27:15 2018 -0800
 
-    connect accel strobe to fringe strobe to dram strobe
+    fix some compile crashes
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOWidthConvert.scala
+M	argon
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-A	spatial/core/resources/chiselgen/template-level/fringeZynq/build/AXI4LiteToRFBridgeZCUVerilog.v
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
 ```
-commit 8f3add17239dd109edaa56d3f0b85e6a8228c712
+commit 9a522c84a60535b475e9f9e485247b75856d9f89
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 9 20:10:48 2018 -0800
+Date:   Sat Feb 10 14:26:33 2018 -0800
 
-    update w width
+    fix simulation wrong v and w for app
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
@@ -208,4 +202,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-10_13-03-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- fff75 | Argon- 8f3ad | Virtualized- 1a5ad | Spatial-apps- 72c99
+Creation Time- 2018-02-10_14-27-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- fb931 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 72c99
