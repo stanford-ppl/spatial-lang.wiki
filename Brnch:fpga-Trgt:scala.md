@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 41 seconds
+Time elapsed: 14 minutes, 27 seconds
 
 Flags: --sim
 
@@ -146,13 +146,14 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 110b59b7e4c93ee66e015c01ede48cfe1f7ae043
+commit 32df181daaaf59d09d80d0beb1ee89ab9e16dbd0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 23:12:44 2018 -0800
+Date:   Sat Feb 10 23:54:43 2018 -0800
 
-    fix scattergather compile crash but didnt fix their hang
+    fix fifocore sram with floating addr if size=1 and turn off waveforms for regression
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOCore.scala
 ```
 
 Argon commit
@@ -199,4 +200,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-10_23-12-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 110b5 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 72c99
+Creation Time- 2018-02-11_11-43-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 32df1 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 72c99
