@@ -1,5 +1,5 @@
 
-Time elapsed: 14 minutes, 27 seconds
+Time elapsed: 13 minutes, 55 seconds
 
 Flags: --sim
 
@@ -146,14 +146,18 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 32df181daaaf59d09d80d0beb1ee89ab9e16dbd0
+commit 7eea638bdbbc73656bfdf80d9b22facddee04fcb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 23:54:43 2018 -0800
+Date:   Sun Feb 11 12:23:09 2018 -0800
 
-    fix fifocore sram with floating addr if size=1 and turn off waveforms for regression
+    force vcd off during regresion (properly), fix wstrb connectino in bd
 
+M	spatial/core/resources/chiselgen/app-level/Makefile
 M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
+M	utilities/receive.sh
+M	utilities/synth_launcher.sh
 ```
 
 Argon commit
@@ -200,4 +204,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-11_11-43-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 32df1 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 72c99
+Creation Time- 2018-02-11_12-23-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 7eea6 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 72c99
