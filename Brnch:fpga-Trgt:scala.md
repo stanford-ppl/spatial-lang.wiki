@@ -1,5 +1,5 @@
 
-Time elapsed: 22 minutes, 21 seconds
+Time elapsed: 21 minutes, 41 seconds
 
 Flags: --sim
 
@@ -146,16 +146,13 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit fb93128735d1e38edef1006de20f1dfdac1b4f9b
+commit 110b59b7e4c93ee66e015c01ede48cfe1f7ae043
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 14:27:15 2018 -0800
+Date:   Sat Feb 10 23:12:44 2018 -0800
 
-    fix some compile crashes
+    fix scattergather compile crash but didnt fix their hang
 
-M	argon
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
@@ -202,4 +199,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-10_14-27-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- fb931 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 72c99
+Creation Time- 2018-02-10_23-12-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 110b5 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 72c99
