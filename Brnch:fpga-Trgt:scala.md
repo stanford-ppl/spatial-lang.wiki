@@ -1,5 +1,5 @@
 
-Time elapsed: 31 minutes, 19 seconds
+Time elapsed: 22 minutes, 29 seconds
 
 Flags: --sim
 
@@ -146,23 +146,22 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 9c75d9707ba187ba9babbda69f5094d15965a481
+commit 4834c8ccb95d111fff234fb72cd3784756cbdac8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 10:53:29 2018 -0800
+Date:   Mon Feb 12 14:06:17 2018 -0800
 
-    fix ready delay line holder issues and explicitly add DLI to fringestore
+    safer check for unalignedstores DLI patch
 
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
 ```
-commit 9a522c84a60535b475e9f9e485247b75856d9f89
+commit d1b32fd27380760a276cabdf2dcb1e8f1bbced4e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 14:26:33 2018 -0800
+Date:   Mon Feb 12 14:00:15 2018 -0800
 
-    fix simulation wrong v and w for app
+    fix asic widths
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
@@ -193,4 +192,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-12_10-53-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 9c75d | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 9e288
+
