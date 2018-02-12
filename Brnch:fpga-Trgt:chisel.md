@@ -1,5 +1,5 @@
 
-Time elapsed: 64 minutes, 24 seconds
+Time elapsed: 58 minutes, 53 seconds
 
 Flags: --multifile=4 --synth
 
@@ -44,8 +44,7 @@ Chisel.Unit.MixedIOTest: **Pass**
 Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
-Chisel.Unit.PageBoundaryTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: accel.bit.bin: ../DRAM.h:663: int sendWdataStrb(int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int): Assertion \`0' failed.  
+Chisel.Unit.PageBoundaryTest: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
 Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
@@ -87,7 +86,8 @@ Chisel.Dense.Gibbs_Ising2D: **Pass**
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.Kmeans: **Pass**  
+Chisel.Dense.Kmeans: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.KMP: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
@@ -95,8 +95,7 @@ Chisel.Dense.MD_Grid: **Pass**
 Chisel.Dense.MD_KNN: **Pass**  
 Chisel.Dense.MultiplexedWriteTest: **Pass**  
 Chisel.Dense.Niter: **Pass**  
-Chisel.Dense.NW: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: accel.bit.bin: ../DRAM.h:663: int sendWdataStrb(int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int): Assertion \`0' failed.  
+Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
@@ -108,8 +107,7 @@ Chisel.Dense.Sort_Radix: **Pass**
 Chisel.Dense.SpecialMath: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SW: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: accel.bit.bin: ../DRAM.h:663: int sendWdataStrb(int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int, int): Assertion \`0' failed.  
+Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
 Chisel.Dense.Tensor4D: **Pass**  
@@ -120,25 +118,25 @@ Chisel.Dense.Viterbi: **Pass**
 
 ### Sparse
 
-Chisel.Sparse.BFS_Bulk: **Pass**  
-Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.GatherStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Sparse.PageRank_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Sparse.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Sparse.ScatterGather: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Sparse.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Sparse.SPMV_ELL: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
+Chisel.Fixme.BFS_Bulk: **Pass**  
+Chisel.Fixme.BFS_Queue: **Pass**  
+Chisel.Fixme.GatherStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Fixme.PageRank_Bulk: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Fixme.PageRank: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Fixme.ScatterGather: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Fixme.SPMV_CRS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Fixme.SPMV_ELL: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 
 
@@ -157,18 +155,16 @@ Chisel.Fixme.SPMV_DumbPack: Fail [Execution]
 
 Spatial commit
 ```
-commit 7eea638bdbbc73656bfdf80d9b22facddee04fcb
+commit 345a7be58ef359d84fa314a842060b538bb0fe13
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Feb 11 12:23:09 2018 -0800
+Date:   Sun Feb 11 21:48:16 2018 -0800
 
-    force vcd off during regresion (properly), fix wstrb connectino in bd
+    unify fpga with plasticine tilestore once again, fix issues with vcs wdata coming before wcmd or multiple coming without being serviced
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
 M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-M	utilities/receive.sh
-M	utilities/synth_launcher.sh
 ```
 
 Argon commit
@@ -195,18 +191,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 72c99d15562da78760b3f6143866c77bc8b8efad
-Merge: 995de56 b158eed
+commit 9e288c18da28206fed6f0bd72863e9fc6ee0ae8a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 13:00:39 2018 -0800
+Date:   Sun Feb 11 12:27:36 2018 -0800
 
-    merge latest
-
-commit b158eed378bb028a7ed0dbad439512de5b2636c6
-Author: Matthew <mattfel@stanford.edu>
-Date:   Thu Feb 1 11:09:05 2018 -0800
-
-    latest regression branch
+    move spares to fixme
 
 M	src/Regression.scala
 ```
@@ -215,4 +204,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-11_12-23-17 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 7eea6 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 72c99
+Creation Time- 2018-02-11_21-48-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 345a7 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 9e288
