@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 55 seconds
+Time elapsed: 21 minutes, 59 seconds
 
 Flags: --sim
 
@@ -115,20 +115,20 @@ Scala.Dense.Viterbi: **Pass**
 
 ### Sparse
 
-Scala.Sparse.BFS_Bulk: **Pass**  
-Scala.Sparse.BFS_Queue: **Pass**  
-Scala.Sparse.GatherStore: **Pass**  
-Scala.Sparse.PageRank_Bulk: **Pass**  
-Scala.Sparse.PageRank: **Pass**  
-Scala.Sparse.ScatterGather: **Pass**  
-Scala.Sparse.SPMV_CRS: **Pass**  
-Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Fixme.BFS_Bulk: **Pass**  
+Scala.Fixme.BFS_Queue: **Pass**  
+Scala.Fixme.GatherStore: **Pass**  
+Scala.Fixme.PageRank_Bulk: **Pass**  
+Scala.Fixme.PageRank: **Pass**  
+Scala.Fixme.ScatterGather: **Pass**  
+Scala.Fixme.SPMV_CRS: **Pass**  
 Scala.Fixme.SPMV_DumbPack: **Pass**  
+Scala.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -146,18 +146,16 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 7eea638bdbbc73656bfdf80d9b22facddee04fcb
+commit 345a7be58ef359d84fa314a842060b538bb0fe13
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Feb 11 12:23:09 2018 -0800
+Date:   Sun Feb 11 21:48:16 2018 -0800
 
-    force vcd off during regresion (properly), fix wstrb connectino in bd
+    unify fpga with plasticine tilestore once again, fix issues with vcs wdata coming before wcmd or multiple coming without being serviced
 
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
 M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-M	utilities/receive.sh
-M	utilities/synth_launcher.sh
 ```
 
 Argon commit
@@ -184,18 +182,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 72c99d15562da78760b3f6143866c77bc8b8efad
-Merge: 995de56 b158eed
+commit 9e288c18da28206fed6f0bd72863e9fc6ee0ae8a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 13:00:39 2018 -0800
+Date:   Sun Feb 11 12:27:36 2018 -0800
 
-    merge latest
-
-commit b158eed378bb028a7ed0dbad439512de5b2636c6
-Author: Matthew <mattfel@stanford.edu>
-Date:   Thu Feb 1 11:09:05 2018 -0800
-
-    latest regression branch
+    move spares to fixme
 
 M	src/Regression.scala
 ```
@@ -204,4 +195,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-11_12-23-17 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 7eea6 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 72c99
+Creation Time- 2018-02-11_21-48-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 345a7 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 9e288
