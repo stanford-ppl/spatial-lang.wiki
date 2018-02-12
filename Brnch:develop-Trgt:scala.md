@@ -1,5 +1,5 @@
 
-Time elapsed: 17 minutes, 52 seconds
+Time elapsed: 44 minutes, 25 seconds
 
 Flags: --sim
 
@@ -33,13 +33,13 @@ Scala.Unit.FloatBasics: **Pass**
 Scala.Unit.IndirectLoad: **Pass**  
 Scala.Unit.InOutArg: **Pass**  
 Scala.Unit.LaneMaskPar: **Pass**  
+Scala.Unit.LittleTypeTest: **Pass**  
 Scala.Unit.LUTTest: **Pass**  
 Scala.Unit.MaskedWrite: **Pass**  
 Scala.Unit.Memcpy2D: **Pass**  
 Scala.Unit.MemTest1D: **Pass**  
 Scala.Unit.MemTest2D: **Pass**  
 Scala.Unit.MixedIOTest: **Pass**  
-Scala.Unit.MultiplexedWriteTest: **Pass**  
 Scala.Unit.MultiWriteBuffer: **Pass**  
 Scala.Unit.Niter: **Pass**  
 Scala.Unit.OHM: **Pass**  
@@ -62,20 +62,22 @@ Scala.Unit.Tensor4D: **Pass**
 Scala.Unit.Tensor5D: **Pass**  
 Scala.Unit.UnalignedFifoLoad: **Pass**  
 Scala.Unit.UnalignedLd: **Pass**  
+Scala.Unit.UnalignedTileLoadStore: **Pass**  
 Scala.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
 Scala.Dense.AES: **Pass**  
-Scala.Dense.BasicBLAS: **Pass**  
+Scala.Dense.BlockReduce1D: **Pass**  
 Scala.Dense.BTC: **Pass**  
 Scala.Dense.Convolution_FPGA: **Pass**  
-Scala.Dense.Convolutions: **Pass**  
 Scala.Dense.Differentiator: **Pass**  
 Scala.Dense.DotProduct: **Pass**  
 Scala.Dense.EdgeDetector: **Pass**  
 Scala.Dense.FFT_Strided: **Pass**  
 Scala.Dense.FFT_Transpose: **Pass**  
+Scala.Dense.FixPtMem: **Pass**  
+Scala.Dense.FloatBasics: **Pass**  
 Scala.Dense.GDA: **Pass**  
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
@@ -88,6 +90,8 @@ Scala.Dense.MatMult_inner: **Pass**
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
 Scala.Dense.MD_KNN: **Pass**  
+Scala.Dense.MultiplexedWriteTest: **Pass**  
+Scala.Dense.Niter: **Pass**  
 Scala.Dense.NW: **Pass**  
 Scala.Dense.OuterProduct: **Pass**  
 Scala.Dense.SGD_minibatch: **Pass**  
@@ -97,30 +101,34 @@ Scala.Dense.SimpleRowStridedConv: **Pass**
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
+Scala.Dense.SpecialMath: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SW: **Pass**  
 Scala.Dense.SYRK_col: **Pass**  
+Scala.Dense.Tensor3D: **Pass**  
+Scala.Dense.Tensor4D: **Pass**  
+Scala.Dense.Tensor5D: **Pass**  
 Scala.Dense.TPCHQ6: **Pass**  
 Scala.Dense.TRSM: **Pass**  
 Scala.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
-Scala.Sparse.BFS_Bulk: **Pass**  
-Scala.Sparse.BFS_Queue: **Pass**  
-Scala.Sparse.GatherStore: **Pass**  
-Scala.Sparse.PageRank_Bulk: **Pass**  
-Scala.Sparse.PageRank: **Pass**  
-Scala.Sparse.ScatterGather: **Pass**  
-Scala.Sparse.SPMV_CRS: **Pass**  
-Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Fixme.BFS_Bulk: **Pass**  
+Scala.Fixme.BFS_Queue: **Pass**  
+Scala.Fixme.GatherStore: **Pass**  
+Scala.Fixme.PageRank_Bulk: **Pass**  
+Scala.Fixme.PageRank: **Pass**  
+Scala.Fixme.ScatterGather: **Pass**  
+Scala.Fixme.SPMV_CRS: **Pass**  
 Scala.Fixme.SPMV_DumbPack: **Pass**  
+Scala.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -138,49 +146,23 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit b57ee5142739832a38590b81f654eb3f3ba1c807
-Merge: d839c5c 2cecbf6
+commit 9c75d9707ba187ba9babbda69f5094d15965a481
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 09:12:01 2018 -0800
+Date:   Mon Feb 12 10:53:29 2018 -0800
 
-    develop automerge
+    fix ready delay line holder issues and explicitly add DLI to fringestore
 
-commit 2cecbf6ff12066e831e5c622fbf3fd07c3708aeb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 9 20:12:23 2018 -0800
-
-    update argon too
-
-M	argon
-
-commit 76ccdaa36ce9b3ae91f4866926c2d8f345a3798d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 9 20:12:09 2018 -0800
-
-    fix zcu to the best of my ability and start support for unaligned stores
-
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOWidthConvert.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	utilities/synth_regression.sh
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
 ```
-commit 8f3add17239dd109edaa56d3f0b85e6a8228c712
+commit 9a522c84a60535b475e9f9e485247b75856d9f89
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 9 20:10:48 2018 -0800
+Date:   Sat Feb 10 14:26:33 2018 -0800
 
-    update w width
+    fix simulation wrong v and w for app
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
@@ -198,17 +180,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 482cf7e8d89c3a9fac3de93eb698e0f1246a1ff0
+commit 9e288c18da28206fed6f0bd72863e9fc6ee0ae8a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 30 15:55:41 2018 -0800
+Date:   Sun Feb 11 12:27:36 2018 -0800
 
-    multiplexed lb testing
+    move spares to fixme
 
-M	src/UnitTests.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-10_09-12-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- b57ee | Argon- 8f3ad | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-02-12_10-53-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 9c75d | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 9e288
