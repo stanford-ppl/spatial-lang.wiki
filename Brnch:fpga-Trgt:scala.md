@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 59 seconds
+Time elapsed: 31 minutes, 19 seconds
 
 Flags: --sim
 
@@ -146,16 +146,14 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 345a7be58ef359d84fa314a842060b538bb0fe13
+commit 9c75d9707ba187ba9babbda69f5094d15965a481
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Feb 11 21:48:16 2018 -0800
+Date:   Mon Feb 12 10:53:29 2018 -0800
 
-    unify fpga with plasticine tilestore once again, fix issues with vcs wdata coming before wcmd or multiple coming without being serviced
+    fix ready delay line holder issues and explicitly add DLI to fringestore
 
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -195,4 +193,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-11_21-48-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 345a7 | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 9e288
+Creation Time- 2018-02-12_10-53-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 9c75d | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 9e288
