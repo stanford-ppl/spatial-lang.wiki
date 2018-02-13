@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 22 seconds
+Time elapsed: 23 minutes, 37 seconds
 
 Flags: --sim
 
@@ -146,15 +146,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 6148c3055a8098fb12e1dc0cd0e2b1e77a90ea86
+commit f89a7140a5e584a9a101dfc1814544e91caf03ae
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 18:27:27 2018 -0800
+Date:   Mon Feb 12 23:23:37 2018 -0800
 
-    reverse bits for zynq/zcu unaligned. more debug regs in magcore. better printer in vcs
+    make kmeans use more reasonable vcs args
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	apps
 ```
 
 Argon commit
@@ -181,18 +179,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ddeb4d7df8008ff7d93c73963ad649257f9e9898
+commit c4cf67ffd9fc0ef30e74fb0dd4147a887b16c865
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 17:22:24 2018 -0800
+Date:   Mon Feb 12 23:23:27 2018 -0800
 
-    add printlines to litteltypetest and promote some fixme apps
+    make kmeans use vcs args instead of board args...
 
 M	src/Regression.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-12_18-27-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 6148c | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ddeb4
+Creation Time- 2018-02-12_23-23-48 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- f89a7 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
