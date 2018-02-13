@@ -1,5 +1,5 @@
 
-Time elapsed: 22 minutes, 29 seconds
+Time elapsed: 38 minutes, 41 seconds
 
 Flags: --sim
 
@@ -84,7 +84,8 @@ Scala.Dense.GEMM_NCubed: **Pass**
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: **Pass**  
+Scala.Dense.Kmeans: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
@@ -146,13 +147,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 4834c8ccb95d111fff234fb72cd3784756cbdac8
+commit dfe770f8c44d03556d740997cdba50bbafba3c0e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 14:06:17 2018 -0800
+Date:   Mon Feb 12 14:24:24 2018 -0800
 
-    safer check for unalignedstores DLI patch
+    fix unaligend strb
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 ```
 
 Argon commit
@@ -192,4 +193,4 @@ M	src/Regression.scala
 
 
 
-
+Creation Time- 2018-02-12_14-24-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- dfe77 | Argon- d1b32 | Virtualized- 1a5ad | Spatial-apps- 9e288
