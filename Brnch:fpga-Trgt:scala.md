@@ -1,5 +1,5 @@
 
-Time elapsed: 38 minutes, 41 seconds
+Time elapsed: 23 minutes, 21 seconds
 
 Flags: --sim
 
@@ -84,8 +84,7 @@ Scala.Dense.GEMM_NCubed: **Pass**
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
@@ -116,13 +115,13 @@ Scala.Dense.Viterbi: **Pass**
 
 ### Sparse
 
+Scala.Sparse.BFS_Bulk: **Pass**  
+Scala.Sparse.BFS_Queue: **Pass**  
 
 ### Fixme
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.BFS_Bulk: **Pass**  
-Scala.Fixme.BFS_Queue: **Pass**  
 Scala.Fixme.GatherStore: **Pass**  
 Scala.Fixme.PageRank_Bulk: **Pass**  
 Scala.Fixme.PageRank: **Pass**  
@@ -147,22 +146,29 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit dfe770f8c44d03556d740997cdba50bbafba3c0e
+commit 5695c10dd0f10e8442fdfc71a1c49e6c7e181519
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 14:24:24 2018 -0800
+Date:   Mon Feb 12 17:24:33 2018 -0800
 
-    fix unaligend strb
+    fix zcu in many places
 
+M	apps
+M	argon
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOWidthConvert.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/axi4/Bundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
 ```
-commit d1b32fd27380760a276cabdf2dcb1e8f1bbced4e
+commit 6d3d2e24f37f6a2ac8ebd0cdb978c6aa2688e366
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 14:00:15 2018 -0800
+Date:   Mon Feb 12 17:21:47 2018 -0800
 
-    fix asic widths
+    fix dumb mistake with 64 bit axi bus in zcu
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
@@ -180,17 +186,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 9e288c18da28206fed6f0bd72863e9fc6ee0ae8a
+commit ddeb4d7df8008ff7d93c73963ad649257f9e9898
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Feb 11 12:27:36 2018 -0800
+Date:   Mon Feb 12 17:22:24 2018 -0800
 
-    move spares to fixme
+    add printlines to litteltypetest and promote some fixme apps
 
 M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-12_14-24-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- dfe77 | Argon- d1b32 | Virtualized- 1a5ad | Spatial-apps- 9e288
+Creation Time- 2018-02-12_17-24-38 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 5695c | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ddeb4
