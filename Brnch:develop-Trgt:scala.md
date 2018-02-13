@@ -1,5 +1,5 @@
 
-Time elapsed: 22 minutes, 21 seconds
+Time elapsed: 22 minutes, 37 seconds
 
 Flags: --sim
 
@@ -146,20 +146,15 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 5695c10dd0f10e8442fdfc71a1c49e6c7e181519
+commit 6148c3055a8098fb12e1dc0cd0e2b1e77a90ea86
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 17:24:33 2018 -0800
+Date:   Mon Feb 12 18:27:27 2018 -0800
 
-    fix zcu in many places
+    reverse bits for zynq/zcu unaligned. more debug regs in magcore. better printer in vcs
 
-M	apps
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOWidthConvert.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/axi4/Bundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
 ```
 
 Argon commit
@@ -200,4 +195,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-12_17-24-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 5695c | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ddeb4
+Creation Time- 2018-02-12_18-28-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 6148c | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ddeb4
