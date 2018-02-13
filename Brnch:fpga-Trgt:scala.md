@@ -1,5 +1,5 @@
 
-Time elapsed: 22 minutes, 5 seconds
+Time elapsed: 26 minutes, 12 seconds
 
 Flags: --sim
 
@@ -146,16 +146,18 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 491467540a64de0d33e2396fc5df00b9521da312
+commit 1089e04cccea0ae25e19c0f90cbca68b5b940fea
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:54:39 2018 -0800
+Date:   Tue Feb 13 15:28:35 2018 -0800
 
-    fix littletypetest and fix zcu hang
+    fix stencil2D hang that was caused by an erroneous delay on the _ready signal of the write cmd stream for some baffling reason.  Add tightCtrl flag to start debugging aws 250MHz
 
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/SpatialArgParser.scala
+M	spatial/core/src/spatial/SpatialConfig.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -195,4 +197,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-13_10-27-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 49146 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
+Creation Time- 2018-02-13_15-33-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 1089e | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
