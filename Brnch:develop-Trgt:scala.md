@@ -1,5 +1,5 @@
 
-Time elapsed: 44 minutes, 25 seconds
+Time elapsed: 22 minutes, 21 seconds
 
 Flags: --sim
 
@@ -115,13 +115,13 @@ Scala.Dense.Viterbi: **Pass**
 
 ### Sparse
 
+Scala.Sparse.BFS_Bulk: **Pass**  
+Scala.Sparse.BFS_Queue: **Pass**  
 
 ### Fixme
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.BFS_Bulk: **Pass**  
-Scala.Fixme.BFS_Queue: **Pass**  
 Scala.Fixme.GatherStore: **Pass**  
 Scala.Fixme.PageRank_Bulk: **Pass**  
 Scala.Fixme.PageRank: **Pass**  
@@ -146,23 +146,29 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 9c75d9707ba187ba9babbda69f5094d15965a481
+commit 5695c10dd0f10e8442fdfc71a1c49e6c7e181519
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 10:53:29 2018 -0800
+Date:   Mon Feb 12 17:24:33 2018 -0800
 
-    fix ready delay line holder issues and explicitly add DLI to fringestore
+    fix zcu in many places
 
+M	apps
+M	argon
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOWidthConvert.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/axi4/Bundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
 ```
-commit 9a522c84a60535b475e9f9e485247b75856d9f89
+commit 6d3d2e24f37f6a2ac8ebd0cdb978c6aa2688e366
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 14:26:33 2018 -0800
+Date:   Mon Feb 12 17:21:47 2018 -0800
 
-    fix simulation wrong v and w for app
+    fix dumb mistake with 64 bit axi bus in zcu
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
@@ -180,17 +186,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 9e288c18da28206fed6f0bd72863e9fc6ee0ae8a
+commit ddeb4d7df8008ff7d93c73963ad649257f9e9898
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Feb 11 12:27:36 2018 -0800
+Date:   Mon Feb 12 17:22:24 2018 -0800
 
-    move spares to fixme
+    add printlines to litteltypetest and promote some fixme apps
 
 M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-12_10-53-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 9c75d | Argon- 9a522 | Virtualized- 1a5ad | Spatial-apps- 9e288
+Creation Time- 2018-02-12_17-24-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 5695c | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ddeb4
