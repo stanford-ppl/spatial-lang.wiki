@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 46 seconds
+Time elapsed: 73 minutes, 40 seconds
 
 Flags: --multifile=4 --synth
 
@@ -79,7 +79,8 @@ Chisel.Dense.FFT_Transpose: **Pass**
 Chisel.Dense.FixPtMem: **Pass**  
 Chisel.Dense.FloatBasics: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: **Pass**  
+Chisel.Dense.GEMM_Blocked: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -152,13 +153,16 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit f89a7140a5e584a9a101dfc1814544e91caf03ae
+commit 491467540a64de0d33e2396fc5df00b9521da312
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:23:37 2018 -0800
+Date:   Mon Feb 12 23:54:39 2018 -0800
 
-    make kmeans use more reasonable vcs args
+    fix littletypetest and fix zcu hang
 
-M	apps
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
@@ -198,4 +202,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-12_23-23-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f89a7 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
+Creation Time- 2018-02-12_23-54-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 49146 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
