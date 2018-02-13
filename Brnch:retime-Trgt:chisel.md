@@ -1,5 +1,5 @@
 
-Time elapsed: 76 minutes, 24 seconds
+Time elapsed: 62 minutes, 50 seconds
 
 Flags: --retiming --multifile=4 --synth
 
@@ -67,8 +67,7 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BlockReduce1D: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
@@ -80,8 +79,7 @@ Chisel.Dense.FFT_Transpose: **Pass**
 Chisel.Dense.FixPtMem: **Pass**  
 Chisel.Dense.FloatBasics: **Pass**  
 Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
@@ -104,15 +102,15 @@ Chisel.Dense.Sobel: **Pass**
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.SpecialMath: **Pass**  
-Chisel.Dense.Stencil2D: **Pass**  
+Chisel.Dense.Stencil2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
 Chisel.Dense.Tensor4D: **Pass**  
 Chisel.Dense.Tensor5D: **Pass**  
-Chisel.Dense.TPCHQ6: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: **Pass**  
 
@@ -155,31 +153,23 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 262304f14228cd6ee75bfc17b95d8ef8c400fe34
-Merge: 715ffa4 4914675
+commit d4cae9edb6f4f68694fc1641733ad492b3624058
+Merge: 262304f 2e2d285
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:55:16 2018 -0800
+Date:   Tue Feb 13 12:22:27 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 491467540a64de0d33e2396fc5df00b9521da312
+commit 2e2d285006b608d1547ccd969b591e86476339ab
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:54:39 2018 -0800
+Date:   Tue Feb 13 11:19:24 2018 -0800
 
-    fix littletypetest and fix zcu hang
+    show input args in perf regression
 
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-
-commit f89a7140a5e584a9a101dfc1814544e91caf03ae
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:23:37 2018 -0800
-
-    make kmeans use more reasonable vcs args
-
-M	apps
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	utilities/gdocs.py
+M	utilities/synth_regression.sh
 ```
 
 Argon commit
@@ -219,4 +209,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-12_23-55-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 26230 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
+Creation Time- 2018-02-13_12-22-34 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- d4cae | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
