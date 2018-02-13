@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 26 seconds
+Time elapsed: 59 minutes, 46 seconds
 
 Flags: --multifile=4 --synth
 
@@ -84,8 +84,7 @@ Chisel.Dense.GEMM_NCubed: **Pass**
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
-Chisel.Dense.Kmeans: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
@@ -153,15 +152,13 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 6148c3055a8098fb12e1dc0cd0e2b1e77a90ea86
+commit f89a7140a5e584a9a101dfc1814544e91caf03ae
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 18:27:27 2018 -0800
+Date:   Mon Feb 12 23:23:37 2018 -0800
 
-    reverse bits for zynq/zcu unaligned. more debug regs in magcore. better printer in vcs
+    make kmeans use more reasonable vcs args
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	apps
 ```
 
 Argon commit
@@ -188,18 +185,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ddeb4d7df8008ff7d93c73963ad649257f9e9898
+commit c4cf67ffd9fc0ef30e74fb0dd4147a887b16c865
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 17:22:24 2018 -0800
+Date:   Mon Feb 12 23:23:27 2018 -0800
 
-    add printlines to litteltypetest and promote some fixme apps
+    make kmeans use vcs args instead of board args...
 
 M	src/Regression.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-12_18-27-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 6148c | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ddeb4
+Creation Time- 2018-02-12_23-23-48 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f89a7 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
