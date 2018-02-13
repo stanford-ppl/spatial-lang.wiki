@@ -1,5 +1,5 @@
 
-Time elapsed: 19 minutes, 0 seconds
+Time elapsed: 16 minutes, 5 seconds
 
 Flags: --sim
 
@@ -33,13 +33,13 @@ Scala.Unit.FloatBasics: **Pass**
 Scala.Unit.IndirectLoad: **Pass**  
 Scala.Unit.InOutArg: **Pass**  
 Scala.Unit.LaneMaskPar: **Pass**  
+Scala.Unit.LittleTypeTest: **Pass**  
 Scala.Unit.LUTTest: **Pass**  
 Scala.Unit.MaskedWrite: **Pass**  
 Scala.Unit.Memcpy2D: **Pass**  
 Scala.Unit.MemTest1D: **Pass**  
 Scala.Unit.MemTest2D: **Pass**  
 Scala.Unit.MixedIOTest: **Pass**  
-Scala.Unit.MultiplexedWriteTest: **Pass**  
 Scala.Unit.MultiWriteBuffer: **Pass**  
 Scala.Unit.Niter: **Pass**  
 Scala.Unit.OHM: **Pass**  
@@ -62,20 +62,22 @@ Scala.Unit.Tensor4D: **Pass**
 Scala.Unit.Tensor5D: **Pass**  
 Scala.Unit.UnalignedFifoLoad: **Pass**  
 Scala.Unit.UnalignedLd: **Pass**  
+Scala.Unit.UnalignedTileLoadStore: **Pass**  
 Scala.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
 Scala.Dense.AES: **Pass**  
-Scala.Dense.BasicBLAS: **Pass**  
+Scala.Dense.BlockReduce1D: **Pass**  
 Scala.Dense.BTC: **Pass**  
 Scala.Dense.Convolution_FPGA: **Pass**  
-Scala.Dense.Convolutions: **Pass**  
 Scala.Dense.Differentiator: **Pass**  
 Scala.Dense.DotProduct: **Pass**  
 Scala.Dense.EdgeDetector: **Pass**  
 Scala.Dense.FFT_Strided: **Pass**  
 Scala.Dense.FFT_Transpose: **Pass**  
+Scala.Dense.FixPtMem: **Pass**  
+Scala.Dense.FloatBasics: **Pass**  
 Scala.Dense.GDA: **Pass**  
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
@@ -88,6 +90,8 @@ Scala.Dense.MatMult_inner: **Pass**
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
 Scala.Dense.MD_KNN: **Pass**  
+Scala.Dense.MultiplexedWriteTest: **Pass**  
+Scala.Dense.Niter: **Pass**  
 Scala.Dense.NW: **Pass**  
 Scala.Dense.OuterProduct: **Pass**  
 Scala.Dense.SGD_minibatch: **Pass**  
@@ -97,10 +101,14 @@ Scala.Dense.SimpleRowStridedConv: **Pass**
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
+Scala.Dense.SpecialMath: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SW: **Pass**  
 Scala.Dense.SYRK_col: **Pass**  
+Scala.Dense.Tensor3D: **Pass**  
+Scala.Dense.Tensor4D: **Pass**  
+Scala.Dense.Tensor5D: **Pass**  
 Scala.Dense.TPCHQ6: **Pass**  
 Scala.Dense.TRSM: **Pass**  
 Scala.Dense.Viterbi: **Pass**  
@@ -109,18 +117,18 @@ Scala.Dense.Viterbi: **Pass**
 
 Scala.Sparse.BFS_Bulk: **Pass**  
 Scala.Sparse.BFS_Queue: **Pass**  
-Scala.Sparse.GatherStore: **Pass**  
-Scala.Sparse.PageRank_Bulk: **Pass**  
-Scala.Sparse.PageRank: **Pass**  
-Scala.Sparse.ScatterGather: **Pass**  
-Scala.Sparse.SPMV_CRS: **Pass**  
-Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Fixme.GatherStore: **Pass**  
+Scala.Fixme.PageRank_Bulk: **Pass**  
+Scala.Fixme.PageRank: **Pass**  
+Scala.Fixme.ScatterGather: **Pass**  
+Scala.Fixme.SPMV_CRS: **Pass**  
 Scala.Fixme.SPMV_DumbPack: **Pass**  
+Scala.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -138,218 +146,40 @@ Scala.Fixme.SPMV_DumbPack: **Pass**
 
 Spatial commit
 ```
-commit 755e3b80aba22d6b1677eaa0209a478d4fb6f1ad
-Merge: 90e11c6 b57ee51
+commit 262304f14228cd6ee75bfc17b95d8ef8c400fe34
+Merge: 715ffa4 4914675
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 09:12:32 2018 -0800
+Date:   Mon Feb 12 23:55:16 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit b57ee5142739832a38590b81f654eb3f3ba1c807
-Merge: d839c5c 2cecbf6
+commit 491467540a64de0d33e2396fc5df00b9521da312
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 09:12:01 2018 -0800
+Date:   Mon Feb 12 23:54:39 2018 -0800
 
-    develop automerge
+    fix littletypetest and fix zcu hang
 
-commit 2cecbf6ff12066e831e5c622fbf3fd07c3708aeb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 9 20:12:23 2018 -0800
-
-    update argon too
-
-M	argon
-
-commit 76ccdaa36ce9b3ae91f4866926c2d8f345a3798d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 9 20:12:09 2018 -0800
-
-    fix zcu to the best of my ability and start support for unaligned stores
-
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOWidthConvert.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	utilities/synth_regression.sh
 
-commit d839c5cdeb420e1df83126f7903a615e51e450ad
-Author: Matthew Vilim <mvilim@stanford.edu>
-Date:   Tue Jan 30 14:42:29 2018 -0800
-
-    retime Fringe
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Depulser.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FF.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/UpDownCtr.scala
-M	spatial/core/resources/chiselgen/template-level/templates/SRAM.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-
-commit 20a19c4a0c6d585970bc762dbdd4d18701e4305a
+commit f89a7140a5e584a9a101dfc1814544e91caf03ae
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 8 11:39:55 2018 -0800
+Date:   Mon Feb 12 23:23:37 2018 -0800
 
-    fix viterbi segfault on zynq
+    make kmeans use more reasonable vcs args
 
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-
-commit bcce1e574aa03930bc9f6657b75d4c0c2f238caa
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 6 23:02:57 2018 -0800
-
-    change # cores for synth regression, split zcu into its own sw
-
-M	argon
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/app-level/scripts/zcu.mk
-M	spatial/core/resources/chiselgen/template-level/fringeHW/AXI4LiteToRFBridge.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUAddressMap.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/bspconfig.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/diskio.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/ff.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/ffconf.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/integer.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/libxil.a
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_api_sys.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_apu.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_callbacks.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_cfg_obj.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_client.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_common.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/pm_defs.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/psu_init.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/sleep.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/vectors.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xbasic_types.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcanps.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcanps_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcoresightpsdcc.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcpu_cortexa53.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcsudma.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xcsudma_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu0_cfg.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu1_cfg.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu2_cfg.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu3_cfg.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu4_cfg.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddr_xmpu5_cfg.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xddrcpsu.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xdebug.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xemacps.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xemacps_bd.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xemacps_bdring.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xemacps_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xenv.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xenv_standalone.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfpd_slcr.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfpd_slcr_secure.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfpd_xmpu_cfg.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfpd_xmpu_sink.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_authentication.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_board.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_bs.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_config.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_csu_dma.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_debug.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_dfu_util.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_error.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_hooks.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_image_header.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_main.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_misc.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_misc_drivers.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_plpartition_valid.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_qspi.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xfsbl_usb.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xgpiops.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xgpiops_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xiicps.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xiicps_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_assert.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_cache.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_cache_vxworks.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_errata.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_exception.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_hal.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_io.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_macroback.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_mem.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_mmu.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_printf.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_smc.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_testcache.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_testio.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_testmem.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xil_types.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xiou_secure_slcr.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xiou_slcr.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xipipsu.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xipipsu_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xlpd_slcr.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xlpd_slcr_secure.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xlpd_xppu.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xlpd_xppu_sink.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xocm_xmpu_cfg.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xparameters.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xparameters_ps.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xplatform_info.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xpseudo_asm.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xpseudo_asm_gcc.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xqspipsu.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xqspipsu_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xreg_cortexa53.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xrtcpsu.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xrtcpsu_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xscugic.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xscugic_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsdps.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsdps_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure_aes.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure_rsa.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure_sha.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsecure_sha2.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xstatus.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsysmonpsu.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xsysmonpsu_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xtime_l.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xttcps.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xttcps_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xuartps.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xuartps_hw.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xwdtps.h
-A	spatial/core/resources/cppgen/fringeZCU/xil_libs/xwdtps_hw.h
-M	spatial/core/resources/files_list
-M	utilities/synth_regression.sh
+M	apps
 ```
 
 Argon commit
 ```
-commit 8f3add17239dd109edaa56d3f0b85e6a8228c712
+commit 6d3d2e24f37f6a2ac8ebd0cdb978c6aa2688e366
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 9 20:10:48 2018 -0800
+Date:   Mon Feb 12 17:21:47 2018 -0800
 
-    update w width
+    fix dumb mistake with 64 bit axi bus in zcu
 
 M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
 ```
@@ -367,17 +197,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 482cf7e8d89c3a9fac3de93eb698e0f1246a1ff0
+commit c4cf67ffd9fc0ef30e74fb0dd4147a887b16c865
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Jan 30 15:55:41 2018 -0800
+Date:   Mon Feb 12 23:23:27 2018 -0800
 
-    multiplexed lb testing
+    make kmeans use vcs args instead of board args...
 
-M	src/UnitTests.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-10_09-14-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 755e3 | Argon- 8f3ad | Virtualized- 1a5ad | Spatial-apps- 482cf
+Creation Time- 2018-02-13_00-07-16 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 26230 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
