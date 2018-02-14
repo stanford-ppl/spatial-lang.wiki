@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 48 seconds
+Time elapsed: 61 minutes, 18 seconds
 
 Flags: --multifile=4 --synth
 
@@ -10,18 +10,22 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: **Pass**  
+Chisel.Unit.ArbitraryLambda: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
 Chisel.Unit.BlockReduce2D: **Pass**  
-Chisel.Unit.Breakpoint: **Pass**  
-Chisel.Unit.BubbledWriteTest: **Pass**  
+Chisel.Unit.Breakpoint: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Chisel.Unit.BubbledWriteTest: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
 Chisel.Unit.ChangingCtrMax: **Pass**  
 Chisel.Unit.CompactingFifo: **Pass**  
 Chisel.Unit.CtrlEnable: **Pass**  
 Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: **Pass**  
+Chisel.Unit.DiagBanking: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
 Chisel.Unit.DotProductFSM: **Pass**  
 Chisel.Unit.FifoLoadSRAMStore: **Pass**  
 Chisel.Unit.FifoLoadStore: **Pass**  
@@ -33,19 +37,25 @@ Chisel.Unit.FloatBasics: **Pass**
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LittleTypeTest: **Pass**  
-Chisel.Unit.LUTTest: **Pass**  
+Chisel.Unit.LittleTypeTest: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Chisel.Unit.LUTTest: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
-Chisel.Unit.MixedIOTest: **Pass**  
-Chisel.Unit.MultiWriteBuffer: **Pass**  
+Chisel.Unit.MixedIOTest: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Chisel.Unit.MultiWriteBuffer: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
-Chisel.Unit.PageBoundaryTest: **Pass**  
+Chisel.Unit.PageBoundaryTest: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
 Chisel.Unit.ParFifoLoad: **Pass**  
-Chisel.Unit.RetimedFifoBranch: **Pass**  
+Chisel.Unit.RetimedFifoBranch: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
 Chisel.Unit.SimpleMemReduce: **Pass**  
@@ -53,8 +63,10 @@ Chisel.Unit.SimpleReduce: **Pass**
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SpecialMath: **Pass**  
-Chisel.Unit.SSV1D: **Pass**  
-Chisel.Unit.SSV2D: **Pass**  
+Chisel.Unit.SSV1D: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Chisel.Unit.SSV2D: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
 Chisel.Unit.StackLoadStore: **Pass**  
 Chisel.Unit.StridedLoad: **Pass**  
 Chisel.Unit.Tensor3D: **Pass**  
@@ -120,21 +132,12 @@ Chisel.Sparse.BFS_Queue: **Pass**
 
 ### Fixme
 
-Chisel.Fixme.Backprop: **Pass**  
-Chisel.Fixme.GatherStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Fixme.PageRank_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Fixme.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Fixme.ScatterGather: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Fixme.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Fixme.SPMV_ELL: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Fixme.PageRank: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Chisel.Fixme.SPMV_CRS: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
+Chisel.Fixme.SPMV_ELL: Fail [Backend Compile]  
+↳&nbsp;&nbsp;Cause: Backend compile timed out after 2000 seconds  
 
 
 ***
@@ -152,16 +155,18 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 491467540a64de0d33e2396fc5df00b9521da312
+commit 1089e04cccea0ae25e19c0f90cbca68b5b940fea
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:54:39 2018 -0800
+Date:   Tue Feb 13 15:28:35 2018 -0800
 
-    fix littletypetest and fix zcu hang
+    fix stencil2D hang that was caused by an erroneous delay on the _ready signal of the write cmd stream for some baffling reason.  Add tightCtrl flag to start debugging aws 250MHz
 
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/SpatialArgParser.scala
+M	spatial/core/src/spatial/SpatialConfig.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -201,4 +206,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-13_10-27-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 49146 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
+Creation Time- 2018-02-13_15-33-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 1089e | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
