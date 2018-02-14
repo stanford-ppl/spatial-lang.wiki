@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 32 seconds
+Time elapsed: 60 minutes, 54 seconds
 
 Flags: --multifile=4 --synth
 
@@ -109,8 +109,7 @@ Chisel.Dense.SYRK_col: **Pass**
 Chisel.Dense.Tensor3D: **Pass**  
 Chisel.Dense.Tensor4D: **Pass**  
 Chisel.Dense.Tensor5D: **Pass**  
-Chisel.Dense.TPCHQ6: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: **Pass**  
 
@@ -153,13 +152,15 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit f6c023dede059e2e07328dbf6ef19b492935b4a2
+commit f4a73d38601c6828e4d89297fc2a0702fcebe80e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:34:42 2018 -0800
+Date:   Wed Feb 14 13:54:56 2018 -0800
 
-    add tightCtrl to develop and retime regression
+    fix hazard with stream innerpipe rejecting done signal if a sinister alignment happens between _ready and _done at the input of a retime reg
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -186,11 +187,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit e4a8efa7ec1ca2052033f9b3bb99cb35dff7a15b
+commit 5550e8bd7bb8d93a3889b03602d3ce6d91348387
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:34:31 2018 -0800
+Date:   Tue Feb 13 18:24:55 2018 -0800
 
-    add tightCtrl to develop and retime
+    make dotproduct test shorter
 
 M	src/Regression.scala
 ```
@@ -199,4 +200,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-13_16-36-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f6c02 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- e4a8e
+Creation Time- 2018-02-14_13-55-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f4a73 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 5550e
