@@ -1,5 +1,5 @@
 
-Time elapsed: 26 minutes, 12 seconds
+Time elapsed: 16 minutes, 21 seconds
 
 Flags: --sim
 
@@ -146,18 +146,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 1089e04cccea0ae25e19c0f90cbca68b5b940fea
+commit f6c023dede059e2e07328dbf6ef19b492935b4a2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:28:35 2018 -0800
+Date:   Tue Feb 13 15:34:42 2018 -0800
 
-    fix stencil2D hang that was caused by an erroneous delay on the _ready signal of the write cmd stream for some baffling reason.  Add tightCtrl flag to start debugging aws 250MHz
+    add tightCtrl to develop and retime regression
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/SpatialArgParser.scala
-M	spatial/core/src/spatial/SpatialConfig.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	apps
 ```
 
 Argon commit
@@ -184,11 +179,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c4cf67ffd9fc0ef30e74fb0dd4147a887b16c865
+commit e4a8efa7ec1ca2052033f9b3bb99cb35dff7a15b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:23:27 2018 -0800
+Date:   Tue Feb 13 15:34:31 2018 -0800
 
-    make kmeans use vcs args instead of board args...
+    add tightCtrl to develop and retime
 
 M	src/Regression.scala
 ```
@@ -197,4 +192,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-13_15-33-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 1089e | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
+Creation Time- 2018-02-13_16-36-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f6c02 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- e4a8e
