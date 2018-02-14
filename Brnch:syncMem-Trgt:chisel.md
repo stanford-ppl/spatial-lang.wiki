@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 8 seconds
+Time elapsed: 115 minutes, 0 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -33,8 +33,7 @@ Chisel.Unit.FloatBasics: **Pass**
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LittleTypeTest: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.LittleTypeTest: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
@@ -68,7 +67,8 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: **Pass**  
+Chisel.Dense.AES: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.BlockReduce1D: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
@@ -79,14 +79,14 @@ Chisel.Dense.FFT_Strided: **Pass**
 Chisel.Dense.FFT_Transpose: **Pass**  
 Chisel.Dense.FixPtMem: **Pass**  
 Chisel.Dense.FloatBasics: **Pass**  
-Chisel.Dense.GDA: **Pass**  
+Chisel.Dense.GDA: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
-Chisel.Dense.Kmeans: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
@@ -95,8 +95,7 @@ Chisel.Dense.MD_KNN: **Pass**
 Chisel.Dense.MultiplexedWriteTest: **Pass**  
 Chisel.Dense.Niter: **Pass**  
 Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
@@ -105,17 +104,19 @@ Chisel.Dense.Sobel: **Pass**
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.SpecialMath: **Pass**  
-Chisel.Dense.Stencil2D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.Stencil3D: **Pass**  
+Chisel.Dense.Stencil2D: **Pass**  
+Chisel.Dense.Stencil3D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
 Chisel.Dense.Tensor4D: **Pass**  
 Chisel.Dense.Tensor5D: **Pass**  
-Chisel.Dense.TPCHQ6: **Pass**  
+Chisel.Dense.TPCHQ6: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Top: ./fringeVCS/FringeContextVCS.h:199: virtual uint64_t FringeContextVCS::readReg(uint32_t): Assertion \`0' failed.  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: **Pass**  
+Chisel.Dense.Viterbi: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 
 ### Sparse
 
@@ -156,142 +157,41 @@ Chisel.Fixme.SPMV_ELL: Fail [Execution]
 
 Spatial commit
 ```
-commit 715ffa45c0ab19e0daaebc265ed9fa208f2277f2
-Merge: 29d367f 6148c30
+commit 3de78cc7f7c222293ec7ab507d9fdb24f4f1114d
+Merge: 152c2e8 f6c023d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 18:28:28 2018 -0800
+Date:   Tue Feb 13 15:35:11 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 6148c3055a8098fb12e1dc0cd0e2b1e77a90ea86
+commit f6c023dede059e2e07328dbf6ef19b492935b4a2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 18:27:27 2018 -0800
+Date:   Tue Feb 13 15:34:42 2018 -0800
 
-    reverse bits for zynq/zcu unaligned. more debug regs in magcore. better printer in vcs
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-
-commit 5695c10dd0f10e8442fdfc71a1c49e6c7e181519
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 17:24:33 2018 -0800
-
-    fix zcu in many places
+    add tightCtrl to develop and retime regression
 
 M	apps
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOWidthConvert.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/axi4/Bundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 
-commit dfe770f8c44d03556d740997cdba50bbafba3c0e
+commit 1089e04cccea0ae25e19c0f90cbca68b5b940fea
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 14:24:24 2018 -0800
+Date:   Tue Feb 13 15:28:35 2018 -0800
 
-    fix unaligend strb
+    fix stencil2D hang that was caused by an erroneous delay on the _ready signal of the write cmd stream for some baffling reason.  Add tightCtrl flag to start debugging aws 250MHz
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-
-commit 4834c8ccb95d111fff234fb72cd3784756cbdac8
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 14:06:17 2018 -0800
-
-    safer check for unalignedstores DLI patch
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-
-commit e7fc9ae912f690cfdd397cb5967a1da6018fd6ca
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 14:00:28 2018 -0800
-
-    fix asic compile errors
-
-M	argon
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeASIC/build/RetimeShiftRegister.sv
 M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-
-commit 9c75d9707ba187ba9babbda69f5094d15965a481
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 10:53:29 2018 -0800
-
-    fix ready delay line holder issues and explicitly add DLI to fringestore
-
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/SpatialArgParser.scala
+M	spatial/core/src/spatial/SpatialConfig.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 
-commit 345a7be58ef359d84fa314a842060b538bb0fe13
+commit 93f2dfd55560c4a17a15fcf152696e9dbbd2cfc1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Feb 11 21:48:16 2018 -0800
+Date:   Tue Feb 13 13:48:09 2018 -0800
 
-    unify fpga with plasticine tilestore once again, fix issues with vcs wdata coming before wcmd or multiple coming without being serviced
+    connect zcu clock to hpc1
 
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/Top-harness.sv
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-
-commit 7f97195658299a42dfec560ebd8210c0d97e8d6e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Feb 11 12:38:37 2018 -0800
-
-    check regression_env properly
-
-M	spatial/core/resources/chiselgen/app-level/Makefile
-
-commit b50d72e217626a077a0582a99002565fd6c3e963
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Feb 11 12:27:42 2018 -0800
-
-    move sparse apps to fixme
-
-M	apps
-
-commit 7eea638bdbbc73656bfdf80d9b22facddee04fcb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sun Feb 11 12:23:09 2018 -0800
-
-    force vcd off during regresion (properly), fix wstrb connectino in bd
-
-M	spatial/core/resources/chiselgen/app-level/Makefile
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
 M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-M	utilities/receive.sh
-M	utilities/synth_launcher.sh
-
-commit 32df181daaaf59d09d80d0beb1ee89ab9e16dbd0
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 23:54:43 2018 -0800
-
-    fix fifocore sram with floating addr if size=1 and turn off waveforms for regression
-
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOCore.scala
-
-commit 110b59b7e4c93ee66e015c01ede48cfe1f7ae043
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 23:12:44 2018 -0800
-
-    fix scattergather compile crash but didnt fix their hang
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-
-commit fb93128735d1e38edef1006de20f1dfdac1b4f9b
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 10 14:27:15 2018 -0800
-
-    fix some compile crashes
-
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 ```
 
 Argon commit
@@ -318,18 +218,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ddeb4d7df8008ff7d93c73963ad649257f9e9898
+commit e4a8efa7ec1ca2052033f9b3bb99cb35dff7a15b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 17:22:24 2018 -0800
+Date:   Tue Feb 13 15:34:31 2018 -0800
 
-    add printlines to litteltypetest and promote some fixme apps
+    add tightCtrl to develop and retime
 
 M	src/Regression.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-12_18-28-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 715ff | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ddeb4
+Creation Time- 2018-02-13_15-35-34 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 3de78 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- e4a8e
