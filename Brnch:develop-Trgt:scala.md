@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 48 seconds
+Time elapsed: 47 minutes, 59 seconds
 
 Flags: --sim
 
@@ -146,16 +146,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 2e2d285006b608d1547ccd969b591e86476339ab
+commit f6c023dede059e2e07328dbf6ef19b492935b4a2
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 11:19:24 2018 -0800
+Date:   Tue Feb 13 15:34:42 2018 -0800
 
-    show input args in perf regression
+    add tightCtrl to develop and retime regression
 
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	utilities/gdocs.py
-M	utilities/synth_regression.sh
+M	apps
 ```
 
 Argon commit
@@ -182,11 +179,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c4cf67ffd9fc0ef30e74fb0dd4147a887b16c865
+commit e4a8efa7ec1ca2052033f9b3bb99cb35dff7a15b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:23:27 2018 -0800
+Date:   Tue Feb 13 15:34:31 2018 -0800
 
-    make kmeans use vcs args instead of board args...
+    add tightCtrl to develop and retime
 
 M	src/Regression.scala
 ```
@@ -195,4 +192,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-13_11-19-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 2e2d2 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
+Creation Time- 2018-02-13_15-34-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- f6c02 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- e4a8e
