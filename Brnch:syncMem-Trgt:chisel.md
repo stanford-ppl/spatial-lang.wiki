@@ -1,5 +1,5 @@
 
-Time elapsed: 208 minutes, 59 seconds
+Time elapsed: 229 minutes, 19 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -17,26 +17,26 @@ Chisel.Unit.BasicFSM: Fail [Execution]
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.BlockReduce1D: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Unit.BlockReduce2D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.BlockReduce2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.Breakpoint: **Pass**  
 Chisel.Unit.BubbledWriteTest: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Unit.ChangingCtrMax: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Unit.CompactingFifo: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Unit.CtrlEnable: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.ChangingCtrMax: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Unit.CompactingFifo: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Unit.CtrlEnable: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.DeviceMemcpy: **Pass**  
 Chisel.Unit.DiagBanking: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Unit.DotProductFSM: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.DotProductFSM: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.FifoLoadSRAMStore: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Unit.FifoLoadStore: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.FifoLoadStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
 Chisel.Unit.FixPtInOutArg: **Pass**  
@@ -51,8 +51,8 @@ Chisel.Unit.LaneMaskPar: Fail [Execution]
 Chisel.Unit.LittleTypeTest: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.LUTTest: **Pass**  
-Chisel.Unit.MaskedWrite: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.MaskedWrite: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.Memcpy2D: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.MemTest1D: **Pass**  
@@ -62,8 +62,8 @@ Chisel.Unit.MixedIOTest: Fail [Execution]
 Chisel.Unit.MultiWriteBuffer: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.Niter: **Pass**  
-Chisel.Unit.OHM: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.OHM: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.PageBoundaryTest: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.ParFifoLoad: Fail [Execution]  
@@ -73,8 +73,8 @@ Chisel.Unit.SequentialWrites: Fail [Execution]
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.SimpleFold: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Unit.SimpleMemReduce: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.SimpleMemReduce: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.SimpleReduce: **Pass**  
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: Fail [Execution]  
@@ -85,18 +85,18 @@ Chisel.Unit.SSV1D: Fail [Execution]
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.SSV2D: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Unit.StackLoadStore: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.StackLoadStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.StridedLoad: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.Tensor3D: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Unit.Tensor4D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Unit.Tensor5D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Unit.UnalignedFifoLoad: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.Tensor4D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Unit.Tensor5D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Unit.UnalignedFifoLoad: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.UnalignedLd: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.UnalignedTileLoadStore: Fail [Execution]  
@@ -110,29 +110,29 @@ Chisel.Dense.AES: Fail [Execution]
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.BlockReduce1D: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Dense.BTC: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.Convolution_FPGA: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.BTC: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.Convolution_FPGA: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Differentiator: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.DotProduct: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.EdgeDetector: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Dense.FFT_Strided: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.FFT_Transpose: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.FFT_Strided: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.FFT_Transpose: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.FixPtMem: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.FloatBasics: **Pass**  
 Chisel.Dense.GDA: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Dense.GEMM_Blocked: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.GEMM_NCubed: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.GEMM_Blocked: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.GEMM_NCubed: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Gibbs_Ising2D: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.JPEG_Decompress: Fail [Execution]  
@@ -141,18 +141,18 @@ Chisel.Dense.JPEG_Markers: Fail [Execution]
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Kmeans: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Dense.KMP: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.MatMult_inner: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.KMP: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.MatMult_inner: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.MatMult_outer: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.MD_Grid: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.MD_KNN: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Dense.MultiplexedWriteTest: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.MultiplexedWriteTest: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Niter: **Pass**  
 Chisel.Dense.NW: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
@@ -170,26 +170,26 @@ Chisel.Dense.Sobel: Fail [Execution]
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Sort_Merge: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Dense.Sort_Radix: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Sort_Radix: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SpecialMath: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Dense.Stencil2D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Chisel.Dense.Stencil3D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Stencil2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.Stencil3D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SW: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SYRK_col: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Tensor3D: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Dense.Tensor4D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Tensor4D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Tensor5D: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Dense.TPCHQ6: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.TPCHQ6: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.TRSM: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Viterbi: Fail [Execution]  
@@ -199,31 +199,25 @@ Chisel.Dense.Viterbi: Fail [Execution]
 
 Chisel.Sparse.BFS_Bulk: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Sparse.BFS_Queue: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Sparse.BFS_Queue: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 
 ### Fixme
 
-Chisel.Fixme.Backprop: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.nio.file.FileSystemException: /home/mattfel/regression/testdir-syncMem.2018-02-14_13-58-44.chisel.all/spatial-lang/logs/Chisel/Fixme/Backprop: No space left on device  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/home/mattfel/regression/testdir-syncMem.2018-02-14_13-58-44.chisel.all/spatial-lang/logs/Chisel/Fixme/Backprop: No space left on device  
+Chisel.Fixme.Backprop: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Fixme.GatherStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2018-02-14_13-58-44.chisel.all/spatial-lang/logs/Chisel/Fixme/GatherStore/make.log  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Fixme.PageRank_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2018-02-14_13-58-44.chisel.all/spatial-lang/logs/Chisel/Fixme/PageRank_Bulk/make.log  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Fixme.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-syncMem.2018-02-14_13-58-44.chisel.all/spatial-lang/logs/Chisel/Fixme/PageRank/make.log  
-Chisel.Fixme.ScatterGather: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.nio.file.FileSystemException: /home/mattfel/regression/testdir-syncMem.2018-02-14_13-58-44.chisel.all/spatial-lang/logs/Chisel/Fixme/ScatterGather: No space left on device  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/home/mattfel/regression/testdir-syncMem.2018-02-14_13-58-44.chisel.all/spatial-lang/logs/Chisel/Fixme/ScatterGather: No space left on device  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Fixme.ScatterGather: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Fixme.SPMV_CRS: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Fixme.SPMV_DumbPack: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.nio.file.FileSystemException: /home/mattfel/regression/testdir-syncMem.2018-02-14_13-58-44.chisel.all/spatial-lang/logs/Chisel/Fixme/SPMV_DumbPack: No space left on device  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/home/mattfel/regression/testdir-syncMem.2018-02-14_13-58-44.chisel.all/spatial-lang/logs/Chisel/Fixme/SPMV_DumbPack: No space left on device  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Fixme.SPMV_ELL: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 
@@ -336,4 +330,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-14_13-58-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 3134b | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 5550e
+Creation Time- 2018-02-14_15-11-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 3134b | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 5550e
