@@ -1,5 +1,5 @@
 
-Time elapsed: 24 minutes, 54 seconds
+Time elapsed: 20 minutes, 16 seconds
 
 Flags: --sim
 
@@ -146,41 +146,60 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 3de78cc7f7c222293ec7ab507d9fdb24f4f1114d
-Merge: 152c2e8 f6c023d
+commit 3134bf906b605c69a6a05feea92ba72b765c57a5
+Merge: 3de78cc c76018e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:35:11 2018 -0800
+Date:   Wed Feb 14 13:56:02 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit f6c023dede059e2e07328dbf6ef19b492935b4a2
+commit c76018ecda408a72eab509b8595e08022042dbe3
+Merge: 514ca84 f4a73d3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:34:42 2018 -0800
+Date:   Wed Feb 14 13:55:53 2018 -0800
 
-    add tightCtrl to develop and retime regression
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit f4a73d38601c6828e4d89297fc2a0702fcebe80e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Feb 14 13:54:56 2018 -0800
+
+    fix hazard with stream innerpipe rejecting done signal if a sinister alignment happens between _ready and _done at the input of a retime reg
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+
+commit e1636c48e760dbd13fbda783685d65082787f2ad
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 13 18:25:49 2018 -0800
+
+    delete erroneous val d = in fringeZynq, put protection from overspamming wdata fringe fifo in the accel, add a delay frelated to tightCtrl
 
 M	apps
-
-commit 1089e04cccea0ae25e19c0f90cbca68b5b940fea
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:28:35 2018 -0800
-
-    fix stencil2D hang that was caused by an erroneous delay on the _ready signal of the write cmd stream for some baffling reason.  Add tightCtrl flag to start debugging aws 250MHz
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/SpatialArgParser.scala
-M	spatial/core/src/spatial/SpatialConfig.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 
-commit 93f2dfd55560c4a17a15fcf152696e9dbbd2cfc1
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 13:48:09 2018 -0800
+commit 514ca84af6568be9fbcdfba1838546e66048df0a
+Merge: 7130825 f6c023d
+Author: Matthew Vilim <mvilim@stanford.edu>
+Date:   Tue Feb 13 17:01:04 2018 -0800
 
-    connect zcu clock to hpc1
+    Merge branch 'develop' of github.com:stanford-ppl/spatial-lang into scattergather
+    
+    Conflicts:
+    	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
+    	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
 
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+commit 7130825e5390abb433baba88410ef5831171d908
+Author: Matthew Vilim <mvilim@stanford.edu>
+Date:   Tue Feb 13 16:59:13 2018 -0800
+
+    fix Fringe mux retiming bug
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
 ```
 
 Argon commit
@@ -207,11 +226,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit e4a8efa7ec1ca2052033f9b3bb99cb35dff7a15b
+commit 5550e8bd7bb8d93a3889b03602d3ce6d91348387
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:34:31 2018 -0800
+Date:   Tue Feb 13 18:24:55 2018 -0800
 
-    add tightCtrl to develop and retime
+    make dotproduct test shorter
 
 M	src/Regression.scala
 ```
@@ -220,4 +239,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-13_15-35-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 3de78 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- e4a8e
+Creation Time- 2018-02-14_13-58-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 3134b | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 5550e
