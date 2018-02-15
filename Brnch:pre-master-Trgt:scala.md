@@ -1,5 +1,5 @@
 
-Time elapsed: 16 minutes, 5 seconds
+Time elapsed: 27 minutes, 25 seconds
 
 Flags: --sim
 
@@ -81,7 +81,9 @@ Scala.Dense.FloatBasics: **Pass**
 Scala.Dense.GDA: **Pass**  
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
-Scala.Dense.Gibbs_Ising2D: **Pass**  
+Scala.Dense.Gibbs_Ising2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-pre-master.2018-02-14_14-01-36.scala.all/spatial-lang/logs/Scala/Dense/Gibbs_Ising2D/run.log  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
@@ -146,31 +148,60 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 262304f14228cd6ee75bfc17b95d8ef8c400fe34
-Merge: 715ffa4 4914675
+commit 3134bf906b605c69a6a05feea92ba72b765c57a5
+Merge: 3de78cc c76018e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:55:16 2018 -0800
+Date:   Wed Feb 14 13:56:02 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 491467540a64de0d33e2396fc5df00b9521da312
+commit c76018ecda408a72eab509b8595e08022042dbe3
+Merge: 514ca84 f4a73d3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:54:39 2018 -0800
+Date:   Wed Feb 14 13:55:53 2018 -0800
 
-    fix littletypetest and fix zcu hang
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-
-commit f89a7140a5e584a9a101dfc1814544e91caf03ae
+commit f4a73d38601c6828e4d89297fc2a0702fcebe80e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:23:37 2018 -0800
+Date:   Wed Feb 14 13:54:56 2018 -0800
 
-    make kmeans use more reasonable vcs args
+    fix hazard with stream innerpipe rejecting done signal if a sinister alignment happens between _ready and _done at the input of a retime reg
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+
+commit e1636c48e760dbd13fbda783685d65082787f2ad
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 13 18:25:49 2018 -0800
+
+    delete erroneous val d = in fringeZynq, put protection from overspamming wdata fringe fifo in the accel, add a delay frelated to tightCtrl
 
 M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+
+commit 514ca84af6568be9fbcdfba1838546e66048df0a
+Merge: 7130825 f6c023d
+Author: Matthew Vilim <mvilim@stanford.edu>
+Date:   Tue Feb 13 17:01:04 2018 -0800
+
+    Merge branch 'develop' of github.com:stanford-ppl/spatial-lang into scattergather
+    
+    Conflicts:
+    	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
+    	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
+
+commit 7130825e5390abb433baba88410ef5831171d908
+Author: Matthew Vilim <mvilim@stanford.edu>
+Date:   Tue Feb 13 16:59:13 2018 -0800
+
+    fix Fringe mux retiming bug
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
 ```
 
 Argon commit
@@ -197,11 +228,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit c4cf67ffd9fc0ef30e74fb0dd4147a887b16c865
+commit 5550e8bd7bb8d93a3889b03602d3ce6d91348387
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 23:23:27 2018 -0800
+Date:   Tue Feb 13 18:24:55 2018 -0800
 
-    make kmeans use vcs args instead of board args...
+    make dotproduct test shorter
 
 M	src/Regression.scala
 ```
@@ -210,4 +241,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-13_00-07-16 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 26230 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- c4cf6
+Creation Time- 2018-02-14_14-01-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 3134b | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 5550e
