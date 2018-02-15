@@ -1,5 +1,5 @@
 
-Time elapsed: 229 minutes, 19 seconds
+Time elapsed: 230 minutes, 8 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -330,4 +330,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-14_15-11-06 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 3134b | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 5550e
+Creation Time- 2018-02-15_08-48-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 3134b | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 5550e
