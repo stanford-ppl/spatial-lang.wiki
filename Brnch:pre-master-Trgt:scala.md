@@ -1,5 +1,5 @@
 
-Time elapsed: 27 minutes, 25 seconds
+Time elapsed: 19 minutes, 40 seconds
 
 Flags: --sim
 
@@ -81,9 +81,7 @@ Scala.Dense.FloatBasics: **Pass**
 Scala.Dense.GDA: **Pass**  
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
-Scala.Dense.Gibbs_Ising2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-pre-master.2018-02-14_14-01-36.scala.all/spatial-lang/logs/Scala/Dense/Gibbs_Ising2D/run.log  
+Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
@@ -241,4 +239,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-14_14-01-36 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 3134b | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 5550e
+Creation Time- 2018-02-14_15-11-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 3134b | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 5550e
