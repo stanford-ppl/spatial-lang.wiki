@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 55 seconds
+Time elapsed: 13 minutes, 53 seconds
 
 Flags: --sim
 
@@ -146,41 +146,69 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 3de78cc7f7c222293ec7ab507d9fdb24f4f1114d
-Merge: 152c2e8 f6c023d
+commit 52b7969985ff9f53e9a9627a9f5aed4f72f3d286
+Merge: 3134bf9 5821c25
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:35:11 2018 -0800
+Date:   Thu Feb 15 19:09:14 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit f6c023dede059e2e07328dbf6ef19b492935b4a2
+commit 5821c25fb1ef08253ea0f80e4038d3ddcfa3c622
+Merge: 46252da 1857d14
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:34:42 2018 -0800
+Date:   Thu Feb 15 18:58:42 2018 -0800
 
-    add tightCtrl to develop and retime regression
+    merge
+
+commit 1857d149c4adb217caa189b60ed2df86bf1a2d54
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Feb 15 18:57:28 2018 -0800
+
+    undo bug #241 hack because it was gunking up unaligned stores in the pathological case. Add retimereg with reset to handle streamDoneCatching properly. Maybe fixed all stream issues on boards
 
 M	apps
-
-commit 1089e04cccea0ae25e19c0f90cbca68b5b940fea
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:28:35 2018 -0800
-
-    fix stencil2D hang that was caused by an erroneous delay on the _ready signal of the write cmd stream for some baffling reason.  Add tightCtrl flag to start debugging aws 250MHz
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/SpatialArgParser.scala
-M	spatial/core/src/spatial/SpatialConfig.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
+
+commit c3250c54935daca0c879b4f3cfee3b4b21e54a1c
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Thu Feb 15 17:03:29 2018 -0800
+
+    london down, migrating to tucson and commiting cmdstream load fifo full debugging
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
 
-commit 93f2dfd55560c4a17a15fcf152696e9dbbd2cfc1
+commit cd30c9ca6fdcaee2908159f47b933583fe6c35b5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 13:48:09 2018 -0800
+Date:   Wed Feb 14 17:12:06 2018 -0800
 
-    connect zcu clock to hpc1
+    let regression run locally by chekcing REGRESSION_ENV in scripts/regression_run.sh
 
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
+
+commit 46252daed5b08b4574532e4c04b226c1450820ac
+Author: Matthew Vilim <mvilim@stanford.edu>
+Date:   Wed Feb 14 15:47:48 2018 -0800
+
+    fix scatter/gather break after changes for unaligned stores
+    
+    make Fringe retiming optional
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/GatherBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/ScatterBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -207,12 +235,14 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit e4a8efa7ec1ca2052033f9b3bb99cb35dff7a15b
+commit ea74fa64fa7f9abf0b761fd9a85dd5630f9fb204
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:34:31 2018 -0800
+Date:   Thu Feb 15 16:59:01 2018 -0800
 
-    add tightCtrl to develop and retime
+    minor changes
 
+M	src/CHStone.scala
+M	src/Products.scala
 M	src/Regression.scala
 ```
 
@@ -220,4 +250,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-13_15-35-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 3de78 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- e4a8e
+Creation Time- 2018-02-15_19-09-19 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 52b79 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
