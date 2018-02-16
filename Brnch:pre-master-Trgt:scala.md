@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 33 seconds
+Time elapsed: 13 minutes, 41 seconds
 
 Flags: --sim
 
@@ -146,60 +146,69 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 3134bf906b605c69a6a05feea92ba72b765c57a5
-Merge: 3de78cc c76018e
+commit 52b7969985ff9f53e9a9627a9f5aed4f72f3d286
+Merge: 3134bf9 5821c25
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Feb 14 13:56:02 2018 -0800
+Date:   Thu Feb 15 19:09:14 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit c76018ecda408a72eab509b8595e08022042dbe3
-Merge: 514ca84 f4a73d3
+commit 5821c25fb1ef08253ea0f80e4038d3ddcfa3c622
+Merge: 46252da 1857d14
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Feb 14 13:55:53 2018 -0800
+Date:   Thu Feb 15 18:58:42 2018 -0800
 
-    Merge remote-tracking branch 'origin/fpga' into develop
+    merge
 
-commit f4a73d38601c6828e4d89297fc2a0702fcebe80e
+commit 1857d149c4adb217caa189b60ed2df86bf1a2d54
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Feb 14 13:54:56 2018 -0800
+Date:   Thu Feb 15 18:57:28 2018 -0800
 
-    fix hazard with stream innerpipe rejecting done signal if a sinister alignment happens between _ready and _done at the input of a retime reg
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit e1636c48e760dbd13fbda783685d65082787f2ad
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 18:25:49 2018 -0800
-
-    delete erroneous val d = in fringeZynq, put protection from overspamming wdata fringe fifo in the accel, add a delay frelated to tightCtrl
+    undo bug #241 hack because it was gunking up unaligned stores in the pathological case. Add retimereg with reset to handle streamDoneCatching properly. Maybe fixed all stream issues on boards
 
 M	apps
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
 
-commit 514ca84af6568be9fbcdfba1838546e66048df0a
-Merge: 7130825 f6c023d
+commit c3250c54935daca0c879b4f3cfee3b4b21e54a1c
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Thu Feb 15 17:03:29 2018 -0800
+
+    london down, migrating to tucson and commiting cmdstream load fifo full debugging
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
+
+commit cd30c9ca6fdcaee2908159f47b933583fe6c35b5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Feb 14 17:12:06 2018 -0800
+
+    let regression run locally by chekcing REGRESSION_ENV in scripts/regression_run.sh
+
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
+
+commit 46252daed5b08b4574532e4c04b226c1450820ac
 Author: Matthew Vilim <mvilim@stanford.edu>
-Date:   Tue Feb 13 17:01:04 2018 -0800
+Date:   Wed Feb 14 15:47:48 2018 -0800
 
-    Merge branch 'develop' of github.com:stanford-ppl/spatial-lang into scattergather
+    fix scatter/gather break after changes for unaligned stores
     
-    Conflicts:
-    	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
-    	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
-
-commit 7130825e5390abb433baba88410ef5831171d908
-Author: Matthew Vilim <mvilim@stanford.edu>
-Date:   Tue Feb 13 16:59:13 2018 -0800
-
-    fix Fringe mux retiming bug
+    make Fringe retiming optional
 
 M	spatial/core/resources/chiselgen/template-level/fringeHW/FIFOArbiter.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/GatherBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGToAXI4Bridge.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MuxN.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/ScatterBuffer.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -226,12 +235,14 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 5550e8bd7bb8d93a3889b03602d3ce6d91348387
+commit ea74fa64fa7f9abf0b761fd9a85dd5630f9fb204
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 18:24:55 2018 -0800
+Date:   Thu Feb 15 16:59:01 2018 -0800
 
-    make dotproduct test shorter
+    minor changes
 
+M	src/CHStone.scala
+M	src/Products.scala
 M	src/Regression.scala
 ```
 
@@ -239,4 +250,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-15_08-48-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 3134b | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 5550e
+Creation Time- 2018-02-15_19-10-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 52b79 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
