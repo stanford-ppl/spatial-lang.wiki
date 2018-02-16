@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 5 seconds
+Time elapsed: 22 minutes, 17 seconds
 
 Flags: --sim
 
@@ -146,15 +146,18 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit f4a73d38601c6828e4d89297fc2a0702fcebe80e
+commit 1857d149c4adb217caa189b60ed2df86bf1a2d54
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Feb 14 13:54:56 2018 -0800
+Date:   Thu Feb 15 18:57:28 2018 -0800
 
-    fix hazard with stream innerpipe rejecting done signal if a sinister alignment happens between _ready and _done at the input of a retime reg
+    undo bug #241 hack because it was gunking up unaligned stores in the pathological case. Add retimereg with reset to handle streamDoneCatching properly. Maybe fixed all stream issues on boards
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
 ```
 
 Argon commit
@@ -181,12 +184,14 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 5550e8bd7bb8d93a3889b03602d3ce6d91348387
+commit ea74fa64fa7f9abf0b761fd9a85dd5630f9fb204
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 18:24:55 2018 -0800
+Date:   Thu Feb 15 16:59:01 2018 -0800
 
-    make dotproduct test shorter
+    minor changes
 
+M	src/CHStone.scala
+M	src/Products.scala
 M	src/Regression.scala
 ```
 
@@ -194,4 +199,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-14_13-55-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- f4a73 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 5550e
+Creation Time- 2018-02-15_18-57-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 1857d | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
