@@ -1,5 +1,5 @@
 
-Time elapsed: 14 minutes, 34 seconds
+Time elapsed: 59 minutes, 18 seconds
 
 Flags: --multifile=4 --synth
 
@@ -10,114 +10,63 @@ Results
 
 ### Unit
 
-Chisel.Unit.BasicCondFSM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/BasicCondFSM/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/BasicCondFSM/console.log (Too many open files)  
-Chisel.Unit.BasicFSM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/BasicFSM/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/BasicFSM/console.log (Too many open files)  
-Chisel.Unit.BlockReduce1D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/BlockReduce1D/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/BlockReduce1D/console.log (Too many open files)  
-Chisel.Unit.BlockReduce2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/BlockReduce2D/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/BlockReduce2D/console.log (Too many open files)  
-Chisel.Unit.ChangingCtrMax: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/ChangingCtrMax/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/ChangingCtrMax/console.log (Too many open files)  
-Chisel.Unit.CompactingFifo: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/CompactingFifo/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/CompactingFifo/console.log (Too many open files)  
-Chisel.Unit.CtrlEnable: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/CtrlEnable/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/CtrlEnable/console.log (Too many open files)  
-Chisel.Unit.DiagBanking: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/DiagBanking/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/DiagBanking/console.log (Too many open files)  
-Chisel.Unit.DotProductFSM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/DotProductFSM/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/DotProductFSM/console.log (Too many open files)  
-Chisel.Unit.FifoLoadStore: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/FifoLoadStore/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/FifoLoadStore/console.log (Too many open files)  
-Chisel.Unit.FifoPushPop: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/FifoPushPop/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/FifoPushPop/console.log (Too many open files)  
-Chisel.Unit.FifoStackFSM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/FifoStackFSM/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/FifoStackFSM/console.log (Too many open files)  
-Chisel.Unit.FixPtInOutArg: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.lang.NoClassDefFoundError: spatial/models/xilinx/ZynqLatencyModel  
-↳&nbsp;&nbsp;&nbsp;&nbsp;spatial/models/xilinx/ZynqLatencyModel  
-Chisel.Unit.FixPtMem: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtMem/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtMem/console.log (Too many open files)  
-Chisel.Unit.FloatBasics: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/FloatBasics/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/FloatBasics/console.log (Too many open files)  
-Chisel.Unit.LaneMaskPar: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/LaneMaskPar/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/LaneMaskPar/console.log (Too many open files)  
-Chisel.Unit.LittleTypeTest: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/LittleTypeTest/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/LittleTypeTest/console.log (Too many open files)  
-Chisel.Unit.MaskedWrite: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/MaskedWrite/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/MaskedWrite/console.log (Too many open files)  
-Chisel.Unit.Memcpy2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/Memcpy2D/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/Memcpy2D/console.log (Too many open files)  
-Chisel.Unit.MultiWriteBuffer: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/MultiWriteBuffer/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/MultiWriteBuffer/console.log (Too many open files)  
-Chisel.Unit.OHM: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/OHM/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/OHM/console.log (Too many open files)  
-Chisel.Unit.PageBoundaryTest: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/PageBoundaryTest/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/PageBoundaryTest/console.log (Too many open files)  
-Chisel.Unit.ParFifoLoad: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/ParFifoLoad/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/ParFifoLoad/console.log (Too many open files)  
-Chisel.Unit.RetimedFifoBranch: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/RetimedFifoBranch/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/RetimedFifoBranch/console.log (Too many open files)  
-Chisel.Unit.SimpleFold: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleFold/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleFold/console.log (Too many open files)  
-Chisel.Unit.SimpleMemReduce: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleMemReduce/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleMemReduce/console.log (Too many open files)  
-Chisel.Unit.SimpleReduce: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleReduce/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SimpleReduce/console.log (Too many open files)  
-Chisel.Unit.SimpleTileLoadStore: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/gen/Chisel/Unit/SimpleTileLoadStore/chisel/x1222.scala (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/gen/Chisel/Unit/SimpleTileLoadStore/chisel/x1222.scala (Too many open files)  
-Chisel.Unit.SpecialMath: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SpecialMath/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SpecialMath/console.log (Too many open files)  
-Chisel.Unit.SSV1D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SSV1D/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SSV1D/console.log (Too many open files)  
-Chisel.Unit.SSV2D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SSV2D/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/SSV2D/console.log (Too many open files)  
-Chisel.Unit.StackLoadStore: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/StackLoadStore/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/StackLoadStore/console.log (Too many open files)  
-Chisel.Unit.Tensor3D: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/Tensor3D/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/Tensor3D/console.log (Too many open files)  
-Chisel.Unit.UnalignedFifoLoad: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedFifoLoad/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedFifoLoad/console.log (Too many open files)  
-Chisel.Unit.UnalignedLd: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedLd/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/UnalignedLd/console.log (Too many open files)  
-Chisel.Unit.UniqueParallelLoad: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: java.io.FileNotFoundException: /local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/UniqueParallelLoad/console.log (Too many open files)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;/local/ssd/home/mattfel/regression/testdir-fpga.2018-02-15_18-57-33.chisel.all/spatial-lang/logs/Chisel/Unit/UniqueParallelLoad/console.log (Too many open files)  
+Chisel.Unit.ArbitraryLambda: **Pass**  
+Chisel.Unit.BasicCondFSM: **Pass**  
+Chisel.Unit.BasicFSM: **Pass**  
+Chisel.Unit.BlockReduce1D: **Pass**  
+Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.Breakpoint: **Pass**  
+Chisel.Unit.BubbledWriteTest: **Pass**  
+Chisel.Unit.ChangingCtrMax: **Pass**  
+Chisel.Unit.CompactingFifo: **Pass**  
+Chisel.Unit.CtrlEnable: **Pass**  
+Chisel.Unit.DeviceMemcpy: **Pass**  
+Chisel.Unit.DiagBanking: **Pass**  
+Chisel.Unit.DotProductFSM: **Pass**  
+Chisel.Unit.FifoLoadSRAMStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Unit.FifoLoadStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Unit.FifoPushPop: **Pass**  
+Chisel.Unit.FifoStackFSM: **Pass**  
+Chisel.Unit.FixPtInOutArg: **Pass**  
+Chisel.Unit.FixPtMem: **Pass**  
+Chisel.Unit.FloatBasics: **Pass**  
+Chisel.Unit.IndirectLoad: **Pass**  
+Chisel.Unit.InOutArg: **Pass**  
+Chisel.Unit.LaneMaskPar: **Pass**  
+Chisel.Unit.LittleTypeTest: **Pass**  
+Chisel.Unit.LUTTest: **Pass**  
+Chisel.Unit.MaskedWrite: **Pass**  
+Chisel.Unit.Memcpy2D: **Pass**  
+Chisel.Unit.MemTest1D: **Pass**  
+Chisel.Unit.MemTest2D: **Pass**  
+Chisel.Unit.MixedIOTest: **Pass**  
+Chisel.Unit.MultiWriteBuffer: **Pass**  
+Chisel.Unit.Niter: **Pass**  
+Chisel.Unit.OHM: **Pass**  
+Chisel.Unit.PageBoundaryTest: **Pass**  
+Chisel.Unit.ParFifoLoad: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Unit.RetimedFifoBranch: **Pass**  
+Chisel.Unit.SequentialWrites: **Pass**  
+Chisel.Unit.SimpleFold: **Pass**  
+Chisel.Unit.SimpleMemReduce: **Pass**  
+Chisel.Unit.SimpleReduce: **Pass**  
+Chisel.Unit.SimpleSequential: **Pass**  
+Chisel.Unit.SimpleTileLoadStore: **Pass**  
+Chisel.Unit.SpecialMath: **Pass**  
+Chisel.Unit.SSV1D: **Pass**  
+Chisel.Unit.SSV2D: **Pass**  
+Chisel.Unit.StackLoadStore: **Pass**  
+Chisel.Unit.StridedLoad: **Pass**  
+Chisel.Unit.Tensor3D: **Pass**  
+Chisel.Unit.Tensor4D: **Pass**  
+Chisel.Unit.Tensor5D: **Pass**  
+Chisel.Unit.UnalignedFifoLoad: **Pass**  
+Chisel.Unit.UnalignedLd: **Pass**  
+Chisel.Unit.UnalignedTileLoadStore: **Pass**  
+Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
@@ -136,6 +85,9 @@ Chisel.Dense.GDA: **Pass**
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
+Chisel.Dense.JPEG_Decompress: **Pass**  
+Chisel.Dense.JPEG_Markers: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
@@ -172,6 +124,16 @@ Chisel.Sparse.BFS_Queue: **Pass**
 
 ### Fixme
 
+Chisel.Fixme.Backprop: **Pass**  
+Chisel.Fixme.GatherStore: **Pass**  
+Chisel.Fixme.PageRank_Bulk: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Fixme.PageRank: **Pass**  
+Chisel.Fixme.ScatterGather: **Pass**  
+Chisel.Fixme.SPMV_CRS: **Pass**  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -189,6 +151,13 @@ Chisel.Sparse.BFS_Queue: **Pass**
 
 Spatial commit
 ```
+commit 5821c25fb1ef08253ea0f80e4038d3ddcfa3c622
+Merge: 46252da 1857d14
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Feb 15 18:58:42 2018 -0800
+
+    merge
+
 commit 1857d149c4adb217caa189b60ed2df86bf1a2d54
 Author: Matthew Feldman <mattfel@stanford.edu>
 Date:   Thu Feb 15 18:57:28 2018 -0800
@@ -201,6 +170,26 @@ M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
 M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
+
+commit c3250c54935daca0c879b4f3cfee3b4b21e54a1c
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Thu Feb 15 17:03:29 2018 -0800
+
+    london down, migrating to tucson and commiting cmdstream load fifo full debugging
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
+
+commit cd30c9ca6fdcaee2908159f47b933583fe6c35b5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Feb 14 17:12:06 2018 -0800
+
+    let regression run locally by chekcing REGRESSION_ENV in scripts/regression_run.sh
+
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
 ```
 
 Argon commit
@@ -242,4 +231,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-15_18-57-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 1857d | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
+Creation Time- 2018-02-15_21-45-53 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 5821c | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
