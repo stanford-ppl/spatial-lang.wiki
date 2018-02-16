@@ -1,5 +1,5 @@
 
-Time elapsed: 89 minutes, 43 seconds
+Time elapsed: 72 minutes, 55 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -23,8 +23,10 @@ Chisel.Unit.CtrlEnable: **Pass**
 Chisel.Unit.DeviceMemcpy: **Pass**  
 Chisel.Unit.DiagBanking: **Pass**  
 Chisel.Unit.DotProductFSM: **Pass**  
-Chisel.Unit.FifoLoadSRAMStore: **Pass**  
-Chisel.Unit.FifoLoadStore: **Pass**  
+Chisel.Unit.FifoLoadSRAMStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Unit.FifoLoadStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
 Chisel.Unit.FixPtInOutArg: **Pass**  
@@ -44,7 +46,8 @@ Chisel.Unit.MultiWriteBuffer: **Pass**
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.PageBoundaryTest: **Pass**  
-Chisel.Unit.ParFifoLoad: **Pass**  
+Chisel.Unit.ParFifoLoad: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
@@ -83,7 +86,8 @@ Chisel.Dense.GEMM_Blocked: **Pass**
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
-Chisel.Dense.JPEG_Markers: **Pass**  
+Chisel.Dense.JPEG_Markers: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
@@ -121,6 +125,15 @@ Chisel.Sparse.BFS_Queue: **Pass**
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
+Chisel.Fixme.GatherStore: **Pass**  
+Chisel.Fixme.PageRank_Bulk: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Fixme.PageRank: **Pass**  
+Chisel.Fixme.ScatterGather: **Pass**  
+Chisel.Fixme.SPMV_CRS: **Pass**  
+Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -138,13 +151,45 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit f6c023dede059e2e07328dbf6ef19b492935b4a2
+commit 5821c25fb1ef08253ea0f80e4038d3ddcfa3c622
+Merge: 46252da 1857d14
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:34:42 2018 -0800
+Date:   Thu Feb 15 18:58:42 2018 -0800
 
-    add tightCtrl to develop and retime regression
+    merge
+
+commit 1857d149c4adb217caa189b60ed2df86bf1a2d54
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Feb 15 18:57:28 2018 -0800
+
+    undo bug #241 hack because it was gunking up unaligned stores in the pathological case. Add retimereg with reset to handle streamDoneCatching properly. Maybe fixed all stream issues on boards
 
 M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
+
+commit c3250c54935daca0c879b4f3cfee3b4b21e54a1c
+Author: Matt Feldman <mattfel@stanford.edu>
+Date:   Thu Feb 15 17:03:29 2018 -0800
+
+    london down, migrating to tucson and commiting cmdstream load fifo full debugging
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
+
+commit cd30c9ca6fdcaee2908159f47b933583fe6c35b5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Wed Feb 14 17:12:06 2018 -0800
+
+    let regression run locally by chekcing REGRESSION_ENV in scripts/regression_run.sh
+
+M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
 ```
 
 Argon commit
@@ -171,12 +216,14 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit e4a8efa7ec1ca2052033f9b3bb99cb35dff7a15b
+commit ea74fa64fa7f9abf0b761fd9a85dd5630f9fb204
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 13 15:34:31 2018 -0800
+Date:   Thu Feb 15 16:59:01 2018 -0800
 
-    add tightCtrl to develop and retime
+    minor changes
 
+M	src/CHStone.scala
+M	src/Products.scala
 M	src/Regression.scala
 ```
 
@@ -184,4 +231,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-13_15-34-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- f6c02 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- e4a8e
+Creation Time- 2018-02-15_18-58-47 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 5821c | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
