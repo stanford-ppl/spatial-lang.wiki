@@ -1,5 +1,5 @@
 
-Time elapsed: 14 minutes, 27 seconds
+Time elapsed: 20 minutes, 2 seconds
 
 Flags: --sim
 
@@ -146,45 +146,14 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 5821c25fb1ef08253ea0f80e4038d3ddcfa3c622
-Merge: 46252da 1857d14
+commit 85206c0697aabfe602e2a16d3ba01ea8c4d76157
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 15 18:58:42 2018 -0800
+Date:   Fri Feb 16 10:51:52 2018 -0800
 
-    merge
+    fix hanging apps that load into fifo because that were hanging because of the fifo filling up when its last element comes in
 
-commit 1857d149c4adb217caa189b60ed2df86bf1a2d54
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 15 18:57:28 2018 -0800
-
-    undo bug #241 hack because it was gunking up unaligned stores in the pathological case. Add retimereg with reset to handle streamDoneCatching properly. Maybe fixed all stream issues on boards
-
-M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-
-commit c3250c54935daca0c879b4f3cfee3b4b21e54a1c
-Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 15 17:03:29 2018 -0800
-
-    london down, migrating to tucson and commiting cmdstream load fifo full debugging
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-
-commit cd30c9ca6fdcaee2908159f47b933583fe6c35b5
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Feb 14 17:12:06 2018 -0800
-
-    let regression run locally by chekcing REGRESSION_ENV in scripts/regression_run.sh
-
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
 ```
 
 Argon commit
@@ -226,4 +195,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-15_21-45-53 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 5821c | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
+Creation Time- 2018-02-16_10-51-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 85206 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
