@@ -1,5 +1,5 @@
 
-Time elapsed: 72 minutes, 21 seconds
+Time elapsed: 51 minutes, 47 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -52,6 +52,7 @@ Chisel.Unit.SimpleMemReduce: **Pass**
 Chisel.Unit.SimpleReduce: **Pass**  
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
+Chisel.Unit.SmallTensorLoad: **Pass**  
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
@@ -117,19 +118,17 @@ Chisel.Dense.Viterbi: **Pass**
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
+Chisel.Sparse.GatherStore: **Pass**  
+Chisel.Sparse.PageRank_Bulk: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Sparse.PageRank: **Pass**  
+Chisel.Sparse.ScatterGather: **Pass**  
+Chisel.Sparse.SPMV_CRS: **Pass**  
+Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
-Chisel.Fixme.GatherStore: **Pass**  
-Chisel.Fixme.PageRank_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Fixme.PageRank: **Pass**  
-Chisel.Fixme.ScatterGather: **Pass**  
-Chisel.Fixme.SPMV_CRS: **Pass**  
-Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -147,14 +146,13 @@ Chisel.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 85206c0697aabfe602e2a16d3ba01ea8c4d76157
+commit a93e094d31f841e10b327508524e267bad1aef7a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 10:51:52 2018 -0800
+Date:   Fri Feb 16 11:35:36 2018 -0800
 
-    fix hanging apps that load into fifo because that were hanging because of the fifo filling up when its last element comes in
+    remove double listing of scattergather
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	apps
 ```
 
 Argon commit
@@ -181,14 +179,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ea74fa64fa7f9abf0b761fd9a85dd5630f9fb204
+commit 843ec28b16724a20eadc413c65cd0045ac5b5325
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 15 16:59:01 2018 -0800
+Date:   Fri Feb 16 11:35:27 2018 -0800
 
-    minor changes
+    remove double-listing of scattergather
 
-M	src/CHStone.scala
-M	src/Products.scala
 M	src/Regression.scala
 ```
 
@@ -196,4 +192,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-16_10-52-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 85206 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
+Creation Time- 2018-02-16_11-40-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- a93e0 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 843ec
