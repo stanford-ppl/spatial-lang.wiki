@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 20 seconds
+Time elapsed: 21 minutes, 37 seconds
 
 Flags: --sim
 
@@ -52,6 +52,7 @@ Scala.Unit.SimpleMemReduce: **Pass**
 Scala.Unit.SimpleReduce: **Pass**  
 Scala.Unit.SimpleSequential: **Pass**  
 Scala.Unit.SimpleTileLoadStore: **Pass**  
+Scala.Unit.SmallTensorLoad: **Pass**  
 Scala.Unit.SpecialMath: **Pass**  
 Scala.Unit.SSV1D: **Pass**  
 Scala.Unit.SSV2D: **Pass**  
@@ -117,18 +118,17 @@ Scala.Dense.Viterbi: **Pass**
 
 Scala.Sparse.BFS_Bulk: **Pass**  
 Scala.Sparse.BFS_Queue: **Pass**  
+Scala.Sparse.GatherStore: **Pass**  
+Scala.Sparse.PageRank_Bulk: **Pass**  
+Scala.Sparse.PageRank: **Pass**  
+Scala.Sparse.ScatterGather: **Pass**  
+Scala.Sparse.SPMV_CRS: **Pass**  
+Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.GatherStore: **Pass**  
-Scala.Fixme.PageRank_Bulk: **Pass**  
-Scala.Fixme.PageRank: **Pass**  
-Scala.Fixme.ScatterGather: **Pass**  
-Scala.Fixme.SPMV_CRS: **Pass**  
-Scala.Fixme.SPMV_DumbPack: **Pass**  
-Scala.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -146,45 +146,13 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 5821c25fb1ef08253ea0f80e4038d3ddcfa3c622
-Merge: 46252da 1857d14
+commit a93e094d31f841e10b327508524e267bad1aef7a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 15 18:58:42 2018 -0800
+Date:   Fri Feb 16 11:35:36 2018 -0800
 
-    merge
-
-commit 1857d149c4adb217caa189b60ed2df86bf1a2d54
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 15 18:57:28 2018 -0800
-
-    undo bug #241 hack because it was gunking up unaligned stores in the pathological case. Add retimereg with reset to handle streamDoneCatching properly. Maybe fixed all stream issues on boards
+    remove double listing of scattergather
 
 M	apps
-M	spatial/core/resources/chiselgen/template-level/templates/RetimeShiftRegister.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenDRAM.scala
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-
-commit c3250c54935daca0c879b4f3cfee3b4b21e54a1c
-Author: Matt Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 15 17:03:29 2018 -0800
-
-    london down, migrating to tucson and commiting cmdstream load fifo full debugging
-
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeBundles.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-
-commit cd30c9ca6fdcaee2908159f47b933583fe6c35b5
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Feb 14 17:12:06 2018 -0800
-
-    let regression run locally by chekcing REGRESSION_ENV in scripts/regression_run.sh
-
-M	spatial/core/resources/chiselgen/app-level/scripts/regression_run.sh
 ```
 
 Argon commit
@@ -211,14 +179,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ea74fa64fa7f9abf0b761fd9a85dd5630f9fb204
+commit 843ec28b16724a20eadc413c65cd0045ac5b5325
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 15 16:59:01 2018 -0800
+Date:   Fri Feb 16 11:35:27 2018 -0800
 
-    minor changes
+    remove double-listing of scattergather
 
-M	src/CHStone.scala
-M	src/Products.scala
 M	src/Regression.scala
 ```
 
@@ -226,4 +192,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-15_18-58-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 5821c | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
+Creation Time- 2018-02-16_11-40-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- a93e0 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 843ec
