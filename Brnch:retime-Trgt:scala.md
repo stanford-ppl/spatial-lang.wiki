@@ -1,5 +1,5 @@
 
-Time elapsed: 22 minutes, 52 seconds
+Time elapsed: 13 minutes, 8 seconds
 
 Flags: --sim
 
@@ -146,20 +146,20 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 2d4e5a6f4bf680dccd32956e23d9d1035299d499
-Merge: 7190b41 a93e094
+commit 7ead2e739a94915ad9c27508f89326e0cfc6e671
+Merge: 2d4e5a6 8b1e43a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 11:40:16 2018 -0800
+Date:   Fri Feb 16 15:31:03 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit a93e094d31f841e10b327508524e267bad1aef7a
+commit 8b1e43aedfcf647bf3100fb16d9b3415f0514c59
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 11:35:36 2018 -0800
+Date:   Fri Feb 16 15:30:33 2018 -0800
 
-    remove double listing of scattergather
+    fix potential for done flag to get missed if it comes on first cycle of ~ready
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -199,4 +199,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-16_11-40-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 2d4e5 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 843ec
+Creation Time- 2018-02-16_15-31-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 7ead2 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 843ec
