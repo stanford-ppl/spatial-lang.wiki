@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 18 seconds
+Time elapsed: 33 minutes, 3 seconds
 
 Flags: --multifile=4 --instrument --synth
 
@@ -119,8 +119,7 @@ Chisel.Dense.Viterbi: **Pass**
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
 Chisel.Sparse.GatherStore: **Pass**  
-Chisel.Sparse.PageRank_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: **Pass**  
 Chisel.Sparse.ScatterGather: **Pass**  
 Chisel.Sparse.SPMV_CRS: **Pass**  
@@ -146,27 +145,50 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 2db73649e19658d8ed3365043f58227c3022ba1a
-Merge: 556a498 7ead2e7
+commit cbf818277127de483f6796f5957a73b458cf6469
+Merge: 2db7364 864b7ec
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 15:31:40 2018 -0800
+Date:   Fri Feb 16 17:11:04 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit 7ead2e739a94915ad9c27508f89326e0cfc6e671
-Merge: 2d4e5a6 8b1e43a
+commit 864b7ec842a2ac92cc60e4cbfba03b6107646b7f
+Merge: 7ead2e7 aef37bd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 15:31:03 2018 -0800
+Date:   Fri Feb 16 17:10:24 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 8b1e43aedfcf647bf3100fb16d9b3415f0514c59
+commit aef37bd41fd997ac81ca0af48e7504e3bee20f29
+Merge: f30b2b7 3d0d0dc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 15:30:33 2018 -0800
+Date:   Fri Feb 16 17:08:42 2018 -0800
 
-    fix potential for done flag to get missed if it comes on first cycle of ~ready
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+commit 3d0d0dcf6eec2f246accab9b72a0058fba4b8cee
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 16 17:08:31 2018 -0800
+
+    update apps
+
+M	apps
+
+commit f30b2b7454a630397b8ac43c2ac01748f57f75a3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 16 17:07:57 2018 -0800
+
+    update apps
+
+M	apps
+
+commit 742cee0354b0ac1da223fe9de4a91bce8e1ba044
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 16 17:06:28 2018 -0800
+
+    remove a lot of magcore debug regs
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 ```
 
 Argon commit
@@ -193,11 +215,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 843ec28b16724a20eadc413c65cd0045ac5b5325
+commit 30d3028bb00501d13c5af904e12b69cd4e70da06
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 11:35:27 2018 -0800
+Date:   Fri Feb 16 17:07:46 2018 -0800
 
-    remove double-listing of scattergather
+    ?
 
 M	src/Regression.scala
 ```
@@ -206,4 +228,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-16_15-31-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 2db73 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 843ec
+Creation Time- 2018-02-16_17-11-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- cbf81 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
