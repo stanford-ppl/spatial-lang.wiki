@@ -1,5 +1,5 @@
 
-Time elapsed: 14 minutes, 10 seconds
+Time elapsed: 12 minutes, 30 seconds
 
 Flags: --sim
 
@@ -146,13 +146,13 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 8b1e43aedfcf647bf3100fb16d9b3415f0514c59
+commit f30b2b7454a630397b8ac43c2ac01748f57f75a3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 15:30:33 2018 -0800
+Date:   Fri Feb 16 17:07:57 2018 -0800
 
-    fix potential for done flag to get missed if it comes on first cycle of ~ready
+    update apps
 
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	apps
 ```
 
 Argon commit
@@ -179,11 +179,11 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 843ec28b16724a20eadc413c65cd0045ac5b5325
+commit 30d3028bb00501d13c5af904e12b69cd4e70da06
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 11:35:27 2018 -0800
+Date:   Fri Feb 16 17:07:46 2018 -0800
 
-    remove double-listing of scattergather
+    ?
 
 M	src/Regression.scala
 ```
@@ -192,4 +192,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-16_15-30-50 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 8b1e4 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 843ec
+Creation Time- 2018-02-16_17-08-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- f30b2 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
