@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 47 seconds
+Time elapsed: 65 minutes, 1 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -146,13 +146,13 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit a93e094d31f841e10b327508524e267bad1aef7a
+commit 8b1e43aedfcf647bf3100fb16d9b3415f0514c59
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 11:35:36 2018 -0800
+Date:   Fri Feb 16 15:30:33 2018 -0800
 
-    remove double listing of scattergather
+    fix potential for done flag to get missed if it comes on first cycle of ~ready
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -192,4 +192,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-16_11-40-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- a93e0 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 843ec
+Creation Time- 2018-02-16_15-30-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 8b1e4 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 843ec
