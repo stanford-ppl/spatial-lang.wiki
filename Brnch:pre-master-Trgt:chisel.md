@@ -1,5 +1,5 @@
 
-Time elapsed: 33 minutes, 3 seconds
+Time elapsed: 33 minutes, 11 seconds
 
 Flags: --multifile=4 --instrument --synth
 
@@ -145,50 +145,44 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit cbf818277127de483f6796f5957a73b458cf6469
-Merge: 2db7364 864b7ec
+commit 81c38278a40165f027b3f7482ae47e8cf9e31c83
+Merge: cbf8182 70d38cc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 17:11:04 2018 -0800
+Date:   Sat Feb 17 20:09:11 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit 864b7ec842a2ac92cc60e4cbfba03b6107646b7f
-Merge: 7ead2e7 aef37bd
+commit 70d38ccb8eaf51857b234af9054becda080f9397
+Merge: 864b7ec 91bdda1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 17:10:24 2018 -0800
+Date:   Sat Feb 17 20:08:34 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit aef37bd41fd997ac81ca0af48e7504e3bee20f29
-Merge: f30b2b7 3d0d0dc
+commit 91bdda1d3e59cc4e21a6797cbb4df5eb0e5a0f6f
+Merge: aef37bd 1802e9d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 17:08:42 2018 -0800
+Date:   Sat Feb 17 20:08:15 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 3d0d0dcf6eec2f246accab9b72a0058fba4b8cee
+commit 1802e9d871aecc89e84bec05de50d1bb206ccf8f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 17:08:31 2018 -0800
+Date:   Sat Feb 17 20:07:52 2018 -0800
 
-    update apps
-
-M	apps
-
-commit f30b2b7454a630397b8ac43c2ac01748f57f75a3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 17:07:57 2018 -0800
-
-    update apps
-
-M	apps
-
-commit 742cee0354b0ac1da223fe9de4a91bce8e1ba044
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 17:06:28 2018 -0800
-
-    remove a lot of magcore debug regs
+    fix hang if done occurs on the same cycle that ready turns off, which would cause a hang in dram stores because innerpipe would go to the donestate preemptively and streamCatchDone would trigger a cycle too soon
 
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+
+commit feac9e705c41cf423e84013acd3b4c2a560823d2
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 16 21:21:47 2018 -0800
+
+    revert to zynq memcpy
+
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
 ```
 
 Argon commit
@@ -228,4 +222,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-16_17-11-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- cbf81 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
+Creation Time- 2018-02-17_20-09-16 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 81c38 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
