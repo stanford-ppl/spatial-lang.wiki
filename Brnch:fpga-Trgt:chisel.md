@@ -1,5 +1,5 @@
 
-Time elapsed: 56 minutes, 40 seconds
+Time elapsed: 33 minutes, 32 seconds
 
 Flags: --multifile=4 --synth
 
@@ -52,6 +52,7 @@ Chisel.Unit.SimpleMemReduce: **Pass**
 Chisel.Unit.SimpleReduce: **Pass**  
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
+Chisel.Unit.SmallTensorLoad: **Pass**  
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
@@ -117,19 +118,16 @@ Chisel.Dense.Viterbi: **Pass**
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
+Chisel.Sparse.GatherStore: **Pass**  
+Chisel.Sparse.PageRank_Bulk: **Pass**  
+Chisel.Sparse.PageRank: **Pass**  
+Chisel.Sparse.ScatterGather: **Pass**  
+Chisel.Sparse.SPMV_CRS: **Pass**  
+Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
-Chisel.Fixme.GatherStore: **Pass**  
-Chisel.Fixme.PageRank_Bulk: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Fixme.PageRank: **Pass**  
-Chisel.Fixme.ScatterGather: **Pass**  
-Chisel.Fixme.SPMV_CRS: **Pass**  
-Chisel.Fixme.SPMV_DumbPack: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -147,14 +145,15 @@ Chisel.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 85206c0697aabfe602e2a16d3ba01ea8c4d76157
+commit 1802e9d871aecc89e84bec05de50d1bb206ccf8f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 10:51:52 2018 -0800
+Date:   Sat Feb 17 20:07:52 2018 -0800
 
-    fix hanging apps that load into fifo because that were hanging because of the fifo filling up when its last element comes in
+    fix hang if done occurs on the same cycle that ready turns off, which would cause a hang in dram stores because innerpipe would go to the donestate preemptively and streamCatchDone would trigger a cycle too soon
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -181,14 +180,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ea74fa64fa7f9abf0b761fd9a85dd5630f9fb204
+commit 30d3028bb00501d13c5af904e12b69cd4e70da06
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 15 16:59:01 2018 -0800
+Date:   Fri Feb 16 17:07:46 2018 -0800
 
-    minor changes
+    ?
 
-M	src/CHStone.scala
-M	src/Products.scala
 M	src/Regression.scala
 ```
 
@@ -196,4 +193,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-16_10-51-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 85206 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
+Creation Time- 2018-02-17_20-08-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 1802e | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
