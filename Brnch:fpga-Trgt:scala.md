@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 2 seconds
+Time elapsed: 23 minutes, 13 seconds
 
 Flags: --sim
 
@@ -52,6 +52,7 @@ Scala.Unit.SimpleMemReduce: **Pass**
 Scala.Unit.SimpleReduce: **Pass**  
 Scala.Unit.SimpleSequential: **Pass**  
 Scala.Unit.SimpleTileLoadStore: **Pass**  
+Scala.Unit.SmallTensorLoad: **Pass**  
 Scala.Unit.SpecialMath: **Pass**  
 Scala.Unit.SSV1D: **Pass**  
 Scala.Unit.SSV2D: **Pass**  
@@ -117,18 +118,17 @@ Scala.Dense.Viterbi: **Pass**
 
 Scala.Sparse.BFS_Bulk: **Pass**  
 Scala.Sparse.BFS_Queue: **Pass**  
+Scala.Sparse.GatherStore: **Pass**  
+Scala.Sparse.PageRank_Bulk: **Pass**  
+Scala.Sparse.PageRank: **Pass**  
+Scala.Sparse.ScatterGather: **Pass**  
+Scala.Sparse.SPMV_CRS: **Pass**  
+Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.GatherStore: **Pass**  
-Scala.Fixme.PageRank_Bulk: **Pass**  
-Scala.Fixme.PageRank: **Pass**  
-Scala.Fixme.ScatterGather: **Pass**  
-Scala.Fixme.SPMV_CRS: **Pass**  
-Scala.Fixme.SPMV_DumbPack: **Pass**  
-Scala.Fixme.SPMV_ELL: **Pass**  
 
 
 ***
@@ -146,14 +146,15 @@ Scala.Fixme.SPMV_ELL: **Pass**
 
 Spatial commit
 ```
-commit 85206c0697aabfe602e2a16d3ba01ea8c4d76157
+commit 1802e9d871aecc89e84bec05de50d1bb206ccf8f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 10:51:52 2018 -0800
+Date:   Sat Feb 17 20:07:52 2018 -0800
 
-    fix hanging apps that load into fifo because that were hanging because of the fifo filling up when its last element comes in
+    fix hang if done occurs on the same cycle that ready turns off, which would cause a hang in dram stores because innerpipe would go to the donestate preemptively and streamCatchDone would trigger a cycle too soon
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -180,14 +181,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ea74fa64fa7f9abf0b761fd9a85dd5630f9fb204
+commit 30d3028bb00501d13c5af904e12b69cd4e70da06
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 15 16:59:01 2018 -0800
+Date:   Fri Feb 16 17:07:46 2018 -0800
 
-    minor changes
+    ?
 
-M	src/CHStone.scala
-M	src/Products.scala
 M	src/Regression.scala
 ```
 
@@ -195,4 +194,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-16_10-51-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 85206 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- ea74f
+Creation Time- 2018-02-17_20-08-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 1802e | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
