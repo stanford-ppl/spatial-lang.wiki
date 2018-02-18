@@ -1,5 +1,5 @@
 
-Time elapsed: 33 minutes, 12 seconds
+Time elapsed: 54 minutes, 16 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -145,13 +145,30 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit f30b2b7454a630397b8ac43c2ac01748f57f75a3
+commit 91bdda1d3e59cc4e21a6797cbb4df5eb0e5a0f6f
+Merge: aef37bd 1802e9d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 17:07:57 2018 -0800
+Date:   Sat Feb 17 20:08:15 2018 -0800
 
-    update apps
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	apps
+commit 1802e9d871aecc89e84bec05de50d1bb206ccf8f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Feb 17 20:07:52 2018 -0800
+
+    fix hang if done occurs on the same cycle that ready turns off, which would cause a hang in dram stores because innerpipe would go to the donestate preemptively and streamCatchDone would trigger a cycle too soon
+
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+
+commit feac9e705c41cf423e84013acd3b4c2a560823d2
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 16 21:21:47 2018 -0800
+
+    revert to zynq memcpy
+
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
 ```
 
 Argon commit
@@ -191,4 +208,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-16_17-08-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- f30b2 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
+Creation Time- 2018-02-17_20-08-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 91bdd | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
