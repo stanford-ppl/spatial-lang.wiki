@@ -1,5 +1,5 @@
 
-Time elapsed: 69 minutes, 49 seconds
+Time elapsed: 40 minutes, 55 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -44,8 +44,7 @@ Chisel.Unit.MultiWriteBuffer: **Pass**
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.PageBoundaryTest: **Pass**  
-Chisel.Unit.ParFifoLoad: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Unit.ParFifoLoad: **Pass**  
 Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
@@ -216,4 +215,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-17_20-08-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 70d38 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
+Creation Time- 2018-02-18_18-16-05 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 70d38 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
