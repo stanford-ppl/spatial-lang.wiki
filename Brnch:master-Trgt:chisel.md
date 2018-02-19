@@ -1,5 +1,5 @@
 
-Time elapsed: 64 minutes, 44 seconds
+Time elapsed: 50 minutes, 17 seconds
 
 Flags: --multifile=4 --synth
 
@@ -100,8 +100,7 @@ Chisel.Dense.SGD: **Pass**
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.SpecialMath: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
@@ -222,4 +221,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-17_20-09-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- f21c1 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
+Creation Time- 2018-02-18_18-16-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- f21c1 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
