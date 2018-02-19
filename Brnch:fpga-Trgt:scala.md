@@ -1,5 +1,5 @@
 
-Time elapsed: 23 minutes, 13 seconds
+Time elapsed: 24 minutes, 43 seconds
 
 Flags: --sim
 
@@ -146,15 +146,15 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 1802e9d871aecc89e84bec05de50d1bb206ccf8f
+commit a7019530c20b0154f62aa30b6fdb862f97503eb8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 17 20:07:52 2018 -0800
+Date:   Mon Feb 19 12:48:34 2018 -0800
 
-    fix hang if done occurs on the same cycle that ready turns off, which would cause a hang in dram stores because innerpipe would go to the donestate preemptively and streamCatchDone would trigger a cycle too soon
+    make synth regressions use their own hash and apphash and properly fix _done flag getting raised and inserted into srff while ready is low in streamCatchDone
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	utilities/synth_regression.sh
 ```
 
 Argon commit
@@ -194,4 +194,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-17_20-08-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 1802e | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
+Creation Time- 2018-02-19_12-48-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- a7019 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
