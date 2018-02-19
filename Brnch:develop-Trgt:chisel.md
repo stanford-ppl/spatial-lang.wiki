@@ -1,5 +1,5 @@
 
-Time elapsed: 54 minutes, 16 seconds
+Time elapsed: 63 minutes, 16 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -145,30 +145,22 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 91bdda1d3e59cc4e21a6797cbb4df5eb0e5a0f6f
-Merge: aef37bd 1802e9d
+commit d13f1a118e9e8e025cf80c99875a8b14a3d8cba1
+Merge: 91bdda1 a701953
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 17 20:08:15 2018 -0800
+Date:   Mon Feb 19 12:48:52 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 1802e9d871aecc89e84bec05de50d1bb206ccf8f
+commit a7019530c20b0154f62aa30b6fdb862f97503eb8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 17 20:07:52 2018 -0800
+Date:   Mon Feb 19 12:48:34 2018 -0800
 
-    fix hang if done occurs on the same cycle that ready turns off, which would cause a hang in dram stores because innerpipe would go to the donestate preemptively and streamCatchDone would trigger a cycle too soon
+    make synth regressions use their own hash and apphash and properly fix _done flag getting raised and inserted into srff while ready is low in streamCatchDone
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-
-commit feac9e705c41cf423e84013acd3b4c2a560823d2
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 21:21:47 2018 -0800
-
-    revert to zynq memcpy
-
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	utilities/synth_regression.sh
 ```
 
 Argon commit
@@ -208,4 +200,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-17_20-08-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 91bdd | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
+Creation Time- 2018-02-19_12-48-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- d13f1 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
