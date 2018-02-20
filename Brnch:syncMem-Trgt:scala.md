@@ -1,5 +1,5 @@
 
-Time elapsed: 24 minutes, 25 seconds
+Time elapsed: 31 minutes, 16 seconds
 
 Flags: --sim
 
@@ -146,40 +146,28 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 7ed12c7ab3aac2f6df5d787638d468da5389f759
-Merge: 2e02817 6785ffb
+commit e1355ef6f25b1159e35de94e0fc045beceb01b4d
+Merge: 7ed12c7 bb995b9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 23:24:18 2018 -0800
+Date:   Tue Feb 20 12:52:45 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 6785ffb6e85ad6eaaddf80e74cb2631667a29e68
-Merge: d13f1a1 0dcf421
+commit bb995b964cc0476485efbc7e67330314155cb2e3
+Merge: 6785ffb 3b2fda6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 23:24:08 2018 -0800
+Date:   Tue Feb 20 12:52:36 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 0dcf42129bd373b695d0e97573bd6bbe2df55ebd
+commit 3b2fda6995d5bbbb52f288bc482c8c2a972ffbf1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 23:23:57 2018 -0800
+Date:   Tue Feb 20 12:52:28 2018 -0800
 
-    fix zynq 64 bit register read (64 bit register write still tbd) and fix IO args on zynq
+    make dram debug writes easier to look at and fix unaligned stores hazard of rewriting data that has not yet been acked
 
-M	apps
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/resources/cppgen/fringeZynq/ZynqAddressMap.h
-M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
 ```
 
 Argon commit
@@ -221,4 +209,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-19_23-24-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 7ed12 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- cd0e5
+Creation Time- 2018-02-20_12-53-09 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- e1355 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- cd0e5
