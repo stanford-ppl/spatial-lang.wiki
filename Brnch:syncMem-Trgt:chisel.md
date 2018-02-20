@@ -1,5 +1,5 @@
 
-Time elapsed: 72 minutes, 2 seconds
+Time elapsed: 83 minutes, 4 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -43,7 +43,8 @@ Chisel.Unit.MixedIOTest: **Pass**
 Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
-Chisel.Unit.PageBoundaryTest: **Pass**  
+Chisel.Unit.PageBoundaryTest: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.ParFifoLoad: **Pass**  
 Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
@@ -52,7 +53,8 @@ Chisel.Unit.SimpleMemReduce: **Pass**
 Chisel.Unit.SimpleReduce: **Pass**  
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
-Chisel.Unit.SmallTensorLoad: **Pass**  
+Chisel.Unit.SmallTensorLoad: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
@@ -145,29 +147,40 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 2e02817f6c7a91e5ac6c3094b734b5517ca99678
-Merge: 70d38cc d13f1a1
+commit 7ed12c7ab3aac2f6df5d787638d468da5389f759
+Merge: 2e02817 6785ffb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 12:52:07 2018 -0800
+Date:   Mon Feb 19 23:24:18 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit d13f1a118e9e8e025cf80c99875a8b14a3d8cba1
-Merge: 91bdda1 a701953
+commit 6785ffb6e85ad6eaaddf80e74cb2631667a29e68
+Merge: d13f1a1 0dcf421
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 12:48:52 2018 -0800
+Date:   Mon Feb 19 23:24:08 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a7019530c20b0154f62aa30b6fdb862f97503eb8
+commit 0dcf42129bd373b695d0e97573bd6bbe2df55ebd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 12:48:34 2018 -0800
+Date:   Mon Feb 19 23:23:57 2018 -0800
 
-    make synth regressions use their own hash and apphash and properly fix _done flag getting raised and inserted into srff while ready is low in streamCatchDone
+    fix zynq 64 bit register read (64 bit register write still tbd) and fix IO args on zynq
 
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	utilities/synth_regression.sh
+M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
+M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+M	spatial/core/resources/cppgen/fringeZynq/ZynqAddressMap.h
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
@@ -194,17 +207,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 30d3028bb00501d13c5af904e12b69cd4e70da06
+commit cd0e5d899809d10a221637a7d61f337fad82da87
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 17:07:46 2018 -0800
+Date:   Mon Feb 19 23:22:59 2018 -0800
 
-    ?
+    some test cleanup and refactoring
 
-M	src/Regression.scala
+M	src/Classics.scala
+A	src/Training.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-19_12-52-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 2e028 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
+Creation Time- 2018-02-19_23-24-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 7ed12 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- cd0e5
