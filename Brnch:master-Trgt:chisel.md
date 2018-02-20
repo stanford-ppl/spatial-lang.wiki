@@ -1,5 +1,5 @@
 
-Time elapsed: 50 minutes, 17 seconds
+Time elapsed: 51 minutes, 51 seconds
 
 Flags: --multifile=4 --synth
 
@@ -145,43 +145,43 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit f21c1bdc5b281a89c43034c99f477388ac0db60b
-Merge: 9168ead 81c3827
+commit 65d60924a47ba9bbd17213235ed8c2f0a0c674fc
+Merge: f21c1bd 64bbfdb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 17 20:09:29 2018 -0800
+Date:   Mon Feb 19 12:53:32 2018 -0800
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 81c38278a40165f027b3f7482ae47e8cf9e31c83
-Merge: cbf8182 70d38cc
+commit 64bbfdba4dc7d072c562617c11378fe75c50c02d
+Merge: 81c3827 2e02817
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 17 20:09:11 2018 -0800
+Date:   Mon Feb 19 12:53:07 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit 70d38ccb8eaf51857b234af9054becda080f9397
-Merge: 864b7ec 91bdda1
+commit 2e02817f6c7a91e5ac6c3094b734b5517ca99678
+Merge: 70d38cc d13f1a1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 17 20:08:34 2018 -0800
+Date:   Mon Feb 19 12:52:07 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 91bdda1d3e59cc4e21a6797cbb4df5eb0e5a0f6f
-Merge: aef37bd 1802e9d
+commit d13f1a118e9e8e025cf80c99875a8b14a3d8cba1
+Merge: 91bdda1 a701953
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 17 20:08:15 2018 -0800
+Date:   Mon Feb 19 12:48:52 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 1802e9d871aecc89e84bec05de50d1bb206ccf8f
+commit a7019530c20b0154f62aa30b6fdb862f97503eb8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Feb 17 20:07:52 2018 -0800
+Date:   Mon Feb 19 12:48:34 2018 -0800
 
-    fix hang if done occurs on the same cycle that ready turns off, which would cause a hang in dram stores because innerpipe would go to the donestate preemptively and streamCatchDone would trigger a cycle too soon
+    make synth regressions use their own hash and apphash and properly fix _done flag getting raised and inserted into srff while ready is low in streamCatchDone
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Innerpipe.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
 M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	utilities/synth_regression.sh
 ```
 
 Argon commit
@@ -221,4 +221,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-18_18-16-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- f21c1 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
+Creation Time- 2018-02-19_12-53-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 65d60 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
