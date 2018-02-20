@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 51 seconds
+Time elapsed: 57 minutes, 12 seconds
 
 Flags: --multifile=4 --synth
 
@@ -52,7 +52,8 @@ Chisel.Unit.SimpleMemReduce: **Pass**
 Chisel.Unit.SimpleReduce: **Pass**  
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
-Chisel.Unit.SmallTensorLoad: **Pass**  
+Chisel.Unit.SmallTensorLoad: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
@@ -145,43 +146,54 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 65d60924a47ba9bbd17213235ed8c2f0a0c674fc
-Merge: f21c1bd 64bbfdb
+commit 14484550dbfdf338e6e1a3deaf7daa7c60c2f5ce
+Merge: 65d6092 c07de81
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 12:53:32 2018 -0800
+Date:   Mon Feb 19 23:25:17 2018 -0800
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 64bbfdba4dc7d072c562617c11378fe75c50c02d
-Merge: 81c3827 2e02817
+commit c07de81347de813c0f878c73b50ff59c91e7793d
+Merge: 64bbfdb 7ed12c7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 12:53:07 2018 -0800
+Date:   Mon Feb 19 23:24:57 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit 2e02817f6c7a91e5ac6c3094b734b5517ca99678
-Merge: 70d38cc d13f1a1
+commit 7ed12c7ab3aac2f6df5d787638d468da5389f759
+Merge: 2e02817 6785ffb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 12:52:07 2018 -0800
+Date:   Mon Feb 19 23:24:18 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit d13f1a118e9e8e025cf80c99875a8b14a3d8cba1
-Merge: 91bdda1 a701953
+commit 6785ffb6e85ad6eaaddf80e74cb2631667a29e68
+Merge: d13f1a1 0dcf421
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 12:48:52 2018 -0800
+Date:   Mon Feb 19 23:24:08 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a7019530c20b0154f62aa30b6fdb862f97503eb8
+commit 0dcf42129bd373b695d0e97573bd6bbe2df55ebd
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 12:48:34 2018 -0800
+Date:   Mon Feb 19 23:23:57 2018 -0800
 
-    make synth regressions use their own hash and apphash and properly fix _done flag getting raised and inserted into srff while ready is low in streamCatchDone
+    fix zynq 64 bit register read (64 bit register write still tbd) and fix IO args on zynq
 
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	utilities/synth_regression.sh
+M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
+M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+M	spatial/core/resources/cppgen/fringeZynq/ZynqAddressMap.h
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
 ```
 
 Argon commit
@@ -208,17 +220,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 30d3028bb00501d13c5af904e12b69cd4e70da06
+commit cd0e5d899809d10a221637a7d61f337fad82da87
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 17:07:46 2018 -0800
+Date:   Mon Feb 19 23:22:59 2018 -0800
 
-    ?
+    some test cleanup and refactoring
 
-M	src/Regression.scala
+M	src/Classics.scala
+A	src/Training.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-19_12-53-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 65d60 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
+Creation Time- 2018-02-19_23-25-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 14484 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- cd0e5
