@@ -1,5 +1,5 @@
 
-Time elapsed: 23 minutes, 22 seconds
+Time elapsed: 22 minutes, 10 seconds
 
 Flags: --sim
 
@@ -105,6 +105,7 @@ Scala.Dense.Sort_Radix: **Pass**
 Scala.Dense.SpecialMath: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
+Scala.Dense.SVRG: **Pass**  
 Scala.Dense.SW: **Pass**  
 Scala.Dense.SYRK_col: **Pass**  
 Scala.Dense.Tensor3D: **Pass**  
@@ -146,33 +147,51 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit d13f1a118e9e8e025cf80c99875a8b14a3d8cba1
-Merge: 91bdda1 a701953
+commit fdd65a48d55b9e001d64d52957df535df33f29d8
+Merge: bb995b9 9436612
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 12:48:52 2018 -0800
+Date:   Tue Feb 20 19:39:59 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a7019530c20b0154f62aa30b6fdb862f97503eb8
+commit 943661287dc43cb74cba98f84d2193f69e61895d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 12:48:34 2018 -0800
+Date:   Tue Feb 20 19:39:26 2018 -0800
 
-    make synth regressions use their own hash and apphash and properly fix _done flag getting raised and inserted into srff while ready is low in streamCatchDone
+    get build-specific hashes in scrape.sh
 
 M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	utilities/synth_regression.sh
+
+commit 9a0bd2d36bbfb2fe439b283923b5671465403960
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 20 18:08:05 2018 -0800
+
+    change zcu102 to holodeck-zcu102 to be consistent
+
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
+
+commit 18f4d3082a7e91ccac240c61b3a25709fb7b8033
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 20 18:04:58 2018 -0800
+
+    fix scrambled args in FifoStackFSM (numArgIns = 0 was wrong on zynq and zcu
+
+M	apps
+M	argon
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
 ```
 
 Argon commit
 ```
-commit 6d3d2e24f37f6a2ac8ebd0cdb978c6aa2688e366
+commit dfc41a7ff993042f436ad569c59b0d4023416815
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 17:21:47 2018 -0800
+Date:   Tue Feb 20 18:04:24 2018 -0800
 
-    fix dumb mistake with 64 bit axi bus in zcu
+    fix float -> uint on arm issues
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/cppgen/CppGenArrayExt.scala
+M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
 ```
 
 Virtualized commit
@@ -188,17 +207,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 30d3028bb00501d13c5af904e12b69cd4e70da06
+commit 3cb6c46d109d93cc87c069e7c92c93eb0bc10fd1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 17:07:46 2018 -0800
+Date:   Tue Feb 20 18:03:40 2018 -0800
 
-    ?
+    add svrg to regression
 
 M	src/Regression.scala
+M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-19_12-48-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- d13f1 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
+Creation Time- 2018-02-20_19-40-05 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- fdd65 | Argon- dfc41 | Virtualized- 1a5ad | Spatial-apps- 3cb6c
