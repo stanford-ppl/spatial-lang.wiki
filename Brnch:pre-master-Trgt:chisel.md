@@ -1,5 +1,5 @@
 
-Time elapsed: 55 minutes, 40 seconds
+Time elapsed: 35 minutes, 56 seconds
 
 Flags: --multifile=4 --instrument --synth
 
@@ -81,8 +81,7 @@ Chisel.Dense.FixPtMem: **Pass**
 Chisel.Dense.FloatBasics: **Pass**  
 Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
-Chisel.Dense.GEMM_NCubed: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
@@ -235,4 +234,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-02-20_19-41-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 50838 | Argon- dfc41 | Virtualized- 1a5ad | Spatial-apps- 3cb6c
+Creation Time- 2018-02-21_10-26-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 50838 | Argon- dfc41 | Virtualized- 1a5ad | Spatial-apps- 3cb6c
