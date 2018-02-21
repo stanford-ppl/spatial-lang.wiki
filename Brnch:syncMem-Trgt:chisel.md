@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 56 seconds
+Time elapsed: 42 minutes, 23 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -101,11 +101,11 @@ Chisel.Dense.SHA1: **Pass**
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
-Chisel.Dense.Sort_Radix: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.SpecialMath: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
+Chisel.Dense.SVRG: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
@@ -146,39 +146,58 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit e1355ef6f25b1159e35de94e0fc045beceb01b4d
-Merge: 7ed12c7 bb995b9
+commit 8f520a32c2a5fdd4096bc6dfa2f7559ca866fbfc
+Merge: e1355ef fdd65a4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 12:52:45 2018 -0800
+Date:   Tue Feb 20 19:40:21 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit bb995b964cc0476485efbc7e67330314155cb2e3
-Merge: 6785ffb 3b2fda6
+commit fdd65a48d55b9e001d64d52957df535df33f29d8
+Merge: bb995b9 9436612
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 12:52:36 2018 -0800
+Date:   Tue Feb 20 19:39:59 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 3b2fda6995d5bbbb52f288bc482c8c2a972ffbf1
+commit 943661287dc43cb74cba98f84d2193f69e61895d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 12:52:28 2018 -0800
+Date:   Tue Feb 20 19:39:26 2018 -0800
 
-    make dram debug writes easier to look at and fix unaligned stores hazard of rewriting data that has not yet been acked
+    get build-specific hashes in scrape.sh
 
-M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
-M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
+
+commit 9a0bd2d36bbfb2fe439b283923b5671465403960
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 20 18:08:05 2018 -0800
+
+    change zcu102 to holodeck-zcu102 to be consistent
+
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
+
+commit 18f4d3082a7e91ccac240c61b3a25709fb7b8033
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 20 18:04:58 2018 -0800
+
+    fix scrambled args in FifoStackFSM (numArgIns = 0 was wrong on zynq and zcu
+
+M	apps
+M	argon
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
 ```
 
 Argon commit
 ```
-commit 6d3d2e24f37f6a2ac8ebd0cdb978c6aa2688e366
+commit dfc41a7ff993042f436ad569c59b0d4023416815
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 17:21:47 2018 -0800
+Date:   Tue Feb 20 18:04:24 2018 -0800
 
-    fix dumb mistake with 64 bit axi bus in zcu
+    fix float -> uint on arm issues
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/codegen/cppgen/CppGenArrayExt.scala
+M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
 ```
 
 Virtualized commit
@@ -194,19 +213,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit cd0e5d899809d10a221637a7d61f337fad82da87
+commit 3cb6c46d109d93cc87c069e7c92c93eb0bc10fd1
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 23:22:59 2018 -0800
+Date:   Tue Feb 20 18:03:40 2018 -0800
 
-    some test cleanup and refactoring
+    add svrg to regression
 
-M	src/Classics.scala
-A	src/Training.scala
-M	src/UnitTests.scala
+M	src/Regression.scala
+M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-20_12-53-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- e1355 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- cd0e5
+Creation Time- 2018-02-20_19-40-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 8f520 | Argon- dfc41 | Virtualized- 1a5ad | Spatial-apps- 3cb6c
