@@ -1,7 +1,6 @@
 
-Time elapsed: 35 minutes, 56 seconds
+Time elapsed: 2 minutes, 54 seconds
 
-Flags: --multifile=4 --instrument --synth
 
 Results
 -------
@@ -10,125 +9,15 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: **Pass**  
-Chisel.Unit.BasicCondFSM: **Pass**  
-Chisel.Unit.BasicFSM: **Pass**  
-Chisel.Unit.BlockReduce1D: **Pass**  
-Chisel.Unit.BlockReduce2D: **Pass**  
-Chisel.Unit.Breakpoint: **Pass**  
-Chisel.Unit.BubbledWriteTest: **Pass**  
-Chisel.Unit.ChangingCtrMax: **Pass**  
-Chisel.Unit.CompactingFifo: **Pass**  
-Chisel.Unit.CtrlEnable: **Pass**  
-Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: **Pass**  
-Chisel.Unit.DotProductFSM: **Pass**  
-Chisel.Unit.FifoLoadSRAMStore: **Pass**  
-Chisel.Unit.FifoLoadStore: **Pass**  
-Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: **Pass**  
-Chisel.Unit.FixPtMem: **Pass**  
-Chisel.Unit.FloatBasics: **Pass**  
-Chisel.Unit.IndirectLoad: **Pass**  
-Chisel.Unit.InOutArg: **Pass**  
-Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LittleTypeTest: **Pass**  
-Chisel.Unit.LUTTest: **Pass**  
-Chisel.Unit.MaskedWrite: **Pass**  
-Chisel.Unit.Memcpy2D: **Pass**  
-Chisel.Unit.MemTest1D: **Pass**  
-Chisel.Unit.MemTest2D: **Pass**  
-Chisel.Unit.MixedIOTest: **Pass**  
-Chisel.Unit.MultiWriteBuffer: **Pass**  
-Chisel.Unit.Niter: **Pass**  
-Chisel.Unit.OHM: **Pass**  
-Chisel.Unit.PageBoundaryTest: **Pass**  
-Chisel.Unit.ParFifoLoad: **Pass**  
-Chisel.Unit.RetimedFifoBranch: **Pass**  
-Chisel.Unit.SequentialWrites: **Pass**  
-Chisel.Unit.SimpleFold: **Pass**  
-Chisel.Unit.SimpleMemReduce: **Pass**  
-Chisel.Unit.SimpleReduce: **Pass**  
-Chisel.Unit.SimpleSequential: **Pass**  
-Chisel.Unit.SimpleTileLoadStore: **Pass**  
-Chisel.Unit.SmallTensorLoad: **Pass**  
-Chisel.Unit.SpecialMath: **Pass**  
-Chisel.Unit.SSV1D: **Pass**  
-Chisel.Unit.SSV2D: **Pass**  
-Chisel.Unit.StackLoadStore: **Pass**  
-Chisel.Unit.StridedLoad: **Pass**  
-Chisel.Unit.Tensor3D: **Pass**  
-Chisel.Unit.Tensor4D: **Pass**  
-Chisel.Unit.Tensor5D: **Pass**  
-Chisel.Unit.UnalignedFifoLoad: **Pass**  
-Chisel.Unit.UnalignedLd: **Pass**  
-Chisel.Unit.UnalignedTileLoadStore: **Pass**  
-Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
-Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BlockReduce1D: **Pass**  
-Chisel.Dense.BTC: **Pass**  
-Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Differentiator: **Pass**  
-Chisel.Dense.DotProduct: **Pass**  
-Chisel.Dense.EdgeDetector: **Pass**  
-Chisel.Dense.FFT_Strided: **Pass**  
-Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.FixPtMem: **Pass**  
-Chisel.Dense.FloatBasics: **Pass**  
-Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: **Pass**  
-Chisel.Dense.GEMM_NCubed: **Pass**  
-Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.JPEG_Decompress: **Pass**  
-Chisel.Dense.JPEG_Markers: **Pass**  
-Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.KMP: **Pass**  
-Chisel.Dense.MatMult_inner: **Pass**  
-Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: **Pass**  
-Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.MultiplexedWriteTest: **Pass**  
-Chisel.Dense.Niter: **Pass**  
-Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: **Pass**  
-Chisel.Dense.SGD_minibatch: **Pass**  
-Chisel.Dense.SGD: **Pass**  
-Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: **Pass**  
-Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: **Pass**  
-Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.SpecialMath: **Pass**  
-Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SVRG: **Pass**  
-Chisel.Dense.SW: **Pass**  
-Chisel.Dense.SYRK_col: **Pass**  
-Chisel.Dense.Tensor3D: **Pass**  
-Chisel.Dense.Tensor4D: **Pass**  
-Chisel.Dense.Tensor5D: **Pass**  
-Chisel.Dense.TPCHQ6: **Pass**  
-Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
-Chisel.Sparse.BFS_Bulk: **Pass**  
-Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.GatherStore: **Pass**  
-Chisel.Sparse.PageRank_Bulk: **Pass**  
-Chisel.Sparse.PageRank: **Pass**  
-Chisel.Sparse.ScatterGather: **Pass**  
-Chisel.Sparse.SPMV_CRS: **Pass**  
-Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
-Chisel.Fixme.Backprop: **Pass**  
 
 
 ***
@@ -146,65 +35,90 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 508386cc9bb6586dbe53128c6b3d484c38e68035
-Merge: fb3cb00 8f520a3
+commit 05d1fbac7f21456ac40fc888ae0c7814e935ee31
+Merge: 508386c 6f59ae4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 19:41:07 2018 -0800
+Date:   Thu Feb 22 13:56:53 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit 8f520a32c2a5fdd4096bc6dfa2f7559ca866fbfc
-Merge: e1355ef fdd65a4
+commit 6f59ae4ae90fd55635ed05b9ce669890adc65e59
+Merge: 8f520a3 b9787ee
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 19:40:21 2018 -0800
+Date:   Thu Feb 22 13:56:19 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit fdd65a48d55b9e001d64d52957df535df33f29d8
-Merge: bb995b9 9436612
+commit b9787ee512ce1dbf507d4e03ed2d6763fb6e08c8
+Merge: 78bdb72 cd36a50
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 19:39:59 2018 -0800
+Date:   Thu Feb 22 13:55:56 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 943661287dc43cb74cba98f84d2193f69e61895d
+commit cd36a50e4f6a7336427d97ac753da8fbce6bfe5f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 19:39:26 2018 -0800
+Date:   Thu Feb 22 13:39:30 2018 -0800
 
-    get build-specific hashes in scrape.sh
-
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-
-commit 9a0bd2d36bbfb2fe439b283923b5671465403960
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 18:08:05 2018 -0800
-
-    change zcu102 to holodeck-zcu102 to be consistent
-
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-
-commit 18f4d3082a7e91ccac240c61b3a25709fb7b8033
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 18:04:58 2018 -0800
-
-    fix scrambled args in FifoStackFSM (numArgIns = 0 was wrong on zynq and zcu
+    fix bug #259 and make InOutArg test this. Add reset to accel and set commandReg == 2 as soft reset. Fix Issue with multiple args with the exact same name and use ParFifoLoad to test this
 
 M	apps
 M	argon
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	spatial/core/resources/chiselgen/template-level/fringeArria10/FringeArria10.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeDE1SoC.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
 M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
 M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSpatial.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenDRAM.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenSRAM.scala
+
+commit 78bdb72867eff854939e4a5d402f172181a56a6a
+Merge: fdd65a4 224702f
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 20 20:29:02 2018 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 224702fe77a5b3cde0e770c201a4113ce29c0faf
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 20 20:28:54 2018 -0800
+
+    break critical paths on reset signals in outer controllers and fix variablecounter codegen to be leaner
+
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+
+commit 9e155c6d9312ebfa42ce425629ae5b12074ce0fb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 20 19:42:33 2018 -0800
+
+    delete row in regression so spreadsheets don't get massive
+
+M	utilities/gdocs.py
 ```
 
 Argon commit
 ```
-commit dfc41a7ff993042f436ad569c59b0d4023416815
+commit 8f6f8f1e6c4c3799de7db519611e6b92504193a5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 18:04:24 2018 -0800
+Date:   Thu Feb 22 13:37:28 2018 -0800
 
-    fix float -> uint on arm issues
+    remove import of arpmap.h
 
-M	core/src/argon/codegen/cppgen/CppGenArrayExt.scala
-M	core/src/argon/codegen/cppgen/CppGenFixPt.scala
+M	core/src/argon/codegen/cppgen/CppFileGen.scala
 ```
 
 Virtualized commit
@@ -220,18 +134,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 3cb6c46d109d93cc87c069e7c92c93eb0bc10fd1
+commit 4418c319be6d3f8f5523fef8f179864c5094817b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 18:03:40 2018 -0800
+Date:   Thu Feb 22 13:24:41 2018 -0800
 
-    add svrg to regression
+    clean training file and pipeline the SGDs, make parfifoload do case class name duplication on drams to fix LSTM cpp issue
 
 M	src/Regression.scala
 M	src/Training.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-21_10-26-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 50838 | Argon- dfc41 | Virtualized- 1a5ad | Spatial-apps- 3cb6c
+Creation Time- 2018-02-22_13-56-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 05d1f | Argon- 8f6f8 | Virtualized- 1a5ad | Spatial-apps- 4418c
