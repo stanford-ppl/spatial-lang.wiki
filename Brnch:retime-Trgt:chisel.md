@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 3 seconds
+Time elapsed: 40 minutes, 13 seconds
 
 Flags: --retiming --tightCtrl --multifile=4 --synth
 
@@ -53,8 +53,7 @@ Chisel.Unit.SimpleReduce: **Pass**
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SmallTensorLoad: **Pass**  
-Chisel.Unit.SpecialMath: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
@@ -103,12 +102,9 @@ Chisel.Dense.SimpleRowStridedConv: **Pass**
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.SpecialMath: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SVRG: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.SVRG: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
@@ -149,32 +145,42 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit cd84076dc52f1893e075610695c297217cd0df35
-Merge: 667e6ca aad905a
+commit d559e9cfef8d75661290839c2b87a6e6b9ddbe6f
+Merge: cd84076 3d5edcb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:32:16 2018 -0800
+Date:   Fri Feb 23 21:23:09 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit aad905ae9a8fccd44cdd084c900cbafedb81df81
-Merge: 0a2931f 373d192
+commit 3d5edcb2f1860a85e6b046ffdf8201e16f8eceb0
+Merge: 644e309 b45a4ad
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:51 2018 -0800
+Date:   Fri Feb 23 17:54:36 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 373d192ec7571324645f37f2311b0effeb6c274d
+commit b45a4ad93ee31ccab8dc607bfd3e853c6e0210fa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:39 2018 -0800
+Date:   Fri Feb 23 17:54:20 2018 -0800
 
-    clean refactor errors in kmeans and more tweaking of reset signals on board
+    remove double specialmath test'
 
 M	apps
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSpatial.scala
+
+commit 644e309de43983a8f881931142618fac1ed23fc3
+Merge: aad905a 5dae99e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 17:51:56 2018 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 5dae99ee2da0ee8af8fb9519ab43cb7e161a7632
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 17:51:39 2018 -0800
+
+    fix specialmath
+
+M	apps
 ```
 
 Argon commit
@@ -202,18 +208,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 2944591448ca7ec137cea4daa2581f5d6f8df8e6
+commit a8a2b2901c1de6c622e0296775ab0cc048cf7a17
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:26:45 2018 -0800
+Date:   Fri Feb 23 17:54:10 2018 -0800
 
-    change special math nodes
+    remove double specialmath tests
 
-M	src/Training.scala
-M	src/UnitTests.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-23_16-32-21 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- cd840 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 29445
+Creation Time- 2018-02-23_21-23-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- d559e | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
