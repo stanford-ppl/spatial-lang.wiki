@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 22 seconds
+Time elapsed: 21 minutes, 40 seconds
 
 Flags: --sim
 
@@ -53,7 +53,8 @@ Scala.Unit.SimpleReduce: **Pass**
 Scala.Unit.SimpleSequential: **Pass**  
 Scala.Unit.SimpleTileLoadStore: **Pass**  
 Scala.Unit.SmallTensorLoad: **Pass**  
-Scala.Unit.SpecialMath: **Pass**  
+Scala.Unit.SpecialMath: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Unit.SSV1D: **Pass**  
 Scala.Unit.SSV2D: **Pass**  
 Scala.Unit.StackLoadStore: **Pass**  
@@ -102,7 +103,8 @@ Scala.Dense.SimpleRowStridedConv: **Pass**
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
-Scala.Dense.SpecialMath: **Pass**  
+Scala.Dense.SpecialMath: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SVRG: **Pass**  
@@ -147,102 +149,44 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 667e6caa1711eab2ef7310737e7cc2bed9a72a43
-Merge: 6f59ae4 0a2931f
+commit cd84076dc52f1893e075610695c297217cd0df35
+Merge: 667e6ca aad905a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:40 2018 -0800
+Date:   Fri Feb 23 16:32:16 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 0a2931f778c0a0fc5903b9a63466a7ea4a5b8855
+commit aad905ae9a8fccd44cdd084c900cbafedb81df81
+Merge: 0a2931f 373d192
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:19 2018 -0800
+Date:   Fri Feb 23 16:31:51 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 373d192ec7571324645f37f2311b0effeb6c274d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 16:31:39 2018 -0800
+
+    clean refactor errors in kmeans and more tweaking of reset signals on board
 
 M	apps
-
-commit 968f2d5e1baec76801f4de2d02bcfc6900b22c94
-Merge: 3b6083e 3a7558f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:18 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 3a7558f6ead049016cc648b231592560bcd810b2
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:05 2018 -0800
-
-    fix minor bugs and warnings and make attempts to thread reset signal through zynq and zcu
-
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FF.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUAddressMap.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.cpp
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-
-commit 3b6083ec946a75fc0228094bb6f8833bac13493a
-Merge: b9787ee 4b1a71e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 14:07:15 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 4b1a71e55e5dca8955ffb1837fca5e41b01a477d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 14:07:00 2018 -0800
-
-    refactor chiselgen from argon
-
 M	argon
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselCodegen.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselFileGen.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenArray.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenBoolean.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFixPt.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFltPt.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenHashMap.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenIfThenElse.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenPrint.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRange.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenString.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnit.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSpatial.scala
 ```
 
 Argon commit
 ```
-commit 5bdc7d70f834b9cdcc2c97a45e74d189ccd17f77
+commit d04edf8049fc5eb102c2519e4f0c1f2ff67339dc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 14:06:30 2018 -0800
+Date:   Fri Feb 23 15:43:29 2018 -0800
 
-    refactor chiselgen to spatial
+    change saturating and unbiased ops to conform to scala op priorities
 
-D	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-D	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenArray.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenBoolean.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenFltPt.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenHashMap.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenIfThenElse.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenPrint.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenString.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenUnit.scala
+M	core/src/argon/emul/FixedPoint.scala
+M	core/src/argon/lang/FixPt.scala
 ```
 
 Virtualized commit
@@ -258,17 +202,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit d786219a73fa88b505982a56af516b17b20a9abb
+commit 2944591448ca7ec137cea4daa2581f5d6f8df8e6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 14:59:34 2018 -0800
+Date:   Fri Feb 23 16:26:45 2018 -0800
 
-    move SVRG to top and add some comments and DSE annotations
+    change special math nodes
 
 M	src/Training.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-23_12-35-46 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 667e6 | Argon- 5bdc7 | Virtualized- 1a5ad | Spatial-apps- d7862
+Creation Time- 2018-02-23_16-32-21 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- cd840 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 29445
