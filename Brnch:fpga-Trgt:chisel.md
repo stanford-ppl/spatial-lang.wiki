@@ -1,5 +1,5 @@
 
-Time elapsed: 35 minutes, 57 seconds
+Time elapsed: 59 minutes, 23 seconds
 
 Flags: --multifile=4 --synth
 
@@ -94,7 +94,8 @@ Chisel.Dense.MD_KNN: **Pass**
 Chisel.Dense.MultiplexedWriteTest: **Pass**  
 Chisel.Dense.Niter: **Pass**  
 Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: **Pass**  
+Chisel.Dense.OuterProduct: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
@@ -105,6 +106,7 @@ Chisel.Dense.Sort_Radix: **Pass**
 Chisel.Dense.SpecialMath: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
+Chisel.Dense.SVRG: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
@@ -145,26 +147,25 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit a7019530c20b0154f62aa30b6fdb862f97503eb8
+commit 5dae99ee2da0ee8af8fb9519ab43cb7e161a7632
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 19 12:48:34 2018 -0800
+Date:   Fri Feb 23 17:51:39 2018 -0800
 
-    make synth regressions use their own hash and apphash and properly fix _done flag getting raised and inserted into srff while ready is low in streamCatchDone
+    fix specialmath
 
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	utilities/synth_regression.sh
+M	apps
 ```
 
 Argon commit
 ```
-commit 6d3d2e24f37f6a2ac8ebd0cdb978c6aa2688e366
+commit d04edf8049fc5eb102c2519e4f0c1f2ff67339dc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 12 17:21:47 2018 -0800
+Date:   Fri Feb 23 15:43:29 2018 -0800
 
-    fix dumb mistake with 64 bit axi bus in zcu
+    change saturating and unbiased ops to conform to scala op priorities
 
-M	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
+M	core/src/argon/emul/FixedPoint.scala
+M	core/src/argon/lang/FixPt.scala
 ```
 
 Virtualized commit
@@ -180,17 +181,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 30d3028bb00501d13c5af904e12b69cd4e70da06
+commit 00861b82236113c7595c6a70b3b232ce7fef9015
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 16 17:07:46 2018 -0800
+Date:   Fri Feb 23 17:51:33 2018 -0800
 
-    ?
+    fx specialmath
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-19_12-48-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- a7019 | Argon- 6d3d2 | Virtualized- 1a5ad | Spatial-apps- 30d30
+Creation Time- 2018-02-23_17-51-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 5dae9 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 00861
