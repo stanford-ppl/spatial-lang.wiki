@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 39 seconds
+Time elapsed: 23 minutes, 20 seconds
 
 Flags: --sim
 
@@ -102,7 +102,6 @@ Scala.Dense.SimpleRowStridedConv: **Pass**
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
-Scala.Dense.SpecialMath: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SVRG: **Pass**  
@@ -147,11 +146,11 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 5dae99ee2da0ee8af8fb9519ab43cb7e161a7632
+commit b45a4ad93ee31ccab8dc607bfd3e853c6e0210fa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:51:39 2018 -0800
+Date:   Fri Feb 23 17:54:20 2018 -0800
 
-    fix specialmath
+    remove double specialmath test'
 
 M	apps
 ```
@@ -181,17 +180,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 00861b82236113c7595c6a70b3b232ce7fef9015
+commit a8a2b2901c1de6c622e0296775ab0cc048cf7a17
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:51:33 2018 -0800
+Date:   Fri Feb 23 17:54:10 2018 -0800
 
-    fx specialmath
+    remove double specialmath tests
 
-M	src/UnitTests.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-23_17-51-44 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 5dae9 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 00861
+Creation Time- 2018-02-23_17-54-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- b45a4 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
