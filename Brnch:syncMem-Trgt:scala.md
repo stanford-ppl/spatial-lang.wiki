@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 8 seconds
+Time elapsed: 20 minutes, 39 seconds
 
 Flags: --sim
 
@@ -53,8 +53,7 @@ Scala.Unit.SimpleReduce: **Pass**
 Scala.Unit.SimpleSequential: **Pass**  
 Scala.Unit.SimpleTileLoadStore: **Pass**  
 Scala.Unit.SmallTensorLoad: **Pass**  
-Scala.Unit.SpecialMath: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Unit.SpecialMath: **Pass**  
 Scala.Unit.SSV1D: **Pass**  
 Scala.Unit.SSV2D: **Pass**  
 Scala.Unit.StackLoadStore: **Pass**  
@@ -103,8 +102,6 @@ Scala.Dense.SimpleRowStridedConv: **Pass**
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
-Scala.Dense.SpecialMath: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SVRG: **Pass**  
@@ -149,32 +146,13 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit cd84076dc52f1893e075610695c297217cd0df35
-Merge: 667e6ca aad905a
+commit eb2468ea3c16fca6c128090b2dc0c435a7da5f7b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:32:16 2018 -0800
+Date:   Fri Feb 23 17:54:56 2018 -0800
 
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit aad905ae9a8fccd44cdd084c900cbafedb81df81
-Merge: 0a2931f 373d192
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:51 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 373d192ec7571324645f37f2311b0effeb6c274d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:39 2018 -0800
-
-    clean refactor errors in kmeans and more tweaking of reset signals on board
+    auto merge
 
 M	apps
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSpatial.scala
 ```
 
 Argon commit
@@ -202,18 +180,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 2944591448ca7ec137cea4daa2581f5d6f8df8e6
+commit a8a2b2901c1de6c622e0296775ab0cc048cf7a17
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:26:45 2018 -0800
+Date:   Fri Feb 23 17:54:10 2018 -0800
 
-    change special math nodes
+    remove double specialmath tests
 
-M	src/Training.scala
-M	src/UnitTests.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-23_16-32-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- cd840 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 29445
+Creation Time- 2018-02-23_17-55-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- eb246 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
