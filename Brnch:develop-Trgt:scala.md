@@ -1,5 +1,5 @@
 
-Time elapsed: 23 minutes, 22 seconds
+Time elapsed: 14 minutes, 2 seconds
 
 Flags: --sim
 
@@ -53,8 +53,7 @@ Scala.Unit.SimpleReduce: **Pass**
 Scala.Unit.SimpleSequential: **Pass**  
 Scala.Unit.SimpleTileLoadStore: **Pass**  
 Scala.Unit.SmallTensorLoad: **Pass**  
-Scala.Unit.SpecialMath: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Unit.SpecialMath: **Pass**  
 Scala.Unit.SSV1D: **Pass**  
 Scala.Unit.SSV2D: **Pass**  
 Scala.Unit.StackLoadStore: **Pass**  
@@ -103,8 +102,7 @@ Scala.Dense.SimpleRowStridedConv: **Pass**
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
-Scala.Dense.SpecialMath: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.SpecialMath: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SVRG: **Pass**  
@@ -149,25 +147,20 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit aad905ae9a8fccd44cdd084c900cbafedb81df81
-Merge: 0a2931f 373d192
+commit 644e309de43983a8f881931142618fac1ed23fc3
+Merge: aad905a 5dae99e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:51 2018 -0800
+Date:   Fri Feb 23 17:51:56 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 373d192ec7571324645f37f2311b0effeb6c274d
+commit 5dae99ee2da0ee8af8fb9519ab43cb7e161a7632
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:39 2018 -0800
+Date:   Fri Feb 23 17:51:39 2018 -0800
 
-    clean refactor errors in kmeans and more tweaking of reset signals on board
+    fix specialmath
 
 M	apps
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSpatial.scala
 ```
 
 Argon commit
@@ -195,13 +188,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 2944591448ca7ec137cea4daa2581f5d6f8df8e6
+commit 00861b82236113c7595c6a70b3b232ce7fef9015
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:26:45 2018 -0800
+Date:   Fri Feb 23 17:51:33 2018 -0800
 
-    change special math nodes
+    fx specialmath
 
-M	src/Training.scala
 M	src/UnitTests.scala
 ```
 
@@ -209,4 +201,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-23_16-31-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- aad90 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 29445
+Creation Time- 2018-02-23_17-52-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 644e3 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 00861
