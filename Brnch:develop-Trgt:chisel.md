@@ -1,5 +1,5 @@
 
-Time elapsed: 35 minutes, 1 seconds
+Time elapsed: 33 minutes, 46 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -102,11 +102,9 @@ Chisel.Dense.SimpleRowStridedConv: **Pass**
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.SpecialMath: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SVRG: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.SVRG: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
@@ -147,18 +145,18 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 644e309de43983a8f881931142618fac1ed23fc3
-Merge: aad905a 5dae99e
+commit 3d5edcb2f1860a85e6b046ffdf8201e16f8eceb0
+Merge: 644e309 b45a4ad
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:51:56 2018 -0800
+Date:   Fri Feb 23 17:54:36 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 5dae99ee2da0ee8af8fb9519ab43cb7e161a7632
+commit b45a4ad93ee31ccab8dc607bfd3e853c6e0210fa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:51:39 2018 -0800
+Date:   Fri Feb 23 17:54:20 2018 -0800
 
-    fix specialmath
+    remove double specialmath test'
 
 M	apps
 ```
@@ -188,17 +186,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 00861b82236113c7595c6a70b3b232ce7fef9015
+commit a8a2b2901c1de6c622e0296775ab0cc048cf7a17
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:51:33 2018 -0800
+Date:   Fri Feb 23 17:54:10 2018 -0800
 
-    fx specialmath
+    remove double specialmath tests
 
-M	src/UnitTests.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-23_17-52-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 644e3 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 00861
+Creation Time- 2018-02-23_17-54-42 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 3d5ed | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
