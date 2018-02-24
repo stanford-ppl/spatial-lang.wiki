@@ -1,5 +1,5 @@
 
-Time elapsed: 61 minutes, 32 seconds
+Time elapsed: 39 minutes, 16 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -104,7 +104,8 @@ Chisel.Dense.Sort_Merge: **Pass**
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SVRG: **Pass**  
+Chisel.Dense.SVRG: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
@@ -145,11 +146,47 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit eb2468ea3c16fca6c128090b2dc0c435a7da5f7b
+commit e97f172f29081e99d4253368b95f553a2d466c92
+Merge: eb2468e d559e9c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:54:56 2018 -0800
+Date:   Sat Feb 24 11:29:05 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/retime' into syncMem
+
+commit d559e9cfef8d75661290839c2b87a6e6b9ddbe6f
+Merge: cd84076 3d5edcb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 21:23:09 2018 -0800
+
+    Merge remote-tracking branch 'origin/develop' into retime
+
+commit 3d5edcb2f1860a85e6b046ffdf8201e16f8eceb0
+Merge: 644e309 b45a4ad
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 17:54:36 2018 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit b45a4ad93ee31ccab8dc607bfd3e853c6e0210fa
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 17:54:20 2018 -0800
+
+    remove double specialmath test'
+
+M	apps
+
+commit 644e309de43983a8f881931142618fac1ed23fc3
+Merge: aad905a 5dae99e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 17:51:56 2018 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 5dae99ee2da0ee8af8fb9519ab43cb7e161a7632
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 17:51:39 2018 -0800
+
+    fix specialmath
 
 M	apps
 ```
@@ -192,4 +229,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-23_17-55-01 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- eb246 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
+Creation Time- 2018-02-24_11-29-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- e97f1 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
