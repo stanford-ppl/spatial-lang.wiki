@@ -1,5 +1,5 @@
 
-Time elapsed: 32 minutes, 29 seconds
+Time elapsed: 35 minutes, 1 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -53,8 +53,7 @@ Chisel.Unit.SimpleReduce: **Pass**
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SmallTensorLoad: **Pass**  
-Chisel.Unit.SpecialMath: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
@@ -103,11 +102,11 @@ Chisel.Dense.SimpleRowStridedConv: **Pass**
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.SpecialMath: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.SpecialMath: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SVRG: **Pass**  
+Chisel.Dense.SVRG: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
@@ -148,25 +147,20 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit aad905ae9a8fccd44cdd084c900cbafedb81df81
-Merge: 0a2931f 373d192
+commit 644e309de43983a8f881931142618fac1ed23fc3
+Merge: aad905a 5dae99e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:51 2018 -0800
+Date:   Fri Feb 23 17:51:56 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 373d192ec7571324645f37f2311b0effeb6c274d
+commit 5dae99ee2da0ee8af8fb9519ab43cb7e161a7632
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:39 2018 -0800
+Date:   Fri Feb 23 17:51:39 2018 -0800
 
-    clean refactor errors in kmeans and more tweaking of reset signals on board
+    fix specialmath
 
 M	apps
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSpatial.scala
 ```
 
 Argon commit
@@ -194,13 +188,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 2944591448ca7ec137cea4daa2581f5d6f8df8e6
+commit 00861b82236113c7595c6a70b3b232ce7fef9015
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:26:45 2018 -0800
+Date:   Fri Feb 23 17:51:33 2018 -0800
 
-    change special math nodes
+    fx specialmath
 
-M	src/Training.scala
 M	src/UnitTests.scala
 ```
 
@@ -208,4 +201,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-23_16-31-57 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- aad90 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 29445
+Creation Time- 2018-02-23_17-52-02 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 644e3 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 00861
