@@ -1,5 +1,5 @@
 
-Time elapsed: 23 minutes, 20 seconds
+Time elapsed: 13 minutes, 24 seconds
 
 Flags: --sim
 
@@ -193,4 +193,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-23_17-54-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- b45a4 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
+Creation Time- 2018-02-23_21-22-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- b45a4 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
