@@ -1,5 +1,5 @@
 
-Time elapsed: 57 minutes, 30 seconds
+Time elapsed: 33 minutes, 57 seconds
 
 Flags: --multifile=4 --synth
 
@@ -106,8 +106,7 @@ Chisel.Dense.Stencil2D: **Pass**
 Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SVRG: **Pass**  
 Chisel.Dense.SW: **Pass**  
-Chisel.Dense.SYRK_col: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
 Chisel.Dense.Tensor4D: **Pass**  
 Chisel.Dense.Tensor5D: **Pass**  
@@ -193,4 +192,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-23_17-54-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- b45a4 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
+Creation Time- 2018-02-23_21-22-56 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- b45a4 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
