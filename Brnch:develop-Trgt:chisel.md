@@ -1,5 +1,5 @@
 
-Time elapsed: 33 minutes, 12 seconds
+Time elapsed: 32 minutes, 29 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -31,8 +31,7 @@ Chisel.Unit.FixPtInOutArg: **Pass**
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.IndirectLoad: **Pass**  
-Chisel.Unit.InOutArg: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LittleTypeTest: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
@@ -54,7 +53,8 @@ Chisel.Unit.SimpleReduce: **Pass**
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SmallTensorLoad: **Pass**  
-Chisel.Unit.SpecialMath: **Pass**  
+Chisel.Unit.SpecialMath: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
@@ -86,9 +86,7 @@ Chisel.Dense.GEMM_NCubed: **Pass**
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
-Chisel.Dense.Kmeans: Fail [Spatial Compile]  
-↳&nbsp;&nbsp;Cause: argon.GenerationFailedException: Don't know how to generate node BuildHashMap(x5768,Block((x5768,b183) => x6213),Block((x6213) => x6228),Block((x6213) => x6213),Block((b184,b185) => x221),(b184,b185),b183)  
-↳&nbsp;&nbsp;&nbsp;&nbsp;Don't know how to generate node BuildHashMap(x5768,Block((x5768,b183) => x6213),Block((x6213) => x6228),Block((x6213) => x6213),Block((b184,b185) => x221),(b184,b185),b183)  
+Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
@@ -105,7 +103,8 @@ Chisel.Dense.SimpleRowStridedConv: **Pass**
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.SpecialMath: **Pass**  
+Chisel.Dense.SpecialMath: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SVRG: **Pass**  
@@ -149,34 +148,37 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 0a2931f778c0a0fc5903b9a63466a7ea4a5b8855
+commit aad905ae9a8fccd44cdd084c900cbafedb81df81
+Merge: 0a2931f 373d192
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:19 2018 -0800
+Date:   Fri Feb 23 16:31:51 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 373d192ec7571324645f37f2311b0effeb6c274d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 16:31:39 2018 -0800
+
+    clean refactor errors in kmeans and more tweaking of reset signals on board
 
 M	apps
+M	argon
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSpatial.scala
 ```
 
 Argon commit
 ```
-commit 5bdc7d70f834b9cdcc2c97a45e74d189ccd17f77
+commit d04edf8049fc5eb102c2519e4f0c1f2ff67339dc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 14:06:30 2018 -0800
+Date:   Fri Feb 23 15:43:29 2018 -0800
 
-    refactor chiselgen to spatial
+    change saturating and unbiased ops to conform to scala op priorities
 
-D	core/src/argon/codegen/chiselgen/ChiselCodegen.scala
-D	core/src/argon/codegen/chiselgen/ChiselFileGen.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenArray.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenBoolean.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenFixPt.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenFltPt.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenHashMap.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenIfThenElse.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenPrint.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenString.scala
-D	core/src/argon/codegen/chiselgen/ChiselGenUnit.scala
+M	core/src/argon/emul/FixedPoint.scala
+M	core/src/argon/lang/FixPt.scala
 ```
 
 Virtualized commit
@@ -192,17 +194,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit d786219a73fa88b505982a56af516b17b20a9abb
+commit 2944591448ca7ec137cea4daa2581f5d6f8df8e6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 14:59:34 2018 -0800
+Date:   Fri Feb 23 16:26:45 2018 -0800
 
-    move SVRG to top and add some comments and DSE annotations
+    change special math nodes
 
 M	src/Training.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-23_12-35-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 0a293 | Argon- 5bdc7 | Virtualized- 1a5ad | Spatial-apps- d7862
+Creation Time- 2018-02-23_16-31-57 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- aad90 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 29445
