@@ -1,5 +1,5 @@
 
-Time elapsed: 23 minutes, 43 seconds
+Time elapsed: 22 minutes, 35 seconds
 
 Flags: --sim
 
@@ -53,8 +53,7 @@ Scala.Unit.SimpleReduce: **Pass**
 Scala.Unit.SimpleSequential: **Pass**  
 Scala.Unit.SimpleTileLoadStore: **Pass**  
 Scala.Unit.SmallTensorLoad: **Pass**  
-Scala.Unit.SpecialMath: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Unit.SpecialMath: **Pass**  
 Scala.Unit.SSV1D: **Pass**  
 Scala.Unit.SSV2D: **Pass**  
 Scala.Unit.StackLoadStore: **Pass**  
@@ -103,8 +102,6 @@ Scala.Dense.SimpleRowStridedConv: **Pass**
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
-Scala.Dense.SpecialMath: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
 Scala.Dense.SVRG: **Pass**  
@@ -149,115 +146,20 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 038e32e2a50393eb147eb84cf8a47d343db0d4ac
-Merge: 05d1fba cd84076
+commit 8114d37274f367e1a634f94252f2b7f4176b75e1
+Merge: 038e32e eb2468e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:13:24 2018 -0800
+Date:   Fri Feb 23 23:39:29 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit cd84076dc52f1893e075610695c297217cd0df35
-Merge: 667e6ca aad905a
+commit eb2468ea3c16fca6c128090b2dc0c435a7da5f7b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:32:16 2018 -0800
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit aad905ae9a8fccd44cdd084c900cbafedb81df81
-Merge: 0a2931f 373d192
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:51 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 373d192ec7571324645f37f2311b0effeb6c274d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:39 2018 -0800
-
-    clean refactor errors in kmeans and more tweaking of reset signals on board
-
-M	apps
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSpatial.scala
-
-commit 667e6caa1711eab2ef7310737e7cc2bed9a72a43
-Merge: 6f59ae4 0a2931f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:40 2018 -0800
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 0a2931f778c0a0fc5903b9a63466a7ea4a5b8855
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:19 2018 -0800
+Date:   Fri Feb 23 17:54:56 2018 -0800
 
     auto merge
 
 M	apps
-
-commit 968f2d5e1baec76801f4de2d02bcfc6900b22c94
-Merge: 3b6083e 3a7558f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:18 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 3a7558f6ead049016cc648b231592560bcd810b2
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:05 2018 -0800
-
-    fix minor bugs and warnings and make attempts to thread reset signal through zynq and zcu
-
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FF.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUAddressMap.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.cpp
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
-
-commit 3b6083ec946a75fc0228094bb6f8833bac13493a
-Merge: b9787ee 4b1a71e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 14:07:15 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 4b1a71e55e5dca8955ffb1837fca5e41b01a477d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 14:07:00 2018 -0800
-
-    refactor chiselgen from argon
-
-M	argon
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselCodegen.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselFileGen.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenArray.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenBoolean.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFixPt.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFltPt.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenHashMap.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenIfThenElse.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenPrint.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRange.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenString.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnit.scala
 ```
 
 Argon commit
@@ -285,18 +187,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 2944591448ca7ec137cea4daa2581f5d6f8df8e6
+commit a8a2b2901c1de6c622e0296775ab0cc048cf7a17
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:26:45 2018 -0800
+Date:   Fri Feb 23 17:54:10 2018 -0800
 
-    change special math nodes
+    remove double specialmath tests
 
-M	src/Training.scala
-M	src/UnitTests.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-23_17-13-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 038e3 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 29445
+Creation Time- 2018-02-23_23-39-35 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 8114d | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
