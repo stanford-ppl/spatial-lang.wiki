@@ -1,5 +1,5 @@
 
-Time elapsed: 18 minutes, 48 seconds
+Time elapsed: 19 minutes, 33 seconds
 
 Flags: --sim
 
@@ -104,8 +104,7 @@ Scala.Dense.Sort_Merge: **Pass**
 Scala.Dense.Sort_Radix: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
-Scala.Dense.SVRG: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.SVRG: **Pass**  
 Scala.Dense.SW: **Pass**  
 Scala.Dense.SYRK_col: **Pass**  
 Scala.Dense.Tensor3D: **Pass**  
@@ -237,4 +236,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-24_20-58-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- fa5f5 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
+Creation Time- 2018-02-25_09-18-03 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- fa5f5 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
