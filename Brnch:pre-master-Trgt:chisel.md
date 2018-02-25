@@ -1,5 +1,5 @@
 
-Time elapsed: 48 minutes, 41 seconds
+Time elapsed: 45 minutes, 16 seconds
 
 Flags: --multifile=4 --instrument --synth
 
@@ -94,8 +94,7 @@ Chisel.Dense.MD_KNN: **Pass**
 Chisel.Dense.MultiplexedWriteTest: **Pass**  
 Chisel.Dense.Niter: **Pass**  
 Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
@@ -146,18 +145,54 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 8114d37274f367e1a634f94252f2b7f4176b75e1
-Merge: 038e32e eb2468e
+commit fa5f5d3b97240305cc8df2b48974658d67aaa174
+Merge: 8114d37 e97f172
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 23:39:29 2018 -0800
+Date:   Sat Feb 24 20:58:23 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit eb2468ea3c16fca6c128090b2dc0c435a7da5f7b
+commit e97f172f29081e99d4253368b95f553a2d466c92
+Merge: eb2468e d559e9c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:54:56 2018 -0800
+Date:   Sat Feb 24 11:29:05 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/retime' into syncMem
+
+commit d559e9cfef8d75661290839c2b87a6e6b9ddbe6f
+Merge: cd84076 3d5edcb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 21:23:09 2018 -0800
+
+    Merge remote-tracking branch 'origin/develop' into retime
+
+commit 3d5edcb2f1860a85e6b046ffdf8201e16f8eceb0
+Merge: 644e309 b45a4ad
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 17:54:36 2018 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit b45a4ad93ee31ccab8dc607bfd3e853c6e0210fa
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 17:54:20 2018 -0800
+
+    remove double specialmath test'
+
+M	apps
+
+commit 644e309de43983a8f881931142618fac1ed23fc3
+Merge: aad905a 5dae99e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 17:51:56 2018 -0800
+
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 5dae99ee2da0ee8af8fb9519ab43cb7e161a7632
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 17:51:39 2018 -0800
+
+    fix specialmath
 
 M	apps
 ```
@@ -200,4 +235,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-23_23-39-35 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 8114d | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
+Creation Time- 2018-02-24_20-58-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- fa5f5 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
