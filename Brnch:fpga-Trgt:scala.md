@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 24 seconds
+Time elapsed: 24 minutes, 23 seconds
 
 Flags: --sim
 
@@ -146,13 +146,26 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit b45a4ad93ee31ccab8dc607bfd3e853c6e0210fa
+commit dadca1c3dd174f2d51cc4b870db5435f16500e3a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:54:20 2018 -0800
+Date:   Mon Feb 26 12:50:33 2018 -0800
 
-    remove double specialmath test'
+    fix latency bug on special math nodes.  Fix reset command on zynq and zcu (turned out to be inverted reset getting sent back to ps over axi2regfile bridge). Add nondebugregs printer
 
-M	apps
+M	spatial/core/resources/chiselgen/app-level/Top.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/AXI4LiteToRFBridge.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/cppgen/fringeZCU/ZCUAddressMap.h
+M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.cpp
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/src/spatial/models/LatencyModel.scala
 ```
 
 Argon commit
@@ -193,4 +206,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-02-23_21-22-56 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- b45a4 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
+Creation Time- 2018-02-26_12-50-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- dadca | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
