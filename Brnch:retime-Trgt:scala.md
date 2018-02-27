@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 53 seconds
+Time elapsed: 13 minutes, 21 seconds
 
 Flags: --sim
 
@@ -85,7 +85,8 @@ Scala.Dense.GEMM_NCubed: **Pass**
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: **Pass**  
+Scala.Dense.Kmeans: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
@@ -146,31 +147,56 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 830ae834c4eb13816a3eb15a0463913c7d03301c
-Merge: ff1f1f8 3305223
+commit 3e71b980eb1ef1abbc5f4a080184b345b2fc9c88
+Merge: d5aa994 01fb7a0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 27 00:31:59 2018 -0800
+Date:   Tue Feb 27 09:56:33 2018 -0800
+
+    Merge remote-tracking branch 'origin/pre-master'
+
+commit 01fb7a0107a2cf597264d41099c8e8cb54b741f2
+Merge: 12f9de3 4bfc522
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 27 09:56:13 2018 -0800
+
+    Merge remote-tracking branch 'origin/syncMem' into pre-master
+
+commit 4bfc5227d7619b11d230503b15290b22e188cd7e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 27 09:55:08 2018 -0800
+
+    fix wrong quote
+
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+
+commit 2ab86172cccf1bf807dcb30c8f5d4863cd22cd89
+Merge: 86c3a79 3addf50
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 27 09:53:58 2018 -0800
+
+    Merge remote-tracking branch 'origin/retime' into syncMem
+
+commit 3addf50eeb37ec6f71b56423aec9f5e4d651d036
+Merge: 830ae83 86b262e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Feb 27 09:53:39 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 3305223adbdcfd3d64fe7270fa58be2b355d84b4
-Merge: 5760c6d 42b7159
+commit 86b262ef2b673d136449594fabc1d9194933d006
+Merge: 3305223 f7da90e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 27 00:31:40 2018 -0800
+Date:   Tue Feb 27 09:53:22 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 42b7159d552decaa9c4c08ea4df0d5b207b2a726
+commit f7da90e1e63071c767e88d7f22fa1555bfd394bb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 27 00:31:22 2018 -0800
+Date:   Tue Feb 27 09:53:01 2018 -0800
 
-    fix little type test retmied by making the latency based on bitwidth in templates instead of 32 hardcoded width
+    fix retime of length double in counter logic
 
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
 ```
 
 Argon commit
@@ -213,4 +239,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-27_00-32-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 830ae | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
+Creation Time- 2018-02-27_10-17-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 3e71b | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
