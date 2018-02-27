@@ -1,5 +1,5 @@
 
-Time elapsed: 34 minutes, 5 seconds
+Time elapsed: 14 minutes, 0 seconds
 
 Flags: --sim
 
@@ -104,7 +104,8 @@ Scala.Dense.Sort_Merge: **Pass**
 Scala.Dense.Sort_Radix: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
-Scala.Dense.SVRG: **Pass**  
+Scala.Dense.SVRG: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.SW: **Pass**  
 Scala.Dense.SYRK_col: **Pass**  
 Scala.Dense.Tensor3D: **Pass**  
@@ -146,43 +147,24 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 5760c6dbfa421499af4424a3b36bff4946dee199
-Merge: 3d5edcb 68d7174
+commit 3305223adbdcfd3d64fe7270fa58be2b355d84b4
+Merge: 5760c6d 42b7159
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 18:58:23 2018 -0800
+Date:   Tue Feb 27 00:31:40 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 68d71746b02c982f979c04fc2404d0280aff21d6
+commit 42b7159d552decaa9c4c08ea4df0d5b207b2a726
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 18:58:06 2018 -0800
+Date:   Tue Feb 27 00:31:22 2018 -0800
 
-    fix retimed saturating rounding by delaying msb checks with the operation. Fix regression python sheet delete_rows interaction
+    fix little type test retmied by making the latency based on bitwidth in templates instead of 32 hardcoded width
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	utilities/gdocs.py
-
-commit dadca1c3dd174f2d51cc4b870db5435f16500e3a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 12:50:33 2018 -0800
-
-    fix latency bug on special math nodes.  Fix reset command on zynq and zcu (turned out to be inverted reset getting sent back to ps over axi2regfile bridge). Add nondebugregs printer
-
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/AXI4LiteToRFBridge.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUAddressMap.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.cpp
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -225,4 +207,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-26_18-58-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 5760c | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
+Creation Time- 2018-02-27_00-31-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 33052 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
