@@ -1,5 +1,5 @@
 
-Time elapsed: 23 minutes, 56 seconds
+Time elapsed: 21 minutes, 27 seconds
 
 Flags: --sim
 
@@ -146,211 +146,122 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 8fa25e6824db0223c89cc72807556ea7b056c992
-Merge: 890d098 8114d37
+commit d380e3293182ed7472d79246715d0d4760b46ddf
+Merge: 8fa25e6 2b19c25
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 23:39:51 2018 -0800
+Date:   Mon Feb 26 18:59:37 2018 -0800
 
     Merge remote-tracking branch 'origin/pre-master'
 
-commit 8114d37274f367e1a634f94252f2b7f4176b75e1
-Merge: 038e32e eb2468e
+commit 2b19c25fae63821d1e1edaaf08985c6d10f2bf96
+Merge: fa5f5d3 42d5fee
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 23:39:29 2018 -0800
+Date:   Mon Feb 26 18:59:18 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit eb2468ea3c16fca6c128090b2dc0c435a7da5f7b
+commit 42d5fee15f56dba574037218ece798a35f04ca7b
+Merge: e97f172 ff1f1f8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:54:56 2018 -0800
+Date:   Mon Feb 26 18:59:00 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/retime' into syncMem
 
-M	apps
-
-commit 038e32e2a50393eb147eb84cf8a47d343db0d4ac
-Merge: 05d1fba cd84076
+commit ff1f1f8c2418a5206910707cedd9fc58b579ead3
+Merge: d559e9c 5760c6d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:13:24 2018 -0800
-
-    Merge remote-tracking branch 'origin/syncMem' into pre-master
-
-commit cd84076dc52f1893e075610695c297217cd0df35
-Merge: 667e6ca aad905a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:32:16 2018 -0800
+Date:   Mon Feb 26 18:58:41 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit aad905ae9a8fccd44cdd084c900cbafedb81df81
-Merge: 0a2931f 373d192
+commit 5760c6dbfa421499af4424a3b36bff4946dee199
+Merge: 3d5edcb 68d7174
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:51 2018 -0800
+Date:   Mon Feb 26 18:58:23 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 373d192ec7571324645f37f2311b0effeb6c274d
+commit 68d71746b02c982f979c04fc2404d0280aff21d6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 16:31:39 2018 -0800
+Date:   Mon Feb 26 18:58:06 2018 -0800
 
-    clean refactor errors in kmeans and more tweaking of reset signals on board
+    fix retimed saturating rounding by delaying msb checks with the operation. Fix regression python sheet delete_rows interaction
 
 M	apps
-M	argon
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSpatial.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	utilities/gdocs.py
 
-commit 667e6caa1711eab2ef7310737e7cc2bed9a72a43
-Merge: 6f59ae4 0a2931f
+commit dadca1c3dd174f2d51cc4b870db5435f16500e3a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:40 2018 -0800
+Date:   Mon Feb 26 12:50:33 2018 -0800
 
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 0a2931f778c0a0fc5903b9a63466a7ea4a5b8855
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:19 2018 -0800
-
-    auto merge
-
-M	apps
-
-commit 968f2d5e1baec76801f4de2d02bcfc6900b22c94
-Merge: 3b6083e 3a7558f
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:18 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 3a7558f6ead049016cc648b231592560bcd810b2
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 12:35:05 2018 -0800
-
-    fix minor bugs and warnings and make attempts to thread reset signal through zynq and zcu
+    fix latency bug on special math nodes.  Fix reset command on zynq and zcu (turned out to be inverted reset getting sent back to ps over axi2regfile bridge). Add nondebugregs printer
 
 M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FF.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/AXI4LiteToRFBridge.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextAWS.h
-M	spatial/core/resources/cppgen/fringeAWS/headers/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextArria10.h
-M	spatial/core/resources/cppgen/fringeArria10/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextBase.h
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
 M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextBase.h
 M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
 M	spatial/core/resources/cppgen/fringeZCU/ZCUAddressMap.h
 M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.cpp
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextBase.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/src/spatial/codegen/cppgen/CppGenController.scala
+M	spatial/core/resources/models/StratixVLatency.csv
+M	spatial/core/resources/models/UltraScalePlusLatency.csv
+M	spatial/core/resources/models/ZynqLatency.csv
+M	spatial/core/src/spatial/models/LatencyModel.scala
 
-commit 3b6083ec946a75fc0228094bb6f8833bac13493a
-Merge: b9787ee 4b1a71e
+commit fa5f5d3b97240305cc8df2b48974658d67aaa174
+Merge: 8114d37 e97f172
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 14:07:15 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit 4b1a71e55e5dca8955ffb1837fca5e41b01a477d
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 14:07:00 2018 -0800
-
-    refactor chiselgen from argon
-
-M	argon
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselCodegen.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselFileGen.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenArray.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenBoolean.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFixPt.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFltPt.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenHashMap.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenIfThenElse.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenPrint.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRange.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenString.scala
-A	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnit.scala
-
-commit 05d1fbac7f21456ac40fc888ae0c7814e935ee31
-Merge: 508386c 6f59ae4
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 13:56:53 2018 -0800
+Date:   Sat Feb 24 20:58:23 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit 6f59ae4ae90fd55635ed05b9ce669890adc65e59
-Merge: 8f520a3 b9787ee
+commit e97f172f29081e99d4253368b95f553a2d466c92
+Merge: eb2468e d559e9c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 13:56:19 2018 -0800
+Date:   Sat Feb 24 11:29:05 2018 -0800
+
+    Merge remote-tracking branch 'origin/retime' into syncMem
+
+commit d559e9cfef8d75661290839c2b87a6e6b9ddbe6f
+Merge: cd84076 3d5edcb
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Feb 23 21:23:09 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit b9787ee512ce1dbf507d4e03ed2d6763fb6e08c8
-Merge: 78bdb72 cd36a50
+commit 3d5edcb2f1860a85e6b046ffdf8201e16f8eceb0
+Merge: 644e309 b45a4ad
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 13:55:56 2018 -0800
+Date:   Fri Feb 23 17:54:36 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit cd36a50e4f6a7336427d97ac753da8fbce6bfe5f
+commit b45a4ad93ee31ccab8dc607bfd3e853c6e0210fa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Feb 22 13:39:30 2018 -0800
+Date:   Fri Feb 23 17:54:20 2018 -0800
 
-    fix bug #259 and make InOutArg test this. Add reset to accel and set commandReg == 2 as soft reset. Fix Issue with multiple args with the exact same name and use ParFifoLoad to test this
+    remove double specialmath test'
 
 M	apps
-M	argon
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeArria10/FringeArria10.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeDE1SoC.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZynq/FringeContextZynq.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenRegFile.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSpatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStateMachine.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenStream.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenUnrolled.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenDRAM.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenReg.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenSRAM.scala
 
-commit 78bdb72867eff854939e4a5d402f172181a56a6a
-Merge: fdd65a4 224702f
+commit 644e309de43983a8f881931142618fac1ed23fc3
+Merge: aad905a 5dae99e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 20:29:02 2018 -0800
+Date:   Fri Feb 23 17:51:56 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 224702fe77a5b3cde0e770c201a4113ce29c0faf
+commit 5dae99ee2da0ee8af8fb9519ab43cb7e161a7632
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 20:28:54 2018 -0800
+Date:   Fri Feb 23 17:51:39 2018 -0800
 
-    break critical paths on reset signals in outer controllers and fix variablecounter codegen to be leaner
+    fix specialmath
 
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 9e155c6d9312ebfa42ce425629ae5b12074ce0fb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 20 19:42:33 2018 -0800
-
-    delete row in regression so spreadsheets don't get massive
-
-M	utilities/gdocs.py
+M	apps
 ```
 
 Argon commit
@@ -378,17 +289,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit a8a2b2901c1de6c622e0296775ab0cc048cf7a17
+commit 74f2c6961d2463e36e35ff2037765075e9584565
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:54:10 2018 -0800
+Date:   Mon Feb 26 18:57:26 2018 -0800
 
-    remove double specialmath tests
+    make spechialmath a little harder to pass
 
 M	src/Regression.scala
+M	src/Training.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-23_23-39-57 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- 8fa25 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
+Creation Time- 2018-02-26_18-59-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- d380e | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
