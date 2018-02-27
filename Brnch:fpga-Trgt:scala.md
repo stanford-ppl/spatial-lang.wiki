@@ -1,5 +1,5 @@
 
-Time elapsed: 24 minutes, 23 seconds
+Time elapsed: 31 minutes, 34 seconds
 
 Flags: --sim
 
@@ -146,26 +146,15 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit dadca1c3dd174f2d51cc4b870db5435f16500e3a
+commit 68d71746b02c982f979c04fc2404d0280aff21d6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 12:50:33 2018 -0800
+Date:   Mon Feb 26 18:58:06 2018 -0800
 
-    fix latency bug on special math nodes.  Fix reset command on zynq and zcu (turned out to be inverted reset getting sent back to ps over axi2regfile bridge). Add nondebugregs printer
+    fix retimed saturating rounding by delaying msb checks with the operation. Fix regression python sheet delete_rows interaction
 
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/AXI4LiteToRFBridge.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUAddressMap.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.cpp
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/models/LatencyModel.scala
+M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	utilities/gdocs.py
 ```
 
 Argon commit
@@ -193,17 +182,19 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit a8a2b2901c1de6c622e0296775ab0cc048cf7a17
+commit 74f2c6961d2463e36e35ff2037765075e9584565
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 17:54:10 2018 -0800
+Date:   Mon Feb 26 18:57:26 2018 -0800
 
-    remove double specialmath tests
+    make spechialmath a little harder to pass
 
 M	src/Regression.scala
+M	src/Training.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-26_12-50-40 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- dadca | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- a8a2b
+Creation Time- 2018-02-26_18-58-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 68d71 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
