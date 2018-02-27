@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 32 seconds
+Time elapsed: 54 minutes, 47 seconds
 
 Flags: --multifile=4 --synth
 
@@ -104,8 +104,7 @@ Chisel.Dense.Sort_Merge: **Pass**
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SVRG: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.SVRG: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
@@ -238,4 +237,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-27_10-16-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 3e71b | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
+Creation Time- 2018-02-27_11-38-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 3e71b | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
