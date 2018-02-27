@@ -1,5 +1,5 @@
 
-Time elapsed: 31 minutes, 34 seconds
+Time elapsed: 13 minutes, 46 seconds
 
 Flags: --sim
 
@@ -146,15 +146,17 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 68d71746b02c982f979c04fc2404d0280aff21d6
+commit 42b7159d552decaa9c4c08ea4df0d5b207b2a726
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 18:58:06 2018 -0800
+Date:   Tue Feb 27 00:31:22 2018 -0800
 
-    fix retimed saturating rounding by delaying msb checks with the operation. Fix regression python sheet delete_rows interaction
+    fix little type test retmied by making the latency based on bitwidth in templates instead of 32 hardcoded width
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	utilities/gdocs.py
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -197,4 +199,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-26_18-58-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 68d71 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
+Creation Time- 2018-02-27_00-31-27 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 42b71 | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
