@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 34 seconds
+Time elapsed: 21 minutes, 17 seconds
 
 Flags: --sim
 
@@ -146,64 +146,45 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 2b19c25fae63821d1e1edaaf08985c6d10f2bf96
-Merge: fa5f5d3 42d5fee
+commit 12f9de3c7bcf63b0436c642b229c2df444bbbd14
+Merge: 2b19c25 86c3a79
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 18:59:18 2018 -0800
+Date:   Tue Feb 27 00:32:35 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit 42d5fee15f56dba574037218ece798a35f04ca7b
-Merge: e97f172 ff1f1f8
+commit 86c3a790a40218cc8ff43492ac41197452c32cc1
+Merge: 42d5fee 830ae83
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 18:59:00 2018 -0800
+Date:   Tue Feb 27 00:32:17 2018 -0800
 
     Merge remote-tracking branch 'origin/retime' into syncMem
 
-commit ff1f1f8c2418a5206910707cedd9fc58b579ead3
-Merge: d559e9c 5760c6d
+commit 830ae834c4eb13816a3eb15a0463913c7d03301c
+Merge: ff1f1f8 3305223
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 18:58:41 2018 -0800
+Date:   Tue Feb 27 00:31:59 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 5760c6dbfa421499af4424a3b36bff4946dee199
-Merge: 3d5edcb 68d7174
+commit 3305223adbdcfd3d64fe7270fa58be2b355d84b4
+Merge: 5760c6d 42b7159
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 18:58:23 2018 -0800
+Date:   Tue Feb 27 00:31:40 2018 -0800
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit 68d71746b02c982f979c04fc2404d0280aff21d6
+commit 42b7159d552decaa9c4c08ea4df0d5b207b2a726
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 18:58:06 2018 -0800
+Date:   Tue Feb 27 00:31:22 2018 -0800
 
-    fix retimed saturating rounding by delaying msb checks with the operation. Fix regression python sheet delete_rows interaction
+    fix little type test retmied by making the latency based on bitwidth in templates instead of 32 hardcoded width
 
-M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Sequential.scala
 M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	utilities/gdocs.py
-
-commit dadca1c3dd174f2d51cc4b870db5435f16500e3a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 12:50:33 2018 -0800
-
-    fix latency bug on special math nodes.  Fix reset command on zynq and zcu (turned out to be inverted reset getting sent back to ps over axi2regfile bridge). Add nondebugregs printer
-
-M	spatial/core/resources/chiselgen/app-level/Top.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/AXI4LiteToRFBridge.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/FringeZynq.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/RegFile.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/cppgen/fringeVCS/FringeContextVCS.h
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUAddressMap.h
-M	spatial/core/resources/cppgen/fringeZCU/ZCUUtils.cpp
-M	spatial/core/resources/models/StratixVLatency.csv
-M	spatial/core/resources/models/UltraScalePlusLatency.csv
-M	spatial/core/resources/models/ZynqLatency.csv
-M	spatial/core/src/spatial/models/LatencyModel.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenSRAM.scala
 ```
 
 Argon commit
@@ -246,4 +227,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-26_18-59-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 2b19c | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
+Creation Time- 2018-02-27_00-32-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- 12f9d | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
