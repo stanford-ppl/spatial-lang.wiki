@@ -1,5 +1,5 @@
 
-Time elapsed: 41 minutes, 45 seconds
+Time elapsed: 47 minutes, 19 seconds
 
 Flags: --retiming --tightCtrl --multifile=4 --synth
 
@@ -68,9 +68,7 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-02-27_10-17-34.chisel.all/spatial-lang/logs/Chisel/Dense/AES/run.log  
+Chisel.Dense.AES: **Pass**  
 Chisel.Dense.BlockReduce1D: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
@@ -239,4 +237,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-27_10-17-34 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 3e71b | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
+Creation Time- 2018-02-27_15-42-15 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 3e71b | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
