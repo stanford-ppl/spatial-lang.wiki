@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 21 seconds
+Time elapsed: 14 minutes, 8 seconds
 
 Flags: --sim
 
@@ -85,8 +85,7 @@ Scala.Dense.GEMM_NCubed: **Pass**
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
@@ -239,4 +238,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-02-27_10-17-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 3e71b | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
+Creation Time- 2018-02-27_15-42-15 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 3e71b | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
