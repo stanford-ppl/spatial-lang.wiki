@@ -1,5 +1,5 @@
 
-Time elapsed: 19 minutes, 12 seconds
+Time elapsed: 24 minutes, 21 seconds
 
 Flags: --sim
 
@@ -147,11 +147,11 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 4109d032945af562efecd8a6d38e0992a1a6b5bf
+commit ff8ae0290ebd34eda387ff39f36c71d9d8293c76
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 15:25:45 2018 -0800
+Date:   Fri Mar 2 17:11:07 2018 -0800
 
-    fix sparse apps!
+    fix spmv crs which hung because of faulty reset on the cmd wrapping latches. Made sparse do legacy logic and dense use cmd splitting logic
 
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 ```
@@ -194,4 +194,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-03-02_15-26-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 4109d | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
+Creation Time- 2018-03-02_17-11-31 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- ff8ae | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
