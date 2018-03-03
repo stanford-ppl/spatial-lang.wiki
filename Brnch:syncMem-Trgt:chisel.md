@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 51 seconds
+Time elapsed: 41 minutes, 5 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -74,9 +74,7 @@ Chisel.Dense.BlockReduce1D: **Pass**
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
-Chisel.Dense.DotProduct: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-syncMem.2018-03-02_17-11-50.chisel.all/spatial-lang/logs/Chisel/Dense/DotProduct/run.log  
+Chisel.Dense.DotProduct: **Pass**  
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
@@ -106,17 +104,14 @@ Chisel.Dense.Sobel: **Pass**
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-syncMem.2018-03-02_17-11-50.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil3D/run.log  
+Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SVRG: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
 Chisel.Dense.Tensor4D: **Pass**  
 Chisel.Dense.Tensor5D: **Pass**  
-Chisel.Dense.TPCHQ6: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
 Chisel.Dense.Viterbi: **Pass**  
 
@@ -128,8 +123,7 @@ Chisel.Sparse.GatherStore: **Pass**
 Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: **Pass**  
 Chisel.Sparse.ScatterGather: **Pass**  
-Chisel.Sparse.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Sparse.SPMV_CRS: **Pass**  
 Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
@@ -152,13 +146,13 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 4109d032945af562efecd8a6d38e0992a1a6b5bf
+commit 9f4671021eee10a7fad72233c4e84473f8905a8d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 15:25:45 2018 -0800
+Date:   Fri Mar 2 21:55:09 2018 -0800
 
-    fix sparse apps!
+    auto merge
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	apps
 ```
 
 Argon commit
@@ -199,4 +193,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-03-02_17-11-50 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 4109d | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
+Creation Time- 2018-03-02_21-55-32 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- syncMem | Spatial- 9f467 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
