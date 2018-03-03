@@ -1,5 +1,5 @@
 
-Time elapsed: 63 minutes, 27 seconds
+Time elapsed: 59 minutes, 14 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -30,6 +30,7 @@ Chisel.Unit.FifoStackFSM: **Pass**
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
+Chisel.Unit.HugeTileLoadStore: **Pass**  
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
@@ -112,7 +113,8 @@ Chisel.Dense.Tensor4D: **Pass**
 Chisel.Dense.Tensor5D: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: **Pass**  
+Chisel.Dense.Viterbi: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 
 ### Sparse
 
@@ -122,7 +124,8 @@ Chisel.Sparse.GatherStore: **Pass**
 Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: **Pass**  
 Chisel.Sparse.ScatterGather: **Pass**  
-Chisel.Sparse.SPMV_CRS: **Pass**  
+Chisel.Sparse.SPMV_CRS: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
@@ -145,68 +148,25 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 3e71b980eb1ef1abbc5f4a080184b345b2fc9c88
-Merge: d5aa994 01fb7a0
+commit 4109d032945af562efecd8a6d38e0992a1a6b5bf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 27 09:56:33 2018 -0800
+Date:   Fri Mar 2 15:25:45 2018 -0800
 
-    Merge remote-tracking branch 'origin/pre-master'
+    fix sparse apps!
 
-commit 01fb7a0107a2cf597264d41099c8e8cb54b741f2
-Merge: 12f9de3 4bfc522
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 27 09:56:13 2018 -0800
-
-    Merge remote-tracking branch 'origin/syncMem' into pre-master
-
-commit 4bfc5227d7619b11d230503b15290b22e188cd7e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 27 09:55:08 2018 -0800
-
-    fix wrong quote
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-
-commit 2ab86172cccf1bf807dcb30c8f5d4863cd22cd89
-Merge: 86c3a79 3addf50
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 27 09:53:58 2018 -0800
-
-    Merge remote-tracking branch 'origin/retime' into syncMem
-
-commit 3addf50eeb37ec6f71b56423aec9f5e4d651d036
-Merge: 830ae83 86b262e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 27 09:53:39 2018 -0800
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 86b262ef2b673d136449594fabc1d9194933d006
-Merge: 3305223 f7da90e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 27 09:53:22 2018 -0800
-
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit f7da90e1e63071c767e88d7f22fa1555bfd394bb
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Feb 27 09:53:01 2018 -0800
-
-    fix retime of length double in counter logic
-
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 ```
 
 Argon commit
 ```
-commit d04edf8049fc5eb102c2519e4f0c1f2ff67339dc
+commit 397a8689cd53c04e006454d759d0785d19da0b19
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Feb 23 15:43:29 2018 -0800
+Date:   Thu Mar 1 17:14:37 2018 -0800
 
-    change saturating and unbiased ops to conform to scala op priorities
+    fix random float generation
 
-M	core/src/argon/emul/FixedPoint.scala
-M	core/src/argon/lang/FixPt.scala
+M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
+M	core/src/argon/lang/FltPt.scala
 ```
 
 Virtualized commit
@@ -222,19 +182,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit 74f2c6961d2463e36e35ff2037765075e9584565
+commit f20451fb5b000d616a713873359cd87978181498
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Feb 26 18:57:26 2018 -0800
+Date:   Fri Mar 2 12:50:23 2018 -0800
 
-    make spechialmath a little harder to pass
+    fix typo
 
 M	src/Regression.scala
-M	src/Training.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-02-27_10-18-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 3e71b | Argon- d04ed | Virtualized- 1a5ad | Spatial-apps- 74f2c
+Creation Time- 2018-03-02_15-26-44 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 4109d | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
