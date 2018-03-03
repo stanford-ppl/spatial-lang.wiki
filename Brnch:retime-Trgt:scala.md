@@ -1,5 +1,5 @@
 
-Time elapsed: 12 minutes, 43 seconds
+Time elapsed: 13 minutes, 23 seconds
 
 Flags: --sim
 
@@ -147,13 +147,13 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 4109d032945af562efecd8a6d38e0992a1a6b5bf
+commit 9f4671021eee10a7fad72233c4e84473f8905a8d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 15:25:45 2018 -0800
+Date:   Fri Mar 2 21:55:09 2018 -0800
 
-    fix sparse apps!
+    auto merge
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	apps
 ```
 
 Argon commit
@@ -194,4 +194,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-03-02_15-26-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 4109d | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
+Creation Time- 2018-03-02_21-55-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 9f467 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
