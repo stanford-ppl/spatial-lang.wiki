@@ -1,5 +1,5 @@
 
-Time elapsed: 51 minutes, 23 seconds
+Time elapsed: 52 minutes, 20 seconds
 
 Flags: --multifile=4 --synth
 
@@ -58,7 +58,8 @@ Chisel.Unit.SpecialMath: **Pass**
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
-Chisel.Unit.StridedLoad: **Pass**  
+Chisel.Unit.StridedLoad: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.Tensor3D: **Pass**  
 Chisel.Unit.Tensor4D: **Pass**  
 Chisel.Unit.Tensor5D: **Pass**  
@@ -123,8 +124,7 @@ Chisel.Sparse.GatherStore: **Pass**
 Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: **Pass**  
 Chisel.Sparse.ScatterGather: **Pass**  
-Chisel.Sparse.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Sparse.SPMV_CRS: **Pass**  
 Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
@@ -147,13 +147,13 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 4109d032945af562efecd8a6d38e0992a1a6b5bf
+commit c48108e901de76f86834f7bb60f936dad7a10ff7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 15:25:45 2018 -0800
+Date:   Fri Mar 2 21:55:47 2018 -0800
 
-    fix sparse apps!
+    auto merge
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	apps
 ```
 
 Argon commit
@@ -194,4 +194,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-03-02_17-12-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- 4109d | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
+Creation Time- 2018-03-02_21-56-10 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- c4810 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
