@@ -1,5 +1,5 @@
 
-Time elapsed: 53 minutes, 11 seconds
+Time elapsed: 50 minutes, 6 seconds
 
 Flags: --multifile=4 --synth
 
@@ -119,17 +119,13 @@ Chisel.Dense.Viterbi: **Pass**
 
 Chisel.Sparse.BFS_Bulk: **Pass**  
 Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.GatherStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Sparse.GatherStore: **Pass**  
 Chisel.Sparse.PageRank_Bulk: **Pass**  
-Chisel.Sparse.PageRank: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Sparse.ScatterGather: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Sparse.PageRank: **Pass**  
+Chisel.Sparse.ScatterGather: **Pass**  
 Chisel.Sparse.SPMV_CRS: Fail [Execution]  
 ↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
-Chisel.Sparse.SPMV_ELL: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
@@ -151,13 +147,12 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit f245b8a9b5bae1a3dfb4cf379e93153e6111c718
+commit 4109d032945af562efecd8a6d38e0992a1a6b5bf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 13:42:01 2018 -0800
+Date:   Fri Mar 2 15:25:45 2018 -0800
 
-    fix hangs and wrong data on some apps
+    fix sparse apps!
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Counter.scala
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 ```
 
@@ -199,4 +194,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-03-02_13-42-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- f245b | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
+Creation Time- 2018-03-02_15-25-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 4109d | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
