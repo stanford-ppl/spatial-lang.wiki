@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 20 seconds
+Time elapsed: 12 minutes, 43 seconds
 
 Flags: --sim
 
@@ -30,6 +30,7 @@ Scala.Unit.FifoStackFSM: **Pass**
 Scala.Unit.FixPtInOutArg: **Pass**  
 Scala.Unit.FixPtMem: **Pass**  
 Scala.Unit.FloatBasics: **Pass**  
+Scala.Unit.HugeTileLoadStore: **Pass**  
 Scala.Unit.IndirectLoad: **Pass**  
 Scala.Unit.InOutArg: **Pass**  
 Scala.Unit.LaneMaskPar: **Pass**  
@@ -146,21 +147,13 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit c0e039841753bc6efc4f6f44da5c723e6f5ca76d
+commit 4109d032945af562efecd8a6d38e0992a1a6b5bf
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 1 17:18:55 2018 -0800
+Date:   Fri Mar 2 15:25:45 2018 -0800
 
-    fix command splitting in magcore for commands >256 bursts and add unit test for it.  Try to cut logic out of nbufctr. Add printer to copy source code into generated dir
+    fix sparse apps!
 
-M	apps
-M	argon
-M	bin/spatial
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Counter.scala
-M	spatial/core/resources/chiselgen/template-level/templates/LineBuffer.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFixPt.scala
-M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
 ```
 
 Argon commit
@@ -188,18 +181,17 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit ec3de460e2ed4fed890978551008b9f8cec9d312
+commit f20451fb5b000d616a713873359cd87978181498
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 1 17:15:29 2018 -0800
+Date:   Fri Mar 2 12:50:23 2018 -0800
 
-    add hugetileloadstore test to test splitting commands
+    fix typo
 
-M	src/Training.scala
-M	src/UnitTests.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-01_17-19-42 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- c0e03 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- ec3de
+Creation Time- 2018-03-02_15-26-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 4109d | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
