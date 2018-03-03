@@ -1,5 +1,5 @@
 
-Time elapsed: 50 minutes, 6 seconds
+Time elapsed: 32 minutes, 42 seconds
 
 Flags: --multifile=4 --synth
 
@@ -123,8 +123,7 @@ Chisel.Sparse.GatherStore: **Pass**
 Chisel.Sparse.PageRank_Bulk: **Pass**  
 Chisel.Sparse.PageRank: **Pass**  
 Chisel.Sparse.ScatterGather: **Pass**  
-Chisel.Sparse.SPMV_CRS: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Sparse.SPMV_CRS: **Pass**  
 Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
@@ -147,11 +146,11 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 4109d032945af562efecd8a6d38e0992a1a6b5bf
+commit ff8ae0290ebd34eda387ff39f36c71d9d8293c76
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 15:25:45 2018 -0800
+Date:   Fri Mar 2 17:11:07 2018 -0800
 
-    fix sparse apps!
+    fix spmv crs which hung because of faulty reset on the cmd wrapping latches. Made sparse do legacy logic and dense use cmd splitting logic
 
 M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
 ```
@@ -194,4 +193,4 @@ M	src/Regression.scala
 
 
 
-Creation Time- 2018-03-02_15-25-49 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 4109d | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
+Creation Time- 2018-03-02_17-11-12 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- ff8ae | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
