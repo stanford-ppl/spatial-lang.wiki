@@ -1,5 +1,5 @@
 
-Time elapsed: 22 minutes, 52 seconds
+Time elapsed: 16 minutes, 11 seconds
 
 Flags: --sim
 
@@ -88,6 +88,7 @@ Scala.Dense.JPEG_Decompress: **Pass**
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
+Scala.Dense.LP_SVRG: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -147,13 +148,37 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit c48108e901de76f86834f7bb60f936dad7a10ff7
+commit 756ee0973a582611e5fa792a7029c7992cbcd2ef
+Merge: c48108e 092f2b6
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 21:55:47 2018 -0800
+Date:   Mon Mar 5 19:15:50 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/syncMem' into pre-master
 
+commit 092f2b6d6e057dad36529a43dc146c3ec146705e
+Merge: 9f46710 bdd456c
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Mar 5 19:04:00 2018 -0800
+
+    Merge remote-tracking branch 'origin/develop' into retime
+
+commit bdd456c56ecca6930b9fe8298c4c8b8ad0c4f48d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Mar 5 19:03:21 2018 -0800
+
+    fix deprecated publish-local, add LP_SVRG, and fix incorrect impl of scala saturating ops
+
+M	Makefile
 M	apps
+M	spatial/core/resources/scalagen/FixedPoint.scala
+
+commit d81ca9582194d759b533399a769b09dab8647f98
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 2 22:02:33 2018 -0800
+
+    add appname to status in speradsheet
+
+M	utilities/gdocs.py
 ```
 
 Argon commit
@@ -181,17 +206,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f20451fb5b000d616a713873359cd87978181498
+commit dc7a849e8ce88013dbfa7742193233df0426f28d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 12:50:23 2018 -0800
+Date:   Mon Mar 5 19:02:41 2018 -0800
 
-    fix typo
+    add LP_SVRG
 
 M	src/Regression.scala
+M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-02_21-55-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- c4810 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
+Creation Time- 2018-03-05_19-15-54 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 756ee | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- dc7a8
