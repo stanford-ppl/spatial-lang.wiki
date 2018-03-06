@@ -1,5 +1,5 @@
 
-Time elapsed: 44 minutes, 41 seconds
+Time elapsed: 62 minutes, 36 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -88,6 +88,7 @@ Chisel.Dense.JPEG_Decompress: **Pass**
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
+Chisel.Dense.LP_SVRG: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
@@ -146,13 +147,15 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit ff8ae0290ebd34eda387ff39f36c71d9d8293c76
+commit bdd456c56ecca6930b9fe8298c4c8b8ad0c4f48d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 17:11:07 2018 -0800
+Date:   Mon Mar 5 19:03:21 2018 -0800
 
-    fix spmv crs which hung because of faulty reset on the cmd wrapping latches. Made sparse do legacy logic and dense use cmd splitting logic
+    fix deprecated publish-local, add LP_SVRG, and fix incorrect impl of scala saturating ops
 
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	Makefile
+M	apps
+M	spatial/core/resources/scalagen/FixedPoint.scala
 ```
 
 Argon commit
@@ -180,17 +183,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f20451fb5b000d616a713873359cd87978181498
+commit dc7a849e8ce88013dbfa7742193233df0426f28d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 12:50:23 2018 -0800
+Date:   Mon Mar 5 19:02:41 2018 -0800
 
-    fix typo
+    add LP_SVRG
 
 M	src/Regression.scala
+M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-02_17-11-31 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- ff8ae | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
+Creation Time- 2018-03-05_19-03-46 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- bdd45 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- dc7a8
