@@ -1,5 +1,5 @@
 
-Time elapsed: 44 minutes, 56 seconds
+Time elapsed: 36 minutes, 38 seconds
 
 Flags: --multifile=4 --synth
 
@@ -88,7 +88,8 @@ Chisel.Dense.JPEG_Decompress: **Pass**
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
-Chisel.Dense.LP_SVRG: **Pass**  
+Chisel.Dense.LP_SVRG: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
@@ -147,15 +148,14 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit bdd456c56ecca6930b9fe8298c4c8b8ad0c4f48d
+commit 7914768047529bf968ad37c478b8f7a2a1029520
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 5 19:03:21 2018 -0800
+Date:   Tue Mar 6 10:03:21 2018 -0800
 
-    fix deprecated publish-local, add LP_SVRG, and fix incorrect impl of scala saturating ops
+    update status timestamp to regression
 
-M	Makefile
 M	apps
-M	spatial/core/resources/scalagen/FixedPoint.scala
+M	utilities/gdocs.py
 ```
 
 Argon commit
@@ -183,13 +183,12 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit dc7a849e8ce88013dbfa7742193233df0426f28d
+commit cdf34931b127fb20f02c7067b52d3b2b2ffb8a06
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 5 19:02:41 2018 -0800
+Date:   Tue Mar 6 10:02:58 2018 -0800
 
-    add LP_SVRG
+    update lp svrg args hint
 
-M	src/Regression.scala
 M	src/Training.scala
 ```
 
@@ -197,4 +196,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-03-05_19-03-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- bdd45 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- dc7a8
+Creation Time- 2018-03-06_10-03-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 79147 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- cdf34
