@@ -1,5 +1,5 @@
 
-Time elapsed: 13 minutes, 23 seconds
+Time elapsed: 15 minutes, 47 seconds
 
 Flags: --sim
 
@@ -88,6 +88,7 @@ Scala.Dense.JPEG_Decompress: **Pass**
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
+Scala.Dense.LP_SVRG: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -147,13 +148,30 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 9f4671021eee10a7fad72233c4e84473f8905a8d
+commit 092f2b6d6e057dad36529a43dc146c3ec146705e
+Merge: 9f46710 bdd456c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 21:55:09 2018 -0800
+Date:   Mon Mar 5 19:04:00 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/develop' into retime
 
+commit bdd456c56ecca6930b9fe8298c4c8b8ad0c4f48d
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Mar 5 19:03:21 2018 -0800
+
+    fix deprecated publish-local, add LP_SVRG, and fix incorrect impl of scala saturating ops
+
+M	Makefile
 M	apps
+M	spatial/core/resources/scalagen/FixedPoint.scala
+
+commit d81ca9582194d759b533399a769b09dab8647f98
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 2 22:02:33 2018 -0800
+
+    add appname to status in speradsheet
+
+M	utilities/gdocs.py
 ```
 
 Argon commit
@@ -181,17 +199,18 @@ M	src/org/virtualized/Structs.scala
 
 Spatial-Apps commit
 ```
-commit f20451fb5b000d616a713873359cd87978181498
+commit dc7a849e8ce88013dbfa7742193233df0426f28d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 12:50:23 2018 -0800
+Date:   Mon Mar 5 19:02:41 2018 -0800
 
-    fix typo
+    add LP_SVRG
 
 M	src/Regression.scala
+M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-02_21-55-13 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 9f467 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
+Creation Time- 2018-03-05_19-04-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 092f2 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- dc7a8
