@@ -1,7 +1,6 @@
 
-Time elapsed: 45 minutes, 29 seconds
+Time elapsed: 0 minutes, 20 seconds
 
-Flags: --multifile=4 --synth
 
 Results
 -------
@@ -10,126 +9,15 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: **Pass**  
-Chisel.Unit.BasicCondFSM: **Pass**  
-Chisel.Unit.BasicFSM: **Pass**  
-Chisel.Unit.BlockReduce1D: **Pass**  
-Chisel.Unit.BlockReduce2D: **Pass**  
-Chisel.Unit.Breakpoint: **Pass**  
-Chisel.Unit.BubbledWriteTest: **Pass**  
-Chisel.Unit.ChangingCtrMax: **Pass**  
-Chisel.Unit.CompactingFifo: **Pass**  
-Chisel.Unit.CtrlEnable: **Pass**  
-Chisel.Unit.DeviceMemcpy: **Pass**  
-Chisel.Unit.DiagBanking: **Pass**  
-Chisel.Unit.DotProductFSM: **Pass**  
-Chisel.Unit.FifoLoadSRAMStore: **Pass**  
-Chisel.Unit.FifoLoadStore: **Pass**  
-Chisel.Unit.FifoPushPop: **Pass**  
-Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: **Pass**  
-Chisel.Unit.FixPtMem: **Pass**  
-Chisel.Unit.FloatBasics: **Pass**  
-Chisel.Unit.HugeTileLoadStore: **Pass**  
-Chisel.Unit.IndirectLoad: **Pass**  
-Chisel.Unit.InOutArg: **Pass**  
-Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LittleTypeTest: **Pass**  
-Chisel.Unit.LUTTest: **Pass**  
-Chisel.Unit.MaskedWrite: **Pass**  
-Chisel.Unit.Memcpy2D: **Pass**  
-Chisel.Unit.MemTest1D: **Pass**  
-Chisel.Unit.MemTest2D: **Pass**  
-Chisel.Unit.MixedIOTest: **Pass**  
-Chisel.Unit.MultiWriteBuffer: **Pass**  
-Chisel.Unit.Niter: **Pass**  
-Chisel.Unit.OHM: **Pass**  
-Chisel.Unit.PageBoundaryTest: **Pass**  
-Chisel.Unit.ParFifoLoad: **Pass**  
-Chisel.Unit.RetimedFifoBranch: **Pass**  
-Chisel.Unit.SequentialWrites: **Pass**  
-Chisel.Unit.SimpleFold: **Pass**  
-Chisel.Unit.SimpleMemReduce: **Pass**  
-Chisel.Unit.SimpleReduce: **Pass**  
-Chisel.Unit.SimpleSequential: **Pass**  
-Chisel.Unit.SimpleTileLoadStore: **Pass**  
-Chisel.Unit.SmallTensorLoad: **Pass**  
-Chisel.Unit.SpecialMath: **Pass**  
-Chisel.Unit.SSV1D: **Pass**  
-Chisel.Unit.SSV2D: **Pass**  
-Chisel.Unit.StackLoadStore: **Pass**  
-Chisel.Unit.StridedLoad: **Pass**  
-Chisel.Unit.Tensor3D: **Pass**  
-Chisel.Unit.Tensor4D: **Pass**  
-Chisel.Unit.Tensor5D: **Pass**  
-Chisel.Unit.UnalignedFifoLoad: **Pass**  
-Chisel.Unit.UnalignedLd: **Pass**  
-Chisel.Unit.UnalignedTileLoadStore: **Pass**  
-Chisel.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
-Chisel.Dense.AES: **Pass**  
-Chisel.Dense.BlockReduce1D: **Pass**  
-Chisel.Dense.BTC: **Pass**  
-Chisel.Dense.Convolution_FPGA: **Pass**  
-Chisel.Dense.Differentiator: **Pass**  
-Chisel.Dense.DotProduct: **Pass**  
-Chisel.Dense.EdgeDetector: **Pass**  
-Chisel.Dense.FFT_Strided: **Pass**  
-Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.FixPtMem: **Pass**  
-Chisel.Dense.FloatBasics: **Pass**  
-Chisel.Dense.GDA: **Pass**  
-Chisel.Dense.GEMM_Blocked: **Pass**  
-Chisel.Dense.GEMM_NCubed: **Pass**  
-Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.JPEG_Decompress: **Pass**  
-Chisel.Dense.JPEG_Markers: **Pass**  
-Chisel.Dense.Kmeans: **Pass**  
-Chisel.Dense.KMP: **Pass**  
-Chisel.Dense.LP_SVRG: **Pass**  
-Chisel.Dense.MatMult_inner: **Pass**  
-Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: **Pass**  
-Chisel.Dense.MD_KNN: **Pass**  
-Chisel.Dense.MultiplexedWriteTest: **Pass**  
-Chisel.Dense.Niter: **Pass**  
-Chisel.Dense.NW: **Pass**  
-Chisel.Dense.OuterProduct: **Pass**  
-Chisel.Dense.SGD_minibatch: **Pass**  
-Chisel.Dense.SGD: **Pass**  
-Chisel.Dense.SHA1: **Pass**  
-Chisel.Dense.SimpleRowStridedConv: **Pass**  
-Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: **Pass**  
-Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SVRG: **Pass**  
-Chisel.Dense.SW: **Pass**  
-Chisel.Dense.SYRK_col: **Pass**  
-Chisel.Dense.Tensor3D: **Pass**  
-Chisel.Dense.Tensor4D: **Pass**  
-Chisel.Dense.Tensor5D: **Pass**  
-Chisel.Dense.TPCHQ6: **Pass**  
-Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
-Chisel.Sparse.BFS_Bulk: **Pass**  
-Chisel.Sparse.BFS_Queue: **Pass**  
-Chisel.Sparse.GatherStore: **Pass**  
-Chisel.Sparse.PageRank_Bulk: **Pass**  
-Chisel.Sparse.PageRank: **Pass**  
-Chisel.Sparse.ScatterGather: **Pass**  
-Chisel.Sparse.SPMV_CRS: **Pass**  
-Chisel.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
-Chisel.Fixme.Backprop: **Pass**  
 
 
 ***
@@ -147,68 +35,22 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 382f4deba003ca6455ff9a07918f59bd8c71af21
+commit 6b970c21391d360c9be603eea86d52ee7ec39d8e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 6 14:51:21 2018 -0800
+Date:   Thu Mar 8 16:08:20 2018 -0800
 
-    repackaged virtualized
+    add partial tile store and load. update build sbts
 
 M	apps
-M	argon
 M	build.sbt
 M	scala-virtualized
 M	spatial/build.sbt
-M	spatial/core/src/spatial/analysis/AreaAnalyzer.scala
-M	spatial/core/src/spatial/analysis/ContentionAnalyzer.scala
-M	spatial/core/src/spatial/analysis/ControlSignalAnalyzer.scala
-M	spatial/core/src/spatial/analysis/DimensionAnalyzer.scala
-M	spatial/core/src/spatial/analysis/LatencyAnalyzer.scala
 M	spatial/core/src/spatial/analysis/MemoryAnalyzer.scala
-M	spatial/core/src/spatial/analysis/SpatialAccessAnalyzer.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRAllocation.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRHackyLatencyAnalyzer.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRHackyModelingTraversal.scala
-M	spatial/core/src/spatial/codegen/pirgen/PIRMemoryAnalyzer.scala
-M	spatial/core/src/spatial/codegen/pirgen/package.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenDRAM.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFIFO.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenFILO.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenLUTs.scala
-M	spatial/core/src/spatial/codegen/scalagen/ScalaGenRegFile.scala
-M	spatial/core/src/spatial/dse/DSE.scala
-M	spatial/core/src/spatial/dse/ParameterAnalyzer.scala
-M	spatial/core/src/spatial/interpreter/StreamInterpreter.scala
 M	spatial/core/src/spatial/lang/DRAMTransfers.scala
 M	spatial/core/src/spatial/lang/DRAMTransfersInternal.scala
-M	spatial/core/src/spatial/lang/Matrix.scala
-M	spatial/core/src/spatial/lang/SRAMViews.scala
-M	spatial/core/src/spatial/lang/static/FileIOApi.scala
-M	spatial/core/src/spatial/lang/static/MatrixApi.scala
-M	spatial/core/src/spatial/lang/static/PrintingApi.scala
-M	spatial/core/src/spatial/models/characterization/FIFOs.scala
-M	spatial/core/src/spatial/models/characterization/Fringe.scala
-M	spatial/core/src/spatial/models/characterization/Primitives.scala
-M	spatial/core/src/spatial/models/characterization/RegFiles.scala
-M	spatial/core/src/spatial/models/characterization/Regs.scala
-M	spatial/core/src/spatial/models/characterization/SRAMs.scala
-M	spatial/core/src/spatial/nodes/NodeClasses.scala
-M	spatial/core/src/spatial/stdlib/BLAS.scala
-M	spatial/core/src/spatial/stdlib/Convolution.scala
-M	spatial/core/src/spatial/stdlib/Matrix.scala
-M	spatial/core/src/spatial/stdlib/PilotAI.scala
-M	spatial/core/src/spatial/transform/UnrollingBase.scala
-M	spatial/core/src/spatial/transform/UnrollingTransformer.scala
-M	spatial/core/test/spatial/tests/BankingTests.scala
-M	spatial/core/test/spatial/tests/BitTwiddlingTests.scala
-M	spatial/core/test/spatial/tests/FSMTests.scala
-M	spatial/core/test/spatial/tests/FileIOTests.scala
-M	spatial/core/test/spatial/tests/MiscTests.scala
-M	spatial/core/test/spatial/tests/RetimingTests.scala
-M	spatial/core/test/spatial/tests/ScatterGatherTests.scala
-M	spatial/core/test/spatial/tests/SpatialTests.scala
-M	spatial/core/test/spatial/tests/SwitchTests.scala
-M	spatial/core/test/spatial/tests/UnitTests.scala
-M	spatial/core/test/spatial/tests/UnitTests2.scala
+M	spatial/core/src/spatial/lang/DRAMs.scala
+M	spatial/core/src/spatial/lang/SRAMs.scala
+M	spatial/core/src/spatial/nodes/DRAMTransfers.scala
 ```
 
 Argon commit
@@ -248,69 +90,35 @@ M	forge/src/forge/api.scala
 
 Virtualized commit
 ```
-commit 4fec96d29d26c498fdc0bc9f897425a4b98d68a7
+commit 9bc7bcb1b434bd260c91b860af52a3e2ab2b00e5
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 6 14:45:02 2018 -0800
+Date:   Thu Mar 8 16:06:42 2018 -0800
 
-    refactor so we use stanford packaging
+    update fixes after refactor
 
 M	build.sbt
-A	src/edu/stanford/dawn/virtualized/ArithsTypeclassMacro.scala
-A	src/edu/stanford/dawn/virtualized/BitsTypeclassMacro.scala
-A	src/edu/stanford/dawn/virtualized/CurriedUpdate.scala
-A	src/edu/stanford/dawn/virtualized/EmbeddedControls.scala
-A	src/edu/stanford/dawn/virtualized/LanguageVirtualization.scala
-A	src/edu/stanford/dawn/virtualized/RecordAnnotation.scala
-A	src/edu/stanford/dawn/virtualized/Records.scala
-A	src/edu/stanford/dawn/virtualized/RefinedManifest.scala
-A	src/edu/stanford/dawn/virtualized/SourceContext.scala
-A	src/edu/stanford/dawn/virtualized/Structs.scala
-A	src/edu/stanford/dawn/virtualized/Utils.scala
-A	src/edu/stanford/dawn/virtualized/Virtualize.scala
-D	src/org/virtualized/ArithsTypeclassMacro.scala
-D	src/org/virtualized/BitsTypeclassMacro.scala
-D	src/org/virtualized/CurriedUpdate.scala
-D	src/org/virtualized/EmbeddedControls.scala
-D	src/org/virtualized/LanguageVirtualization.scala
-D	src/org/virtualized/RecordAnnotation.scala
-D	src/org/virtualized/Records.scala
-D	src/org/virtualized/RefinedManifest.scala
-D	src/org/virtualized/SourceContext.scala
-D	src/org/virtualized/Structs.scala
-D	src/org/virtualized/Utils.scala
-D	src/org/virtualized/Virtualize.scala
-A	test/edu/stanford/dawn/test/RecordsTest.scala
-A	test/edu/stanford/dawn/test/SourceContextTests.scala
-A	test/edu/stanford/dawn/test/VirtualizeTest.scala
-D	test/org/virtualized/test/RecordsTest.scala
-D	test/org/virtualized/test/SourceContextTests.scala
-D	test/org/virtualized/test/VirtualizeTest.scala
+M	src/edu/stanford/dawn/virtualized/EmbeddedControls.scala
+M	src/edu/stanford/dawn/virtualized/LanguageVirtualization.scala
+M	src/edu/stanford/dawn/virtualized/Records.scala
+M	test/edu/stanford/dawn/test/RecordsTest.scala
+M	test/edu/stanford/dawn/test/VirtualizeTest.scala
 ```
 
 Spatial-Apps commit
 ```
-commit f919c1ebc31a5ccda59f861c9b7091b1cec08cf5
+commit 3f32f1670bc38539ade4884f828468bd74e40677
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 6 14:49:01 2018 -0800
+Date:   Thu Mar 8 16:07:33 2018 -0800
 
-    repackaged virtualized
+    update halp and add test for partial store
 
-M	src/BLAS3.scala
-M	src/BandwidthTests.scala
-M	src/BankingTests.scala
-M	src/CHStone.scala
-M	src/Classics.scala
-M	src/MachSuite.scala
-M	src/MatMults.scala
-M	src/Products.scala
-M	src/Rasters.scala
+M	src/Regression.scala
 M	src/Training.scala
 M	src/UnitTests.scala
-M	src/Videos.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-06_14-51-27 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 382f4 | Argon- 4e354 | Virtualized- 4fec9 | Spatial-apps- f919c
+Creation Time- 2018-03-08_16-08-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 6b970 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3f32f
