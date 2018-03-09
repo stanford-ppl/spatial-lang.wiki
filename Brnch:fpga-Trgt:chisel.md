@@ -1,5 +1,5 @@
 
-Time elapsed: 38 minutes, 46 seconds
+Time elapsed: 53 minutes, 42 seconds
 
 Flags: --multifile=4 --synth
 
@@ -89,8 +89,9 @@ Chisel.Dense.JPEG_Decompress: **Pass**
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
-Chisel.Dense.LP_SVRG: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.LP_SVRG: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-09_12-26-30.chisel.all/spatial-lang/logs/Chisel/Dense/LP_SVRG/make.log  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
@@ -101,14 +102,17 @@ Chisel.Dense.NW: **Pass**
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
-Chisel.Dense.SHA1: **Pass**  
+Chisel.Dense.SHA1: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
-Chisel.Dense.SVRG: **Pass**  
+Chisel.Dense.SVRG: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-09_12-26-30.chisel.all/spatial-lang/logs/Chisel/Dense/SVRG/make.log  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
 Chisel.Dense.Tensor3D: **Pass**  
@@ -149,13 +153,15 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit acb15e8a592e86b9019943af8cea05b327a02212
+commit 088e63d8fd0cb428e0efbf7a0cd3abf841fde16c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 9 08:29:50 2018 -0800
+Date:   Fri Mar 9 12:26:24 2018 -0800
 
-    remove crashing line from build sbt
+    fix rng in hw sign extending erroneously
 
-M	build.sbt
+M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Argon commit
@@ -211,19 +217,17 @@ M	test/edu/stanford/dawn/test/VirtualizeTest.scala
 
 Spatial-Apps commit
 ```
-commit 3f32f1670bc38539ade4884f828468bd74e40677
+commit 3531c0b35a749b732954a2797f9842f87c9df91a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 8 16:07:33 2018 -0800
+Date:   Fri Mar 9 12:26:02 2018 -0800
 
-    update halp and add test for partial store
+    update lp_svrg
 
-M	src/Regression.scala
 M	src/Training.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-09_08-29-55 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- acb15 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3f32f
+Creation Time- 2018-03-09_12-26-30 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 088e6 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
