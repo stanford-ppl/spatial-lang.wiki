@@ -1,5 +1,5 @@
 
-Time elapsed: 28 minutes, 21 seconds
+Time elapsed: 30 minutes, 31 seconds
 
 Flags: --sim
 
@@ -149,13 +149,15 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit acb15e8a592e86b9019943af8cea05b327a02212
+commit 088e63d8fd0cb428e0efbf7a0cd3abf841fde16c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 9 08:29:50 2018 -0800
+Date:   Fri Mar 9 12:26:24 2018 -0800
 
-    remove crashing line from build sbt
+    fix rng in hw sign extending erroneously
 
-M	build.sbt
+M	apps
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenFixPt.scala
 ```
 
 Argon commit
@@ -211,19 +213,17 @@ M	test/edu/stanford/dawn/test/VirtualizeTest.scala
 
 Spatial-Apps commit
 ```
-commit 3f32f1670bc38539ade4884f828468bd74e40677
+commit 3531c0b35a749b732954a2797f9842f87c9df91a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 8 16:07:33 2018 -0800
+Date:   Fri Mar 9 12:26:02 2018 -0800
 
-    update halp and add test for partial store
+    update lp_svrg
 
-M	src/Regression.scala
 M	src/Training.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-09_08-29-55 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- acb15 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3f32f
+Creation Time- 2018-03-09_12-26-30 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 088e6 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
