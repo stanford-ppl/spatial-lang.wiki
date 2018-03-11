@@ -1,5 +1,5 @@
 
-Time elapsed: 44 minutes, 57 seconds
+Time elapsed: 69 minutes, 50 seconds
 
 Flags: --multifile=4 --instrument --synth
 
@@ -10,13 +10,12 @@ Results
 
 ### Unit
 
-Chisel.Unit.ArbitraryLambda: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-pre-master.2018-03-10_19-24-51.chisel.all/spatial-lang/logs/Chisel/Unit/ArbitraryLambda/run.log  
+Chisel.Unit.ArbitraryLambda: **Pass**  
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
-Chisel.Unit.BlockReduce2D: **Pass**  
+Chisel.Unit.BlockReduce2D: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.Breakpoint: **Pass**  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
@@ -32,9 +31,7 @@ Chisel.Unit.FifoStackFSM: **Pass**
 Chisel.Unit.FixPtInOutArg: **Pass**  
 Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
-Chisel.Unit.HugeTileLoadStore: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-pre-master.2018-03-10_19-24-51.chisel.all/spatial-lang/logs/Chisel/Unit/HugeTileLoadStore/run.log  
+Chisel.Unit.HugeTileLoadStore: **Pass**  
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
@@ -54,8 +51,7 @@ Chisel.Unit.PartialTileLoadStore: **Pass**
 Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
-Chisel.Unit.SimpleMemReduce: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.SimpleMemReduce: **Pass**  
 Chisel.Unit.SimpleReduce: **Pass**  
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
@@ -111,8 +107,7 @@ Chisel.Dense.Sobel: **Pass**
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SVRG: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
@@ -154,35 +149,27 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit da24dbdca3123c4d590cbf3a6f8ac80238dbe4c7
-Merge: f941950 ecc9b16
+commit c1c287ed59734f09d1e1b82777d00b109b322303
+Merge: da24dbd dff9618
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 10 19:24:45 2018 -0800
+Date:   Sat Mar 10 20:45:02 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit ecc9b165f90c40a9340683edaa17d6d524a6b75c
-Merge: d3bd13c 9ebc3b0
+commit dff96186b0ad6bfdbc39708ed69d84bd58cb2653
+Merge: ecc9b16 a5b9206
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 10 19:14:02 2018 -0800
+Date:   Sat Mar 10 20:44:23 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 9ebc3b01d18afbfc22d3d2b726e3073c913607aa
+commit a5b92068911f1a259f3028a117366cc71e65da3e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 10 19:11:17 2018 -0800
+Date:   Sat Mar 10 20:43:47 2018 -0800
 
-    make const -> fixedpt use bool for sign
+    change default sign extend when converting to fp
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-
-commit 80cfa6239b035fe100c8641931243bc0e667b93a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 9 13:27:33 2018 -0800
-
-    update readme to have instructiosn
-
-M	README.md
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -251,4 +238,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-03-10_19-24-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- da24d | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
+Creation Time- 2018-03-10_20-45-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- c1c28 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
