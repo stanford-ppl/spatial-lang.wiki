@@ -1,5 +1,5 @@
 
-Time elapsed: 48 minutes, 35 seconds
+Time elapsed: 52 minutes, 9 seconds
 
 Flags: --retiming --tightCtrl --multifile=4 --synth
 
@@ -50,8 +50,7 @@ Chisel.Unit.PartialTileLoadStore: **Pass**
 Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
-Chisel.Unit.SimpleMemReduce: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Unit.SimpleMemReduce: **Pass**  
 Chisel.Unit.SimpleReduce: **Pass**  
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
@@ -107,8 +106,7 @@ Chisel.Dense.Sobel: **Pass**
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
-Chisel.Dense.Stencil3D: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SVRG: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
@@ -150,28 +148,20 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit ecc9b165f90c40a9340683edaa17d6d524a6b75c
-Merge: d3bd13c 9ebc3b0
+commit dff96186b0ad6bfdbc39708ed69d84bd58cb2653
+Merge: ecc9b16 a5b9206
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 10 19:14:02 2018 -0800
+Date:   Sat Mar 10 20:44:23 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 9ebc3b01d18afbfc22d3d2b726e3073c913607aa
+commit a5b92068911f1a259f3028a117366cc71e65da3e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 10 19:11:17 2018 -0800
+Date:   Sat Mar 10 20:43:47 2018 -0800
 
-    make const -> fixedpt use bool for sign
+    change default sign extend when converting to fp
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
-
-commit 80cfa6239b035fe100c8641931243bc0e667b93a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 9 13:27:33 2018 -0800
-
-    update readme to have instructiosn
-
-M	README.md
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -240,4 +230,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-03-10_19-14-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- ecc9b | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
+Creation Time- 2018-03-10_20-44-29 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- dff96 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
