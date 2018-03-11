@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 45 seconds
+Time elapsed: 27 minutes, 17 seconds
 
 Flags: --sim
 
@@ -238,4 +238,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-03-10_20-45-08 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- c1c28 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
+Creation Time- 2018-03-11_09-08-24 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- c1c28 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
