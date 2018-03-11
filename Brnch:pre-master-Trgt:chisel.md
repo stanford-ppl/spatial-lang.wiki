@@ -1,5 +1,5 @@
 
-Time elapsed: 69 minutes, 50 seconds
+Time elapsed: 68 minutes, 38 seconds
 
 Flags: --multifile=4 --instrument --synth
 
@@ -14,8 +14,7 @@ Chisel.Unit.ArbitraryLambda: **Pass**
 Chisel.Unit.BasicCondFSM: **Pass**  
 Chisel.Unit.BasicFSM: **Pass**  
 Chisel.Unit.BlockReduce1D: **Pass**  
-Chisel.Unit.BlockReduce2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Unit.BlockReduce2D: **Pass**  
 Chisel.Unit.Breakpoint: **Pass**  
 Chisel.Unit.BubbledWriteTest: **Pass**  
 Chisel.Unit.ChangingCtrMax: **Pass**  
@@ -174,53 +173,12 @@ M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 
 Argon commit
 ```
-commit 4e3540049017fc9a5908e0428e4610ac6016b936
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 6 14:47:33 2018 -0800
 
-    refactored virtualized
-
-M	core/src/argon/ArgonApp.scala
-M	core/src/argon/core/Defs.scala
-M	core/src/argon/core/cake/ArgonCake.scala
-M	core/src/argon/core/cake/LayerSymbols.scala
-M	core/src/argon/lang/Functions.scala
-M	core/src/argon/lang/direct/ArgonApi.scala
-M	core/src/argon/lang/direct/EqualMacros.scala
-M	core/src/argon/lang/direct/IfThenElseExp.scala
-M	core/src/argon/lang/direct/MetaAnyApi.scala
-M	core/src/argon/lang/direct/typeclasses/OrderExp.scala
-M	core/src/argon/nodes/Array.scala
-M	core/src/argon/util/Report.scala
-M	core/test/argon/test/ArrayTests.scala
-M	core/test/argon/test/AtomicWriteTests.scala
-M	core/test/argon/test/CSETests.scala
-M	core/test/argon/test/FunctionTests.scala
-M	core/test/argon/test/HashMapTests.scala
-M	core/test/argon/test/IfThenElseTest.scala
-M	core/test/argon/test/LambdaTest.scala
-M	core/test/argon/test/MirroringTest.scala
-M	core/test/argon/test/SimpleTests.scala
-M	core/test/argon/test/StructTests.scala
-M	core/test/argon/test/TextVirtualization.scala
-M	core/test/argon/test/VariableTests.scala
-M	forge/src/forge/api.scala
 ```
 
 Virtualized commit
 ```
-commit 9bc7bcb1b434bd260c91b860af52a3e2ab2b00e5
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 8 16:06:42 2018 -0800
 
-    update fixes after refactor
-
-M	build.sbt
-M	src/edu/stanford/dawn/virtualized/EmbeddedControls.scala
-M	src/edu/stanford/dawn/virtualized/LanguageVirtualization.scala
-M	src/edu/stanford/dawn/virtualized/Records.scala
-M	test/edu/stanford/dawn/test/RecordsTest.scala
-M	test/edu/stanford/dawn/test/VirtualizeTest.scala
 ```
 
 Spatial-Apps commit
@@ -238,4 +196,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-03-10_20-45-08 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- c1c28 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
+Creation Time- 2018-03-11_09-08-24 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- pre-master | Spatial- c1c28 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
