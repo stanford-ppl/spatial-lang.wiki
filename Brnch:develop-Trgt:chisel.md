@@ -1,5 +1,5 @@
 
-Time elapsed: 54 minutes, 28 seconds
+Time elapsed: 35 minutes, 3 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -32,8 +32,7 @@ Chisel.Unit.FixPtMem: **Pass**
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.HugeTileLoadStore: **Pass**  
 Chisel.Unit.IndirectLoad: **Pass**  
-Chisel.Unit.InOutArg: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
 Chisel.Unit.LittleTypeTest: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
@@ -224,4 +223,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-03-11_09-08-09 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- a5b92 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
+Creation Time- 2018-03-11_13-52-07 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- a5b92 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
