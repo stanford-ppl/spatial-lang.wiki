@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 19 seconds
+Time elapsed: 30 minutes, 8 seconds
 
 Flags: --sim
 
@@ -46,6 +46,7 @@ Scala.Unit.Niter: **Pass**
 Scala.Unit.OHM: **Pass**  
 Scala.Unit.PageBoundaryTest: **Pass**  
 Scala.Unit.ParFifoLoad: **Pass**  
+Scala.Unit.PartialTileLoadStore: **Pass**  
 Scala.Unit.RetimedFifoBranch: **Pass**  
 Scala.Unit.SequentialWrites: **Pass**  
 Scala.Unit.SimpleFold: **Pass**  
@@ -88,6 +89,7 @@ Scala.Dense.JPEG_Decompress: **Pass**
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
+Scala.Dense.LP_SVRG: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -147,51 +149,93 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit c48108e901de76f86834f7bb60f936dad7a10ff7
+commit c1c287ed59734f09d1e1b82777d00b109b322303
+Merge: da24dbd dff9618
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 21:55:47 2018 -0800
+Date:   Sat Mar 10 20:45:02 2018 -0800
 
-    auto merge
+    Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-M	apps
+commit dff96186b0ad6bfdbc39708ed69d84bd58cb2653
+Merge: ecc9b16 a5b9206
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Mar 10 20:44:23 2018 -0800
+
+    Merge remote-tracking branch 'origin/develop' into retime
+
+commit a5b92068911f1a259f3028a117366cc71e65da3e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Sat Mar 10 20:43:47 2018 -0800
+
+    change default sign extend when converting to fp
+
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
 ```
-commit 397a8689cd53c04e006454d759d0785d19da0b19
+commit 4e3540049017fc9a5908e0428e4610ac6016b936
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 1 17:14:37 2018 -0800
+Date:   Tue Mar 6 14:47:33 2018 -0800
 
-    fix random float generation
+    refactored virtualized
 
-M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
-M	core/src/argon/lang/FltPt.scala
+M	core/src/argon/ArgonApp.scala
+M	core/src/argon/core/Defs.scala
+M	core/src/argon/core/cake/ArgonCake.scala
+M	core/src/argon/core/cake/LayerSymbols.scala
+M	core/src/argon/lang/Functions.scala
+M	core/src/argon/lang/direct/ArgonApi.scala
+M	core/src/argon/lang/direct/EqualMacros.scala
+M	core/src/argon/lang/direct/IfThenElseExp.scala
+M	core/src/argon/lang/direct/MetaAnyApi.scala
+M	core/src/argon/lang/direct/typeclasses/OrderExp.scala
+M	core/src/argon/nodes/Array.scala
+M	core/src/argon/util/Report.scala
+M	core/test/argon/test/ArrayTests.scala
+M	core/test/argon/test/AtomicWriteTests.scala
+M	core/test/argon/test/CSETests.scala
+M	core/test/argon/test/FunctionTests.scala
+M	core/test/argon/test/HashMapTests.scala
+M	core/test/argon/test/IfThenElseTest.scala
+M	core/test/argon/test/LambdaTest.scala
+M	core/test/argon/test/MirroringTest.scala
+M	core/test/argon/test/SimpleTests.scala
+M	core/test/argon/test/StructTests.scala
+M	core/test/argon/test/TextVirtualization.scala
+M	core/test/argon/test/VariableTests.scala
+M	forge/src/forge/api.scala
 ```
 
 Virtualized commit
 ```
-commit 1a5adc8e9cd171f1a8c3f1f66dddbc04d89aa51f
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 17:15:08 2017 -0700
+commit 9bc7bcb1b434bd260c91b860af52a3e2ab2b00e5
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Mar 8 16:06:42 2018 -0800
 
-    fix mistake in Structs
+    update fixes after refactor
 
-M	src/org/virtualized/Structs.scala
+M	build.sbt
+M	src/edu/stanford/dawn/virtualized/EmbeddedControls.scala
+M	src/edu/stanford/dawn/virtualized/LanguageVirtualization.scala
+M	src/edu/stanford/dawn/virtualized/Records.scala
+M	test/edu/stanford/dawn/test/RecordsTest.scala
+M	test/edu/stanford/dawn/test/VirtualizeTest.scala
 ```
 
 Spatial-Apps commit
 ```
-commit f20451fb5b000d616a713873359cd87978181498
+commit 3531c0b35a749b732954a2797f9842f87c9df91a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 12:50:23 2018 -0800
+Date:   Fri Mar 9 12:26:02 2018 -0800
 
-    fix typo
+    update lp_svrg
 
-M	src/Regression.scala
+M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-03_09-02-59 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- c4810 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
+Creation Time- 2018-03-11_13-52-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- c1c28 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
