@@ -1,5 +1,5 @@
 
-Time elapsed: 26 minutes, 20 seconds
+Time elapsed: 15 minutes, 9 seconds
 
 Flags: --sim
 
@@ -149,13 +149,13 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 9ebc3b01d18afbfc22d3d2b726e3073c913607aa
+commit a5b92068911f1a259f3028a117366cc71e65da3e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 10 19:11:17 2018 -0800
+Date:   Sat Mar 10 20:43:47 2018 -0800
 
-    make const -> fixedpt use bool for sign
+    change default sign extend when converting to fp
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
 ```
 
 Argon commit
@@ -224,4 +224,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-03-10_19-13-49 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 9ebc3 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
+Creation Time- 2018-03-10_20-44-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- a5b92 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
