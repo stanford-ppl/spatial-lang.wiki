@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 48 seconds
+Time elapsed: 14 minutes, 51 seconds
 
 Flags: --sim
 
@@ -149,27 +149,35 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit f9419505abc3ee54de2e144f27ffc4fba694f4ab
-Merge: 4dd4c64 d3bd13c
+commit da24dbdca3123c4d590cbf3a6f8ac80238dbe4c7
+Merge: f941950 ecc9b16
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 9 12:52:53 2018 -0800
+Date:   Sat Mar 10 19:24:45 2018 -0800
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit d3bd13c3eaa7d9fa127c6e78223f144d759645c7
-Merge: 2b3d1e6 f336ef5
+commit ecc9b165f90c40a9340683edaa17d6d524a6b75c
+Merge: d3bd13c 9ebc3b0
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 9 12:52:16 2018 -0800
+Date:   Sat Mar 10 19:14:02 2018 -0800
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit f336ef583b11c064594436d31e79cf6e886b5b95
+commit 9ebc3b01d18afbfc22d3d2b726e3073c913607aa
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 9 12:51:33 2018 -0800
+Date:   Sat Mar 10 19:11:17 2018 -0800
 
-    fix typos in Utils
+    make const -> fixedpt use bool for sign
 
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+
+commit 80cfa6239b035fe100c8641931243bc0e667b93a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 9 13:27:33 2018 -0800
+
+    update readme to have instructiosn
+
+M	README.md
 ```
 
 Argon commit
@@ -238,4 +246,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-03-09_12-52-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- f9419 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
+Creation Time- 2018-03-10_19-24-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- da24d | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
