@@ -1,5 +1,5 @@
 
-Time elapsed: 43 minutes, 23 seconds
+Time elapsed: 35 minutes, 9 seconds
 
 Flags: --multifile=4 --synth
 
@@ -85,6 +85,7 @@ Chisel.Dense.GDA: **Pass**
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
+Chisel.Dense.HALP: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
@@ -148,13 +149,13 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit a5b92068911f1a259f3028a117366cc71e65da3e
+commit 3ed04253dfcbed2c634cb173fdde1806f9ffa2e7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 10 20:43:47 2018 -0800
+Date:   Mon Mar 12 17:53:14 2018 -0700
 
-    change default sign extend when converting to fp
+    add halp to regression
 
-M	spatial/core/resources/chiselgen/template-level/templates/Utils.scala
+M	apps
 ```
 
 Argon commit
@@ -194,28 +195,24 @@ M	forge/src/forge/api.scala
 
 Virtualized commit
 ```
-commit 9bc7bcb1b434bd260c91b860af52a3e2ab2b00e5
+commit 05f6c52d98f892ee732cf8c43cd6c336dabc9bf4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 8 16:06:42 2018 -0800
+Date:   Mon Mar 12 17:51:44 2018 -0700
 
-    update fixes after refactor
+    update build.sbt
 
 M	build.sbt
-M	src/edu/stanford/dawn/virtualized/EmbeddedControls.scala
-M	src/edu/stanford/dawn/virtualized/LanguageVirtualization.scala
-M	src/edu/stanford/dawn/virtualized/Records.scala
-M	test/edu/stanford/dawn/test/RecordsTest.scala
-M	test/edu/stanford/dawn/test/VirtualizeTest.scala
 ```
 
 Spatial-Apps commit
 ```
-commit 3531c0b35a749b732954a2797f9842f87c9df91a
+commit 92cf709e98bd46ba5fde515713f5ab8267920a89
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 9 12:26:02 2018 -0800
+Date:   Mon Mar 12 17:53:09 2018 -0700
 
-    update lp_svrg
+    add HALP
 
+M	src/Regression.scala
 M	src/Training.scala
 ```
 
@@ -223,4 +220,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-03-10_20-43-52 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- a5b92 | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
+Creation Time- 2018-03-12_17-53-19 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 3ed04 | Argon- 4e354 | Virtualized- 05f6c | Spatial-apps- 92cf7
