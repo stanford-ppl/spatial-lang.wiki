@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 15 seconds
+Time elapsed: 21 minutes, 57 seconds
 
 Flags: --sim
 
@@ -90,8 +90,7 @@ Scala.Dense.JPEG_Markers: **Pass**
 Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
 Scala.Dense.LP_SGD: **Pass**  
-Scala.Dense.LP_SVRG: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.LP_SVRG: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -155,24 +154,13 @@ Scala.Fixme.HALP_handoff: **Pass**
 
 Spatial commit
 ```
-commit 84e3d32b90d36f8146180cd5c80687c90b5f36e9
+commit 9f59039e2eb566ac16a8025cefad66f9d7f337c3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 15 22:45:46 2018 -0700
+Date:   Fri Mar 16 09:48:15 2018 -0700
 
-    lots of new fixes.  Training apps scrubbed, Instrumentation guide added, minor bug with reset routing to magcore fixed, saturation rounding bug fixed where decimal portion was signextended to number of bits in fraction portion, fringecontextzcu missing getargin fixed, treegen fixed for apps with accel wrapped in for loop, gdocs fix where tid + text returned when prepping sheet
+    Make training apps easier to pass for reg
 
 M	apps
-A	spatial/core/resources/chiselgen/app-level/scripts/guide.html
-M	spatial/core/resources/chiselgen/app-level/scripts/instrument.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	utilities/gdocs.py
 ```
 
 Argon commit
@@ -223,19 +211,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 5d8e4694f643822107da6616b3c618f4572f7510
+commit ee2b38aa8f6b468905e6eeb3f5d533f8ce0e7b19
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 15 22:41:56 2018 -0700
+Date:   Fri Mar 16 09:48:02 2018 -0700
 
-    tighten up training
+    Make training apps easier to pass for regr
 
-M	src/Inference.scala
 M	src/Regression.scala
-M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-15_22-45-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 84e3d | Argon- 4e354 | Virtualized- 05f6c | Spatial-apps- 5d8e4
+Creation Time- 2018-03-16_09-48-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 9f590 | Argon- 4e354 | Virtualized- 05f6c | Spatial-apps- ee2b3
