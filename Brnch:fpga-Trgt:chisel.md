@@ -1,5 +1,5 @@
 
-Time elapsed: 59 minutes, 8 seconds
+Time elapsed: 64 minutes, 5 seconds
 
 Flags: --multifile=4 --synth
 
@@ -103,8 +103,7 @@ Chisel.Dense.SGD_minibatch: **Pass**
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
-Chisel.Dense.SingleLayerConv_IRCO: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.SingleLayerConv_IRCO: **Pass**  
 Chisel.Dense.SingleLayerConv_OIRC: **Pass**  
 Chisel.Dense.SingleLayerConv_RCIO: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
@@ -155,23 +154,22 @@ Chisel.Fixme.HALP_handoff: Fail [Validation]
 
 Spatial commit
 ```
-commit e302f5eeaabf93511b55e2d811a8c58d65af5a29
+commit 691422309de30ac44feb051ba9a7dae06bfd49df
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 10:42:41 2018 -0700
+Date:   Fri Mar 16 11:56:34 2018 -0700
 
-    add apps to test array concat
+    fix mistake in ++
 
-M	apps
 M	argon
 ```
 
 Argon commit
 ```
-commit 8b516084df65bed18103e3236111f323c103293f
+commit b19da8cf1ac81cd62f33c07711c290306d5e0edb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 10:41:22 2018 -0700
+Date:   Fri Mar 16 11:56:26 2018 -0700
 
-    add ++ api for concating arrays
+    fix mistake in ++
 
 M	core/src/argon/lang/Array.scala
 ```
@@ -202,4 +200,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-03-16_10-42-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e302f | Argon- 8b516 | Virtualized- 05f6c | Spatial-apps- 136b3
+Creation Time- 2018-03-16_11-56-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 69142 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 136b3
