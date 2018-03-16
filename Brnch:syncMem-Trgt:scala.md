@@ -1,5 +1,5 @@
 
-Time elapsed: 24 minutes, 53 seconds
+Time elapsed: 22 minutes, 24 seconds
 
 Flags: --sim
 
@@ -89,6 +89,7 @@ Scala.Dense.JPEG_Decompress: **Pass**
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
+Scala.Dense.LP_SGD: **Pass**  
 Scala.Dense.LP_SVRG: **Pass**  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
@@ -102,12 +103,16 @@ Scala.Dense.SGD_minibatch: **Pass**
 Scala.Dense.SGD: **Pass**  
 Scala.Dense.SHA1: **Pass**  
 Scala.Dense.SimpleRowStridedConv: **Pass**  
+Scala.Dense.SingleLayerConv_IRCO: **Pass**  
+Scala.Dense.SingleLayerConv_OIRC: **Pass**  
+Scala.Dense.SingleLayerConv_RCIO: **Pass**  
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
 Scala.Dense.Stencil2D: **Pass**  
 Scala.Dense.Stencil3D: **Pass**  
-Scala.Dense.SVRG: **Pass**  
+Scala.Dense.SVRG: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.SW: **Pass**  
 Scala.Dense.SYRK_col: **Pass**  
 Scala.Dense.Tensor3D: **Pass**  
@@ -132,6 +137,7 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Fixme.HALP_handoff: **Pass**  
 
 
 ***
@@ -149,28 +155,47 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit ecc9b165f90c40a9340683edaa17d6d524a6b75c
-Merge: d3bd13c 9ebc3b0
+commit 4985141a2404deab1efa0196068205dfdb57d99b
+Merge: dff9618 84e3d32
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 10 19:14:02 2018 -0800
+Date:   Thu Mar 15 22:46:23 2018 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 9ebc3b01d18afbfc22d3d2b726e3073c913607aa
+commit 84e3d32b90d36f8146180cd5c80687c90b5f36e9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 10 19:11:17 2018 -0800
+Date:   Thu Mar 15 22:45:46 2018 -0700
 
-    make const -> fixedpt use bool for sign
+    lots of new fixes.  Training apps scrubbed, Instrumentation guide added, minor bug with reset routing to magcore fixed, saturation rounding bug fixed where decimal portion was signextended to number of bits in fraction portion, fringecontextzcu missing getargin fixed, treegen fixed for apps with accel wrapped in for loop, gdocs fix where tid + text returned when prepping sheet
 
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenReg.scala
+M	apps
+A	spatial/core/resources/chiselgen/app-level/scripts/guide.html
+M	spatial/core/resources/chiselgen/app-level/scripts/instrument.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	utilities/gdocs.py
 
-commit 80cfa6239b035fe100c8641931243bc0e667b93a
+commit 3ed04253dfcbed2c634cb173fdde1806f9ffa2e7
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 9 13:27:33 2018 -0800
+Date:   Mon Mar 12 17:53:14 2018 -0700
 
-    update readme to have instructiosn
+    add halp to regression
 
-M	README.md
+M	apps
+
+commit 514484d9879ca4c76f179c6f727b06469b6d9e7a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Mar 12 17:52:39 2018 -0700
+
+    update bulidsbt in scala-virt
+
+M	scala-virtualized
 ```
 
 Argon commit
@@ -210,28 +235,25 @@ M	forge/src/forge/api.scala
 
 Virtualized commit
 ```
-commit 9bc7bcb1b434bd260c91b860af52a3e2ab2b00e5
+commit 05f6c52d98f892ee732cf8c43cd6c336dabc9bf4
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 8 16:06:42 2018 -0800
+Date:   Mon Mar 12 17:51:44 2018 -0700
 
-    update fixes after refactor
+    update build.sbt
 
 M	build.sbt
-M	src/edu/stanford/dawn/virtualized/EmbeddedControls.scala
-M	src/edu/stanford/dawn/virtualized/LanguageVirtualization.scala
-M	src/edu/stanford/dawn/virtualized/Records.scala
-M	test/edu/stanford/dawn/test/RecordsTest.scala
-M	test/edu/stanford/dawn/test/VirtualizeTest.scala
 ```
 
 Spatial-Apps commit
 ```
-commit 3531c0b35a749b732954a2797f9842f87c9df91a
+commit 5d8e4694f643822107da6616b3c618f4572f7510
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 9 12:26:02 2018 -0800
+Date:   Thu Mar 15 22:41:56 2018 -0700
 
-    update lp_svrg
+    tighten up training
 
+M	src/Inference.scala
+M	src/Regression.scala
 M	src/Training.scala
 ```
 
@@ -239,4 +261,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-03-10_19-24-32 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- ecc9b | Argon- 4e354 | Virtualized- 9bc7b | Spatial-apps- 3531c
+Creation Time- 2018-03-15_22-46-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 49851 | Argon- 4e354 | Virtualized- 05f6c | Spatial-apps- 5d8e4
