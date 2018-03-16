@@ -1,5 +1,5 @@
 
-Time elapsed: 22 minutes, 21 seconds
+Time elapsed: 27 minutes, 54 seconds
 
 Flags: --sim
 
@@ -19,7 +19,8 @@ Scala.Unit.Breakpoint: **Pass**
 Scala.Unit.BubbledWriteTest: **Pass**  
 Scala.Unit.ChangingCtrMax: **Pass**  
 Scala.Unit.CompactingFifo: **Pass**  
-Scala.Unit.CtrlEnable: **Pass**  
+Scala.Unit.CtrlEnable: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: java.lang.ArrayIndexOutOfBoundsException: 64  
 Scala.Unit.DeviceMemcpy: **Pass**  
 Scala.Unit.DiagBanking: **Pass**  
 Scala.Unit.DotProductFSM: **Pass**  
@@ -53,7 +54,8 @@ Scala.Unit.SimpleFold: **Pass**
 Scala.Unit.SimpleMemReduce: **Pass**  
 Scala.Unit.SimpleReduce: **Pass**  
 Scala.Unit.SimpleSequential: **Pass**  
-Scala.Unit.SimpleTileLoadStore: **Pass**  
+Scala.Unit.SimpleTileLoadStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: java.lang.ArrayIndexOutOfBoundsException: 182  
 Scala.Unit.SmallTensorLoad: **Pass**  
 Scala.Unit.SpecialMath: **Pass**  
 Scala.Unit.SSV1D: **Pass**  
@@ -154,59 +156,25 @@ Scala.Fixme.HALP_handoff: **Pass**
 
 Spatial commit
 ```
-commit 84e3d32b90d36f8146180cd5c80687c90b5f36e9
+commit e302f5eeaabf93511b55e2d811a8c58d65af5a29
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 15 22:45:46 2018 -0700
+Date:   Fri Mar 16 10:42:41 2018 -0700
 
-    lots of new fixes.  Training apps scrubbed, Instrumentation guide added, minor bug with reset routing to magcore fixed, saturation rounding bug fixed where decimal portion was signextended to number of bits in fraction portion, fringecontextzcu missing getargin fixed, treegen fixed for apps with accel wrapped in for loop, gdocs fix where tid + text returned when prepping sheet
+    add apps to test array concat
 
 M	apps
-A	spatial/core/resources/chiselgen/app-level/scripts/guide.html
-M	spatial/core/resources/chiselgen/app-level/scripts/instrument.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	utilities/gdocs.py
+M	argon
 ```
 
 Argon commit
 ```
-commit 4e3540049017fc9a5908e0428e4610ac6016b936
+commit 8b516084df65bed18103e3236111f323c103293f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 6 14:47:33 2018 -0800
+Date:   Fri Mar 16 10:41:22 2018 -0700
 
-    refactored virtualized
+    add ++ api for concating arrays
 
-M	core/src/argon/ArgonApp.scala
-M	core/src/argon/core/Defs.scala
-M	core/src/argon/core/cake/ArgonCake.scala
-M	core/src/argon/core/cake/LayerSymbols.scala
-M	core/src/argon/lang/Functions.scala
-M	core/src/argon/lang/direct/ArgonApi.scala
-M	core/src/argon/lang/direct/EqualMacros.scala
-M	core/src/argon/lang/direct/IfThenElseExp.scala
-M	core/src/argon/lang/direct/MetaAnyApi.scala
-M	core/src/argon/lang/direct/typeclasses/OrderExp.scala
-M	core/src/argon/nodes/Array.scala
-M	core/src/argon/util/Report.scala
-M	core/test/argon/test/ArrayTests.scala
-M	core/test/argon/test/AtomicWriteTests.scala
-M	core/test/argon/test/CSETests.scala
-M	core/test/argon/test/FunctionTests.scala
-M	core/test/argon/test/HashMapTests.scala
-M	core/test/argon/test/IfThenElseTest.scala
-M	core/test/argon/test/LambdaTest.scala
-M	core/test/argon/test/MirroringTest.scala
-M	core/test/argon/test/SimpleTests.scala
-M	core/test/argon/test/StructTests.scala
-M	core/test/argon/test/TextVirtualization.scala
-M	core/test/argon/test/VariableTests.scala
-M	forge/src/forge/api.scala
+M	core/src/argon/lang/Array.scala
 ```
 
 Virtualized commit
@@ -222,19 +190,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 5d8e4694f643822107da6616b3c618f4572f7510
+commit 136b3cdbdc1f5e443123cf82049dc2c1a231ecd8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 15 22:41:56 2018 -0700
+Date:   Fri Mar 16 10:42:30 2018 -0700
 
-    tighten up training
+    add tests that test array concat
 
-M	src/Inference.scala
-M	src/Regression.scala
-M	src/Training.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-15_22-46-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 84e3d | Argon- 4e354 | Virtualized- 05f6c | Spatial-apps- 5d8e4
+Creation Time- 2018-03-16_10-43-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- e302f | Argon- 8b516 | Virtualized- 05f6c | Spatial-apps- 136b3
