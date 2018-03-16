@@ -1,5 +1,5 @@
 
-Time elapsed: 60 minutes, 55 seconds
+Time elapsed: 59 minutes, 8 seconds
 
 Flags: --multifile=4 --synth
 
@@ -70,12 +70,8 @@ Chisel.Unit.UniqueParallelLoad: **Pass**
 
 ### Dense
 
-Chisel.Dense.AES: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/AES/make.log  
-Chisel.Dense.BlockReduce1D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/BlockReduce1D/make.log  
+Chisel.Dense.AES: **Pass**  
+Chisel.Dense.BlockReduce1D: **Pass**  
 Chisel.Dense.BTC: **Pass**  
 Chisel.Dense.Convolution_FPGA: **Pass**  
 Chisel.Dense.Differentiator: **Pass**  
@@ -83,12 +79,8 @@ Chisel.Dense.DotProduct: **Pass**
 Chisel.Dense.EdgeDetector: **Pass**  
 Chisel.Dense.FFT_Strided: **Pass**  
 Chisel.Dense.FFT_Transpose: **Pass**  
-Chisel.Dense.FixPtMem: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/FixPtMem/make.log  
-Chisel.Dense.FloatBasics: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/FloatBasics/make.log  
+Chisel.Dense.FixPtMem: **Pass**  
+Chisel.Dense.FloatBasics: **Pass**  
 Chisel.Dense.GDA: **Pass**  
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
@@ -101,55 +93,34 @@ Chisel.Dense.LP_SGD: **Pass**
 Chisel.Dense.LP_SVRG: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
-Chisel.Dense.MD_Grid: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/MD_Grid/make.log  
-Chisel.Dense.MD_KNN: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/MD_KNN/make.log  
-Chisel.Dense.MultiplexedWriteTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/MultiplexedWriteTest/make.log  
-Chisel.Dense.Niter: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/Niter/make.log  
-Chisel.Dense.NW: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/NW/make.log  
+Chisel.Dense.MD_Grid: **Pass**  
+Chisel.Dense.MD_KNN: **Pass**  
+Chisel.Dense.MultiplexedWriteTest: **Pass**  
+Chisel.Dense.Niter: **Pass**  
+Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
 Chisel.Dense.SGD_minibatch: **Pass**  
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
-Chisel.Dense.SingleLayerConv_IRCO: **Pass**  
+Chisel.Dense.SingleLayerConv_IRCO: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Dense.SingleLayerConv_OIRC: **Pass**  
 Chisel.Dense.SingleLayerConv_RCIO: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/Sort_Merge/make.log  
+Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
-Chisel.Dense.Stencil2D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/Stencil2D/make.log  
+Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
 Chisel.Dense.SVRG: **Pass**  
 Chisel.Dense.SW: **Pass**  
 Chisel.Dense.SYRK_col: **Pass**  
-Chisel.Dense.Tensor3D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/Tensor3D/make.log  
-Chisel.Dense.Tensor4D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/Tensor4D/make.log  
-Chisel.Dense.Tensor5D: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/Tensor5D/make.log  
+Chisel.Dense.Tensor3D: **Pass**  
+Chisel.Dense.Tensor4D: **Pass**  
+Chisel.Dense.Tensor5D: **Pass**  
 Chisel.Dense.TPCHQ6: **Pass**  
 Chisel.Dense.TRSM: **Pass**  
-Chisel.Dense.Viterbi: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-fpga.2018-03-16_09-48-20.chisel.all/spatial-lang/logs/Chisel/Dense/Viterbi/make.log  
+Chisel.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
@@ -184,48 +155,25 @@ Chisel.Fixme.HALP_handoff: Fail [Validation]
 
 Spatial commit
 ```
-commit 9f59039e2eb566ac16a8025cefad66f9d7f337c3
+commit e302f5eeaabf93511b55e2d811a8c58d65af5a29
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 09:48:15 2018 -0700
+Date:   Fri Mar 16 10:42:41 2018 -0700
 
-    Make training apps easier to pass for reg
+    add apps to test array concat
 
 M	apps
+M	argon
 ```
 
 Argon commit
 ```
-commit 4e3540049017fc9a5908e0428e4610ac6016b936
+commit 8b516084df65bed18103e3236111f323c103293f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 6 14:47:33 2018 -0800
+Date:   Fri Mar 16 10:41:22 2018 -0700
 
-    refactored virtualized
+    add ++ api for concating arrays
 
-M	core/src/argon/ArgonApp.scala
-M	core/src/argon/core/Defs.scala
-M	core/src/argon/core/cake/ArgonCake.scala
-M	core/src/argon/core/cake/LayerSymbols.scala
-M	core/src/argon/lang/Functions.scala
-M	core/src/argon/lang/direct/ArgonApi.scala
-M	core/src/argon/lang/direct/EqualMacros.scala
-M	core/src/argon/lang/direct/IfThenElseExp.scala
-M	core/src/argon/lang/direct/MetaAnyApi.scala
-M	core/src/argon/lang/direct/typeclasses/OrderExp.scala
-M	core/src/argon/nodes/Array.scala
-M	core/src/argon/util/Report.scala
-M	core/test/argon/test/ArrayTests.scala
-M	core/test/argon/test/AtomicWriteTests.scala
-M	core/test/argon/test/CSETests.scala
-M	core/test/argon/test/FunctionTests.scala
-M	core/test/argon/test/HashMapTests.scala
-M	core/test/argon/test/IfThenElseTest.scala
-M	core/test/argon/test/LambdaTest.scala
-M	core/test/argon/test/MirroringTest.scala
-M	core/test/argon/test/SimpleTests.scala
-M	core/test/argon/test/StructTests.scala
-M	core/test/argon/test/TextVirtualization.scala
-M	core/test/argon/test/VariableTests.scala
-M	forge/src/forge/api.scala
+M	core/src/argon/lang/Array.scala
 ```
 
 Virtualized commit
@@ -241,17 +189,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit ee2b38aa8f6b468905e6eeb3f5d533f8ce0e7b19
+commit 136b3cdbdc1f5e443123cf82049dc2c1a231ecd8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 09:48:02 2018 -0700
+Date:   Fri Mar 16 10:42:30 2018 -0700
 
-    Make training apps easier to pass for regr
+    add tests that test array concat
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-16_09-48-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 9f590 | Argon- 4e354 | Virtualized- 05f6c | Spatial-apps- ee2b3
+Creation Time- 2018-03-16_10-42-45 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e302f | Argon- 8b516 | Virtualized- 05f6c | Spatial-apps- 136b3
