@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 57 seconds
+Time elapsed: 22 minutes, 53 seconds
 
 Flags: --sim
 
@@ -19,7 +19,8 @@ Scala.Unit.Breakpoint: **Pass**
 Scala.Unit.BubbledWriteTest: **Pass**  
 Scala.Unit.ChangingCtrMax: **Pass**  
 Scala.Unit.CompactingFifo: **Pass**  
-Scala.Unit.CtrlEnable: **Pass**  
+Scala.Unit.CtrlEnable: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: java.lang.ArrayIndexOutOfBoundsException: 64  
 Scala.Unit.DeviceMemcpy: **Pass**  
 Scala.Unit.DiagBanking: **Pass**  
 Scala.Unit.DotProductFSM: **Pass**  
@@ -53,7 +54,8 @@ Scala.Unit.SimpleFold: **Pass**
 Scala.Unit.SimpleMemReduce: **Pass**  
 Scala.Unit.SimpleReduce: **Pass**  
 Scala.Unit.SimpleSequential: **Pass**  
-Scala.Unit.SimpleTileLoadStore: **Pass**  
+Scala.Unit.SimpleTileLoadStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: java.lang.ArrayIndexOutOfBoundsException: 182  
 Scala.Unit.SmallTensorLoad: **Pass**  
 Scala.Unit.SpecialMath: **Pass**  
 Scala.Unit.SSV1D: **Pass**  
@@ -154,48 +156,25 @@ Scala.Fixme.HALP_handoff: **Pass**
 
 Spatial commit
 ```
-commit 9f59039e2eb566ac16a8025cefad66f9d7f337c3
+commit e302f5eeaabf93511b55e2d811a8c58d65af5a29
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 09:48:15 2018 -0700
+Date:   Fri Mar 16 10:42:41 2018 -0700
 
-    Make training apps easier to pass for reg
+    add apps to test array concat
 
 M	apps
+M	argon
 ```
 
 Argon commit
 ```
-commit 4e3540049017fc9a5908e0428e4610ac6016b936
+commit 8b516084df65bed18103e3236111f323c103293f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 6 14:47:33 2018 -0800
+Date:   Fri Mar 16 10:41:22 2018 -0700
 
-    refactored virtualized
+    add ++ api for concating arrays
 
-M	core/src/argon/ArgonApp.scala
-M	core/src/argon/core/Defs.scala
-M	core/src/argon/core/cake/ArgonCake.scala
-M	core/src/argon/core/cake/LayerSymbols.scala
-M	core/src/argon/lang/Functions.scala
-M	core/src/argon/lang/direct/ArgonApi.scala
-M	core/src/argon/lang/direct/EqualMacros.scala
-M	core/src/argon/lang/direct/IfThenElseExp.scala
-M	core/src/argon/lang/direct/MetaAnyApi.scala
-M	core/src/argon/lang/direct/typeclasses/OrderExp.scala
-M	core/src/argon/nodes/Array.scala
-M	core/src/argon/util/Report.scala
-M	core/test/argon/test/ArrayTests.scala
-M	core/test/argon/test/AtomicWriteTests.scala
-M	core/test/argon/test/CSETests.scala
-M	core/test/argon/test/FunctionTests.scala
-M	core/test/argon/test/HashMapTests.scala
-M	core/test/argon/test/IfThenElseTest.scala
-M	core/test/argon/test/LambdaTest.scala
-M	core/test/argon/test/MirroringTest.scala
-M	core/test/argon/test/SimpleTests.scala
-M	core/test/argon/test/StructTests.scala
-M	core/test/argon/test/TextVirtualization.scala
-M	core/test/argon/test/VariableTests.scala
-M	forge/src/forge/api.scala
+M	core/src/argon/lang/Array.scala
 ```
 
 Virtualized commit
@@ -211,17 +190,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit ee2b38aa8f6b468905e6eeb3f5d533f8ce0e7b19
+commit 136b3cdbdc1f5e443123cf82049dc2c1a231ecd8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 09:48:02 2018 -0700
+Date:   Fri Mar 16 10:42:30 2018 -0700
 
-    Make training apps easier to pass for regr
+    add tests that test array concat
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-16_09-48-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 9f590 | Argon- 4e354 | Virtualized- 05f6c | Spatial-apps- ee2b3
+Creation Time- 2018-03-16_10-42-45 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- e302f | Argon- 8b516 | Virtualized- 05f6c | Spatial-apps- 136b3
