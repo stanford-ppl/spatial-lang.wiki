@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 35 seconds
+Time elapsed: 20 minutes, 15 seconds
 
 Flags: --sim
 
@@ -85,12 +85,13 @@ Scala.Dense.GDA: **Pass**
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
 Scala.Dense.Gibbs_Ising2D: **Pass**  
-Scala.Dense.HALP: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
-Scala.Dense.LP_SVRG: **Pass**  
+Scala.Dense.LP_SGD: **Pass**  
+Scala.Dense.LP_SVRG: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.MatMult_inner: **Pass**  
 Scala.Dense.MatMult_outer: **Pass**  
 Scala.Dense.MD_Grid: **Pass**  
@@ -103,6 +104,9 @@ Scala.Dense.SGD_minibatch: **Pass**
 Scala.Dense.SGD: **Pass**  
 Scala.Dense.SHA1: **Pass**  
 Scala.Dense.SimpleRowStridedConv: **Pass**  
+Scala.Dense.SingleLayerConv_IRCO: **Pass**  
+Scala.Dense.SingleLayerConv_OIRC: **Pass**  
+Scala.Dense.SingleLayerConv_RCIO: **Pass**  
 Scala.Dense.Sobel: **Pass**  
 Scala.Dense.Sort_Merge: **Pass**  
 Scala.Dense.Sort_Radix: **Pass**  
@@ -133,6 +137,7 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Fixme.HALP_handoff: **Pass**  
 
 
 ***
@@ -150,13 +155,24 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 3ed04253dfcbed2c634cb173fdde1806f9ffa2e7
+commit 84e3d32b90d36f8146180cd5c80687c90b5f36e9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 12 17:53:14 2018 -0700
+Date:   Thu Mar 15 22:45:46 2018 -0700
 
-    add halp to regression
+    lots of new fixes.  Training apps scrubbed, Instrumentation guide added, minor bug with reset routing to magcore fixed, saturation rounding bug fixed where decimal portion was signextended to number of bits in fraction portion, fringecontextzcu missing getargin fixed, treegen fixed for apps with accel wrapped in for loop, gdocs fix where tid + text returned when prepping sheet
 
 M	apps
+A	spatial/core/resources/chiselgen/app-level/scripts/guide.html
+M	spatial/core/resources/chiselgen/app-level/scripts/instrument.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	utilities/gdocs.py
 ```
 
 Argon commit
@@ -207,12 +223,13 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 92cf709e98bd46ba5fde515713f5ab8267920a89
+commit 5d8e4694f643822107da6616b3c618f4572f7510
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 12 17:53:09 2018 -0700
+Date:   Thu Mar 15 22:41:56 2018 -0700
 
-    add HALP
+    tighten up training
 
+M	src/Inference.scala
 M	src/Regression.scala
 M	src/Training.scala
 ```
@@ -221,4 +238,4 @@ M	src/Training.scala
 
 
 
-Creation Time- 2018-03-12_17-53-19 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 3ed04 | Argon- 4e354 | Virtualized- 05f6c | Spatial-apps- 92cf7
+Creation Time- 2018-03-15_22-45-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 84e3d | Argon- 4e354 | Virtualized- 05f6c | Spatial-apps- 5d8e4
