@@ -1,5 +1,5 @@
 
-Time elapsed: 19 minutes, 58 seconds
+Time elapsed: 31 minutes, 28 seconds
 
 Flags: --sim
 
@@ -154,89 +154,38 @@ Scala.Fixme.HALP_handoff: **Pass**
 
 Spatial commit
 ```
-commit 472e1230c0f4b541440d91f64c534f381517fa26
-Merge: c1c287e 4985141
+commit 77d4c4d0b0583e525cc62a0329432af31738a5b1
+Merge: 2680844 2c29107
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 15 22:47:00 2018 -0700
+Date:   Fri Mar 16 11:57:56 2018 -0700
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit 4985141a2404deab1efa0196068205dfdb57d99b
-Merge: dff9618 84e3d32
+commit 2c29107200744076163d256ff0ccc7f4f86d7378
+Merge: c4f3685 6914223
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 15 22:46:23 2018 -0700
+Date:   Fri Mar 16 11:57:15 2018 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 84e3d32b90d36f8146180cd5c80687c90b5f36e9
+commit 691422309de30ac44feb051ba9a7dae06bfd49df
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 15 22:45:46 2018 -0700
+Date:   Fri Mar 16 11:56:34 2018 -0700
 
-    lots of new fixes.  Training apps scrubbed, Instrumentation guide added, minor bug with reset routing to magcore fixed, saturation rounding bug fixed where decimal portion was signextended to number of bits in fraction portion, fringecontextzcu missing getargin fixed, treegen fixed for apps with accel wrapped in for loop, gdocs fix where tid + text returned when prepping sheet
+    fix mistake in ++
 
-M	apps
-A	spatial/core/resources/chiselgen/app-level/scripts/guide.html
-M	spatial/core/resources/chiselgen/app-level/scripts/instrument.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
-M	utilities/gdocs.py
-
-commit 3ed04253dfcbed2c634cb173fdde1806f9ffa2e7
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 12 17:53:14 2018 -0700
-
-    add halp to regression
-
-M	apps
-
-commit 514484d9879ca4c76f179c6f727b06469b6d9e7a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 12 17:52:39 2018 -0700
-
-    update bulidsbt in scala-virt
-
-M	scala-virtualized
+M	argon
 ```
 
 Argon commit
 ```
-commit 4e3540049017fc9a5908e0428e4610ac6016b936
+commit b19da8cf1ac81cd62f33c07711c290306d5e0edb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Mar 6 14:47:33 2018 -0800
+Date:   Fri Mar 16 11:56:26 2018 -0700
 
-    refactored virtualized
+    fix mistake in ++
 
-M	core/src/argon/ArgonApp.scala
-M	core/src/argon/core/Defs.scala
-M	core/src/argon/core/cake/ArgonCake.scala
-M	core/src/argon/core/cake/LayerSymbols.scala
-M	core/src/argon/lang/Functions.scala
-M	core/src/argon/lang/direct/ArgonApi.scala
-M	core/src/argon/lang/direct/EqualMacros.scala
-M	core/src/argon/lang/direct/IfThenElseExp.scala
-M	core/src/argon/lang/direct/MetaAnyApi.scala
-M	core/src/argon/lang/direct/typeclasses/OrderExp.scala
-M	core/src/argon/nodes/Array.scala
-M	core/src/argon/util/Report.scala
-M	core/test/argon/test/ArrayTests.scala
-M	core/test/argon/test/AtomicWriteTests.scala
-M	core/test/argon/test/CSETests.scala
-M	core/test/argon/test/FunctionTests.scala
-M	core/test/argon/test/HashMapTests.scala
-M	core/test/argon/test/IfThenElseTest.scala
-M	core/test/argon/test/LambdaTest.scala
-M	core/test/argon/test/MirroringTest.scala
-M	core/test/argon/test/SimpleTests.scala
-M	core/test/argon/test/StructTests.scala
-M	core/test/argon/test/TextVirtualization.scala
-M	core/test/argon/test/VariableTests.scala
-M	forge/src/forge/api.scala
+M	core/src/argon/lang/Array.scala
 ```
 
 Virtualized commit
@@ -252,19 +201,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 5d8e4694f643822107da6616b3c618f4572f7510
+commit 136b3cdbdc1f5e443123cf82049dc2c1a231ecd8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 15 22:41:56 2018 -0700
+Date:   Fri Mar 16 10:42:30 2018 -0700
 
-    tighten up training
+    add tests that test array concat
 
-M	src/Inference.scala
-M	src/Regression.scala
-M	src/Training.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-15_22-47-06 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 472e1 | Argon- 4e354 | Virtualized- 05f6c | Spatial-apps- 5d8e4
+Creation Time- 2018-03-16_11-58-02 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- pre-master | Spatial- 77d4c | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 136b3
