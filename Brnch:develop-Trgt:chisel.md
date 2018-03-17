@@ -1,5 +1,5 @@
 
-Time elapsed: 52 minutes, 7 seconds
+Time elapsed: 52 minutes, 33 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -85,9 +85,8 @@ Chisel.Dense.GDA: **Pass**
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.HALP: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.HALP_handoff: **Pass**  
+Chisel.Dense.HALP: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
@@ -203,4 +202,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-03-17_08-44-20 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 3822a | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 93787
+Creation Time- 2018-03-17_12-44-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 3822a | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 93787
