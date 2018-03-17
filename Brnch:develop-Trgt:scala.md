@@ -1,5 +1,5 @@
 
-Time elapsed: 24 minutes, 2 seconds
+Time elapsed: 23 minutes, 37 seconds
 
 Flags: --sim
 
@@ -85,8 +85,9 @@ Scala.Dense.GDA: **Pass**
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
 Scala.Dense.Gibbs_Ising2D: **Pass**  
+Scala.Dense.HALP: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.HALP_handoff: **Pass**  
-Scala.Dense.HALP: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
@@ -101,8 +102,7 @@ Scala.Dense.MultiplexedWriteTest: **Pass**
 Scala.Dense.Niter: **Pass**  
 Scala.Dense.NW: **Pass**  
 Scala.Dense.OuterProduct: **Pass**  
-Scala.Dense.SGD_minibatch: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SGD: **Pass**  
 Scala.Dense.SHA1: **Pass**  
 Scala.Dense.SimpleRowStridedConv: **Pass**  
@@ -204,4 +204,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-03-16_23-22-01 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 3822a | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 93787
+Creation Time- 2018-03-17_08-44-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 3822a | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 93787
