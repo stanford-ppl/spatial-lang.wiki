@@ -1,5 +1,5 @@
 
-Time elapsed: 34 minutes, 26 seconds
+Time elapsed: 58 minutes, 43 seconds
 
 Flags: --multifile=4 --synth
 
@@ -46,6 +46,7 @@ Chisel.Unit.Niter: **Pass**
 Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.PageBoundaryTest: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
+Chisel.Unit.PartialTileLoadStore: **Pass**  
 Chisel.Unit.RetimedFifoBranch: **Pass**  
 Chisel.Unit.SequentialWrites: **Pass**  
 Chisel.Unit.SimpleFold: **Pass**  
@@ -88,6 +89,8 @@ Chisel.Dense.JPEG_Decompress: **Pass**
 Chisel.Dense.JPEG_Markers: **Pass**  
 Chisel.Dense.Kmeans: **Pass**  
 Chisel.Dense.KMP: **Pass**  
+Chisel.Dense.LP_SGD: **Pass**  
+Chisel.Dense.LP_SVRG: **Pass**  
 Chisel.Dense.MatMult_inner: **Pass**  
 Chisel.Dense.MatMult_outer: **Pass**  
 Chisel.Dense.MD_Grid: **Pass**  
@@ -100,6 +103,9 @@ Chisel.Dense.SGD_minibatch: **Pass**
 Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
+Chisel.Dense.SingleLayerConv_IRCO: **Pass**  
+Chisel.Dense.SingleLayerConv_OIRC: **Pass**  
+Chisel.Dense.SingleLayerConv_RCIO: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
@@ -129,6 +135,8 @@ Chisel.Sparse.SPMV_ELL: **Pass**
 ### Fixme
 
 Chisel.Fixme.Backprop: **Pass**  
+Chisel.Fixme.HALP_handoff: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 
 
 ***
@@ -146,51 +154,151 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit c48108e901de76f86834f7bb60f936dad7a10ff7
+commit f9ccb0473fba20c3e851e5ccd8b07ba1b44fbf4a
+Merge: 437292e 77d4c4d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 21:55:47 2018 -0800
+Date:   Fri Mar 16 13:44:49 2018 -0700
 
-    auto merge
+    update master
+
+commit 77d4c4d0b0583e525cc62a0329432af31738a5b1
+Merge: 2680844 2c29107
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 16 11:57:56 2018 -0700
+
+    Merge remote-tracking branch 'origin/syncMem' into pre-master
+
+commit 2c29107200744076163d256ff0ccc7f4f86d7378
+Merge: c4f3685 6914223
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 16 11:57:15 2018 -0700
+
+    Merge remote-tracking branch 'origin/develop' into retime
+
+commit 691422309de30ac44feb051ba9a7dae06bfd49df
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 16 11:56:34 2018 -0700
+
+    fix mistake in ++
+
+M	argon
+
+commit 26808448820d0dd3a9441ffa9e265eb38a9d25ba
+Merge: 472e123 c4f3685
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 16 10:44:03 2018 -0700
+
+    Merge remote-tracking branch 'origin/syncMem' into pre-master
+
+commit c4f368527d2523d20d1da0525b6909c9e8f88249
+Merge: 4985141 e302f5e
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 16 10:43:22 2018 -0700
+
+    Merge remote-tracking branch 'origin/develop' into retime
+
+commit e302f5eeaabf93511b55e2d811a8c58d65af5a29
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 16 10:42:41 2018 -0700
+
+    add apps to test array concat
 
 M	apps
+M	argon
+
+commit 9f59039e2eb566ac16a8025cefad66f9d7f337c3
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 16 09:48:15 2018 -0700
+
+    Make training apps easier to pass for reg
+
+M	apps
+
+commit 472e1230c0f4b541440d91f64c534f381517fa26
+Merge: c1c287e 4985141
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Mar 15 22:47:00 2018 -0700
+
+    Merge remote-tracking branch 'origin/syncMem' into pre-master
+
+commit 4985141a2404deab1efa0196068205dfdb57d99b
+Merge: dff9618 84e3d32
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Mar 15 22:46:23 2018 -0700
+
+    Merge remote-tracking branch 'origin/develop' into retime
+
+commit 84e3d32b90d36f8146180cd5c80687c90b5f36e9
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu Mar 15 22:45:46 2018 -0700
+
+    lots of new fixes.  Training apps scrubbed, Instrumentation guide added, minor bug with reset routing to magcore fixed, saturation rounding bug fixed where decimal portion was signextended to number of bits in fraction portion, fringecontextzcu missing getargin fixed, treegen fixed for apps with accel wrapped in for loop, gdocs fix where tid + text returned when prepping sheet
+
+M	apps
+A	spatial/core/resources/chiselgen/app-level/scripts/guide.html
+M	spatial/core/resources/chiselgen/app-level/scripts/instrument.sh
+M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
+M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
+M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
+M	spatial/core/resources/files_list
+M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
+M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	utilities/gdocs.py
+
+commit 3ed04253dfcbed2c634cb173fdde1806f9ffa2e7
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Mar 12 17:53:14 2018 -0700
+
+    add halp to regression
+
+M	apps
+
+commit 514484d9879ca4c76f179c6f727b06469b6d9e7a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Mar 12 17:52:39 2018 -0700
+
+    update bulidsbt in scala-virt
+
+M	scala-virtualized
 ```
 
 Argon commit
 ```
-commit 397a8689cd53c04e006454d759d0785d19da0b19
+commit b19da8cf1ac81cd62f33c07711c290306d5e0edb
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 1 17:14:37 2018 -0800
+Date:   Fri Mar 16 11:56:26 2018 -0700
 
-    fix random float generation
+    fix mistake in ++
 
-M	core/src/argon/codegen/cppgen/CppGenFltPt.scala
-M	core/src/argon/lang/FltPt.scala
+M	core/src/argon/lang/Array.scala
 ```
 
 Virtualized commit
 ```
-commit 1a5adc8e9cd171f1a8c3f1f66dddbc04d89aa51f
-Author: David Koeplinger <dkoeplinger@gmail.com>
-Date:   Fri Jul 21 17:15:08 2017 -0700
+commit 05f6c52d98f892ee732cf8c43cd6c336dabc9bf4
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Mar 12 17:51:44 2018 -0700
 
-    fix mistake in Structs
+    update build.sbt
 
-M	src/org/virtualized/Structs.scala
+M	build.sbt
 ```
 
 Spatial-Apps commit
 ```
-commit f20451fb5b000d616a713873359cd87978181498
+commit 136b3cdbdc1f5e443123cf82049dc2c1a231ecd8
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 2 12:50:23 2018 -0800
+Date:   Fri Mar 16 10:42:30 2018 -0700
 
-    fix typo
+    add tests that test array concat
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-03_09-02-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- master | Spatial- c4810 | Argon- 397a8 | Virtualized- 1a5ad | Spatial-apps- f2045
+Creation Time- 2018-03-16_16-25-33 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- f9ccb | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 136b3
