@@ -1,5 +1,5 @@
 
-Time elapsed: 28 minutes, 24 seconds
+Time elapsed: 35 minutes, 5 seconds
 
 Flags: --sim
 
@@ -87,8 +87,7 @@ Scala.Dense.GEMM_NCubed: **Pass**
 Scala.Dense.Gibbs_Ising2D: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.Kmeans: **Pass**  
 Scala.Dense.KMP: **Pass**  
 Scala.Dense.LP_SGD: **Pass**  
 Scala.Dense.LP_SVRG: **Pass**  
@@ -137,8 +136,7 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.HALP_handoff: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Fixme.HALP_handoff: **Pass**  
 
 
 ***
@@ -209,4 +207,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-03-16_11-57-20 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 2c291 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 136b3
+Creation Time- 2018-03-16_16-25-47 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 2c291 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 136b3
