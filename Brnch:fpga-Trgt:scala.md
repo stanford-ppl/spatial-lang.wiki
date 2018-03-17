@@ -1,5 +1,5 @@
 
-Time elapsed: 21 minutes, 38 seconds
+Time elapsed: 29 minutes, 0 seconds
 
 Flags: --sim
 
@@ -85,6 +85,8 @@ Scala.Dense.GDA: **Pass**
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
 Scala.Dense.Gibbs_Ising2D: **Pass**  
+Scala.Dense.HALP_handoff: **Pass**  
+Scala.Dense.HALP: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
@@ -136,7 +138,6 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.HALP_handoff: **Pass**  
 
 
 ***
@@ -154,13 +155,13 @@ Scala.Fixme.HALP_handoff: **Pass**
 
 Spatial commit
 ```
-commit 691422309de30ac44feb051ba9a7dae06bfd49df
+commit 3822a6d0391417e9cef86091cfd91d712d3f838a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 11:56:34 2018 -0700
+Date:   Fri Mar 16 23:21:39 2018 -0700
 
-    fix mistake in ++
+    add halp, no handoff
 
-M	argon
+M	apps
 ```
 
 Argon commit
@@ -187,12 +188,14 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 136b3cdbdc1f5e443123cf82049dc2c1a231ecd8
+commit 93787ecc406f5965186f384d76021a2fc1ed0b7c
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 10:42:30 2018 -0700
+Date:   Fri Mar 16 23:21:10 2018 -0700
 
-    add tests that test array concat
+    add halp
 
+M	src/Regression.scala
+M	src/Training.scala
 M	src/UnitTests.scala
 ```
 
@@ -200,4 +203,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-03-16_11-56-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 69142 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 136b3
+Creation Time- 2018-03-16_23-21-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 3822a | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 93787
