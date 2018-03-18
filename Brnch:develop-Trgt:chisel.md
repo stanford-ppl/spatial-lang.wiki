@@ -1,5 +1,5 @@
 
-Time elapsed: 52 minutes, 33 seconds
+Time elapsed: 68 minutes, 29 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -23,7 +23,8 @@ Chisel.Unit.CtrlEnable: **Pass**
 Chisel.Unit.DeviceMemcpy: **Pass**  
 Chisel.Unit.DiagBanking: **Pass**  
 Chisel.Unit.DotProductFSM: **Pass**  
-Chisel.Unit.FifoLoadSRAMStore: **Pass**  
+Chisel.Unit.FifoLoadSRAMStore: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
@@ -202,4 +203,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-03-17_12-44-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 3822a | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 93787
+Creation Time- 2018-03-17_16-40-51 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- develop | Spatial- 3822a | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 93787
