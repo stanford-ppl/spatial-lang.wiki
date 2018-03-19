@@ -1,5 +1,5 @@
 
-Time elapsed: 29 minutes, 0 seconds
+Time elapsed: 24 minutes, 51 seconds
 
 Flags: --sim
 
@@ -155,13 +155,15 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 3822a6d0391417e9cef86091cfd91d712d3f838a
+commit 44efd2fc3af7452a9e9c7c302e8995622681e6d3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 23:21:39 2018 -0700
+Date:   Mon Mar 19 09:59:28 2018 -0700
 
-    add halp, no handoff
+    fix so that regression still reports util even if app is too large and make regression add col to sheeeit if necessary
 
 M	apps
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
+M	utilities/gdocs.py
 ```
 
 Argon commit
@@ -188,19 +190,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 93787ecc406f5965186f384d76021a2fc1ed0b7c
+commit ff8f3026619f323ac0b3799cb429e14bd10b990b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 23:21:10 2018 -0700
+Date:   Mon Mar 19 09:58:46 2018 -0700
 
-    add halp
+    make regression not quit if app dosent place successfully
 
 M	src/Regression.scala
-M	src/Training.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-16_23-21-43 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 3822a | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 93787
+Creation Time- 2018-03-19_09-59-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 44efd | Argon- b19da | Virtualized- 05f6c | Spatial-apps- ff8f3
