@@ -1,5 +1,5 @@
 
-Time elapsed: 33 minutes, 52 seconds
+Time elapsed: 23 minutes, 53 seconds
 
 Flags: --sim
 
@@ -101,8 +101,7 @@ Scala.Dense.MultiplexedWriteTest: **Pass**
 Scala.Dense.Niter: **Pass**  
 Scala.Dense.NW: **Pass**  
 Scala.Dense.OuterProduct: **Pass**  
-Scala.Dense.SGD_minibatch: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SGD: **Pass**  
 Scala.Dense.SHA1: **Pass**  
 Scala.Dense.SimpleRowStridedConv: **Pass**  
@@ -156,13 +155,15 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 3822a6d0391417e9cef86091cfd91d712d3f838a
+commit 44efd2fc3af7452a9e9c7c302e8995622681e6d3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 23:21:39 2018 -0700
+Date:   Mon Mar 19 09:59:28 2018 -0700
 
-    add halp, no handoff
+    fix so that regression still reports util even if app is too large and make regression add col to sheeeit if necessary
 
 M	apps
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
+M	utilities/gdocs.py
 ```
 
 Argon commit
@@ -189,19 +190,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 93787ecc406f5965186f384d76021a2fc1ed0b7c
+commit ff8f3026619f323ac0b3799cb429e14bd10b990b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 23:21:10 2018 -0700
+Date:   Mon Mar 19 09:58:46 2018 -0700
 
-    add halp
+    make regression not quit if app dosent place successfully
 
 M	src/Regression.scala
-M	src/Training.scala
-M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-17_16-40-51 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 3822a | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 93787
+Creation Time- 2018-03-19_09-59-52 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 44efd | Argon- b19da | Virtualized- 05f6c | Spatial-apps- ff8f3
