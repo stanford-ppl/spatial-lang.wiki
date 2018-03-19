@@ -1,5 +1,5 @@
 
-Time elapsed: 31 minutes, 39 seconds
+Time elapsed: 25 minutes, 49 seconds
 
 Flags: --sim
 
@@ -85,6 +85,8 @@ Scala.Dense.GDA: **Pass**
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
 Scala.Dense.Gibbs_Ising2D: **Pass**  
+Scala.Dense.HALP_handoff: **Pass**  
+Scala.Dense.HALP: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
@@ -136,7 +138,6 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.HALP_handoff: **Pass**  
 
 
 ***
@@ -154,114 +155,44 @@ Scala.Fixme.HALP_handoff: **Pass**
 
 Spatial commit
 ```
-commit f9ccb0473fba20c3e851e5ccd8b07ba1b44fbf4a
-Merge: 437292e 77d4c4d
+commit a3de41caf541f39ad3d337f66b5a452e149f0c75
+Merge: f9ccb04 ab23115
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 13:44:49 2018 -0700
+Date:   Mon Mar 19 10:01:02 2018 -0700
 
-    update master
+    Merge remote-tracking branch 'origin/pre-master'
 
-commit 77d4c4d0b0583e525cc62a0329432af31738a5b1
-Merge: 2680844 2c29107
+commit ab23115ae0944a62118491d1e14c0172fdeca234
+Merge: 77d4c4d a522c52
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 11:57:56 2018 -0700
+Date:   Mon Mar 19 10:00:42 2018 -0700
 
     Merge remote-tracking branch 'origin/syncMem' into pre-master
 
-commit 2c29107200744076163d256ff0ccc7f4f86d7378
-Merge: c4f3685 6914223
+commit a522c52ddb6584059d71e301ac5bb4b326dd8e2c
+Merge: 2c29107 44efd2f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 11:57:15 2018 -0700
+Date:   Mon Mar 19 10:00:05 2018 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 691422309de30ac44feb051ba9a7dae06bfd49df
+commit 44efd2fc3af7452a9e9c7c302e8995622681e6d3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 11:56:34 2018 -0700
+Date:   Mon Mar 19 09:59:28 2018 -0700
 
-    fix mistake in ++
-
-M	argon
-
-commit 26808448820d0dd3a9441ffa9e265eb38a9d25ba
-Merge: 472e123 c4f3685
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 10:44:03 2018 -0700
-
-    Merge remote-tracking branch 'origin/syncMem' into pre-master
-
-commit c4f368527d2523d20d1da0525b6909c9e8f88249
-Merge: 4985141 e302f5e
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 10:43:22 2018 -0700
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit e302f5eeaabf93511b55e2d811a8c58d65af5a29
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 10:42:41 2018 -0700
-
-    add apps to test array concat
+    fix so that regression still reports util even if app is too large and make regression add col to sheeeit if necessary
 
 M	apps
-M	argon
-
-commit 9f59039e2eb566ac16a8025cefad66f9d7f337c3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 09:48:15 2018 -0700
-
-    Make training apps easier to pass for reg
-
-M	apps
-
-commit 472e1230c0f4b541440d91f64c534f381517fa26
-Merge: c1c287e 4985141
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 15 22:47:00 2018 -0700
-
-    Merge remote-tracking branch 'origin/syncMem' into pre-master
-
-commit 4985141a2404deab1efa0196068205dfdb57d99b
-Merge: dff9618 84e3d32
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 15 22:46:23 2018 -0700
-
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 84e3d32b90d36f8146180cd5c80687c90b5f36e9
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 15 22:45:46 2018 -0700
-
-    lots of new fixes.  Training apps scrubbed, Instrumentation guide added, minor bug with reset routing to magcore fixed, saturation rounding bug fixed where decimal portion was signextended to number of bits in fraction portion, fringecontextzcu missing getargin fixed, treegen fixed for apps with accel wrapped in for loop, gdocs fix where tid + text returned when prepping sheet
-
-M	apps
-A	spatial/core/resources/chiselgen/app-level/scripts/guide.html
-M	spatial/core/resources/chiselgen/app-level/scripts/instrument.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/Fringe.scala
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/fringeZynq/build/bdproject.tcl
-M	spatial/core/resources/chiselgen/template-level/templates/Types.scala
-M	spatial/core/resources/cppgen/fringeZCU/FringeContextZCU.h
-M	spatial/core/resources/files_list
-M	spatial/core/src/spatial/analysis/TreeGenSpatial.scala
-M	spatial/core/src/spatial/codegen/chiselgen/ChiselGenController.scala
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
 M	utilities/gdocs.py
 
-commit 3ed04253dfcbed2c634cb173fdde1806f9ffa2e7
+commit 3822a6d0391417e9cef86091cfd91d712d3f838a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 12 17:53:14 2018 -0700
+Date:   Fri Mar 16 23:21:39 2018 -0700
 
-    add halp to regression
+    add halp, no handoff
 
 M	apps
-
-commit 514484d9879ca4c76f179c6f727b06469b6d9e7a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 12 17:52:39 2018 -0700
-
-    update bulidsbt in scala-virt
-
-M	scala-virtualized
 ```
 
 Argon commit
@@ -288,17 +219,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 136b3cdbdc1f5e443123cf82049dc2c1a231ecd8
+commit ff8f3026619f323ac0b3799cb429e14bd10b990b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 10:42:30 2018 -0700
+Date:   Mon Mar 19 09:58:46 2018 -0700
 
-    add tests that test array concat
+    make regression not quit if app dosent place successfully
 
-M	src/UnitTests.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-16_16-25-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- f9ccb | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 136b3
+Creation Time- 2018-03-19_10-01-07 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- master | Spatial- a3de4 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- ff8f3
