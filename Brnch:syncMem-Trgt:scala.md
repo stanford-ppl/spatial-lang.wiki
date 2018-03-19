@@ -1,5 +1,5 @@
 
-Time elapsed: 24 minutes, 17 seconds
+Time elapsed: 26 minutes, 30 seconds
 
 Flags: --sim
 
@@ -85,6 +85,8 @@ Scala.Dense.GDA: **Pass**
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
 Scala.Dense.Gibbs_Ising2D: **Pass**  
+Scala.Dense.HALP_handoff: **Pass**  
+Scala.Dense.HALP: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
@@ -136,7 +138,6 @@ Scala.Sparse.SPMV_ELL: **Pass**
 
 Scala.Fixme.Backprop: Fail [Validation]  
 ↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
-Scala.Fixme.HALP_handoff: **Pass**  
 
 
 ***
@@ -154,20 +155,30 @@ Scala.Fixme.HALP_handoff: **Pass**
 
 Spatial commit
 ```
-commit 2c29107200744076163d256ff0ccc7f4f86d7378
-Merge: c4f3685 6914223
+commit a522c52ddb6584059d71e301ac5bb4b326dd8e2c
+Merge: 2c29107 44efd2f
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 11:57:15 2018 -0700
+Date:   Mon Mar 19 10:00:05 2018 -0700
 
     Merge remote-tracking branch 'origin/develop' into retime
 
-commit 691422309de30ac44feb051ba9a7dae06bfd49df
+commit 44efd2fc3af7452a9e9c7c302e8995622681e6d3
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 11:56:34 2018 -0700
+Date:   Mon Mar 19 09:59:28 2018 -0700
 
-    fix mistake in ++
+    fix so that regression still reports util even if app is too large and make regression add col to sheeeit if necessary
 
-M	argon
+M	apps
+M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
+M	utilities/gdocs.py
+
+commit 3822a6d0391417e9cef86091cfd91d712d3f838a
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Fri Mar 16 23:21:39 2018 -0700
+
+    add halp, no handoff
+
+M	apps
 ```
 
 Argon commit
@@ -194,17 +205,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 136b3cdbdc1f5e443123cf82049dc2c1a231ecd8
+commit ff8f3026619f323ac0b3799cb429e14bd10b990b
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 10:42:30 2018 -0700
+Date:   Mon Mar 19 09:58:46 2018 -0700
 
-    add tests that test array concat
+    make regression not quit if app dosent place successfully
 
-M	src/UnitTests.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-16_11-57-41 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 2c291 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 136b3
+Creation Time- 2018-03-19_10-00-29 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- a522c | Argon- b19da | Virtualized- 05f6c | Spatial-apps- ff8f3
