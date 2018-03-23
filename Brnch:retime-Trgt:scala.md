@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 44 seconds
+Time elapsed: 15 minutes, 32 seconds
 
 Flags: --sim
 
@@ -85,9 +85,8 @@ Scala.Dense.GDA: **Pass**
 Scala.Dense.GEMM_Blocked: **Pass**  
 Scala.Dense.GEMM_NCubed: **Pass**  
 Scala.Dense.Gibbs_Ising2D: **Pass**  
-Scala.Dense.HALP: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.HALP_handoff: **Pass**  
+Scala.Dense.HALP: **Pass**  
 Scala.Dense.JPEG_Decompress: **Pass**  
 Scala.Dense.JPEG_Markers: **Pass**  
 Scala.Dense.Kmeans: **Pass**  
@@ -156,30 +155,16 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit a522c52ddb6584059d71e301ac5bb4b326dd8e2c
-Merge: 2c29107 44efd2f
+commit 52d6cf3dbbf34508143ef9bfa1d4288c6d964b8a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 19 10:00:05 2018 -0700
+Date:   Fri Mar 23 11:40:00 2018 -0700
 
-    Merge remote-tracking branch 'origin/develop' into retime
-
-commit 44efd2fc3af7452a9e9c7c302e8995622681e6d3
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 19 09:59:28 2018 -0700
-
-    fix so that regression still reports util even if app is too large and make regression add col to sheeeit if necessary
+    clean up GD algs. Fix MAGCore WLAST bugs. Attempted metapipe rewrite
 
 M	apps
 M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	utilities/gdocs.py
-
-commit 3822a6d0391417e9cef86091cfd91d712d3f838a
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 23:21:39 2018 -0700
-
-    add halp, no handoff
-
-M	apps
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
 ```
 
 Argon commit
@@ -206,17 +191,26 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit ff8f3026619f323ac0b3799cb429e14bd10b990b
+commit 27f5c5abbbe976579645e2f3092d16d1a4d50b32
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 19 09:58:46 2018 -0700
+Date:   Fri Mar 23 11:36:12 2018 -0700
 
-    make regression not quit if app dosent place successfully
+    fix GD bugs and switch them to use configs
 
+A	data/training/halp.config
+A	data/training/lp_sgd.config
+A	data/training/lp_svrg.config
+A	data/training/lp_svrg_config.csv
+A	data/training/sgd.config
+A	data/training/svrg.config
+A	data/training/svrg_config.csv
+M	src/Inference.scala
 M	src/Regression.scala
+M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-19_10-00-11 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- a522c | Argon- b19da | Virtualized- 05f6c | Spatial-apps- ff8f3
+Creation Time- 2018-03-23_11-47-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 52d6c | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 27f5c
