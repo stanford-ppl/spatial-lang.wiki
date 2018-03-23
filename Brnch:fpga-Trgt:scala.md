@@ -1,5 +1,5 @@
 
-Time elapsed: 24 minutes, 51 seconds
+Time elapsed: 21 minutes, 4 seconds
 
 Flags: --sim
 
@@ -155,15 +155,16 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 44efd2fc3af7452a9e9c7c302e8995622681e6d3
+commit 52d6cf3dbbf34508143ef9bfa1d4288c6d964b8a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 19 09:59:28 2018 -0700
+Date:   Fri Mar 23 11:40:00 2018 -0700
 
-    fix so that regression still reports util even if app is too large and make regression add col to sheeeit if necessary
+    clean up GD algs. Fix MAGCore WLAST bugs. Attempted metapipe rewrite
 
 M	apps
 M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	utilities/gdocs.py
+M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
+M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
 ```
 
 Argon commit
@@ -190,17 +191,26 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit ff8f3026619f323ac0b3799cb429e14bd10b990b
+commit 27f5c5abbbe976579645e2f3092d16d1a4d50b32
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Mar 19 09:58:46 2018 -0700
+Date:   Fri Mar 23 11:36:12 2018 -0700
 
-    make regression not quit if app dosent place successfully
+    fix GD bugs and switch them to use configs
 
+A	data/training/halp.config
+A	data/training/lp_sgd.config
+A	data/training/lp_svrg.config
+A	data/training/lp_svrg_config.csv
+A	data/training/sgd.config
+A	data/training/svrg.config
+A	data/training/svrg_config.csv
+M	src/Inference.scala
 M	src/Regression.scala
+M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-19_09-59-34 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 44efd | Argon- b19da | Virtualized- 05f6c | Spatial-apps- ff8f3
+Creation Time- 2018-03-23_11-43-14 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 52d6c | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 27f5c
