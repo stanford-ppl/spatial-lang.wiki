@@ -1,5 +1,5 @@
 
-Time elapsed: 37 minutes, 3 seconds
+Time elapsed: 40 minutes, 43 seconds
 
 Flags: --multifile=4 --synth
 
@@ -101,14 +101,14 @@ Chisel.Dense.MultiplexedWriteTest: **Pass**
 Chisel.Dense.Niter: **Pass**  
 Chisel.Dense.NW: **Pass**  
 Chisel.Dense.OuterProduct: **Pass**  
-Chisel.Dense.SGD: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.SGD_minibatch: **Pass**  
+Chisel.Dense.SGD: **Pass**  
 Chisel.Dense.SHA1: **Pass**  
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.SingleLayerConv_IRCO: **Pass**  
 Chisel.Dense.SingleLayerConv_OIRC: **Pass**  
-Chisel.Dense.SingleLayerConv_RCIO: **Pass**  
+Chisel.Dense.SingleLayerConv_RCIO: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
@@ -155,16 +155,13 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 52d6cf3dbbf34508143ef9bfa1d4288c6d964b8a
+commit 4bfa60de3e2acfaebf82267080d41a31d2b3431a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 23 11:40:00 2018 -0700
+Date:   Sat Mar 24 09:55:55 2018 -0700
 
-    clean up GD algs. Fix MAGCore WLAST bugs. Attempted metapipe rewrite
+    fix bug in sgd config
 
 M	apps
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
 ```
 
 Argon commit
@@ -191,26 +188,18 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 27f5c5abbbe976579645e2f3092d16d1a4d50b32
+commit 195f91ae204669cb6eef120b4445853f50a7ae75
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 23 11:36:12 2018 -0700
+Date:   Sat Mar 24 09:55:41 2018 -0700
 
-    fix GD bugs and switch them to use configs
+    fix bug in sgd.config
 
-A	data/training/halp.config
-A	data/training/lp_sgd.config
-A	data/training/lp_svrg.config
-A	data/training/lp_svrg_config.csv
-A	data/training/sgd.config
-A	data/training/svrg.config
-A	data/training/svrg_config.csv
+M	data/training/sgd.config
 M	src/Inference.scala
-M	src/Regression.scala
-M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-23_11-43-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 52d6c | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 27f5c
+Creation Time- 2018-03-24_09-56-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 4bfa6 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 195f9
