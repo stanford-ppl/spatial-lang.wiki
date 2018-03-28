@@ -1,7 +1,6 @@
 
-Time elapsed: 22 minutes, 20 seconds
+Time elapsed: 6 minutes, 38 seconds
 
-Flags: --sim
 
 Results
 -------
@@ -10,134 +9,15 @@ Results
 
 ### Unit
 
-Scala.Unit.ArbitraryLambda: **Pass**  
-Scala.Unit.BasicCondFSM: **Pass**  
-Scala.Unit.BasicFSM: **Pass**  
-Scala.Unit.BlockReduce1D: **Pass**  
-Scala.Unit.BlockReduce2D: **Pass**  
-Scala.Unit.Breakpoint: **Pass**  
-Scala.Unit.BubbledWriteTest: **Pass**  
-Scala.Unit.ChangingCtrMax: **Pass**  
-Scala.Unit.CompactingFifo: **Pass**  
-Scala.Unit.CtrlEnable: **Pass**  
-Scala.Unit.DeviceMemcpy: **Pass**  
-Scala.Unit.DiagBanking: **Pass**  
-Scala.Unit.DotProductFSM: **Pass**  
-Scala.Unit.FifoLoadSRAMStore: **Pass**  
-Scala.Unit.FifoLoadStore: **Pass**  
-Scala.Unit.FifoPushPop: **Pass**  
-Scala.Unit.FifoStackFSM: **Pass**  
-Scala.Unit.FixPtInOutArg: **Pass**  
-Scala.Unit.FixPtMem: **Pass**  
-Scala.Unit.FloatBasics: **Pass**  
-Scala.Unit.HugeTileLoadStore: **Pass**  
-Scala.Unit.IndirectLoad: **Pass**  
-Scala.Unit.InOutArg: **Pass**  
-Scala.Unit.LaneMaskPar: **Pass**  
-Scala.Unit.LittleTypeTest: **Pass**  
-Scala.Unit.LUTTest: **Pass**  
-Scala.Unit.MaskedWrite: **Pass**  
-Scala.Unit.Memcpy2D: **Pass**  
-Scala.Unit.MemTest1D: **Pass**  
-Scala.Unit.MemTest2D: **Pass**  
-Scala.Unit.MixedIOTest: **Pass**  
-Scala.Unit.MultiWriteBuffer: **Pass**  
-Scala.Unit.Niter: **Pass**  
-Scala.Unit.OHM: **Pass**  
-Scala.Unit.PageBoundaryTest: **Pass**  
-Scala.Unit.ParFifoLoad: **Pass**  
-Scala.Unit.PartialTileLoadStore: **Pass**  
-Scala.Unit.RetimedFifoBranch: **Pass**  
-Scala.Unit.SequentialWrites: **Pass**  
-Scala.Unit.SimpleFold: **Pass**  
-Scala.Unit.SimpleMemReduce: **Pass**  
-Scala.Unit.SimpleReduce: **Pass**  
-Scala.Unit.SimpleSequential: **Pass**  
-Scala.Unit.SimpleTileLoadStore: **Pass**  
-Scala.Unit.SmallTensorLoad: **Pass**  
-Scala.Unit.SpecialMath: **Pass**  
-Scala.Unit.SSV1D: **Pass**  
-Scala.Unit.SSV2D: **Pass**  
-Scala.Unit.StackLoadStore: **Pass**  
-Scala.Unit.StridedLoad: **Pass**  
-Scala.Unit.Tensor3D: **Pass**  
-Scala.Unit.Tensor4D: **Pass**  
-Scala.Unit.Tensor5D: **Pass**  
-Scala.Unit.UnalignedFifoLoad: **Pass**  
-Scala.Unit.UnalignedLd: **Pass**  
-Scala.Unit.UnalignedTileLoadStore: **Pass**  
-Scala.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
-Scala.Dense.AES: **Pass**  
-Scala.Dense.BlockReduce1D: **Pass**  
-Scala.Dense.BTC: **Pass**  
-Scala.Dense.Convolution_FPGA: **Pass**  
-Scala.Dense.Differentiator: **Pass**  
-Scala.Dense.DotProduct: **Pass**  
-Scala.Dense.EdgeDetector: **Pass**  
-Scala.Dense.FFT_Strided: **Pass**  
-Scala.Dense.FFT_Transpose: **Pass**  
-Scala.Dense.FixPtMem: **Pass**  
-Scala.Dense.FloatBasics: **Pass**  
-Scala.Dense.GDA: **Pass**  
-Scala.Dense.GEMM_Blocked: **Pass**  
-Scala.Dense.GEMM_NCubed: **Pass**  
-Scala.Dense.Gibbs_Ising2D: **Pass**  
-Scala.Dense.HALP_handoff: **Pass**  
-Scala.Dense.HALP: **Pass**  
-Scala.Dense.JPEG_Decompress: **Pass**  
-Scala.Dense.JPEG_Markers: **Pass**  
-Scala.Dense.Kmeans: **Pass**  
-Scala.Dense.KMP: **Pass**  
-Scala.Dense.LP_SGD: **Pass**  
-Scala.Dense.LP_SVRG: **Pass**  
-Scala.Dense.MatMult_inner: **Pass**  
-Scala.Dense.MatMult_outer: **Pass**  
-Scala.Dense.MD_Grid: **Pass**  
-Scala.Dense.MD_KNN: **Pass**  
-Scala.Dense.MultiplexedWriteTest: **Pass**  
-Scala.Dense.Niter: **Pass**  
-Scala.Dense.NW: **Pass**  
-Scala.Dense.OuterProduct: **Pass**  
-Scala.Dense.SGD_minibatch: **Pass**  
-Scala.Dense.SGD: **Pass**  
-Scala.Dense.SHA1: **Pass**  
-Scala.Dense.SimpleRowStridedConv: **Pass**  
-Scala.Dense.SingleLayerConv_IRCO: **Pass**  
-Scala.Dense.SingleLayerConv_OIRC: **Pass**  
-Scala.Dense.SingleLayerConv_RCIO: **Pass**  
-Scala.Dense.Sobel: **Pass**  
-Scala.Dense.Sort_Merge: **Pass**  
-Scala.Dense.Sort_Radix: **Pass**  
-Scala.Dense.Stencil2D: **Pass**  
-Scala.Dense.Stencil3D: **Pass**  
-Scala.Dense.SVRG: **Pass**  
-Scala.Dense.SW: **Pass**  
-Scala.Dense.SYRK_col: **Pass**  
-Scala.Dense.Tensor3D: **Pass**  
-Scala.Dense.Tensor4D: **Pass**  
-Scala.Dense.Tensor5D: **Pass**  
-Scala.Dense.TPCHQ6: **Pass**  
-Scala.Dense.TRSM: **Pass**  
-Scala.Dense.Viterbi: **Pass**  
 
 ### Sparse
 
-Scala.Sparse.BFS_Bulk: **Pass**  
-Scala.Sparse.BFS_Queue: **Pass**  
-Scala.Sparse.GatherStore: **Pass**  
-Scala.Sparse.PageRank_Bulk: **Pass**  
-Scala.Sparse.PageRank: **Pass**  
-Scala.Sparse.ScatterGather: **Pass**  
-Scala.Sparse.SPMV_CRS: **Pass**  
-Scala.Sparse.SPMV_ELL: **Pass**  
 
 ### Fixme
 
-Scala.Fixme.Backprop: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 
 
 ***
@@ -155,13 +35,14 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 4bfa60de3e2acfaebf82267080d41a31d2b3431a
+commit 5a754df39537f97d6cff0fef8f8c4141f0d7b0be
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 24 09:55:55 2018 -0700
+Date:   Wed Mar 28 12:55:05 2018 -0700
 
-    fix bug in sgd config
+    make f1 script executable, fix rcio
 
 M	apps
+M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
@@ -188,13 +69,12 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 195f91ae204669cb6eef120b4445853f50a7ae75
+commit e29d1ab53ac90a0c1bbcff00b3c7b72e83454d77
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 24 09:55:41 2018 -0700
+Date:   Wed Mar 28 12:54:46 2018 -0700
 
-    fix bug in sgd.config
+    tweaks to RCIO
 
-M	data/training/sgd.config
 M	src/Inference.scala
 ```
 
@@ -202,4 +82,4 @@ M	src/Inference.scala
 
 
 
-Creation Time- 2018-03-24_09-56-00 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 4bfa6 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 195f9
+Creation Time- 2018-03-28_12-55-10 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 5a754 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- e29d1
