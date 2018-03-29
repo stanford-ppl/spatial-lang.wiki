@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 32 seconds
+Time elapsed: 15 minutes, 18 seconds
 
 Flags: --sim
 
@@ -155,16 +155,14 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 52d6cf3dbbf34508143ef9bfa1d4288c6d964b8a
+commit 7123530f4ae2677069c9a24867f0d9ed9c7c6736
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 23 11:40:00 2018 -0700
+Date:   Thu Mar 29 10:33:17 2018 -0700
 
-    clean up GD algs. Fix MAGCore WLAST bugs. Attempted metapipe rewrite
+    fix rcio and fix makefile quoting for aws
 
 M	apps
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
+M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
@@ -191,26 +189,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 27f5c5abbbe976579645e2f3092d16d1a4d50b32
+commit 3fbeb75891705a879e01eba301cc7cbd6702b63d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 23 11:36:12 2018 -0700
+Date:   Thu Mar 29 10:32:55 2018 -0700
 
-    fix GD bugs and switch them to use configs
+    chaneg args to convs so that RCIO passes with par on
 
-A	data/training/halp.config
-A	data/training/lp_sgd.config
-A	data/training/lp_svrg.config
-A	data/training/lp_svrg_config.csv
-A	data/training/sgd.config
-A	data/training/svrg.config
-A	data/training/svrg_config.csv
-M	src/Inference.scala
 M	src/Regression.scala
-M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-23_11-47-18 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 52d6c | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 27f5c
+Creation Time- 2018-03-29_12-06-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 71235 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 3fbeb
