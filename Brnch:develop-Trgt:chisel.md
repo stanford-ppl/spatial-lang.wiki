@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 56 seconds
+Time elapsed: 54 minutes, 43 seconds
 
 Flags: --tightCtrl --multifile=4 --synth
 
@@ -85,8 +85,7 @@ Chisel.Dense.GDA: **Pass**
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.HALP_handoff: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.HALP_handoff: **Pass**  
 Chisel.Dense.HALP: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
@@ -108,11 +107,9 @@ Chisel.Dense.SHA1: **Pass**
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.SingleLayerConv_IRCO: **Pass**  
 Chisel.Dense.SingleLayerConv_OIRC: **Pass**  
-Chisel.Dense.SingleLayerConv_RCIO: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.SingleLayerConv_RCIO: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
-Chisel.Dense.Sort_Merge: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
 Chisel.Dense.Stencil2D: **Pass**  
 Chisel.Dense.Stencil3D: **Pass**  
@@ -157,13 +154,14 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 4cfb94e19162395e0f988bd1a7f64d8b673bdf7d
+commit 7123530f4ae2677069c9a24867f0d9ed9c7c6736
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 28 13:25:59 2018 -0700
+Date:   Thu Mar 29 10:33:17 2018 -0700
 
-    fix inference typo
+    fix rcio and fix makefile quoting for aws
 
 M	apps
+M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
@@ -190,17 +188,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit aac2bc021c413db318037b21508fc3bb98aaca31
+commit 3fbeb75891705a879e01eba301cc7cbd6702b63d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Wed Mar 28 13:07:38 2018 -0700
+Date:   Thu Mar 29 10:32:55 2018 -0700
 
-    fix infderence
+    chaneg args to convs so that RCIO passes with par on
 
-M	src/Inference.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-28_13-26-14 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 4cfb9 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- aac2b
+Creation Time- 2018-03-29_10-33-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- develop | Spatial- 71235 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 3fbeb
