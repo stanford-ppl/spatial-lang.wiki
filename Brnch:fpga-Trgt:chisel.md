@@ -1,5 +1,5 @@
 
-Time elapsed: 40 minutes, 43 seconds
+Time elapsed: 56 minutes, 14 seconds
 
 Flags: --multifile=4 --synth
 
@@ -107,8 +107,7 @@ Chisel.Dense.SHA1: **Pass**
 Chisel.Dense.SimpleRowStridedConv: **Pass**  
 Chisel.Dense.SingleLayerConv_IRCO: **Pass**  
 Chisel.Dense.SingleLayerConv_OIRC: **Pass**  
-Chisel.Dense.SingleLayerConv_RCIO: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Chisel.Dense.SingleLayerConv_RCIO: **Pass**  
 Chisel.Dense.Sobel: **Pass**  
 Chisel.Dense.Sort_Merge: **Pass**  
 Chisel.Dense.Sort_Radix: **Pass**  
@@ -155,13 +154,14 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 4bfa60de3e2acfaebf82267080d41a31d2b3431a
+commit 7123530f4ae2677069c9a24867f0d9ed9c7c6736
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 24 09:55:55 2018 -0700
+Date:   Thu Mar 29 10:33:17 2018 -0700
 
-    fix bug in sgd config
+    fix rcio and fix makefile quoting for aws
 
 M	apps
+M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
@@ -188,18 +188,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 195f91ae204669cb6eef120b4445853f50a7ae75
+commit 3fbeb75891705a879e01eba301cc7cbd6702b63d
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Sat Mar 24 09:55:41 2018 -0700
+Date:   Thu Mar 29 10:32:55 2018 -0700
 
-    fix bug in sgd.config
+    chaneg args to convs so that RCIO passes with par on
 
-M	data/training/sgd.config
-M	src/Inference.scala
+M	src/Regression.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-24_09-56-00 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 4bfa6 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 195f9
+Creation Time- 2018-03-29_10-33-22 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- 71235 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 3fbeb
