@@ -1,5 +1,5 @@
 
-Time elapsed: 60 minutes, 45 seconds
+Time elapsed: 44 minutes, 4 seconds
 
 Flags: --retiming --tightCtrl --multifile=4 --synth
 
@@ -154,14 +154,20 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 7123530f4ae2677069c9a24867f0d9ed9c7c6736
+commit b7dcf10e74ec83da901371afcfcc5e53c92cd069
+Merge: 6b5a110 a33f38a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 29 10:33:17 2018 -0700
+Date:   Tue Apr 17 10:11:11 2018 -0700
 
-    fix rcio and fix makefile quoting for aws
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit a33f38a27bfcb671eb0f446ea523e7b84bfc6d73
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Apr 17 10:10:51 2018 -0700
+
+    update apps
 
 M	apps
-M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
@@ -188,17 +194,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 3fbeb75891705a879e01eba301cc7cbd6702b63d
+commit 231a880847ea673fd649d13ad76a3f66728b01fc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 29 10:32:55 2018 -0700
+Date:   Thu Apr 12 15:11:35 2018 -0700
 
-    chaneg args to convs so that RCIO passes with par on
+    test wlast signal in STLS
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-29_12-06-23 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 71235 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 3fbeb
+Creation Time- 2018-04-17_10-11-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- b7dcf | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
