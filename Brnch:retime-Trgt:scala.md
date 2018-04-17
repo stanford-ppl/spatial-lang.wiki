@@ -1,5 +1,5 @@
 
-Time elapsed: 15 minutes, 18 seconds
+Time elapsed: 20 minutes, 48 seconds
 
 Flags: --sim
 
@@ -155,14 +155,20 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 7123530f4ae2677069c9a24867f0d9ed9c7c6736
+commit 17694d8c4ccdf4d3f06b11269232c3a917053d8b
+Merge: b7dcf10 acb4805
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 29 10:33:17 2018 -0700
+Date:   Tue Apr 17 13:35:11 2018 -0700
 
-    fix rcio and fix makefile quoting for aws
+    Merge remote-tracking branch 'origin/fpga' into develop
 
-M	apps
-M	spatial/core/resources/chiselgen/app-level/Makefile
+commit acb48056f34f48b8975afb660815baf56b64ec35
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Apr 17 13:34:48 2018 -0700
+
+    fix struct type drams
+
+M	spatial/core/src/spatial/codegen/cppgen/CppGenSRAM.scala
 ```
 
 Argon commit
@@ -189,17 +195,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 3fbeb75891705a879e01eba301cc7cbd6702b63d
+commit 231a880847ea673fd649d13ad76a3f66728b01fc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 29 10:32:55 2018 -0700
+Date:   Thu Apr 12 15:11:35 2018 -0700
 
-    chaneg args to convs so that RCIO passes with par on
+    test wlast signal in STLS
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-29_12-06-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 71235 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 3fbeb
+Creation Time- 2018-04-17_15-43-39 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 17694 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
