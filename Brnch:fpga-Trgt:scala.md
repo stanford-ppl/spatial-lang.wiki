@@ -1,5 +1,5 @@
 
-Time elapsed: 27 minutes, 41 seconds
+Time elapsed: 20 minutes, 47 seconds
 
 Flags: --sim
 
@@ -66,7 +66,9 @@ Scala.Unit.Tensor5D: **Pass**
 Scala.Unit.UnalignedFifoLoad: **Pass**  
 Scala.Unit.UnalignedLd: **Pass**  
 Scala.Unit.UnalignedTileLoadStore: **Pass**  
-Scala.Unit.UniqueParallelLoad: **Pass**  
+Scala.Unit.UniqueParallelLoad: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-fpga.2018-04-17_10-10-58.scala.all/spatial-lang/logs/Scala/Unit/UniqueParallelLoad/make.log  
 
 ### Dense
 
@@ -101,7 +103,8 @@ Scala.Dense.MultiplexedWriteTest: **Pass**
 Scala.Dense.Niter: **Pass**  
 Scala.Dense.NW: **Pass**  
 Scala.Dense.OuterProduct: **Pass**  
-Scala.Dense.SGD_minibatch: **Pass**  
+Scala.Dense.SGD_minibatch: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Scala.Dense.SGD: **Pass**  
 Scala.Dense.SHA1: **Pass**  
 Scala.Dense.SimpleRowStridedConv: **Pass**  
@@ -155,14 +158,13 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 7123530f4ae2677069c9a24867f0d9ed9c7c6736
+commit a33f38a27bfcb671eb0f446ea523e7b84bfc6d73
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 29 10:33:17 2018 -0700
+Date:   Tue Apr 17 10:10:51 2018 -0700
 
-    fix rcio and fix makefile quoting for aws
+    update apps
 
 M	apps
-M	spatial/core/resources/chiselgen/app-level/Makefile
 ```
 
 Argon commit
@@ -189,17 +191,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 3fbeb75891705a879e01eba301cc7cbd6702b63d
+commit 231a880847ea673fd649d13ad76a3f66728b01fc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Mar 29 10:32:55 2018 -0700
+Date:   Thu Apr 12 15:11:35 2018 -0700
 
-    chaneg args to convs so that RCIO passes with par on
+    test wlast signal in STLS
 
-M	src/Regression.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-29_10-33-22 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- 71235 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 3fbeb
+Creation Time- 2018-04-17_10-10-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- a33f3 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
