@@ -1,5 +1,5 @@
 
-Time elapsed: 44 minutes, 4 seconds
+Time elapsed: 43 minutes, 49 seconds
 
 Flags: --retiming --tightCtrl --multifile=4 --synth
 
@@ -27,21 +27,29 @@ Chisel.Unit.FifoLoadSRAMStore: **Pass**
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: **Pass**  
-Chisel.Unit.FixPtMem: **Pass**  
+Chisel.Unit.FixPtInOutArg: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-04-17_15-43-39.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtInOutArg/make.log  
+Chisel.Unit.FixPtMem: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-04-17_15-43-39.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtMem/make.log  
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.HugeTileLoadStore: **Pass**  
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LittleTypeTest: **Pass**  
+Chisel.Unit.LittleTypeTest: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-04-17_15-43-39.chisel.all/spatial-lang/logs/Chisel/Unit/LittleTypeTest/make.log  
 Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
 Chisel.Unit.MixedIOTest: **Pass**  
-Chisel.Unit.MultiWriteBuffer: **Pass**  
+Chisel.Unit.MultiWriteBuffer: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-04-17_15-43-39.chisel.all/spatial-lang/logs/Chisel/Unit/MultiWriteBuffer/make.log  
 Chisel.Unit.Niter: **Pass**  
 Chisel.Unit.OHM: **Pass**  
 Chisel.Unit.PageBoundaryTest: **Pass**  
@@ -55,7 +63,9 @@ Chisel.Unit.SimpleReduce: **Pass**
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SmallTensorLoad: **Pass**  
-Chisel.Unit.SpecialMath: **Pass**  
+Chisel.Unit.SpecialMath: Fail [Execution]  
+↳&nbsp;&nbsp;Cause: Non-zero exit code  
+↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-04-17_15-43-39.chisel.all/spatial-lang/logs/Chisel/Unit/SpecialMath/make.log  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
@@ -154,20 +164,20 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit b7dcf10e74ec83da901371afcfcc5e53c92cd069
-Merge: 6b5a110 a33f38a
+commit 17694d8c4ccdf4d3f06b11269232c3a917053d8b
+Merge: b7dcf10 acb4805
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 17 10:11:11 2018 -0700
+Date:   Tue Apr 17 13:35:11 2018 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a33f38a27bfcb671eb0f446ea523e7b84bfc6d73
+commit acb48056f34f48b8975afb660815baf56b64ec35
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 17 10:10:51 2018 -0700
+Date:   Tue Apr 17 13:34:48 2018 -0700
 
-    update apps
+    fix struct type drams
 
-M	apps
+M	spatial/core/src/spatial/codegen/cppgen/CppGenSRAM.scala
 ```
 
 Argon commit
@@ -207,4 +217,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-04-17_10-11-43 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- b7dcf | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
+Creation Time- 2018-04-17_15-43-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 17694 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
