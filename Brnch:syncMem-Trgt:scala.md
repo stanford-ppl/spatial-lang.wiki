@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 37 seconds
+Time elapsed: 20 minutes, 8 seconds
 
 Flags: --sim
 
@@ -155,16 +155,20 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 52d6cf3dbbf34508143ef9bfa1d4288c6d964b8a
+commit b7dcf10e74ec83da901371afcfcc5e53c92cd069
+Merge: 6b5a110 a33f38a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 23 11:40:00 2018 -0700
+Date:   Tue Apr 17 10:11:11 2018 -0700
 
-    clean up GD algs. Fix MAGCore WLAST bugs. Attempted metapipe rewrite
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit a33f38a27bfcb671eb0f446ea523e7b84bfc6d73
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Tue Apr 17 10:10:51 2018 -0700
+
+    update apps
 
 M	apps
-M	spatial/core/resources/chiselgen/app-level/scripts/scrape.sh
-M	spatial/core/resources/chiselgen/template-level/fringeHW/MAGCore.scala
-M	spatial/core/resources/chiselgen/template-level/templates/Metapipe.scala
 ```
 
 Argon commit
@@ -191,26 +195,17 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 27f5c5abbbe976579645e2f3092d16d1a4d50b32
+commit 231a880847ea673fd649d13ad76a3f66728b01fc
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 23 11:36:12 2018 -0700
+Date:   Thu Apr 12 15:11:35 2018 -0700
 
-    fix GD bugs and switch them to use configs
+    test wlast signal in STLS
 
-A	data/training/halp.config
-A	data/training/lp_sgd.config
-A	data/training/lp_svrg.config
-A	data/training/lp_svrg_config.csv
-A	data/training/sgd.config
-A	data/training/svrg.config
-A	data/training/svrg_config.csv
-M	src/Inference.scala
-M	src/Regression.scala
-M	src/Training.scala
+M	src/UnitTests.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-03-23_11-49-23 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 52d6c | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 27f5c
+Creation Time- 2018-04-17_10-12-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- b7dcf | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
