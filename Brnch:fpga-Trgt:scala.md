@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 47 seconds
+Time elapsed: 21 minutes, 6 seconds
 
 Flags: --sim
 
@@ -66,9 +66,7 @@ Scala.Unit.Tensor5D: **Pass**
 Scala.Unit.UnalignedFifoLoad: **Pass**  
 Scala.Unit.UnalignedLd: **Pass**  
 Scala.Unit.UnalignedTileLoadStore: **Pass**  
-Scala.Unit.UniqueParallelLoad: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /home/mattfel/regression/testdir-fpga.2018-04-17_10-10-58.scala.all/spatial-lang/logs/Scala/Unit/UniqueParallelLoad/make.log  
+Scala.Unit.UniqueParallelLoad: **Pass**  
 
 ### Dense
 
@@ -103,8 +101,7 @@ Scala.Dense.MultiplexedWriteTest: **Pass**
 Scala.Dense.Niter: **Pass**  
 Scala.Dense.NW: **Pass**  
 Scala.Dense.OuterProduct: **Pass**  
-Scala.Dense.SGD_minibatch: Fail [Validation]  
-↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
+Scala.Dense.SGD_minibatch: **Pass**  
 Scala.Dense.SGD: **Pass**  
 Scala.Dense.SHA1: **Pass**  
 Scala.Dense.SimpleRowStridedConv: **Pass**  
@@ -158,13 +155,13 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit a33f38a27bfcb671eb0f446ea523e7b84bfc6d73
+commit acb48056f34f48b8975afb660815baf56b64ec35
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 17 10:10:51 2018 -0700
+Date:   Tue Apr 17 13:34:48 2018 -0700
 
-    update apps
+    fix struct type drams
 
-M	apps
+M	spatial/core/src/spatial/codegen/cppgen/CppGenSRAM.scala
 ```
 
 Argon commit
@@ -204,4 +201,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-04-17_10-10-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- a33f3 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
+Creation Time- 2018-04-17_13-34-58 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- fpga | Spatial- acb48 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
