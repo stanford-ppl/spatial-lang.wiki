@@ -1,5 +1,5 @@
 
-Time elapsed: 35 minutes, 24 seconds
+Time elapsed: 36 minutes, 1 seconds
 
 Flags: --multifile=4 --synth
 
@@ -154,13 +154,13 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit a33f38a27bfcb671eb0f446ea523e7b84bfc6d73
+commit acb48056f34f48b8975afb660815baf56b64ec35
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 17 10:10:51 2018 -0700
+Date:   Tue Apr 17 13:34:48 2018 -0700
 
-    update apps
+    fix struct type drams
 
-M	apps
+M	spatial/core/src/spatial/codegen/cppgen/CppGenSRAM.scala
 ```
 
 Argon commit
@@ -200,4 +200,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-04-17_10-10-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- a33f3 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
+Creation Time- 2018-04-17_13-34-58 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- fpga | Spatial- acb48 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
