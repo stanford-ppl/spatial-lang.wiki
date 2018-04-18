@@ -1,5 +1,5 @@
 
-Time elapsed: 58 minutes, 16 seconds
+Time elapsed: 65 minutes, 15 seconds
 
 Flags: --syncMem --multifile=4 --synth
 
@@ -85,8 +85,7 @@ Chisel.Dense.GDA: **Pass**
 Chisel.Dense.GEMM_Blocked: **Pass**  
 Chisel.Dense.GEMM_NCubed: **Pass**  
 Chisel.Dense.Gibbs_Ising2D: **Pass**  
-Chisel.Dense.HALP_handoff: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Execution timed out after 2000 seconds  
+Chisel.Dense.HALP_handoff: **Pass**  
 Chisel.Dense.HALP: **Pass**  
 Chisel.Dense.JPEG_Decompress: **Pass**  
 Chisel.Dense.JPEG_Markers: **Pass**  
@@ -155,20 +154,20 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit b7dcf10e74ec83da901371afcfcc5e53c92cd069
-Merge: 6b5a110 a33f38a
+commit 17694d8c4ccdf4d3f06b11269232c3a917053d8b
+Merge: b7dcf10 acb4805
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 17 10:11:11 2018 -0700
+Date:   Tue Apr 17 13:35:11 2018 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit a33f38a27bfcb671eb0f446ea523e7b84bfc6d73
+commit acb48056f34f48b8975afb660815baf56b64ec35
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 17 10:10:51 2018 -0700
+Date:   Tue Apr 17 13:34:48 2018 -0700
 
-    update apps
+    fix struct type drams
 
-M	apps
+M	spatial/core/src/spatial/codegen/cppgen/CppGenSRAM.scala
 ```
 
 Argon commit
@@ -208,4 +207,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-04-17_10-12-04 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- b7dcf | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
+Creation Time- 2018-04-17_15-43-59 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- syncMem | Spatial- 17694 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
