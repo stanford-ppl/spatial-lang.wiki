@@ -1,5 +1,5 @@
 
-Time elapsed: 43 minutes, 49 seconds
+Time elapsed: 42 minutes, 17 seconds
 
 Flags: --retiming --tightCtrl --multifile=4 --synth
 
@@ -27,31 +27,24 @@ Chisel.Unit.FifoLoadSRAMStore: **Pass**
 Chisel.Unit.FifoLoadStore: **Pass**  
 Chisel.Unit.FifoPushPop: **Pass**  
 Chisel.Unit.FifoStackFSM: **Pass**  
-Chisel.Unit.FixPtInOutArg: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-04-17_15-43-39.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtInOutArg/make.log  
-Chisel.Unit.FixPtMem: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-04-17_15-43-39.chisel.all/spatial-lang/logs/Chisel/Unit/FixPtMem/make.log  
+Chisel.Unit.FixPtInOutArg: **Pass**  
+Chisel.Unit.FixPtMem: **Pass**  
 Chisel.Unit.FloatBasics: **Pass**  
 Chisel.Unit.HugeTileLoadStore: **Pass**  
 Chisel.Unit.IndirectLoad: **Pass**  
 Chisel.Unit.InOutArg: **Pass**  
 Chisel.Unit.LaneMaskPar: **Pass**  
-Chisel.Unit.LittleTypeTest: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-04-17_15-43-39.chisel.all/spatial-lang/logs/Chisel/Unit/LittleTypeTest/make.log  
+Chisel.Unit.LittleTypeTest: **Pass**  
 Chisel.Unit.LUTTest: **Pass**  
 Chisel.Unit.MaskedWrite: **Pass**  
 Chisel.Unit.Memcpy2D: **Pass**  
 Chisel.Unit.MemTest1D: **Pass**  
 Chisel.Unit.MemTest2D: **Pass**  
 Chisel.Unit.MixedIOTest: **Pass**  
-Chisel.Unit.MultiWriteBuffer: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-04-17_15-43-39.chisel.all/spatial-lang/logs/Chisel/Unit/MultiWriteBuffer/make.log  
+Chisel.Unit.MultiWriteBuffer: **Pass**  
 Chisel.Unit.Niter: **Pass**  
-Chisel.Unit.OHM: **Pass**  
+Chisel.Unit.OHM: Fail [Validation]  
+↳&nbsp;&nbsp;Cause: Application reported that it did not pass validation.  
 Chisel.Unit.PageBoundaryTest: **Pass**  
 Chisel.Unit.ParFifoLoad: **Pass**  
 Chisel.Unit.PartialTileLoadStore: **Pass**  
@@ -63,9 +56,7 @@ Chisel.Unit.SimpleReduce: **Pass**
 Chisel.Unit.SimpleSequential: **Pass**  
 Chisel.Unit.SimpleTileLoadStore: **Pass**  
 Chisel.Unit.SmallTensorLoad: **Pass**  
-Chisel.Unit.SpecialMath: Fail [Execution]  
-↳&nbsp;&nbsp;Cause: Non-zero exit code  
-↳&nbsp;&nbsp;&nbsp;&nbsp;See /local/ssd/home/mattfel/regression/testdir-retime.2018-04-17_15-43-39.chisel.all/spatial-lang/logs/Chisel/Unit/SpecialMath/make.log  
+Chisel.Unit.SpecialMath: **Pass**  
 Chisel.Unit.SSV1D: **Pass**  
 Chisel.Unit.SSV2D: **Pass**  
 Chisel.Unit.StackLoadStore: **Pass**  
@@ -164,20 +155,28 @@ Chisel.Fixme.Backprop: **Pass**
 
 Spatial commit
 ```
-commit 17694d8c4ccdf4d3f06b11269232c3a917053d8b
-Merge: b7dcf10 acb4805
+commit eb2e93764081c28d355dc393c2e7585018c1138a
+Merge: 17694d8 ca63b75
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 17 13:35:11 2018 -0700
+Date:   Mon Apr 23 10:33:11 2018 -0700
 
     Merge remote-tracking branch 'origin/fpga' into develop
 
-commit acb48056f34f48b8975afb660815baf56b64ec35
+commit ca63b751e011a8fb20d03218b89bc502c0b38d92
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue Apr 17 13:34:48 2018 -0700
+Date:   Mon Apr 23 10:31:43 2018 -0700
 
-    fix struct type drams
+    add binary test
 
-M	spatial/core/src/spatial/codegen/cppgen/CppGenSRAM.scala
+M	apps
+
+commit 53c014c1993ecd4630260968b6733e13e3371a83
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Mon Apr 23 10:30:53 2018 -0700
+
+    add binary file reader to cpp
+
+M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
 ```
 
 Argon commit
@@ -204,12 +203,14 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 231a880847ea673fd649d13ad76a3f66728b01fc
+commit 7523da512ffc98c465f1c81e476eb01e5b4982b9
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Thu Apr 12 15:11:35 2018 -0700
+Date:   Mon Apr 23 10:31:08 2018 -0700
 
-    test wlast signal in STLS
+    add binary test
 
+A	data/unittests/data_in.bin
+A	data/unittests/data_out.bin
 M	src/UnitTests.scala
 ```
 
@@ -217,4 +218,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-04-17_15-43-39 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 17694 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 231a8
+Creation Time- 2018-04-23_10-33-26 | Status- debug | Type- chisel | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- eb2e9 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 7523d
