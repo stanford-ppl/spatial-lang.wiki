@@ -1,5 +1,5 @@
 
-Time elapsed: 20 minutes, 48 seconds
+Time elapsed: 22 minutes, 31 seconds
 
 Flags: --sim
 
@@ -155,28 +155,13 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit eb2e93764081c28d355dc393c2e7585018c1138a
-Merge: 17694d8 ca63b75
+commit 6fab234f8053b533efd023627588c85a4670625e
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Apr 23 10:33:11 2018 -0700
+Date:   Tue May 1 16:01:38 2018 -0700
 
-    Merge remote-tracking branch 'origin/fpga' into develop
-
-commit ca63b751e011a8fb20d03218b89bc502c0b38d92
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Apr 23 10:31:43 2018 -0700
-
-    add binary test
+    auto merge
 
 M	apps
-
-commit 53c014c1993ecd4630260968b6733e13e3371a83
-Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Apr 23 10:30:53 2018 -0700
-
-    add binary file reader to cpp
-
-M	spatial/core/src/spatial/codegen/cppgen/CppGenFileIO.scala
 ```
 
 Argon commit
@@ -218,4 +203,4 @@ M	src/UnitTests.scala
 
 
 
-Creation Time- 2018-04-23_10-33-26 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- eb2e9 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 7523d
+Creation Time- 2018-05-01_16-02-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 6fab2 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 7523d
