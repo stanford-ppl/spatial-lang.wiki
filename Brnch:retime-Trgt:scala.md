@@ -1,5 +1,5 @@
 
-Time elapsed: 22 minutes, 31 seconds
+Time elapsed: 21 minutes, 13 seconds
 
 Flags: --sim
 
@@ -13,6 +13,7 @@ Results
 Scala.Unit.ArbitraryLambda: **Pass**  
 Scala.Unit.BasicCondFSM: **Pass**  
 Scala.Unit.BasicFSM: **Pass**  
+Scala.Unit.BinaryFileTest: **Pass**  
 Scala.Unit.BlockReduce1D: **Pass**  
 Scala.Unit.BlockReduce2D: **Pass**  
 Scala.Unit.Breakpoint: **Pass**  
@@ -155,24 +156,36 @@ Scala.Fixme.Backprop: Fail [Validation]
 
 Spatial commit
 ```
-commit 6fab234f8053b533efd023627588c85a4670625e
+commit 2f9c05ad1bee5102a499f8ec99b03c9a03a153db
+Merge: 6fab234 392f5df
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Tue May 1 16:01:38 2018 -0700
+Date:   Thu May 3 11:22:42 2018 -0700
 
-    auto merge
+    Merge remote-tracking branch 'origin/fpga' into develop
+
+commit 392f5dfb9931905636925792c245482b376f2e58
+Author: Matthew Feldman <mattfel@stanford.edu>
+Date:   Thu May 3 11:22:24 2018 -0700
+
+    fix new dw sram by reverting to old stuff temporarily, and fix struct transfers
 
 M	apps
+M	argon
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/DRAM.h
+M	spatial/core/resources/chiselgen/template-level/fringeVCS/SRAMVerilogSim.v
+M	spatial/core/src/spatial/codegen/cppgen/CppGenHostTransfer.scala
+M	spatial/core/src/spatial/codegen/cppgen/CppGenSRAM.scala
 ```
 
 Argon commit
 ```
-commit b19da8cf1ac81cd62f33c07711c290306d5e0edb
+commit 61dd9512b2c4193f4831525d3da73b64e24b3c53
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Fri Mar 16 11:56:26 2018 -0700
+Date:   Thu May 3 11:21:45 2018 -0700
 
-    fix mistake in ++
+    add toRaw for structs
 
-M	core/src/argon/lang/Array.scala
+M	core/src/argon/codegen/cppgen/CppGenStruct.scala
 ```
 
 Virtualized commit
@@ -188,19 +201,18 @@ M	build.sbt
 
 Spatial-Apps commit
 ```
-commit 7523da512ffc98c465f1c81e476eb01e5b4982b9
+commit f2d7e5ce8edcdbdcbcaa67dde5839860b36eec6a
 Author: Matthew Feldman <mattfel@stanford.edu>
-Date:   Mon Apr 23 10:31:08 2018 -0700
+Date:   Thu May 3 11:21:18 2018 -0700
 
-    add binary test
+    update apps
 
-A	data/unittests/data_in.bin
-A	data/unittests/data_out.bin
-M	src/UnitTests.scala
+M	src/Regression.scala
+M	src/Training.scala
 ```
 
 # Test summary
 
 
 
-Creation Time- 2018-05-01_16-02-04 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- london | Branch- retime | Spatial- 6fab2 | Argon- b19da | Virtualized- 05f6c | Spatial-apps- 7523d
+Creation Time- 2018-05-03_11-26-33 | Status- debug | Type- scala | tests- all | User- mattfel | Origin- london | Destination- tucson | Branch- retime | Spatial- 2f9c0 | Argon- 61dd9 | Virtualized- 05f6c | Spatial-apps- f2d7e
